@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espérance : le gain moyen d’un jeu · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/salan-isa-andrasana.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/salan-isa-andrasana.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Espérance : le gain moyen d’un jeu</p>
+<h1>Espérance : le gain moyen d’un jeu</h1><p><span class="tag">Niveau</span>Lycée · Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un jeu de fête : 10 tickets dans un sac. On tire un ticket et on reçoit la somme écrite dessus. Modifiez le nombre de tickets à 5 000 Ar et le prix du ticket (Ar). Cliquez sur « Jouer 100 fois » pour voir le gain moyen réellement obtenu.</p><div class="lab" data-lab="mge-expect"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Si l’on joue 100 fois, comment le gain moyen par partie évolue-t-il ?</li><li>Pour un jeu équitable (ni gain ni perte en moyenne), quel doit être le prix du ticket ?</li><li>Comment calculer le gain moyen à partir des probabilités de chaque somme ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définition.</b> Une <b>variable aléatoire</b> <i>X</i> prend les valeurs <i>x</i><sub>1</sub>, …, <i>x</i><sub><i>k</i></sub> avec les probabilités <i>p</i><sub>1</sub>, …, <i>p</i><sub><i>k</i></sub> (<i>p</i><sub>1</sub> + … + <i>p</i><sub><i>k</i></sub> = 1). Son <b>espérance</b> est E(<i>X</i>) = <i>p</i><sub>1</sub><i>x</i><sub>1</sub> + … + <i>p</i><sub><i>k</i></sub><i>x</i><sub><i>k</i></sub>.</p><div class="thm"><p><b>Théorème 1.</b> E(<i>aX</i> + <i>b</i>) = <i>a</i>E(<i>X</i>) + <i>b</i>. Donc si le ticket coûte <i>c</i>, le gain net est <i>G</i> = <i>X</i> − <i>c</i> et E(<i>G</i>) = E(<i>X</i>) − <i>c</i>.</p></div><p><b>Preuve.</b> E(<i>aX</i> + <i>b</i>) = Σ <i>p</i><sub><i>i</i></sub>(<i>a x</i><sub><i>i</i></sub> + <i>b</i>) = <i>a</i> Σ <i>p</i><sub><i>i</i></sub><i>x</i><sub><i>i</i></sub> + <i>b</i> Σ <i>p</i><sub><i>i</i></sub> = <i>a</i>E(<i>X</i>) + <i>b</i>×1.</p><div class="thm"><p><b>Théorème 2 (jeu équitable).</b> Le jeu est équitable (E(<i>G</i>) = 0) si et seulement si le prix du ticket est E(<i>X</i>).</p></div><p><b>Preuve.</b> E(<i>G</i>) = E(<i>X</i>) − <i>c</i> = 0 ⇔ <i>c</i> = E(<i>X</i>).</p><p><b>Loi des grands nombres (admise, observée sur la figure).</b> Quand on joue un grand nombre de fois, le gain moyen par partie se rapproche de E(<i>G</i>).</p><p><b>Exemple.</b> 10 tickets : 1 × 5 000, 2 × 2 000, 7 × 0. E(<i>X</i>) = (1×5 000 + 2×2 000 + 7×0)/10 = 900 Ar. Pour un ticket à 1 000 Ar, E(<i>G</i>) = −100 Ar.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Un dé ordinaire : on gagne 100 Ar par point. Quelle est l’espérance de la somme gagnée ?</p><details><summary>Voir la solution</summary><p>Points 1 à 6, probabilité 1/6 chacun. E = (1 + 2 + … + 6)/6 × 100 = 3,5 × 100 = 350 Ar.</p></details></div><div class="ex"><p>Vous jouez pour 500 Ar. On lance deux pièces : si on obtient deux « face », on reçoit 1 200 Ar, sinon 0. Espérance du gain net ? Prix d’un jeu équitable ?</p><details><summary>Voir la solution</summary><p>P(deux faces) = 1/4. E(<i>X</i>) = 1/4 × 1 200 = 300 Ar. E(<i>G</i>) = 300 − 500 = −200 Ar. Prix équitable : 300 Ar.</p></details></div><div class="ex"><p>Loterie : 1 000 tickets à 1 000 Ar. Lots : 1 × 200 000 Ar, 4 × 50 000 Ar, 10 × 10 000 Ar. Espérance du gain net d’un acheteur ? Bénéfice moyen de l’organisateur ?</p><details><summary>Voir la solution</summary><p>E(<i>X</i>) = (200 000 + 4×50 000 + 10×10 000)/1 000 = 500 000/1 000 = 500 Ar. E(<i>G</i>) = 500 − 1 000 = −500 Ar. Organisateur : 1 000 × 1 000 − 500 000 = 500 000 Ar (bénéfice moyen).</p></details></div><div class="ex"><p>Une roue s’arrête sur 0 Ar (probabilité 1/2), 600 Ar (1/3) ou 1 800 Ar (1/6). Prix d’un jeu équitable ? Si la mise est de 400 Ar, espérance du gain net ?</p><details><summary>Voir la solution</summary><p>1/2 + 1/3 + 1/6 = 1 ✓. E(<i>X</i>) = 0 + 1/3×600 + 1/6×1 800 = 200 + 300 = 500 Ar. Jeu équitable : 500 Ar. Pour 400 Ar : E(<i>G</i>) = 500 − 400 = +100 Ar.</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

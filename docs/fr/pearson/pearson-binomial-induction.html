@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Développement binomial de (1 + x)ⁿ et raisonnement par récurrence · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-binomial-induction.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Développement binomial de (1 + x)ⁿ et raisonnement par récurrence</p>
+<h1>Développement binomial de (1 + x)ⁿ et raisonnement par récurrence</h1><p><span class="tag">Niveau</span>A level · Mathématiques pures</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez <i>n</i> et <i>x</i>. Les barres sont les termes C(<i>n</i>, <i>k</i>)<i>x</i><sup><i>k</i></sup>, les nombres en dessous sont les coefficients. Diminuez « termes conservés » et comparez la somme partielle à la valeur exacte de (1 + <i>x</i>)<sup><i>n</i></sup>. Essayez un petit <i>x</i> comme 0,05, puis des valeurs plus grandes.</p><div class="lab" data-lab="prb-binom"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Observez les lignes de coefficients pour <i>n</i> = 1, 2, 3, 4, 5. Comment chaque ligne se construit-elle à partir de la précédente ?</li><li>Pourquoi garder peu de termes suffit-il quand <i>x</i> est petit ?</li><li>Peut-on être sûr que la régularité vaut pour <i>tout</i> <i>n</i> ? Quel type de preuve permet de l’affirmer ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Formule du binôme.</b> Pour tout entier <i>n</i> ≥ 1, (1 + <i>x</i>)<sup><i>n</i></sup> = Σ<sub><i>k</i>=0</sub><sup><i>n</i></sup> C(<i>n</i>, <i>k</i>) <i>x</i><sup><i>k</i></sup>, où C(<i>n</i>, <i>k</i>) = <i>n</i>!/(<i>k</i>!(<i>n</i> − <i>k</i>)!). On en déduit (<i>a</i> + <i>b</i>)<sup><i>n</i></sup> = Σ C(<i>n</i>, <i>k</i>) <i>a</i><sup><i>n</i>−<i>k</i></sup><i>b</i><sup><i>k</i></sup>.</p></div>
+<p><b>Preuve par récurrence.</b> <em>Structure :</em> (1) vérifier l’énoncé pour <i>n</i> = 1 ; (2) le supposer pour <i>n</i> = <i>m</i> et le démontrer pour <i>m</i> + 1 ; (3) conclure qu’il vaut pour tout entier <i>n</i> ≥ 1.</p>
+<p><em>Règle de Pascal :</em> C(<i>m</i>, <i>k</i>) + C(<i>m</i>, <i>k</i> − 1) = <i>m</i>!/(<i>k</i>!(<i>m</i> − <i>k</i>)!) + <i>m</i>!/((<i>k</i> − 1)!(<i>m</i> − <i>k</i> + 1)!) = <i>m</i>!((<i>m</i> − <i>k</i> + 1) + <i>k</i>)/(<i>k</i>!(<i>m</i> − <i>k</i> + 1)!) = (<i>m</i> + 1)!/(<i>k</i>!(<i>m</i> + 1 − <i>k</i>)!) = C(<i>m</i> + 1, <i>k</i>).</p>
+<p><em>Initialisation :</em> (1 + <i>x</i>)¹ = 1 + <i>x</i> = C(1,0) + C(1,1)<i>x</i> ✓. <em>Hérédité :</em> supposons (1 + <i>x</i>)<sup><i>m</i></sup> = Σ C(<i>m</i>, <i>k</i>)<i>x</i><sup><i>k</i></sup>. Alors (1 + <i>x</i>)<sup><i>m</i>+1</sup> = (1 + <i>x</i>) Σ C(<i>m</i>, <i>k</i>)<i>x</i><sup><i>k</i></sup>. Le coefficient de <i>x</i><sup><i>k</i></sup> est C(<i>m</i>, <i>k</i>) (venant du 1) plus C(<i>m</i>, <i>k</i> − 1) (venant du <i>x</i>), soit C(<i>m</i> + 1, <i>k</i>) d’après la règle de Pascal. L’énoncé est donc vrai pour <i>m</i> + 1. Par récurrence, il est vrai pour tout <i>n</i> ≥ 1. ∎</p>
+<p><b>Usage.</b> Pour |<i>x</i>| petit, (1 + <i>x</i>)<sup><i>n</i></sup> ≈ 1 + <i>nx</i> + <i>n</i>(<i>n</i> − 1)<i>x</i>²/2, car les puissances supérieures de <i>x</i> sont bien plus petites. Les autres preuves par récurrence suivent la même structure en trois temps (voir les exercices).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Développer (1 + 2<i>x</i>)⁵ jusqu’au terme en <i>x</i>³ inclus.</p><details><summary>Voir la solution</summary><p>On remplace <i>x</i> par 2<i>x</i> dans 1 + 5<i>x</i> + 10<i>x</i>² + 10<i>x</i>³ + … : 1 + 5(2<i>x</i>) + 10(2<i>x</i>)² + 10(2<i>x</i>)³ = <b>1 + 10<i>x</i> + 40<i>x</i>² + 80<i>x</i>³ + …</b></p></details></div><div class="ex"><p><b>2.</b> Utiliser les quatre premiers termes du développement de (1 + 0,02)⁸ pour estimer 1,02⁸, à 4 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>1 + 8(0,02) + 28(0,02)² + 56(0,02)³ = 1 + 0,16 + 0,0112 + 0,000448 = 1,171648 ≈ <b>1,172</b>. (La valeur exacte est 1,17166 : l’estimation est très proche.)</p></details></div><div class="ex"><p><b>3.</b> Trouver (a) le coefficient de <i>x</i>² dans le développement de (3 − 2<i>x</i>)⁵, (b) le coefficient de <i>x</i>³ dans (2 + <i>x</i>)⁶.</p><details><summary>Voir la solution</summary><p>(a) C(5,2) × 3³ × (−2)² = 10 × 27 × 4 = <b>1080</b>. (b) C(6,3) × 2³ = 20 × 8 = <b>160</b>.</p></details></div><div class="ex"><p><b>4.</b> Démontrer par récurrence que 1² + 2² + … + <i>n</i>² = <i>n</i>(<i>n</i> + 1)(2<i>n</i> + 1)/6 pour tout entier <i>n</i> ≥ 1.</p><details><summary>Voir la solution</summary><p><em>Initialisation</em> <i>n</i> = 1 : membre de gauche 1, membre de droite 1 × 2 × 3/6 = 1 ✓. <em>Hérédité :</em> supposons vrai pour <i>n</i> = <i>k</i>. Alors 1² + … + (<i>k</i> + 1)² = <i>k</i>(<i>k</i> + 1)(2<i>k</i> + 1)/6 + (<i>k</i> + 1)² = (<i>k</i> + 1)[<i>k</i>(2<i>k</i> + 1) + 6(<i>k</i> + 1)]/6 = (<i>k</i> + 1)(2<i>k</i>² + 7<i>k</i> + 6)/6 = (<i>k</i> + 1)(<i>k</i> + 2)(2<i>k</i> + 3)/6, c’est la formule pour <i>n</i> = <i>k</i> + 1. Donc vrai pour <i>k</i> + 1 dès que vrai pour <i>k</i> ; avec l’initialisation, vrai pour tout <i>n</i> ≥ 1. ∎</p></details></div><div class="ex"><p><b>5.</b> Démontrer par récurrence que 7<sup><i>n</i></sup> − 1 est divisible par 6 pour tout entier <i>n</i> ≥ 1.</p><details><summary>Voir la solution</summary><p><em>Initialisation</em> <i>n</i> = 1 : 7 − 1 = 6 ✓. <em>Hérédité :</em> supposons 7<sup><i>k</i></sup> − 1 = 6<i>m</i> avec <i>m</i> entier. Alors 7<sup><i>k</i>+1</sup> − 1 = 7(7<sup><i>k</i></sup> − 1) + 6 = 7 × 6<i>m</i> + 6 = 6(7<i>m</i> + 1), multiple de 6. Donc vrai pour <i>k</i> + 1 ; par récurrence, vrai pour tout <i>n</i> ≥ 1. ∎</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

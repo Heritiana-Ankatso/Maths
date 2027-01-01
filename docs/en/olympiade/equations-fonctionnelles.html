@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functional equations: Cauchy and substitutions · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/equations-fonctionnelles.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › Functional equations: Cauchy and substitutions</p>
+<h1>Functional equations: Cauchy and substitutions</h1><p><span class="tag">Level</span>Algebra · functional equations</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Pick a function <i>f</i> from the list, then move <i>x</i> and <i>y</i>. The graph marks the points with abscissas <i>x</i>, <i>y</i> and <i>x</i> + <i>y</i>. The text compares <i>f</i>(<i>x</i> + <i>y</i>) and <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>). Which functions keep a zero gap for <b>every</b> pair you try? What do their graphs look like?</p><div class="lab" data-lab="add-cauchy"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What form must a function satisfying <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) have?</li><li>What must <i>f</i>(0) be?</li><li>Why does <i>f</i>(<i>x</i>) = 2<i>x</i> + 1 fail although its graph is a line?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (Cauchy).</b> Let <i>f</i> : ℝ → ℝ satisfy <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) for all reals <i>x</i>, <i>y</i>. Then <i>f</i>(0) = 0, <i>f</i> is odd and <i>f</i>(<i>q</i>) = <i>q</i> <i>f</i>(1) for every rational <i>q</i>. If moreover <i>f</i> is monotone (or continuous), then <i>f</i>(<i>x</i>) = <i>cx</i> for all real <i>x</i>, where <i>c</i> = <i>f</i>(1).</p></div>
+<p><b>Proof.</b> (1) <i>x</i> = <i>y</i> = 0 gives <i>f</i>(0) = 2<i>f</i>(0), so <i>f</i>(0) = 0. (2) <i>y</i> = −<i>x</i> gives <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>) = <i>f</i>(0) = 0. (3) By induction <i>f</i>(<i>nx</i>) = <i>n f</i>(<i>x</i>) for <i>n</i> ∈ ℕ; with (2) this holds for <i>n</i> ∈ ℤ. (4) For <i>n</i> ≥ 1: <i>f</i>(<i>x</i>) = <i>f</i>(<i>n</i> · <i>x</i>/<i>n</i>) = <i>n f</i>(<i>x</i>/<i>n</i>), so <i>f</i>(<i>x</i>/<i>n</i>) = <i>f</i>(<i>x</i>)/<i>n</i>. For <i>q</i> = <i>m</i>/<i>n</i>: <i>f</i>(<i>m</i>/<i>n</i>) = <i>m f</i>(1/<i>n</i>) = (<i>m</i>/<i>n</i>) <i>f</i>(1).</p>
+<p>(5) Suppose <i>f</i> is increasing. Then <i>c</i> = <i>f</i>(1) ≥ <i>f</i>(0) = 0. For real <i>x</i> and rationals <i>q</i><sub>1</sub> &lt; <i>x</i> &lt; <i>q</i><sub>2</sub>: <i>cq</i><sub>1</sub> = <i>f</i>(<i>q</i><sub>1</sub>) ≤ <i>f</i>(<i>x</i>) ≤ <i>f</i>(<i>q</i><sub>2</sub>) = <i>cq</i><sub>2</sub>. Letting <i>q</i><sub>1</sub>, <i>q</i><sub>2</sub> → <i>x</i> gives <i>f</i>(<i>x</i>) = <i>cx</i>. If <i>f</i> is decreasing, apply this to −<i>f</i>. If <i>f</i> is continuous, take a limit along rationals tending to <i>x</i>. ∎</p>
+<p><b>Substitution method.</b> Replace the variables by special values (0, 1, <i>x</i>, 1 − <i>x</i>, <i>f</i>(<i>y</i>)…) to get properties (injectivity, surjectivity, parity) or a system of equations in <i>f</i>(<i>x</i>). Always <b>check</b> at the end that the function found works.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Find all continuous <i>f</i> : ℝ → ℝ with <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) + 2<i>xy</i>.</p><details><summary>Show the solution</summary><p>Let <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>x</i>². Then <i>g</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) + 2<i>xy</i> − <i>x</i>² − 2<i>xy</i> − <i>y</i>² = <i>g</i>(<i>x</i>) + <i>g</i>(<i>y</i>). <i>g</i> is continuous, so <i>g</i>(<i>x</i>) = <i>cx</i> and <i>f</i>(<i>x</i>) = <i>x</i>² + <i>cx</i>. Check: (<i>x</i>+<i>y</i>)² + <i>c</i>(<i>x</i>+<i>y</i>) = <i>x</i>² + <i>cx</i> + <i>y</i>² + <i>cy</i> + 2<i>xy</i>. ✓</p></details></div><div class="ex"><p>Find all <i>f</i> : ℝ → ℝ with 2<i>f</i>(<i>x</i>) + <i>f</i>(1 − <i>x</i>) = <i>x</i>².</p><details><summary>Show the solution</summary><p>Replace <i>x</i> by 1 − <i>x</i>: 2<i>f</i>(1 − <i>x</i>) + <i>f</i>(<i>x</i>) = (1 − <i>x</i>)². From the first, <i>f</i>(1 − <i>x</i>) = <i>x</i>² − 2<i>f</i>(<i>x</i>); substituting: 2<i>x</i>² − 4<i>f</i>(<i>x</i>) + <i>f</i>(<i>x</i>) = (1 − <i>x</i>)², so 3<i>f</i>(<i>x</i>) = 2<i>x</i>² − 1 + 2<i>x</i> − <i>x</i>² = <i>x</i>² + 2<i>x</i> − 1. Hence <i>f</i>(<i>x</i>) = (<i>x</i>² + 2<i>x</i> − 1)/3. Check: 2<i>f</i>(<i>x</i>) + <i>f</i>(1 − <i>x</i>) = [2<i>x</i>² + 4<i>x</i> − 2 + (1 − 2<i>x</i> + <i>x</i>²) + 2 − 2<i>x</i> − 1]/3 = 3<i>x</i>²/3 = <i>x</i>². ✓</p></details></div><div class="ex"><p>Find all continuous <i>f</i> with <i>f</i>(<i>x</i> + <i>f</i>(<i>y</i>)) = <i>f</i>(<i>x</i>) + <i>y</i> for all reals <i>x</i>, <i>y</i>.</p><details><summary>Show the solution</summary><p><i>x</i> = 0: <i>f</i>(<i>f</i>(<i>y</i>)) = <i>f</i>(0) + <i>y</i>, so <i>f</i> is injective. <i>y</i> = 0: <i>f</i>(<i>x</i> + <i>f</i>(0)) = <i>f</i>(<i>x</i>), hence <i>x</i> + <i>f</i>(0) = <i>x</i>, i.e. <i>f</i>(0) = 0 and <i>f</i>(<i>f</i>(<i>y</i>)) = <i>y</i>. With <i>x</i> = <i>f</i>(<i>z</i>): <i>f</i>(<i>f</i>(<i>z</i>) + <i>f</i>(<i>y</i>)) = <i>z</i> + <i>y</i>; apply <i>f</i>: <i>f</i>(<i>z</i>) + <i>f</i>(<i>y</i>) = <i>f</i>(<i>z</i> + <i>y</i>). By Cauchy (continuity) <i>f</i>(<i>x</i>) = <i>cx</i>, and <i>f</i>(<i>f</i>(<i>y</i>)) = <i>c</i>²<i>y</i> = <i>y</i> gives <i>c</i> = ±1. Check: <i>f</i>(<i>x</i>) = <i>x</i> and <i>f</i>(<i>x</i>) = −<i>x</i> both work: −(<i>x</i> − <i>y</i>) = −<i>x</i> + <i>y</i>. ✓ Solutions: <i>f</i>(<i>x</i>) = <i>x</i> and <i>f</i>(<i>x</i>) = −<i>x</i>.</p></details></div><div class="ex"><p>Find all <i>f</i> : ℝ → ℝ with <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) and <i>f</i>(<i>xy</i>) = <i>f</i>(<i>x</i>)<i>f</i>(<i>y</i>).</p><details><summary>Show the solution</summary><p>For <i>x</i> ≥ 0, <i>f</i>(<i>x</i>) = <i>f</i>(√<i>x</i> · √<i>x</i>) = <i>f</i>(√<i>x</i>)² ≥ 0. If <i>y</i> ≥ <i>x</i>, then <i>f</i>(<i>y</i>) − <i>f</i>(<i>x</i>) = <i>f</i>(<i>y</i> − <i>x</i>) ≥ 0: <i>f</i> is increasing. By Cauchy, <i>f</i>(<i>x</i>) = <i>cx</i>. Then <i>f</i>(1) = <i>f</i>(1)² gives <i>c</i> = <i>c</i>², so <i>c</i> ∈ {0, 1}. Solutions: <i>f</i> = 0 and <i>f</i> = id (both work: <i>cxy</i> = <i>c</i>²<i>xy</i>).</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

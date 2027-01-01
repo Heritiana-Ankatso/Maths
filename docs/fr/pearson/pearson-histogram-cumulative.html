@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Histogrammes à classes inégales et fréquences cumulées · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-histogram-cumulative.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Histogrammes à classes inégales et fréquences cumulées</p>
+<h1>Histogrammes à classes inégales et fréquences cumulées</h1><p><span class="tag">Niveau</span>International GCSE · Statistiques</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les quatre classes ont pour largeurs 10, 10, 20 et 40. Modifiez les effectifs et observez les barres (densité de fréquence) et le graphique des fréquences cumulées. Les points orange du graphique cumulé sont le premier quartile, la médiane et le troisième quartile. Agrandissez fortement une classe et voyez quelle barre et quel quartile bougent.</p><div class="lab" data-lab="prb-histo"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pourquoi la hauteur d’une barre est-elle l’effectif divisé par la largeur de la classe, et non l’effectif lui-même ?</li><li>Que représente l’aire d’une barre ?</li><li>Comment lire la médiane et les quartiles sur le graphique des fréquences cumulées ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Histogramme.</b> densité de fréquence = effectif ÷ largeur de la classe, et l’aire d’une barre = l’effectif de sa classe. <b>Fréquences cumulées.</b> On place l’effectif cumulé en fonction de la borne <em>supérieure</em> de chaque classe et on relie les points. La médiane correspond à <i>N</i>/2, le premier quartile Q<sub>1</sub> à <i>N</i>/4 et le troisième quartile Q<sub>3</sub> à 3<i>N</i>/4 ; l’écart interquartile est Q<sub>3</sub> − Q<sub>1</sub>.</p></div>
+<p><b>Pourquoi.</b> Si la hauteur était l’effectif, une classe large paraîtrait plus grande simplement parce qu’elle est large. Des aires égales doivent représenter des effectifs égaux : hauteur × largeur = effectif, donc hauteur = effectif ÷ largeur. Lire un quartile sur des segments suppose que les valeurs sont réparties uniformément dans chaque classe : dans une classe de <i>L</i> à <i>U</i> d’effectifs cumulés <i>c</i><sub>0</sub> et <i>c</i><sub>1</sub>, la valeur d’effectif cumulé <i>t</i> est <i>L</i> + (<i>t</i> − <i>c</i><sub>0</sub>)/(<i>c</i><sub>1</sub> − <i>c</i><sub>0</sub>) × (<i>U</i> − <i>L</i>).</p>
+<p><b>Moyenne estimée</b> = Σ(centre × effectif) ÷ Σ effectifs. C’est une estimation car les vraies valeurs à l’intérieur des classes sont inconnues.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une enquête sur 60 durées de trajet <i>t</i> (minutes) donne les effectifs : 0 &lt; <i>t</i> ≤ 10 : 12 ; 10 &lt; <i>t</i> ≤ 20 : 18 ; 20 &lt; <i>t</i> ≤ 40 : 20 ; 40 &lt; <i>t</i> ≤ 80 : 10. Trouver la densité de fréquence de chaque classe.</p><details><summary>Voir la solution</summary><p>Largeurs 10, 10, 20, 40. Densités : 12/10 = <b>1,2</b>, 18/10 = <b>1,8</b>, 20/20 = <b>1</b>, 10/40 = <b>0,25</b>.</p></details></div><div class="ex"><p><b>2.</b> Dans un autre histogramme, la barre de 20–30 mesure 2,4 unités de haut et celle de 30–50 mesure 1,6. Combien y a-t-il d’observations dans chaque classe ?</p><details><summary>Voir la solution</summary><p>Effectif = densité × largeur. 20–30 : 2,4 × 10 = <b>24</b>. 30–50 : 1,6 × 20 = <b>32</b>.</p></details></div><div class="ex"><p><b>3.</b> Pour les données de la question 1, estimer la médiane, les quartiles et l’écart interquartile.</p><details><summary>Voir la solution</summary><p>Effectifs cumulés en 10, 20, 40, 80 : 12, 30, 50, 60. <i>N</i> = 60. Médiane : 30<sup>e</sup> valeur, exactement en <b>20</b>. Q<sub>1</sub> : 15<sup>e</sup> valeur, dans la classe 10–20 : 10 + (15 − 12)/18 × 10 ≈ <b>11,7</b>. Q<sub>3</sub> : 45<sup>e</sup> valeur, dans 20–40 : 20 + (45 − 30)/20 × 20 = <b>35</b>. Écart interquartile ≈ 35 − 11,7 = <b>23,3</b>.</p></details></div><div class="ex"><p><b>4.</b> Pour les mêmes données, estimer (a) combien de trajets ont duré plus de 30 minutes, (b) la durée moyenne.</p><details><summary>Voir la solution</summary><p>(a) La classe 20–40 a une densité de 1 par minute, donc 30–40 contient 10 trajets ; on ajoute les 10 trajets de 40–80 : <b>20</b>. (b) Centres 5, 15, 30, 60 : (12×5 + 18×15 + 20×30 + 10×60)/60 = (60 + 270 + 600 + 600)/60 = 1530/60 = <b>25,5</b> minutes.</p></details></div><div class="ex"><p><b>5.</b> Estimer le 90<sup>e</sup> centile des données de la question 1 et expliquer pourquoi ce n’est qu’une estimation.</p><details><summary>Voir la solution</summary><p>90 % de 60 = 54, dans la classe 40–80 (cumul de 50 à 60) : 40 + (54 − 50)/10 × 40 = <b>56</b> minutes. C’est une estimation car on suppose les 10 observations de cette classe réparties uniformément sur 40–80, alors qu’on sait seulement combien il y en a dans la classe, pas où elles sont.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

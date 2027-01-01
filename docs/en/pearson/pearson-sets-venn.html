@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sets and Venn diagrams · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/pearson/pearson-sets-venn.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Pearson Edexcel</a> › Sets and Venn diagrams</p>
+<h1>Sets and Venn diagrams</h1><p><span class="tag">Level</span>International GCSE · Number and probability</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Move <i>n</i>(ξ), <i>n</i>(A), <i>n</i>(B) and <i>n</i>(A ∩ B). The diagram shows how many elements are in each region. Try to make the overlap as large as possible, then 0. Note what happens to the number outside both circles.</p><div class="lab" data-lab="prb-venn"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How do you find the number in A ∪ B from <i>n</i>(A), <i>n</i>(B) and <i>n</i>(A ∩ B)? Why is subtracting needed?</li><li>How do you find the number of elements in neither set?</li><li>What is the relation between (A ∪ B)′ and A′ ∩ B′?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Notation.</b> ξ universal set; A ∪ B (union: in A or B or both); A ∩ B (intersection: in both); A′ (complement: in ξ but not in A); ∅ empty set; <i>x</i> ∈ A; A ⊂ B (subset). <b>Counting.</b> <i>n</i>(A ∪ B) = <i>n</i>(A) + <i>n</i>(B) − <i>n</i>(A ∩ B). <b>De Morgan.</b> (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.</p></div>
+<p><b>Proof of the counting formula.</b> Counting <i>n</i>(A) + <i>n</i>(B) counts every element of A ∩ B twice and every other element of A ∪ B once. Subtracting <i>n</i>(A ∩ B) once leaves each element counted exactly once.</p>
+<p><b>Proof of (A ∪ B)′ = A′ ∩ B′.</b> An element is in (A ∪ B)′ ⟺ it is not in A ∪ B ⟺ it is not in A <em>and</em> not in B ⟺ it is in A′ ∩ B′. ∎ The second law is proved the same way with “or” and “and” swapped.</p>
+<p><b>Method.</b> Fill in the intersection first, then the “only” regions by subtraction, then the outside from the total.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> ξ = {1, 2, …, 12}, A = {even numbers}, B = {multiples of 3}. List A ∩ B, A ∪ B and (A ∪ B)′.</p><details><summary>Show the solution</summary><p>A = {2, 4, 6, 8, 10, 12}, B = {3, 6, 9, 12}. A ∩ B = <b>{6, 12}</b>. A ∪ B = <b>{2, 3, 4, 6, 8, 9, 10, 12}</b> (8 elements = 6 + 4 − 2). (A ∪ B)′ = <b>{1, 5, 7, 11}</b>.</p></details></div><div class="ex"><p><b>2.</b> In a class of 40 students, 25 study French, 18 study Spanish and 6 study neither. How many study both? A student is chosen at random: find the probability that they study French but not Spanish.</p><details><summary>Show the solution</summary><p>34 students study at least one language: 34 = 25 + 18 − <i>x</i>, so <i>x</i> = <b>9</b>. Only French: 25 − 9 = 16. Probability = 16/40 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>3.</b> In a Venn diagram with ξ = 57 people, 2<i>x</i> are in A only, <i>x</i> in both, <i>x</i> + 6 in B only and 2<i>x</i> − 3 in neither. Find <i>x</i> and the probability that a person is in exactly one set.</p><details><summary>Show the solution</summary><p>Total: 2<i>x</i> + <i>x</i> + (<i>x</i> + 6) + (2<i>x</i> − 3) = 6<i>x</i> + 3 = 57, so <i>x</i> = <b>9</b>. Regions: A only 18, both 9, B only 15, neither 15 (18 + 9 + 15 + 15 = 57 ✓). Exactly one set: 18 + 15 = 33, so probability = 33/57 = <b>11/19</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>n</i>(A) = 20, <i>n</i>(B) = 15 and <i>n</i>(A ∪ B) = 27. Find <i>n</i>(A ∩ B), <i>n</i>(A′ ∩ B) and the proportion of A that is also in B.</p><details><summary>Show the solution</summary><p>27 = 20 + 15 − <i>n</i>(A ∩ B), so <i>n</i>(A ∩ B) = <b>8</b>. B only: 15 − 8 = <b>7</b> = <i>n</i>(A′ ∩ B). Proportion: 8/20 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>5.</b> Use a Venn diagram or a proof to show that (A ∩ B)′ = A′ ∪ B′.</p><details><summary>Show the solution</summary><p>An element is in (A ∩ B)′ ⟺ it is not in both A and B ⟺ it is not in A <em>or</em> it is not in B ⟺ it is in A′ ∪ B′. ∎ On a diagram, the shaded region outside the overlap is the union of “outside A” and “outside B”.</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

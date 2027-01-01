@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homothety and rotation: enlargement, reduction and maps · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/homotetia-fihodinana-eskely.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/homotetia-fihodinana-eskely.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Homothety and rotation: enlargement, reduction and maps</p>
+<h1>Homothety and rotation: enlargement, reduction and maps</h1><p><span class="tag">Level</span>Upper secondary · Grade 10</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The blue triangle <i>ABC</i> is the original and <i>O</i> = (0 ; 0) is the centre. The “ratio <i>k</i>” slider controls the image by homothety (orange triangle). The “angle θ” slider controls the image by rotation about <i>O</i> (red triangle). Read the side lengths and areas in the table.</p><p>Try <i>k</i> = 2, <i>k</i> = 0.5 and then <i>k</i> = −1.</p><div class="lab" data-lab="mge-homothety"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For <i>k</i> = 2, what happens to lengths? To areas? To angles?</li><li>What does a negative <i>k</i> do?</li><li>Does the rotation change lengths and area?</li><li>If 1 cm on a map stands for 5 km, what is the ratio of areas?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p><b>Definitions.</b> The <b>homothety</b> (enlargement) with centre <i>O</i> and ratio <i>k</i> (<i>k</i> ≠ 0) sends <i>M</i> to <i>M′</i> with <i>OM′</i> = <i>k</i>×<i>OM</i> (as vectors). For <i>O</i>(0 ; 0): (<i>x</i> ; <i>y</i>) → (<i>kx</i> ; <i>ky</i>). The <b>rotation</b> with centre <i>O</i> and angle θ sends (<i>x</i> ; <i>y</i>) to (<i>x</i> cos θ − <i>y</i> sin θ ; <i>x</i> sin θ + <i>y</i> cos θ).</p><div class="thm"><p><b>Theorem 1.</b> The homothety of ratio <i>k</i> multiplies all lengths by |<i>k</i>|: <i>M′N′</i> = |<i>k</i>|×<i>MN</i>. It preserves angles and parallelism, and multiplies areas by <i>k</i>².</p></div><p><b>Proof.</b> With <i>O</i>(0 ; 0), <i>M′</i> − <i>N′</i> = <i>k</i>(<i>M</i> − <i>N</i>), so <i>M′N′</i>² = <i>k</i>²((<i>x</i> − <i>u</i>)² + (<i>y</i> − <i>v</i>)²) = <i>k</i>²<i>MN</i>². Triangles <i>ABC</i> and <i>A′B′C′</i> have proportional sides: they are similar, so have the same angles. A triangle’s area is ½ × base × height, and base and height are both multiplied by |<i>k</i>|: the area by <i>k</i>².</p><div class="thm"><p><b>Theorem 2.</b> A rotation preserves distances, angles and areas.</p></div><p><b>Proof.</b> For <i>M</i>(<i>x</i> ; <i>y</i>): <i>OM′</i>² = (<i>x</i> cos θ − <i>y</i> sin θ)² + (<i>x</i> sin θ + <i>y</i> cos θ)² = <i>x</i>² + <i>y</i>² (since cos²θ + sin²θ = 1 and the cross terms cancel). So <i>OM′</i> = <i>OM</i>. The formula is linear: the image of vector <i>MN</i> is vector <i>M′N′</i>, of the same length. Sides are equal, so angles and area are too.</p><p><b>Maps.</b> A map at scale “1 : <i>s</i>” is a homothety of ratio 1/<i>s</i>: lengths are divided by <i>s</i>, areas by <i>s</i>². At 1 : 500 000, 1 cm = 5 km and 1 cm² = 25 km².</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Homothety with centre (0 ; 0) and ratio 3: image of <i>A</i>(2 ; −1). Then homothety with centre (1 ; 1) and ratio −2: image of <i>P</i>(3 ; 2).</p><details><summary>Show the solution</summary><p>(2 ; −1) → (6 ; −3). Centre (1 ; 1), <i>k</i> = −2: <i>P′</i> = (1 + (−2)(3 − 1) ; 1 + (−2)(2 − 1)) = (−3 ; −1).</p></details></div><div class="ex"><p>Map at scale 1 : 200 000. A road measures 4.5 cm on the map: real length? A 28 km road: how many cm on the map? A lake of 3 cm² on the map: real area in km²?</p><details><summary>Show the solution</summary><p>4.5 cm × 200 000 = 900 000 cm = 9 km. 28 km = 2 800 000 cm; 2 800 000/200 000 = 14 cm. Area: 3 × (200 000)² = 3 × 4×10<sup>10</sup> = 1.2×10<sup>11</sup> cm² = 12 km² (1 km² = 10<sup>10</sup> cm²).</p></details></div><div class="ex"><p>A triangle of area 12 cm² is enlarged with ratio 1.5. Area of the image? What ratio gives 75 cm²?</p><details><summary>Show the solution</summary><p>12 × 1.5² = 12 × 2.25 = 27 cm². For 75 cm²: <i>k</i>² = 75/12 = 6.25 ⇒ <i>k</i> = 2.5.</p></details></div><div class="ex"><p>Rotate by 90° about (0 ; 0) the points <i>A</i>(1 ; 2) and <i>B</i>(4 ; 6). Find <i>A′</i>, <i>B′</i> and compare <i>AB</i> and <i>A′B′</i>.</p><details><summary>Show the solution</summary><p>90°: (<i>x</i> ; <i>y</i>) → (−<i>y</i> ; <i>x</i>). <i>A′</i> = (−2 ; 1), <i>B′</i> = (−6 ; 4). <i>AB</i> = √(3² + 4²) = 5. <i>A′B′</i> = √((−6 + 2)² + (4 − 1)²) = √(16 + 9) = 5. Equal.</p></details></div></section>
+<div class="notice"><p>These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

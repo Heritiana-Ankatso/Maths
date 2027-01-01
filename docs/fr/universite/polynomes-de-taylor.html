@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polynômes de Taylor · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/polynomes-de-taylor.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Polynômes de Taylor</p>
+<h1>Polynômes de Taylor</h1><p><span class="tag">Niveau</span>Analyse · approximation</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe noire est la fonction <i>f</i> ; la courbe orange est son polynôme de Taylor <i>T<sub>n</sub></i> en 0 de degré <i>n</i>. Partez de <i>n</i> = 0 et augmentez le degré d’un cran à la fois pour sin <i>x</i> : sur quel intervalle le polynôme colle-t-il à la courbe ? Déplacez le point <i>x</i> : comment évolue l’erreur ? Essayez ensuite 1/(1 − <i>x</i>) et ln(1 + <i>x</i>) près de ±1.</p><div class="lab" data-lab="add-taylor"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelles valeurs le polynôme <i>T<sub>n</sub></i> partage-t-il avec <i>f</i> en 0 ?</li><li>L’erreur grandit-elle ou diminue-t-elle quand on s’éloigne de 0 ? Quand on augmente <i>n</i> ?</li><li>Pour 1/(1 − <i>x</i>) et ln(1 + <i>x</i>), que se passe-t-il pour |<i>x</i>| &gt; 1 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définition.</b> Si <i>f</i> est <i>n</i> fois dérivable en 0, son polynôme de Taylor de degré <i>n</i> est <i>T<sub>n</sub></i>(<i>x</i>) = Σ<sub><i>k</i>=0</sub><sup><i>n</i></sup> <i>f</i><sup>(<i>k</i>)</sup>(0) <i>x<sup>k</sup></i>/<i>k</i>!. C’est l’unique polynôme de degré ≤ <i>n</i> dont les dérivées jusqu’à l’ordre <i>n</i> en 0 coïncident avec celles de <i>f</i>.</p>
+<div class="thm"><p><b>Théorème (Taylor avec reste intégral).</b> Si <i>f</i> est de classe <i>C</i><sup><i>n</i>+1</sup> sur un intervalle contenant 0 et <i>x</i>, alors <i>f</i>(<i>x</i>) = <i>T<sub>n</sub></i>(<i>x</i>) + <i>R<sub>n</sub></i>(<i>x</i>) avec <i>R<sub>n</sub></i>(<i>x</i>) = ∫<sub>0</sub><sup><i>x</i></sup> <i>f</i><sup>(<i>n</i>+1)</sup>(<i>t</i>) (<i>x</i> − <i>t</i>)<sup><i>n</i></sup>/<i>n</i>! d<i>t</i>. En particulier, si |<i>f</i><sup>(<i>n</i>+1)</sup>| ≤ <i>M</i> entre 0 et <i>x</i>, alors |<i>R<sub>n</sub></i>(<i>x</i>)| ≤ <i>M</i> |<i>x</i>|<sup><i>n</i>+1</sup>/(<i>n</i> + 1)!.</p></div>
+<p><b>Preuve.</b> Récurrence sur <i>n</i>. Pour <i>n</i> = 0 : <i>f</i>(<i>x</i>) = <i>f</i>(0) + ∫<sub>0</sub><sup><i>x</i></sup> <i>f</i>′(<i>t</i>) d<i>t</i>. Hérédité : intégrons par parties ∫<sub>0</sub><sup><i>x</i></sup> <i>f</i><sup>(<i>n</i>+1)</sup>(<i>t</i>) (<i>x</i> − <i>t</i>)<sup><i>n</i></sup>/<i>n</i>! d<i>t</i> avec <i>u</i> = <i>f</i><sup>(<i>n</i>+1)</sup>(<i>t</i>) et <i>v</i> = −(<i>x</i> − <i>t</i>)<sup><i>n</i>+1</sup>/(<i>n</i> + 1)!. Le crochet [<i>uv</i>]<sub>0</sub><sup><i>x</i></sup> vaut 0 + <i>f</i><sup>(<i>n</i>+1)</sup>(0) <i>x</i><sup><i>n</i>+1</sup>/(<i>n</i> + 1)!, le terme de degré <i>n</i> + 1 de <i>T</i><sub><i>n</i>+1</sub>, et il reste −∫ <i>u</i>′<i>v</i> = ∫<sub>0</sub><sup><i>x</i></sup> <i>f</i><sup>(<i>n</i>+2)</sup>(<i>t</i>) (<i>x</i> − <i>t</i>)<sup><i>n</i>+1</sup>/(<i>n</i> + 1)! d<i>t</i>. Pour la majoration : |∫<sub>0</sub><sup><i>x</i></sup> (<i>x</i> − <i>t</i>)<sup><i>n</i></sup>/<i>n</i>! d<i>t</i>| = |<i>x</i>|<sup><i>n</i>+1</sup>/(<i>n</i> + 1)!, multiplié par <i>M</i>. ∎</p>
+<p><b>Conséquences.</b> (1) Pour e<sup><i>x</i></sup>, sin <i>x</i>, cos <i>x</i>, on peut prendre <i>M</i> = e<sup>|<i>x</i>|</sup> ou 1 ; comme |<i>x</i>|<sup><i>n</i>+1</sup>/(<i>n</i> + 1)! → 0, <i>R<sub>n</sub></i>(<i>x</i>) → 0 pour tout <i>x</i> : e<sup><i>x</i></sup> = Σ <i>x<sup>k</sup></i>/<i>k</i>!, sin <i>x</i> = <i>x</i> − <i>x</i>³/3! + <i>x</i>⁵/5! − …, cos <i>x</i> = 1 − <i>x</i>²/2! + <i>x</i>⁴/4! − …. (2) Pour 1/(1 − <i>x</i>), <i>T<sub>n</sub></i>(<i>x</i>) = 1 + <i>x</i> + … + <i>x<sup>n</sup></i> et 1/(1 − <i>x</i>) − <i>T<sub>n</sub></i>(<i>x</i>) = <i>x</i><sup><i>n</i>+1</sup>/(1 − <i>x</i>), qui tend vers 0 si et seulement si |<i>x</i>| &lt; 1 : le polynôme ne « voit » pas au-delà de 1, ce que montre la figure. (3) ln(1 + <i>x</i>) a pour <i>T<sub>n</sub></i> = <i>x</i> − <i>x</i>²/2 + … + (−1)<sup><i>n</i>−1</sup><i>x<sup>n</sup></i>/<i>n</i> (dérivées d’ordre <i>k</i> en 0 : (−1)<sup><i>k</i>−1</sup>(<i>k</i> − 1)!).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Écrire <i>T</i><sub>5</sub> de e<sup><i>x</i></sup> et en déduire une valeur approchée de e avec une borne d’erreur.</p><details><summary>Voir la solution</summary><p><i>T</i><sub>5</sub>(<i>x</i>) = 1 + <i>x</i> + <i>x</i>²/2 + <i>x</i>³/6 + <i>x</i>⁴/24 + <i>x</i>⁵/120. <i>T</i><sub>5</sub>(1) = 1 + 1 + 0,5 + 0,166667 + 0,041667 + 0,008333 = 2,716667. Avec <i>M</i> = e¹ &lt; 3 : |<i>R</i><sub>5</sub>(1)| ≤ 3/6! = 3/720 &lt; 0,0042. Ainsi 2,7166 ≤ e ≤ 2,7209 environ (valeur exacte 2,71828).</p></details></div><div class="ex"><p>Donner <i>T</i><sub>4</sub> de sin <i>x</i> et majorer l’erreur commise en approchant sin(0,5) par <i>T</i><sub>4</sub>(0,5).</p><details><summary>Voir la solution</summary><p><i>T</i><sub>4</sub>(<i>x</i>) = <i>x</i> − <i>x</i>³/6 (le terme d’ordre 4 est nul). <i>T</i><sub>4</sub>(0,5) = 0,5 − 0,125/6 = 0,479167. Avec <i>M</i> = 1 (|sin| et |cos| ≤ 1) et <i>n</i> = 4 : |<i>R</i><sub>4</sub>| ≤ 0,5⁵/120 = 0,03125/120 ≈ 0,00026. (Valeur exacte : sin 0,5 = 0,479426, écart 0,000259.)</p></details></div><div class="ex"><p>Calculer <i>T</i><sub>4</sub> de ln(1 + <i>x</i>) et approcher ln(1,1).</p><details><summary>Voir la solution</summary><p>Les dérivées en 0 valent <i>f</i>(0) = 0, <i>f</i>′(0) = 1, <i>f</i>″(0) = −1, <i>f</i>‴(0) = 2, <i>f</i><sup>(4)</sup>(0) = −6, donc <i>T</i><sub>4</sub> = <i>x</i> − <i>x</i>²/2 + <i>x</i>³/3 − <i>x</i>⁴/4. En 0,1 : 0,1 − 0,005 + 0,000333 − 0,000025 = 0,095308. Valeur exacte : 0,095310.</p></details></div><div class="ex"><p>Montrer que lim<sub><i>x</i>→0</sub> (e<sup><i>x</i></sup> − 1 − <i>x</i>)/<i>x</i>² = 1/2.</p><details><summary>Voir la solution</summary><p>Avec le reste de Lagrange (équivalent au reste intégral, ici pour <i>n</i> = 1) : e<sup><i>x</i></sup> − 1 − <i>x</i> = (<i>x</i>²/2) e<sup>ξ</sup> avec ξ entre 0 et <i>x</i>. Alors le quotient vaut e<sup>ξ</sup>/2 → 1/2 quand <i>x</i> → 0 (ξ → 0). (Directement avec le reste intégral : ∫<sub>0</sub><sup><i>x</i></sup> e<sup><i>t</i></sup>(<i>x</i> − <i>t</i>) d<i>t</i>, encadré par e<sup>−|<i>x</i>|</sup><i>x</i>²/2 et e<sup>|<i>x</i>|</sup><i>x</i>²/2.)</p></details></div><div class="ex"><p>Montrer que cos <i>x</i> ≥ 1 − <i>x</i>²/2 pour tout réel <i>x</i>.</p><details><summary>Voir la solution</summary><p>Les deux membres sont pairs ; prenons <i>x</i> ≥ 0. D’abord sin <i>x</i> ≤ <i>x</i> : <i>g</i>(<i>x</i>) = <i>x</i> − sin <i>x</i> a <i>g</i>′ = 1 − cos <i>x</i> ≥ 0 et <i>g</i>(0) = 0. Ensuite <i>h</i>(<i>x</i>) = cos <i>x</i> − 1 + <i>x</i>²/2 a <i>h</i>(0) = 0 et <i>h</i>′(<i>x</i>) = <i>x</i> − sin <i>x</i> ≥ 0 : <i>h</i> est croissante, donc <i>h</i> ≥ 0. ∎ (Cela signifie que <i>T</i><sub>2</sub> de cos est une minoration.)</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -110,14 +110,35 @@
     handle.setAttribute('tabindex', '0');
     handle.style.cursor = 'grab';
     handle.style.touchAction = 'none';
-    handle.addEventListener('pointerdown', function (e) {
-      handle.setPointerCapture(e.pointerId);
+    var hit = null;
+    if (handle.tagName.toLowerCase() === 'circle' && window.MutationObserver && handle.parentNode) {
+      /* larger invisible touch target (>= 44 px on phones) that follows the visible handle */
+      hit = svgEl('circle', { 'class': 'hit', r: 28, 'aria-hidden': 'true' });
+      handle.parentNode.insertBefore(hit, handle);
+      var sync = function () {
+        ['cx', 'cy', 'transform'].forEach(function (a) {
+          var v = handle.getAttribute(a);
+          if (v === null) hit.removeAttribute(a); else hit.setAttribute(a, v);
+        });
+      };
+      sync();
+      new MutationObserver(sync).observe(handle, { attributes: true, attributeFilter: ['cx', 'cy', 'transform'] });
+    }
+    function start(e) {
+      var tgt = e.currentTarget;
+      try { tgt.setPointerCapture(e.pointerId); } catch (err) {}
       function mv(ev) { var p = toSvg(svg, ev); onMove(p.x, p.y); }
-      function up() { handle.removeEventListener('pointermove', mv); handle.removeEventListener('pointerup', up); }
-      handle.addEventListener('pointermove', mv);
-      handle.addEventListener('pointerup', up);
+      function up() {
+        tgt.removeEventListener('pointermove', mv); tgt.removeEventListener('pointerup', up);
+        tgt.removeEventListener('pointercancel', up);
+      }
+      tgt.addEventListener('pointermove', mv);
+      tgt.addEventListener('pointerup', up);
+      tgt.addEventListener('pointercancel', up);
       e.preventDefault();
-    });
+    }
+    handle.addEventListener('pointerdown', start);
+    if (hit) { hit.style.touchAction = 'none'; hit.style.cursor = 'grab'; hit.addEventListener('pointerdown', start); }
     handle.addEventListener('keydown', function (e) {
       var d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
       if (d) { onKey(d[0], d[1]); e.preventDefault(); }

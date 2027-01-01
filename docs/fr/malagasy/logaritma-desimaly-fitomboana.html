@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logarithme décimal et équations exponentielles : croissance en pourcentage · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/logaritma-desimaly-fitomboana.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/logaritma-desimaly-fitomboana.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Logarithme décimal et équations exponentielles : croissance en pourcentage</p>
+<h1>Logarithme décimal et équations exponentielles : croissance en pourcentage</h1><p><span class="tag">Niveau</span>Lycée · Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le prix du riz (ou une population) augmente d’un même pourcentage chaque année (<i>r</i> %) — hypothèse d’exemple. Modifiez « <i>r</i> % par an » et « facteur visé <i>F</i> » (2 = doublement). Observez la courbe (1 + <i>r</i>/100)<sup><i>n</i></sup> et la durée <i>n</i> nécessaire pour atteindre <i>F</i>, dans le tableau.</p><p>Essayez <i>r</i> = 2 % et <i>F</i> = 2, puis <i>r</i> = 4 % : que devient <i>n</i> ?</p><div class="lab" data-lab="mge-log"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Si l’on double <i>r</i>, la durée pour doubler le prix est-elle divisée par 2 exactement ?</li><li>Comment résoudre 1,06<sup><i>n</i></sup> = 2 quand l’inconnue <i>n</i> est en exposant ?</li><li>Quel lien entre log 6, log 2 et log 3 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définition.</b> Pour <i>a</i> &gt; 0, le <b>logarithme décimal</b> log <i>a</i> est l’exposant <i>u</i> tel que 10<sup><i>u</i></sup> = <i>a</i>. Exemples : log 1 000 = 3, log 0,01 = −2, log 2 ≈ 0,3010, log 3 ≈ 0,4771. Il est croissant (si <i>a</i> &lt; <i>b</i> alors log <i>a</i> &lt; log <i>b</i>).</p><div class="thm"><p><b>Théorème 1.</b> Pour <i>a</i>, <i>b</i> &gt; 0 et <i>n</i> réel : log(<i>ab</i>) = log <i>a</i> + log <i>b</i> ; log(<i>a</i>/<i>b</i>) = log <i>a</i> − log <i>b</i> ; log(<i>a</i><sup><i>n</i></sup>) = <i>n</i> log <i>a</i>.</p></div><p><b>Preuve.</b> Posons <i>u</i> = log <i>a</i> et <i>v</i> = log <i>b</i> : <i>a</i> = 10<sup><i>u</i></sup>, <i>b</i> = 10<sup><i>v</i></sup>. Alors <i>ab</i> = 10<sup><i>u</i>+<i>v</i></sup>, donc log(<i>ab</i>) = <i>u</i> + <i>v</i>. De même <i>a</i>/<i>b</i> = 10<sup><i>u</i>−<i>v</i></sup>, et <i>a</i><sup><i>n</i></sup> = (10<sup><i>u</i></sup>)<sup><i>n</i></sup> = 10<sup><i>nu</i></sup>.</p><div class="thm"><p><b>Théorème 2 (équation exponentielle).</b> Pour <i>a</i> &gt; 0, <i>a</i> ≠ 1 et <i>b</i> &gt; 0 : <i>a</i><sup><i>x</i></sup> = <i>b</i> ⇔ <i>x</i> = log <i>b</i> / log <i>a</i>.</p></div><p><b>Preuve.</b> Si <i>a</i><sup><i>x</i></sup> = <i>b</i>, alors log(<i>a</i><sup><i>x</i></sup>) = log <i>b</i>, soit <i>x</i> log <i>a</i> = log <i>b</i> ; comme <i>a</i> ≠ 1, log <i>a</i> ≠ 0 et <i>x</i> = log <i>b</i> / log <i>a</i>. Réciproquement 10<sup>(log <i>b</i>/log <i>a</i>)·log <i>a</i></sup> = 10<sup>log <i>b</i></sup> = <i>b</i>.</p><div class="thm"><p><b>Théorème 3 (croissance).</b> Si une quantité augmente de <i>t</i> % par période, le facteur après <i>n</i> périodes est (1 + <i>t</i>/100)<sup><i>n</i></sup>. Le nombre de périodes pour atteindre le facteur <i>F</i> est <i>n</i> = log <i>F</i> / log(1 + <i>t</i>/100).</p></div><p><b>Preuve.</b> À chaque période on multiplie par 1 + <i>t</i>/100, donc par (1 + <i>t</i>/100)<sup><i>n</i></sup> après <i>n</i> périodes. On résout (1 + <i>t</i>/100)<sup><i>n</i></sup> = <i>F</i> par le théorème 2.</p><p><b>Exemple.</b> 6 % par an, doublement : <i>n</i> = log 2 / log 1,06 ≈ 0,30103/0,02531 ≈ 11,9, soit environ 12 ans.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Avec log 2 ≈ 0,3010, calculez log 200 et log 0,05 (indice : 5 = 10/2).</p><details><summary>Voir la solution</summary><p>log 200 = log(2×10²) = log 2 + 2 ≈ 2,3010. log 0,05 = log(5/100) = log 5 − 2 ; log 5 = log(10/2) = 1 − log 2 ≈ 0,6990, donc log 0,05 ≈ −1,3010.</p></details></div><div class="ex"><p>Résolvez 3<sup><i>x</i></sup> = 50.</p><details><summary>Voir la solution</summary><p><i>x</i> = log 50 / log 3 = (1 + log 5)/log 3 ≈ 1,6990/0,4771 ≈ 3,56. Contrôle : 3<sup>3,56</sup> ≈ 50.</p></details></div><div class="ex"><p>Le riz coûte 2 500 Ar/kg et augmente de 5 % par an. Au bout de combien d’années dépasse-t-il 4 000 Ar ? Quel est alors son prix ?</p><details><summary>Voir la solution</summary><p>2 500 × 1,05<sup><i>n</i></sup> ≥ 4 000 ⇔ 1,05<sup><i>n</i></sup> ≥ 1,6 ⇔ <i>n</i> ≥ log 1,6/log 1,05 ≈ 0,2041/0,02119 ≈ 9,63 (log est croissant et log 1,05 &gt; 0). Donc 10 ans. Prix : 2 500 × 1,05<sup>10</sup> ≈ 4 072 Ar. (Après 9 ans : ≈ 3 878 Ar &lt; 4 000.)</p></details></div><div class="ex"><p>Un téléphone perd 10 % de sa valeur chaque année. Au bout de combien d’années vaut-il la moitié (ou moins) ?</p><details><summary>Voir la solution</summary><p>0,9<sup><i>n</i></sup> ≤ 0,5 ⇔ <i>n</i> ≥ log 0,5/log 0,9 (le sens s’inverse car log 0,9 &lt; 0). log 0,5 ≈ −0,3010 ; log 0,9 ≈ −0,04576. <i>n</i> ≥ 6,58, donc 7 ans (0,9<sup>7</sup> ≈ 0,478 ; 0,9<sup>6</sup> ≈ 0,531).</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

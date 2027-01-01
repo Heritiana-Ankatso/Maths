@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probabilités et arbres · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-tree-probability.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Probabilités et arbres</p>
+<h1>Probabilités et arbres</h1><p><span class="tag">Niveau</span>International GCSE · Probabilités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le sac contient des jetons rouges et bleus et on en tire deux. Changez les nombres et alternez entre « avec remise » et « sans remise ». Lisez la probabilité de chaque branche et le produit au bout de chaque chemin. Observez comment les fractions du second tirage changent quand le premier jeton n’est pas remis.</p><div class="lab" data-lab="prb-tree"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pourquoi les quatre probabilités finales ont-elles toujours pour somme 1 ?</li><li>Avec remise, pourquoi les branches du second tirage sont-elles les mêmes quel que soit le premier tirage ? Et pourquoi pas sans remise ?</li><li>Comment obtenir P(même couleur) et P(couleurs différentes) à partir de l’arbre ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Règles.</b> (1) Les probabilités des branches qui partent d’un même point ont pour somme 1. (2) On multiplie le long d’un chemin pour obtenir la probabilité de l’issue : P(A puis B) = P(A) × P(B | A). (3) On additionne les probabilités de tous les chemins qui réalisent l’événement. Pour des événements indépendants, P(A ∩ B) = P(A) × P(B). <b>Probabilité conditionnelle.</b> P(B | A) = P(A ∩ B) / P(A).</p></div>
+<p><b>Pourquoi on multiplie.</b> Sur <i>N</i> répétitions équiprobables, environ <i>N</i> P(A) donnent A au premier tirage ; parmi elles, une proportion P(B | A) donne aussi B. La proportion de toutes les répétitions donnant « A puis B » est donc P(A) P(B | A). On peut additionner car les chemins différents sont incompatibles. Pour un sac de <i>r</i> jetons rouges et <i>b</i> bleus (<i>T</i> = <i>r</i> + <i>b</i>), sans remise : P(RR) = <i>r</i>(<i>r</i> − 1)/(<i>T</i>(<i>T</i> − 1)) ; avec remise : P(RR) = <i>r</i>²/<i>T</i>².</p>
+<p><b>Raccourci par le complémentaire.</b> « Au moins un » = 1 − P(aucun). C’est en général bien plus rapide que d’additionner tous les chemins.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Un sac contient 4 jetons rouges et 6 bleus. On en tire deux <em>avec</em> remise. Trouver P(deux rouges) et P(même couleur).</p><details><summary>Voir la solution</summary><p>P(R) = 4/10, P(B) = 6/10. P(RR) = 16/100 = <b>4/25</b>. P(BB) = 36/100. P(même couleur) = 16/100 + 36/100 = 52/100 = <b>13/25</b>.</p></details></div><div class="ex"><p><b>2.</b> Même sac, mais les deux jetons sont tirés <em>sans</em> remise. Trouver P(couleurs différentes).</p><details><summary>Voir la solution</summary><p>P(RB) = 4/10 × 6/9 = 24/90, P(BR) = 6/10 × 4/9 = 24/90. P(différentes) = 48/90 = <b>8/15</b>.</p></details></div><div class="ex"><p><b>3.</b> Un sac contient 5 jetons rouges, 3 verts et 2 jaunes. On en prend deux sans remise. Trouver P(au moins un rouge).</p><details><summary>Voir la solution</summary><p>Non rouges : 5 jetons sur 10. P(aucun rouge) = 5/10 × 4/9 = 20/90 = 2/9. Donc P(au moins un rouge) = 1 − 2/9 = <b>7/9</b>.</p></details></div><div class="ex"><p><b>4.</b> Pour le sac de la question 1, tiré sans remise, trouver P(deux rouges | les deux jetons ont la même couleur).</p><details><summary>Voir la solution</summary><p>P(RR) = 4/10 × 3/9 = 12/90 = 2/15. P(BB) = 6/10 × 5/9 = 30/90 = 1/3. P(même couleur) = 2/15 + 5/15 = 7/15. P(RR | même couleur) = (2/15)/(7/15) = <b>2/7</b>.</p></details></div><div class="ex"><p><b>5.</b> Une pièce truquée donne pile avec la probabilité 0,6. On la lance trois fois. Trouver la probabilité d’obtenir exactement deux piles.</p><details><summary>Voir la solution</summary><p>Il y a 3 ordres (PPF, PFP, FPP), chacun de probabilité 0,6 × 0,6 × 0,4 = 0,144. Total = 3 × 0,144 = <b>0,432</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

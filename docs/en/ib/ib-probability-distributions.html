@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probability distributions, expectation and conditional probability · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/ib/ib-probability-distributions.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Probability distributions, expectation and conditional probability</p>
+<h1>Probability distributions, expectation and conditional probability</h1><p><span class="tag">Level</span>Statistics and probability</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The bars show the binomial distribution B(<i>n</i>, <i>p</i>): the chance of <i>x</i> successes in <i>n</i> independent trials. Orange bars are <i>x</i> ≥ <i>k</i>. Move <i>p</i> and <i>n</i> and watch where the bars are centred.</p><p>Set <i>n</i> = 10, <i>p</i> = 0.3, <i>k</i> = 3. Read E(<i>X</i>), P(<i>X</i> ≥ 3) and the conditional probability P(<i>X</i> ≥ 4 | <i>X</i> ≥ 3).</p><div class="lab" data-lab="ibs-prob"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Compare E(<i>X</i>) with <i>n</i> and <i>p</i>. What is the rule?</li><li>Is the conditional probability P(<i>X</i> ≥ 4 | <i>X</i> ≥ 3) bigger or smaller than P(<i>X</i> ≥ 4)? Why?</li><li>How does the variance change as <i>p</i> moves towards 0.5? Towards 0 or 1?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definitions.</b> For a discrete random variable <i>X</i> with P(<i>X</i> = <i>x</i>) = <i>p</i><sub><i>x</i></sub> (Σ<i>p</i><sub><i>x</i></sub> = 1): E(<i>X</i>) = Σ <i>x</i><i>p</i><sub><i>x</i></sub>; Var(<i>X</i>) = E((<i>X</i> − μ)²) with μ = E(<i>X</i>). For events <i>A</i>, <i>B</i> with P(<i>B</i>) &gt; 0: P(<i>A</i> | <i>B</i>) = P(<i>A</i> ∩ <i>B</i>)/P(<i>B</i>). <i>A</i> and <i>B</i> are independent iff P(<i>A</i> ∩ <i>B</i>) = P(<i>A</i>)P(<i>B</i>).</p><p><b>Theorem.</b> (1) E(<i>aX</i> + <i>b</i>) = <i>a</i>E(<i>X</i>) + <i>b</i>. (2) Var(<i>X</i>) = E(<i>X</i>²) − μ². (3) If <i>X</i> ~ B(<i>n</i>, <i>p</i>), E(<i>X</i>) = <i>np</i>.</p></div>
+<p><b>Proof.</b> (1) Σ(<i>ax</i> + <i>b</i>)<i>p</i><sub><i>x</i></sub> = <i>a</i>Σ<i>xp</i><sub><i>x</i></sub> + <i>b</i>Σ<i>p</i><sub><i>x</i></sub> = <i>a</i>E(<i>X</i>) + <i>b</i>. (2) E((<i>X</i> − μ)²) = E(<i>X</i>²) − 2μE(<i>X</i>) + μ² = E(<i>X</i>²) − μ². (3) Write <i>X</i> = <i>I</i><sub>1</sub> + … + <i>I</i><sub><i>n</i></sub>, where <i>I</i><sub><i>j</i></sub> = 1 if trial <i>j</i> succeeds and 0 otherwise. Then E(<i>I</i><sub><i>j</i></sub>) = 1·<i>p</i> + 0·(1 − <i>p</i>) = <i>p</i>, and the expectation of a sum is the sum of the expectations, so E(<i>X</i>) = <i>np</i>. ∎</p>
+<p><b>Conditioning.</b> Since P(<i>A</i> ∩ <i>B</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>) we get Bayes’ rule P(<i>B</i> | <i>A</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>) / P(<i>A</i>), with P(<i>A</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>) + P(<i>A</i> | <i>B</i>′)P(<i>B</i>′). For the binomial, Var(<i>X</i>) = <i>np</i>(1 − <i>p</i>), largest at <i>p</i> = 0.5.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A discrete random variable has P(<i>X</i> = <i>x</i>) = <i>kx</i> for <i>x</i> = 1, 2, 3, 4. Find <i>k</i>, E(<i>X</i>) and Var(<i>X</i>).</p><details><summary>Show the solution</summary><p>Σ = <i>k</i>(1 + 2 + 3 + 4) = 10<i>k</i> = 1, so <i>k</i> = <b>0.1</b>. E(<i>X</i>) = (1 + 4 + 9 + 16)/10 = <b>3</b>. E(<i>X</i>²) = (1 + 8 + 27 + 64)/10 = 10, so Var(<i>X</i>) = 10 − 3² = <b>1</b>.</p></details></div><div class="ex"><p><b>2.</b> In a game you pay £3 to roll a fair die and receive £<i>r</i> if the result <i>r</i> is even, nothing otherwise. Find the expected gain. What entry fee would make the game fair?</p><details><summary>Show the solution</summary><p>Expected payout = (2 + 4 + 6)/6 = 2. Expected gain = 2 − 3 = <b>−£1</b> (a loss on average). A fair game has expected gain 0: entry fee <b>£2</b>.</p></details></div><div class="ex"><p><b>3.</b> P(<i>A</i>) = 0.4, P(<i>B</i>) = 0.5 and P(<i>A</i> ∪ <i>B</i>) = 0.7. Find P(<i>A</i> ∩ <i>B</i>) and P(<i>A</i> | <i>B</i>). Are <i>A</i> and <i>B</i> independent?</p><details><summary>Show the solution</summary><p>P(<i>A</i> ∩ <i>B</i>) = 0.4 + 0.5 − 0.7 = <b>0.2</b>. P(<i>A</i> | <i>B</i>) = 0.2/0.5 = <b>0.4</b>. Since P(<i>A</i> | <i>B</i>) = P(<i>A</i>) (equivalently 0.4 × 0.5 = 0.2), the events are <b>independent</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>X</i> ~ B(8, 0.3). Find (a) P(<i>X</i> = 2); (b) P(<i>X</i> ≥ 1); (c) P(<i>X</i> ≥ 2 | <i>X</i> ≥ 1). Give 3 significant figures.</p><details><summary>Show the solution</summary><p>(a) C(8,2)(0.3)²(0.7)<sup>6</sup> = 28 × 0.09 × 0.117649 = 0.29647… ≈ <b>0.296</b>.</p><p>(b) 1 − 0.7<sup>8</sup> = 1 − 0.057648 = 0.942352 ≈ <b>0.942</b>.</p><p>(c) P(<i>X</i> ≥ 2) = 1 − 0.7<sup>8</sup> − 8(0.3)(0.7)<sup>7</sup> = 0.942352 − 0.197650 = 0.744702. Because {<i>X</i> ≥ 2} ⊂ {<i>X</i> ≥ 1}, P(<i>X</i> ≥ 2 | <i>X</i> ≥ 1) = 0.744702/0.942352 = 0.79026… ≈ <b>0.790</b>.</p></details></div><div class="ex"><p><b>5.</b> 1 % of a population has a disease. A test is positive for 95 % of people with the disease and for 4 % of people without it. A person tests positive. Find the probability that they have the disease.</p><details><summary>Show the solution</summary><p>Let <i>D</i> = disease, + = positive. P(+) = 0.95 × 0.01 + 0.04 × 0.99 = 0.0095 + 0.0396 = 0.0491. P(<i>D</i> | +) = 0.0095/0.0491 = 0.19348… ≈ <b>0.193</b>. Even after a positive test the probability is below 20 %, because the disease is rare.</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

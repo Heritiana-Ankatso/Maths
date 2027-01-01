@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coordonnées dans le plan : distance et milieu · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/coordonnees-halavirana.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/coordonnees-halavirana.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Coordonnées dans le plan : distance et milieu</p>
+<h1>Coordonnées dans le plan : distance et milieu</h1><p><span class="tag">Niveau</span>Collège</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Modifiez les quatre curseurs pour déplacer les points <i>A</i> et <i>B</i> sur le quadrillage. Le triangle rectangle en pointillés a des côtés horizontal et vertical. Lisez la distance <i>AB</i> et le milieu de [<i>AB</i>] sous la figure.</p><p>Essayez deux points de même abscisse (segment vertical), puis deux points de même ordonnée.</p><div class="lab" data-lab="mge-dist"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Si <i>A</i>(1 ; 2) et <i>B</i>(4 ; 6), quelles sont les longueurs des deux côtés de l’angle droit, et <i>AB</i> ?</li><li>Comment trouver les coordonnées du milieu de [<i>AB</i>] ?</li><li>Que se passe-t-il quand les abscisses ou les ordonnées sont égales ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1 (distance).</b> Dans un repère orthonormé, si <i>A</i>(<i>x</i><sub>A</sub> ; <i>y</i><sub>A</sub>) et <i>B</i>(<i>x</i><sub>B</sub> ; <i>y</i><sub>B</sub>), alors <i>AB</i> = √((<i>x</i><sub>B</sub> − <i>x</i><sub>A</sub>)² + (<i>y</i><sub>B</sub> − <i>y</i><sub>A</sub>)²).</p></div><p><b>Preuve.</b> Posons <i>C</i>(<i>x</i><sub>B</sub> ; <i>y</i><sub>A</sub>). Alors <i>AC</i> = |<i>x</i><sub>B</sub> − <i>x</i><sub>A</sub>| (même ordonnée), <i>CB</i> = |<i>y</i><sub>B</sub> − <i>y</i><sub>A</sub>| (même abscisse), et (<i>AC</i>) ⟂ (<i>CB</i>). Le triangle <i>ACB</i> est rectangle en <i>C</i> : par Pythagore, <i>AB</i>² = <i>AC</i>² + <i>CB</i>², et les valeurs absolues disparaissent dans les carrés. Si <i>C</i> = <i>A</i> ou <i>C</i> = <i>B</i>, le résultat est immédiat.</p><div class="thm"><p><b>Théorème 2 (milieu).</b> Le milieu de [<i>AB</i>] est <i>M</i>((<i>x</i><sub>A</sub> + <i>x</i><sub>B</sub>)/2 ; (<i>y</i><sub>A</sub> + <i>y</i><sub>B</sub>)/2).</p></div><p><b>Preuve.</b> Les points <i>A</i> + <i>t</i>(<i>B</i> − <i>A</i>), <i>t</i> ∈ [0 ; 1], décrivent le segment [<i>AB</i>] et leur distance à <i>A</i> vaut <i>t</i>×<i>AB</i> (théorème 1 : les deux différences sont multipliées par <i>t</i>). Pour <i>t</i> = ½ on est au milieu, ce qui donne les coordonnées annoncées.</p><p><b>Application.</b> Un triangle <i>ABC</i> est rectangle en <i>A</i> si <i>BC</i>² = <i>AB</i>² + <i>AC</i>² (réciproque de Pythagore).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><i>A</i>(−2 ; 1) et <i>B</i>(4 ; 9). Calculez <i>AB</i> et le milieu de [<i>AB</i>].</p><details><summary>Voir la solution</summary><p><i>AB</i> = √((4 + 2)² + (9 − 1)²) = √(36 + 64) = √100 = 10. Milieu : ((−2 + 4)/2 ; (1 + 9)/2) = (1 ; 5).</p></details></div><div class="ex"><p><i>A</i>(0 ; 0), <i>B</i>(6 ; 0), <i>C</i>(3 ; 4). Le triangle <i>ABC</i> est-il isocèle ?</p><details><summary>Voir la solution</summary><p><i>AB</i> = 6. <i>AC</i> = √(9 + 16) = 5. <i>BC</i> = √((3 − 6)² + 4²) = √25 = 5. <i>AC</i> = <i>BC</i> : isocèle en <i>C</i>.</p></details></div><div class="ex"><p><i>A</i>(1 ; 1), <i>B</i>(4 ; 2), <i>C</i>(0 ; 4). Montrez que <i>ABC</i> est rectangle en <i>A</i>.</p><details><summary>Voir la solution</summary><p><i>AB</i>² = 3² + 1² = 10. <i>AC</i>² = (−1)² + 3² = 10. <i>BC</i>² = (−4)² + 2² = 20. <i>AB</i>² + <i>AC</i>² = 20 = <i>BC</i>² : rectangle en <i>A</i> (réciproque de Pythagore), et isocèle car <i>AB</i> = <i>AC</i>.</p></details></div><div class="ex"><p>Sur une carte, 1 carreau = 5 km. Les villes <i>A</i>(2 ; 3) et <i>B</i>(8 ; 11). Distance à vol d’oiseau en km ? Une route de 64 km les relie : de quel pourcentage est-elle plus longue que la ligne droite ?</p><details><summary>Voir la solution</summary><p>En carreaux : <i>AB</i> = √(6² + 8²) = 10, soit 10×5 = 50 km. Route : 64/50 = 1,28, donc 28 % de plus.</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

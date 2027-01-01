@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differential equations: y′ = ky and modelling · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/ib/ib-differential-equations.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Differential equations: y′ = ky and modelling</p>
+<h1>Differential equations: y′ = ky and modelling</h1><p><span class="tag">Level</span>Calculus</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Each small segment shows the slope prescribed by <i>y</i>′ = <i>ky</i> at that point. The blue curve follows the segments from <i>y</i>(0). Move <i>t</i> to see the tangent at the orange point: compare its slope with <i>k</i> × <i>y</i>.</p><p>Set <i>k</i> = 0.4, then −0.4, then 0. Compare the doubling time or half-life with <i>k</i> (read the text under the graph).</p><div class="lab" data-lab="ibs-ode"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How does the slope at a point depend on the height <i>y</i> there?</li><li>What shape has the solution, and how does it depend on the sign of <i>k</i>?</li><li>Guess the formula for the doubling time in terms of <i>k</i>. Does it depend on <i>y</i>(0)?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> The differential equation d<i>y</i>/d<i>t</i> = <i>ky</i> with <i>y</i>(0) = <i>y</i><sub>0</sub> has the unique solution <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup>.</p></div>
+<p><b>Proof.</b> <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup> satisfies <i>y</i>′ = <i>k</i><i>y</i><sub>0</sub>e<sup><i>kt</i></sup> = <i>ky</i> and <i>y</i>(0) = <i>y</i><sub>0</sub>. Uniqueness: let <i>y</i> be any solution and put <i>u</i>(<i>t</i>) = <i>y</i>(<i>t</i>)e<sup>−<i>kt</i></sup>. Then <i>u</i>′ = <i>y</i>′e<sup>−<i>kt</i></sup> − <i>ky</i>e<sup>−<i>kt</i></sup> = (<i>y</i>′ − <i>ky</i>)e<sup>−<i>kt</i></sup> = 0, so <i>u</i> is constant, equal to <i>u</i>(0) = <i>y</i><sub>0</sub>. Hence <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup>. ∎</p>
+<p><b>Doubling time.</b> For <i>k</i> &gt; 0, <i>y</i> doubles when e<sup><i>kT</i></sup> = 2, i.e. <i>T</i> = ln 2 / <i>k</i>, whatever <i>y</i><sub>0</sub> is. For <i>k</i> &lt; 0 the half-life is ln 2 / |<i>k</i>|.</p>
+<p><b>Separable equations.</b> If d<i>y</i>/d<i>x</i> = <i>f</i>(<i>x</i>)<i>g</i>(<i>y</i>), write ∫ d<i>y</i>/<i>g</i>(<i>y</i>) = ∫ <i>f</i>(<i>x</i>) d<i>x</i>, integrate both sides, add one constant, and use the initial condition. <b>Newton’s law of cooling:</b> d<i>T</i>/d<i>t</i> = −<i>k</i>(<i>T</i> − <i>T</i><sub>env</sub>) means <i>T</i> − <i>T</i><sub>env</sub> decays exponentially.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A population satisfies d<i>P</i>/d<i>t</i> = 0.04<i>P</i> with <i>P</i>(0) = 500 (<i>t</i> in years). Find <i>P</i>(10), to the nearest whole number, and the doubling time to 3 significant figures.</p><details><summary>Show the solution</summary><p><i>P</i> = 500e<sup>0.04<i>t</i></sup>. <i>P</i>(10) = 500e<sup>0.4</sup> = 745.9… ≈ <b>746</b>. Doubling time = ln 2 / 0.04 = 17.33… ≈ <b>17.3 years</b>.</p></details></div><div class="ex"><p><b>2.</b> A radioactive substance decays according to d<i>N</i>/d<i>t</i> = −λ<i>N</i> and has half-life 20 days. Find λ and the time for 90 % of the substance to decay, to 3 significant figures.</p><details><summary>Show the solution</summary><p>½ = e<sup>−λ·20</sup> ⇒ λ = ln 2 / 20 = 0.03466… ≈ <b>0.0347</b> per day. 90 % decayed means 10 % remains: e<sup>−λ<i>t</i></sup> = 0.1 ⇒ <i>t</i> = ln 10 / λ = 2.3026 / 0.034657 = 66.44… ≈ <b>66.4 days</b>.</p></details></div><div class="ex"><p><b>3.</b> Solve d<i>y</i>/d<i>x</i> = <i>xy</i> with <i>y</i>(0) = 2, for <i>y</i> &gt; 0.</p><details><summary>Show the solution</summary><p>Separate: ∫ d<i>y</i>/<i>y</i> = ∫ <i>x</i> d<i>x</i>, so ln <i>y</i> = <i>x</i>²/2 + <i>C</i>. With <i>y</i>(0) = 2, <i>C</i> = ln 2. Hence <i>y</i> = e<sup><i>x</i>²/2 + ln 2</sup> = <b>2e<sup><i>x</i>²/2</sup></b>. Check: <i>y</i>′ = 2<i>x</i>e<sup><i>x</i>²/2</sup> = <i>xy</i> ✓.</p></details></div><div class="ex"><p><b>4.</b> A cup of tea at 90 °C is left in a room at 20 °C. Its temperature <i>T</i> satisfies d<i>T</i>/d<i>t</i> = −<i>k</i>(<i>T</i> − 20). After 5 minutes <i>T</i> = 50. (a) Find <i>k</i>. (b) Find when <i>T</i> = 30, to 3 significant figures.</p><details><summary>Show the solution</summary><p>Let <i>D</i> = <i>T</i> − 20; then <i>D</i>′ = −<i>kD</i>, so <i>D</i> = 70e<sup>−<i>kt</i></sup>. (a) At <i>t</i> = 5: 30 = 70e<sup>−5<i>k</i></sup> ⇒ <i>k</i> = ln(7/3)/5 = 0.8473/5 = 0.16946… ≈ <b>0.169</b> per minute. (b) <i>T</i> = 30 means <i>D</i> = 10: 10 = 70e<sup>−<i>kt</i></sup> ⇒ <i>t</i> = ln 7 / <i>k</i> = 1.9459 / 0.16946 = 11.48… ≈ <b>11.5 minutes</b>.</p></details></div><div class="ex"><p><b>5.</b> Solve d<i>y</i>/d<i>x</i> = <i>y</i>² with <i>y</i>(0) = 1 and state the largest interval containing 0 on which the solution is defined.</p><details><summary>Show the solution</summary><p>Separate: ∫ <i>y</i><sup>−2</sup> d<i>y</i> = ∫ d<i>x</i> ⇒ −1/<i>y</i> = <i>x</i> + <i>C</i>. <i>y</i>(0) = 1 gives <i>C</i> = −1, so 1/<i>y</i> = 1 − <i>x</i> and <b><i>y</i> = 1/(1 − <i>x</i>)</b>. It is defined (and finite) for <b><i>x</i> &lt; 1</b> (the solution blows up as <i>x</i> → 1). Check: <i>y</i>′ = 1/(1 − <i>x</i>)² = <i>y</i>² ✓.</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puissance d’un point et axe radical · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/puissance-point-axe-radical.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Puissance d’un point et axe radical</p>
+<h1>Puissance d’un point et axe radical</h1><p><span class="tag">Niveau</span>Géométrie · cercles</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un cercle de centre O et de rayon 3 ; un point P que vous placez avec les curseurs ; deux droites passant par P, dont vous réglez les angles. Chaque droite coupe le cercle en deux points (A, B pour la première, C, D pour la seconde). Regardez les produits PA·PB et PC·PD. Changez l’angle des droites : que devient chaque produit ? Comparez-les à |PO² − R²|.</p><div class="lab" data-lab="add-power"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Le produit PA·PB dépend-il de la droite choisie ou seulement de P ?</li><li>Quelle expression de PO et de R donne sa valeur ?</li><li>Que se passe-t-il quand P est à l’intérieur du cercle ? Sur le cercle ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème (puissance d’un point).</b> Soit un cercle de centre O et de rayon <i>R</i>, et P un point. Pour toute droite passant par P et coupant le cercle en A et B (éventuellement confondus, si elle est tangente), PA·PB = |PO² − <i>R</i>²|. De plus, le produit scalaire PA⃗·PB⃗ vaut PO² − <i>R</i>² : il est positif si P est à l’extérieur, négatif à l’intérieur.</p></div>
+<p><b>Preuve.</b> Soit <i>u</i> un vecteur unitaire dirigeant la droite. Les points de la droite sont P + <i>tu</i>, et ils sont sur le cercle si |P − O + <i>tu</i>|² = <i>R</i>², c’est-à-dire <i>t</i>² + 2<i>t</i> (<i>u</i>·(P − O)) + PO² − <i>R</i>² = 0. Les deux racines <i>t</i><sub>A</sub>, <i>t</i><sub>B</sub> vérifient <i>t</i><sub>A</sub><i>t</i><sub>B</sub> = PO² − <i>R</i>² (produit des racines). Or PA = |<i>t</i><sub>A</sub>|, PB = |<i>t</i><sub>B</sub>| et PA⃗·PB⃗ = <i>t</i><sub>A</sub><i>t</i><sub>B</sub>. ∎</p>
+<p><b>Cas particulier.</b> Si P est à l’extérieur et T est un point de tangence, PT² = PO² − <i>R</i>² (Pythagore, OT ⊥ PT) : PT² = PA·PB.</p>
+<div class="thm"><p><b>Axe radical.</b> Soient deux cercles de centres distincts O<sub>1</sub>, O<sub>2</sub> et de rayons <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>. L’ensemble des points X de même puissance par rapport aux deux cercles est une droite perpendiculaire à O<sub>1</sub>O<sub>2</sub>. Si les cercles se coupent en A et B, c’est la droite (AB). Pour trois cercles de centres non alignés, les trois axes radicaux sont concourants.</p></div>
+<p><b>Preuve.</b> X est de même puissance si XO<sub>1</sub>² − <i>R</i><sub>1</sub>² = XO<sub>2</sub>² − <i>R</i><sub>2</sub>². En coordonnées, X = (<i>x</i>, <i>y</i>) : la différence des deux membres est une expression du premier degré en <i>x</i>, <i>y</i> (les termes <i>x</i>² + <i>y</i>² se simplifient), de vecteur normal 2(O<sub>2</sub> − O<sub>1</sub>) ≠ 0 : c’est une droite perpendiculaire à O<sub>1</sub>O<sub>2</sub>. Si les cercles se coupent en A, la puissance de A est 0 pour les deux : A et B sont sur l’axe. Pour trois cercles, un point X d’intersection des axes (1,2) et (2,3) a la même puissance pour les trois cercles, donc appartient à l’axe (1,3). Les centres n’étant pas alignés, les axes ne sont pas parallèles. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Depuis P extérieur, une sécante coupe un cercle en A et B avec PA = 4 et PB = 9. Quelle est la longueur de la tangente PT ?</p><details><summary>Voir la solution</summary><p>PT² = PA·PB = 36, donc PT = 6.</p></details></div><div class="ex"><p>Deux cordes [AB] et [CD] d’un cercle se coupent en P intérieur. PA = 2, PB = 6, PC = 3. Calculer PD.</p><details><summary>Voir la solution</summary><p>PA·PB = PC·PD (puissance de P) : 12 = 3 · PD, donc PD = 4.</p></details></div><div class="ex"><p>Un cercle de rayon 5 et un point P à distance 13 du centre. Calculer la longueur de la tangente, et vérifier avec la sécante passant par le centre.</p><details><summary>Voir la solution</summary><p>PT² = 13² − 5² = 144, PT = 12. La sécante par O coupe le cercle en A, B avec PA = 13 − 5 = 8 et PB = 13 + 5 = 18 : PA·PB = 144 = PT². ✓</p></details></div><div class="ex"><p>Deux cercles se coupent en A et B. Une tangente commune touche les cercles en T<sub>1</sub> et T<sub>2</sub>. Montrer que la droite (AB) passe par le milieu de [T<sub>1</sub>T<sub>2</sub>].</p><details><summary>Voir la solution</summary><p>Soit M l’intersection de (AB) avec (T<sub>1</sub>T<sub>2</sub>). M est sur l’axe radical, donc sa puissance est la même pour les deux cercles : MT<sub>1</sub>² = MA·MB = MT<sub>2</sub>². Donc MT<sub>1</sub> = MT<sub>2</sub> : M est le milieu. ∎</p></details></div><div class="ex"><p>Soient A, B, C non alignés et P distinct de A, B, C, avec P, A, B alignés et P, C, D alignés, tels que PA⃗·PB⃗ = PC⃗·PD⃗ (produits scalaires). Montrer que A, B, C, D sont cocycliques (les droites (PA) et (PC) étant distinctes).</p><details><summary>Voir la solution</summary><p>Soit Γ le cercle circonscrit à A, B, C. La droite (PC) recoupe Γ en D′ (D′ = C si elle est tangente). Par le théorème, PC⃗·PD′⃗ est la puissance de P par rapport à Γ, qui est aussi PA⃗·PB⃗ (droite (PA)). Donc PC⃗·PD′⃗ = PC⃗·PD⃗. Comme D et D′ sont sur la droite (PC) et PC ≠ 0, cela donne PD′⃗ = PD⃗ : D = D′ ∈ Γ. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

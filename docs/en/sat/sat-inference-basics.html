@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistical inference: margin of error, sampling and studies · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/sat/sat-inference-basics.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Statistical inference: margin of error, sampling and studies</p>
+<h1>Statistical inference: margin of error, sampling and studies</h1><p><span class="tag">Level</span>Problem-Solving and Data Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A poll finds a sample proportion <i>p̂</i> from <i>n</i> people. The blue bar is the interval “estimate ± margin of error”. Move <i>n</i> from 100 to 400 to 1600 and watch the bar.</p><p>Press “Draw 20 random samples”: each row is the interval from one simulated sample, where the true proportion is the current <i>p̂</i>. Count how many rows contain the dashed line.</p><div class="lab" data-lab="ibs-margin"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When <i>n</i> is multiplied by 4, by what factor does the margin change?</li><li>For a fixed <i>n</i>, is the margin larger for <i>p̂</i> near 0.5 or near 0.1?</li><li>Roughly how many of 20 intervals should contain the true proportion?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Result.</b> For a random sample of size <i>n</i> with sample proportion <i>p̂</i>, the margin of error at about 95 % confidence is ≈ 1.96√(<i>p̂</i>(1 − <i>p̂</i>)/<i>n</i>), and the plausible values for the population proportion form the interval <i>p̂</i> ± margin. The margin is proportional to 1/√<i>n</i>: quadrupling <i>n</i> halves it. It is largest at <i>p̂</i> = 0.5.</p></div>
+<p><b>Why.</b> The spread of <i>p̂</i> over repeated samples is √(<i>p</i>(1 − <i>p</i>)/<i>n</i>); about 95 % of samples fall within 1.96 such units of <i>p</i>, so about 95 % of intervals <i>p̂</i> ± 1.96 × (spread) contain <i>p</i> (the simulation shows this). The product <i>p</i>(1 − <i>p</i>) = ¼ − (<i>p</i> − ½)² is largest at <i>p</i> = ½. Replacing <i>n</i> by 4<i>n</i> replaces √<i>n</i> by 2√<i>n</i>, halving the margin. ∎</p>
+<p><b>Reading a study.</b> (1) A <i>random sample</i> from a population lets you generalise to <i>that population</i> (and only that one); a self-selected or volunteer sample does not. (2) <i>Random assignment</i> of participants to treatments lets you conclude that the treatment caused a difference; an observational study shows association only. (3) A larger margin of error means less precision; it does not correct a biased sample. (4) A statement is “supported” only if it holds for the whole interval of plausible values.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1. (Multiple choice)</b> In a random sample of 400 voters, 55 % favour a proposal, with a margin of error of about 4.9 percentage points. Which value is a plausible value for the percentage of all voters who favour the proposal?<br>A) 40 % &nbsp; B) 48 % &nbsp; C) 52 % &nbsp; D) 65 %</p><details><summary>Show the solution</summary><p>The interval is 55 ± 4.9, i.e. 50.1 % to 59.9 %. Only <b>C) 52 %</b> lies inside. (Check: 1.96√(0.55 × 0.45/400) = 0.0488 ≈ 4.9 points.)</p></details></div><div class="ex"><p><b>2. (Student-produced response)</b> A survey of 200 people has a margin of error of 6 %. About how many people must be surveyed, with the same method, to reduce the margin to 3 %?</p><details><summary>Show the solution</summary><p>Margin ∝ 1/√<i>n</i>. Halving the margin requires multiplying <i>n</i> by 4: 4 × 200 = <b>800</b>.</p></details></div><div class="ex"><p><b>3. (Student-produced response)</b> A random sample of 150 students from a school of 1200 finds that 90 favour a later start time. Based on this sample, about how many students in the school favour a later start?</p><details><summary>Show the solution</summary><p>Sample proportion 90/150 = 0.6. Estimate for the school: 0.6 × 1200 = <b>720</b> students.</p></details></div><div class="ex"><p><b>4. (Multiple choice)</b> Researchers randomly select 500 adults from a city, and record their hours of sleep and their coffee use. They find that heavy coffee drinkers sleep less on average. Which conclusion is best supported?<br>A) The result can be generalised to adults in that city, but it shows association, not cause. &nbsp; B) Coffee causes shorter sleep in all adults. &nbsp; C) Coffee causes shorter sleep in the city. &nbsp; D) Nothing can be concluded.</p><details><summary>Show the solution</summary><p>Random selection from the city allows generalising to the city’s adults. But the participants were not randomly assigned to drink coffee, so the study cannot show a cause. <b>Answer A.</b></p></details></div><div class="ex"><p><b>5. (Multiple choice)</b> A poll reports that 48 % of voters support a candidate, with a margin of error of 3 percentage points. Which statement is best supported?<br>A) A majority of all voters support the candidate. &nbsp; B) It is plausible that a majority support the candidate, but the poll does not show it. &nbsp; C) Exactly 48 % of all voters support the candidate. &nbsp; D) Fewer than 45 % support the candidate.</p><details><summary>Show the solution</summary><p>The plausible interval is 45 % to 51 %, which includes values above 50 % and values below 50 %. So a majority is possible but not established. <b>Answer B.</b> (A and D contradict the interval; C treats the sample value as exact.)</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

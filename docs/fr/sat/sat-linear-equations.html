@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations linéaires à une inconnue et expressions équivalentes · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-linear-equations.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Équations linéaires à une inconnue et expressions équivalentes</p>
+<h1>Équations linéaires à une inconnue et expressions équivalentes</h1><p><span class="tag">Niveau</span>Algèbre (Algebra)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Deux droites, <i>y</i> = <i>ax</i> + <i>b</i> et <i>y</i> = <i>cx</i> + <i>d</i>. L’abscisse de leur point commun résout <i>ax</i> + <i>b</i> = <i>cx</i> + <i>d</i>.</p><p>Partez de 3<i>x</i> − 2 = <i>x</i> + 4. Puis prenez <i>c</i> = 3 : que deviennent les droites ? Gardez <i>a</i> = <i>c</i> = 3 et changez <i>d</i> jusqu’à ce que les droites soient confondues.</p><div class="lab" data-lab="ibs-lineq"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand l’équation a-t-elle exactement une solution ?</li><li>Quand n’a-t-elle aucune solution ? Quand tout <i>x</i> convient-il ?</li><li>Que devient la variable quand on regroupe les termes dans le cas « aucune solution » ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Considérons <i>ax</i> + <i>b</i> = <i>cx</i> + <i>d</i>. Si <i>a</i> ≠ <i>c</i>, il y a une seule solution, <i>x</i> = (<i>d</i> − <i>b</i>)/(<i>a</i> − <i>c</i>). Si <i>a</i> = <i>c</i> et <i>b</i> ≠ <i>d</i>, il n’y a aucune solution. Si <i>a</i> = <i>c</i> et <i>b</i> = <i>d</i>, tout réel est solution.</p></div>
+<p><b>Preuve.</b> Soustraire <i>cx</i> et <i>b</i> aux deux membres (ce qui donne une équation équivalente) conduit à (<i>a</i> − <i>c</i>)<i>x</i> = <i>d</i> − <i>b</i>. Si <i>a</i> − <i>c</i> ≠ 0, on divise. Si <i>a</i> − <i>c</i> = 0, le membre de gauche vaut 0 pour tout <i>x</i> et l’équation devient 0 = <i>d</i> − <i>b</i> : fausse pour tout <i>x</i> si <i>b</i> ≠ <i>d</i>, vraie pour tout <i>x</i> si <i>b</i> = <i>d</i>. ∎</p>
+<p><b>Stratégie pour le test.</b> Développer les parenthèses, regrouper les termes en <i>x</i> d’un côté et les constantes de l’autre, puis diviser. Deux expressions sont <i>équivalentes</i> si elles sont égales pour tout <i>x</i> : on développe les deux et on compare les coefficients. Toujours vérifier en remplaçant. Questions à choix multiple (multiple choice) : on peut aussi tester chaque option. Réponse à produire (student-produced response) : on écrit un nombre (fraction ou décimal accepté).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1. (Réponse à produire)</b> Si 3(<i>x</i> − 2) + 4 = 2<i>x</i> + 9, quelle est la valeur de <i>x</i> ?</p><details><summary>Voir la solution</summary><p>3<i>x</i> − 6 + 4 = 2<i>x</i> + 9 ⇒ 3<i>x</i> − 2 = 2<i>x</i> + 9 ⇒ <i>x</i> = <b>11</b>. Vérification : 3(9) + 4 = 31 et 2(11) + 9 = 31 ✓.</p></details></div><div class="ex"><p><b>2. (Choix multiple)</b> Pour quelle valeur de <i>k</i> l’équation 2(3<i>x</i> + 1) = 6<i>x</i> + <i>k</i> a-t-elle une infinité de solutions ?<br>A) 1 &nbsp; B) 2 &nbsp; C) 3 &nbsp; D) 6</p><details><summary>Voir la solution</summary><p>Le membre de gauche se développe en 6<i>x</i> + 2. Les deux membres sont identiques pour tout <i>x</i> exactement quand <i>k</i> = 2. <b>Réponse B.</b></p></details></div><div class="ex"><p><b>3. (Choix multiple)</b> Quelle expression est équivalente à 2(<i>x</i> + 3) − (<i>x</i> − 4) ?<br>A) <i>x</i> + 2 &nbsp; B) <i>x</i> + 10 &nbsp; C) 3<i>x</i> + 2 &nbsp; D) 3<i>x</i> + 10</p><details><summary>Voir la solution</summary><p>2<i>x</i> + 6 − <i>x</i> + 4 (le signe moins change les deux termes de la seconde parenthèse) = <i>x</i> + 10. <b>Réponse B.</b> Test rapide avec <i>x</i> = 1 : l’original vaut 8 − (−3) = 11 ; B donne 11, A donne 3, C donne 5, D donne 13.</p></details></div><div class="ex"><p><b>4. (Réponse à produire)</b> Si (<i>x</i> − 1)/3 + (<i>x</i> + 2)/2 = 5, quelle est la valeur de <i>x</i> ?</p><details><summary>Voir la solution</summary><p>On multiplie par 6 : 2(<i>x</i> − 1) + 3(<i>x</i> + 2) = 30 ⇒ 2<i>x</i> − 2 + 3<i>x</i> + 6 = 30 ⇒ 5<i>x</i> = 26 ⇒ <i>x</i> = <b>26/5 = 5,2</b>. Vérification : 4,2/3 + 7,2/2 = 1,4 + 3,6 = 5 ✓.</p></details></div><div class="ex"><p><b>5. (Réponse à produire)</b> Dans l’équation (<i>a</i> − 2)<i>x</i> + 5 = 3<i>x</i> − 1, <i>a</i> est une constante. Si l’équation n’a aucune solution, quelle est la valeur de <i>a</i> ?</p><details><summary>Voir la solution</summary><p>On regroupe : (<i>a</i> − 2 − 3)<i>x</i> = −6. Pour qu’il n’y ait aucune solution, le coefficient de <i>x</i> doit être 0 alors que le second membre ne l’est pas : <i>a</i> − 5 = 0, donc <i>a</i> = <b>5</b> (et −6 ≠ 0 ✓).</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

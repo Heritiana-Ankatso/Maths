@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Démonstration par récurrence et par l’absurde · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-induction-contradiction.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Démonstration par récurrence et par l’absurde</p>
+<h1>Démonstration par récurrence et par l’absurde</h1><p><span class="tag">Niveau</span>Démonstration</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le carré est construit avec des couches en L : 1 point, puis 3, puis 5… Faites varier <i>n</i> de 1 à 12. Pour chaque <i>n</i>, lisez la somme 1 + 3 + … + (2<i>n</i> − 1) et comparez-la à <i>n</i>².</p><p>Passez maintenant de <i>n</i> = 5 à <i>n</i> = 6 et observez quelle couche s’ajoute et combien de points elle contient.</p><div class="lab" data-lab="ibs-induction"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Énoncez une formule pour la somme des <i>n</i> premiers nombres impairs.</li><li>Vérifier 12 cas ne prouve pas le résultat pour tout <i>n</i>. Quel fait unique sur le passage de <i>n</i> à <i>n</i> + 1 suffirait, avec le cas <i>n</i> = 1 ?</li><li>Pour prouver qu’« il n’existe pas de… », il est parfois plus simple de supposer le contraire et de chercher une absurdité. Essayez avec « aucun entier <i>x</i> ne vérifie… ».</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Principe de récurrence.</b> Soit <i>P</i>(<i>n</i>) une propriété de l’entier <i>n</i> ≥ 1. Si (a) <i>P</i>(1) est vraie et (b) pour tout <i>k</i> ≥ 1, <i>P</i>(<i>k</i>) ⇒ <i>P</i>(<i>k</i> + 1), alors <i>P</i>(<i>n</i>) est vraie pour tout <i>n</i> ≥ 1.</p></div>
+<p><b>Exemple.</b> Prouvons <i>P</i>(<i>n</i>) : 1 + 3 + … + (2<i>n</i> − 1) = <i>n</i>².</p>
+<p><b>Initialisation.</b> <i>n</i> = 1 : membre de gauche 1, membre de droite 1². Vrai.</p>
+<p><b>Hérédité.</b> Supposons <i>P</i>(<i>k</i>) vraie pour un <i>k</i> ≥ 1 : 1 + 3 + … + (2<i>k</i> − 1) = <i>k</i>². Alors 1 + 3 + … + (2<i>k</i> − 1) + (2<i>k</i> + 1) = <i>k</i>² + 2<i>k</i> + 1 = (<i>k</i> + 1)², ce qui est <i>P</i>(<i>k</i> + 1).</p>
+<p><b>Conclusion.</b> <i>P</i>(1) est vraie et <i>P</i>(<i>k</i>) ⇒ <i>P</i>(<i>k</i> + 1) ; donc <i>P</i>(<i>n</i>) est vraie pour tout entier <i>n</i> ≥ 1 par récurrence. ∎ (C’est exactement la nouvelle couche en L de la figure.)</p>
+<p><b>Raisonnement par l’absurde.</b> Pour prouver <i>Q</i>, on suppose non-<i>Q</i> et on aboutit à une contradiction. <i>Exemple : √2 est irrationnel.</i> Supposons √2 = <i>p</i>/<i>q</i> avec <i>p</i>, <i>q</i> entiers sans facteur commun. Alors <i>p</i>² = 2<i>q</i>², donc <i>p</i>² est pair, donc <i>p</i> est pair (le carré d’un impair est impair). Posons <i>p</i> = 2<i>r</i> : 4<i>r</i>² = 2<i>q</i>², donc <i>q</i>² = 2<i>r</i>² et <i>q</i> est pair aussi. Alors 2 divise <i>p</i> et <i>q</i>, ce qui contredit « sans facteur commun ». Donc √2 est irrationnel. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Démontrer par récurrence que, pour <i>n</i> ≥ 1, 1 + 2 + … + <i>n</i> = <i>n</i>(<i>n</i> + 1)/2.</p><details><summary>Voir la solution</summary><p><i>n</i> = 1 : 1 = 1·2/2 ✓. Supposons 1 + … + <i>k</i> = <i>k</i>(<i>k</i> + 1)/2. Alors 1 + … + <i>k</i> + (<i>k</i> + 1) = <i>k</i>(<i>k</i> + 1)/2 + (<i>k</i> + 1) = (<i>k</i> + 1)(<i>k</i> + 2)/2, formule pour <i>n</i> = <i>k</i> + 1. Vraie pour <i>n</i> = 1 et <i>P</i>(<i>k</i>) ⇒ <i>P</i>(<i>k</i> + 1) : vraie pour tout <i>n</i> ≥ 1 par récurrence. ∎</p></details></div><div class="ex"><p><b>2.</b> Démontrer par récurrence que 7<sup><i>n</i></sup> − 1 est divisible par 6 pour tout <i>n</i> ≥ 1.</p><details><summary>Voir la solution</summary><p><i>n</i> = 1 : 7 − 1 = 6 ✓. Supposons 7<sup><i>k</i></sup> − 1 = 6<i>m</i>, <i>m</i> entier. Alors 7<sup><i>k</i>+1</sup> − 1 = 7(7<sup><i>k</i></sup> − 1) + 6 = 42<i>m</i> + 6 = 6(7<i>m</i> + 1), divisible par 6. Vraie pour <i>n</i> = 1 et <i>P</i>(<i>k</i>) ⇒ <i>P</i>(<i>k</i> + 1) : vraie pour tout <i>n</i> ≥ 1 par récurrence. ∎</p></details></div><div class="ex"><p><b>3.</b> Démontrer par récurrence que Σ<sub><i>r</i>=1</sub><sup><i>n</i></sup> 1/(<i>r</i>(<i>r</i> + 1)) = <i>n</i>/(<i>n</i> + 1).</p><details><summary>Voir la solution</summary><p><i>n</i> = 1 : 1/2 = 1/2 ✓. Supposons que la somme jusqu’à <i>k</i> vaut <i>k</i>/(<i>k</i> + 1). Alors la somme jusqu’à <i>k</i> + 1 vaut <i>k</i>/(<i>k</i> + 1) + 1/((<i>k</i> + 1)(<i>k</i> + 2)) = (<i>k</i>(<i>k</i> + 2) + 1)/((<i>k</i> + 1)(<i>k</i> + 2)) = (<i>k</i> + 1)²/((<i>k</i> + 1)(<i>k</i> + 2)) = (<i>k</i> + 1)/(<i>k</i> + 2), formule pour <i>n</i> = <i>k</i> + 1. Donc vraie pour tout <i>n</i> ≥ 1 par récurrence. ∎</p></details></div><div class="ex"><p><b>4.</b> Démontrer par l’absurde que 2 + √2 est irrationnel. (On peut utiliser que √2 est irrationnel.)</p><details><summary>Voir la solution</summary><p>Supposons 2 + √2 = <i>p</i>/<i>q</i> avec <i>p</i>, <i>q</i> entiers, <i>q</i> ≠ 0. Alors √2 = <i>p</i>/<i>q</i> − 2 = (<i>p</i> − 2<i>q</i>)/<i>q</i>, quotient de deux entiers : √2 serait rationnel, ce qui contredit le fait connu. Donc 2 + √2 est irrationnel. ∎</p></details></div><div class="ex"><p><b>5.</b> Démontrer par l’absurde qu’il n’existe pas d’entiers <i>x</i>, <i>y</i> tels que <i>x</i>² − <i>y</i>² = 2.</p><details><summary>Voir la solution</summary><p>Supposons <i>x</i>² − <i>y</i>² = 2, soit (<i>x</i> − <i>y</i>)(<i>x</i> + <i>y</i>) = 2. Les nombres <i>x</i> − <i>y</i> et <i>x</i> + <i>y</i> diffèrent de 2<i>y</i> : ils ont la même parité. S’ils sont tous deux impairs, le produit est impair, donc différent de 2. S’ils sont tous deux pairs, le produit est divisible par 4, donc différent de 2. Dans les deux cas on a une contradiction : de tels entiers n’existent pas. ∎</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions non linéaires en contexte : une droite et une parabole · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-line-parabola.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Fonctions non linéaires en contexte : une droite et une parabole</p>
+<h1>Fonctions non linéaires en contexte : une droite et une parabole</h1><p><span class="tag">Niveau</span>Mathématiques avancées (Advanced Math)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe bleue est la parabole <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> ; la droite orange est <i>y</i> = <i>mx</i> + <i>k</i>. Les points orange marquent les intersections. Partez de <i>a</i> = 1, <i>b</i> = −2, <i>c</i> = −3, <i>m</i> = 1 et faites varier <i>k</i> de −8 à 8.</p><p>Trouvez des valeurs de <i>k</i> donnant 2, 1 et 0 point d’intersection et lisez chaque fois le discriminant.</p><div class="lab" data-lab="ibs-linpar"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien y a-t-il entre le nombre de points d’intersection et le signe du discriminant Δ de l’équation obtenue ?</li><li>Que signifie géométriquement Δ = 0 ?</li><li>Pour une balle lancée vers le haut, que représentent les racines de l’équation de la hauteur ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> La droite <i>y</i> = <i>mx</i> + <i>k</i> et la parabole <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> (<i>a</i> ≠ 0) se coupent aux points dont l’abscisse vérifie <i>ax</i>² + (<i>b</i> − <i>m</i>)<i>x</i> + (<i>c</i> − <i>k</i>) = 0. Avec Δ = (<i>b</i> − <i>m</i>)² − 4<i>a</i>(<i>c</i> − <i>k</i>) : deux points si Δ &gt; 0, un seul (la droite est tangente) si Δ = 0, aucun si Δ &lt; 0.</p></div>
+<p><b>Preuve.</b> Un point est sur les deux graphiques si et seulement si ses coordonnées vérifient les deux équations ; en remplaçant <i>y</i> = <i>mx</i> + <i>k</i> dans la parabole on obtient <i>mx</i> + <i>k</i> = <i>ax</i>² + <i>bx</i> + <i>c</i>, qui se réécrit comme l’équation du second degré ci-dessus. Chaque racine réelle <i>x</i> donne exactement un point (<i>x</i> ; <i>mx</i> + <i>k</i>), et une équation du second degré a deux, une ou aucune racine réelle selon le signe de son discriminant. ∎</p>
+<p><b>En contexte.</b> Un modèle quadratique <i>h</i>(<i>t</i>) = −5<i>t</i>² + <i>v</i><i>t</i> + <i>h</i><sub>0</sub> a son maximum en <i>t</i> = <i>v</i>/10 ; la racine positive de <i>h</i>(<i>t</i>) = 0 est l’instant d’atterrissage. Un modèle exponentiel <i>V</i> = <i>V</i><sub>0</sub><i>r</i><sup><i>t</i></sup> est multiplié par <i>r</i> à chaque unité de temps (<i>r</i> &lt; 1 : décroissance ; « perd 10 % par an » signifie <i>r</i> = 0,9).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1. (Choix multiple)</b> Les graphiques de <i>y</i> = <i>x</i>² − 2<i>x</i> − 3 et de <i>y</i> = <i>x</i> − 3 se coupent en quel point ?<br>A) (1 ; −2) &nbsp; B) (2 ; −1) &nbsp; C) (3 ; 0) &nbsp; D) (4 ; 1)</p><details><summary>Voir la solution</summary><p><i>x</i>² − 2<i>x</i> − 3 = <i>x</i> − 3 ⇒ <i>x</i>² − 3<i>x</i> = 0 ⇒ <i>x</i> = 0 ou 3. En <i>x</i> = 3, <i>y</i> = 0. <b>Réponse C.</b> (L’autre intersection est (0 ; −3). Les autres options sont sur la droite mais pas sur la parabole : en <i>x</i> = 1 la parabole donne −4.)</p></details></div><div class="ex"><p><b>2. (Réponse à produire)</b> Pour quelle valeur de <i>k</i> la droite <i>y</i> = 2<i>x</i> + <i>k</i> coupe-t-elle la parabole <i>y</i> = <i>x</i>² en un seul point ?</p><details><summary>Voir la solution</summary><p><i>x</i>² = 2<i>x</i> + <i>k</i> ⇒ <i>x</i>² − 2<i>x</i> − <i>k</i> = 0. Une seule solution signifie Δ = 4 + 4<i>k</i> = 0, donc <i>k</i> = <b>−1</b>. Vérification : <i>x</i>² − 2<i>x</i> + 1 = (<i>x</i> − 1)², racine double <i>x</i> = 1.</p></details></div><div class="ex"><p><b>3. (Réponse à produire)</b> La hauteur d’une balle, en mètres, est <i>h</i>(<i>t</i>) = −5<i>t</i>² + 20<i>t</i> + 25, où <i>t</i> est en secondes après le lancer. Au bout de combien de secondes la balle touche-t-elle le sol (<i>h</i> = 0) ?</p><details><summary>Voir la solution</summary><p>−5(<i>t</i>² − 4<i>t</i> − 5) = −5(<i>t</i> − 5)(<i>t</i> + 1) = 0 ⇒ <i>t</i> = 5 ou <i>t</i> = −1. Le temps ne peut pas être négatif : <b>5</b> secondes. (La hauteur maximale est atteinte en <i>t</i> = 2 : <i>h</i> = −20 + 40 + 25 = 45 m.)</p></details></div><div class="ex"><p><b>4. (Choix multiple)</b> Combien de points d’intersection ont les graphiques de <i>y</i> = −<i>x</i>² + 4<i>x</i> + 1 et de <i>y</i> = 2<i>x</i> + 3 ?<br>A) 0 &nbsp; B) 1 &nbsp; C) 2 &nbsp; D) Une infinité</p><details><summary>Voir la solution</summary><p>−<i>x</i>² + 4<i>x</i> + 1 = 2<i>x</i> + 3 ⇒ −<i>x</i>² + 2<i>x</i> − 2 = 0. Δ = 2² − 4(−1)(−2) = 4 − 8 = −4 &lt; 0 : aucune solution réelle. <b>Réponse A.</b> (Le maximum de la parabole est 5 en <i>x</i> = 2, où la droite est à 7 : la droite reste au-dessus.)</p></details></div><div class="ex"><p><b>5. (Réponse à produire)</b> La valeur d’une machine, en dollars, est <i>V</i> = 20 000(0,9)<sup><i>t</i></sup>, où <i>t</i> est le nombre d’années depuis l’achat. Quelle est sa valeur, en dollars, après 3 ans ?</p><details><summary>Voir la solution</summary><p>0,9³ = 0,729, donc <i>V</i> = 20 000 × 0,729 = <b>14 580</b> dollars (elle perd 10 % de sa valeur chaque année).</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

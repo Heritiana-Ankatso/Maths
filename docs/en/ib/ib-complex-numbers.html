@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Complex numbers and the Argand diagram · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/ib/ib-complex-numbers.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Complex numbers and the Argand diagram</p>
+<h1>Complex numbers and the Argand diagram</h1><p><span class="tag">Level</span>Number and algebra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Each complex number <i>a</i> + <i>b</i>i is a point (and an arrow from the origin) in the Argand diagram. Move <i>z</i> and <i>w</i>. The arrows for <i>z</i> + <i>w</i> and <i>zw</i> are drawn too.</p><p>Set <i>z</i> = 1 + 1i and <i>w</i> = 1 + 1i and read |<i>zw</i>| and arg(<i>zw</i>). Then try <i>w</i> = 0 + 1i (multiplication by i) and describe what happens to the arrow of <i>z</i>.</p><div class="lab" data-lab="ibs-argand"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How is |<i>zw</i>| related to |<i>z</i>| and |<i>w</i>|?</li><li>How is arg(<i>zw</i>) related to arg <i>z</i> and arg <i>w</i>?</li><li>What does multiplying by i do geometrically?</li><li>What is <i>z</i> × (conjugate of <i>z</i>)?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> Write <i>z</i> = <i>r</i>(cos θ + i sin θ) and <i>w</i> = <i>s</i>(cos φ + i sin φ), with <i>r</i> = |<i>z</i>|, <i>s</i> = |<i>w</i>|. Then <i>zw</i> = <i>rs</i>(cos(θ + φ) + i sin(θ + φ)). Hence |<i>zw</i>| = |<i>z</i>||<i>w</i>| and arg(<i>zw</i>) = arg <i>z</i> + arg <i>w</i> (mod 2π). Also, with <i>z</i>* = <i>a</i> − <i>b</i>i the conjugate of <i>z</i> = <i>a</i> + <i>b</i>i, <i>z</i><i>z</i>* = <i>a</i>² + <i>b</i>² = |<i>z</i>|².</p></div>
+<p><b>Proof.</b> <i>zw</i> = <i>rs</i>[(cos θ cos φ − sin θ sin φ) + i(sin θ cos φ + cos θ sin φ)] because i² = −1. By the compound-angle formulae the brackets are cos(θ + φ) and sin(θ + φ). For the conjugate: (<i>a</i> + <i>b</i>i)(<i>a</i> − <i>b</i>i) = <i>a</i>² − <i>b</i>²i² = <i>a</i>² + <i>b</i>². ∎</p>
+<p><b>Consequences.</b> Multiplying by i rotates by 90° (i has modulus 1 and argument π/2). De Moivre: <i>z</i><sup><i>n</i></sup> = <i>r</i><sup><i>n</i></sup>(cos <i>n</i>θ + i sin <i>n</i>θ) for integer <i>n</i> ≥ 1 (by repeating the theorem). To divide, multiply numerator and denominator by the conjugate of the denominator. If a polynomial has real coefficients, its non-real roots come in conjugate pairs.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> Let <i>z</i> = 3 + 4i and <i>w</i> = 1 − 2i. Find (a) <i>zw</i>; (b) <i>z</i>/<i>w</i>; (c) |<i>z</i>|.</p><details><summary>Show the solution</summary><p>(a) <i>zw</i> = 3 − 6i + 4i − 8i² = 3 − 2i + 8 = <b>11 − 2i</b>.</p><p>(b) <i>z</i>/<i>w</i> = (3 + 4i)(1 + 2i)/((1 − 2i)(1 + 2i)) = (3 + 6i + 4i + 8i²)/5 = (−5 + 10i)/5 = <b>−1 + 2i</b>. Check: (−1 + 2i)(1 − 2i) = −1 + 2i + 2i − 4i² = 3 + 4i ✓.</p><p>(c) |<i>z</i>| = √(9 + 16) = <b>5</b>.</p></details></div><div class="ex"><p><b>2.</b> (a) Write 1 + i√3 in the form <i>r</i>(cos θ + i sin θ).<br>(b) Hence find (1 + i√3)<sup>6</sup>.</p><details><summary>Show the solution</summary><p>(a) <i>r</i> = √(1 + 3) = 2; tan θ = √3 with the point in the first quadrant, so θ = π/3: <b>2(cos π/3 + i sin π/3)</b>.</p><p>(b) By de Moivre, (1 + i√3)<sup>6</sup> = 2<sup>6</sup>(cos 2π + i sin 2π) = <b>64</b>.</p></details></div><div class="ex"><p><b>3.</b> Solve <i>z</i>² + 2<i>z</i> + 5 = 0 for <i>z</i> ∈ ℂ and find the modulus of each root.</p><details><summary>Show the solution</summary><p>Δ = 4 − 20 = −16, so <i>z</i> = (−2 ± 4i)/2 = <b>−1 ± 2i</b>. The roots are conjugates, each with modulus √(1 + 4) = <b>√5</b>. (Check: the product of the roots is (−1)² + 2² = 5 = <i>c</i>/<i>a</i> ✓.)</p></details></div><div class="ex"><p><b>4.</b> Solve (1 + 2i)<i>z</i> = 3 − i, giving <i>z</i> in the form <i>a</i> + <i>b</i>i.</p><details><summary>Show the solution</summary><p><i>z</i> = (3 − i)/(1 + 2i) = (3 − i)(1 − 2i)/5 = (3 − 6i − i + 2i²)/5 = (1 − 7i)/5, i.e. <b><i>z</i> = 1/5 − (7/5)i</b>. Check: (1 + 2i)(1 − 7i)/5 = (1 − 7i + 2i − 14i²)/5 = (15 − 5i)/5 = 3 − i ✓.</p></details></div><div class="ex"><p><b>5.</b> Let <i>z</i> = cos θ + i sin θ. Show that <i>z</i> + 1/<i>z</i> = 2 cos θ.</p><details><summary>Show the solution</summary><p>|<i>z</i>| = 1, so 1/<i>z</i> = <i>z</i>*/(<i>z</i><i>z</i>*) = <i>z</i>* = cos θ − i sin θ. Then <i>z</i> + 1/<i>z</i> = (cos θ + i sin θ) + (cos θ − i sin θ) = <b>2 cos θ</b>. ∎</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vector spaces, bases and dimension · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/espaces-vectoriels-bases.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › Vector spaces, bases and dimension</p>
+<h1>Vector spaces, bases and dimension</h1><p><span class="tag">Level</span>Linear algebra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The grey dots are all integer combinations α<i>u</i> + β<i>v</i> of the blue vector <i>u</i> and orange vector <i>v</i>. The green vector <i>w</i> is to be written as a combination of <i>u</i> and <i>v</i>. Move the sliders: the text gives the coordinates of <i>w</i> in (<i>u</i>, <i>v</i>). Make <i>u</i> and <i>v</i> collinear (for instance <i>u</i> = (2, 1) and <i>v</i> = (−2, −1)). What happens to the lattice of dots? What does the text say?</p><div class="lab" data-lab="add-basis"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Under what condition on <i>u</i> and <i>v</i> can every vector <i>w</i> of the plane be written as a combination of <i>u</i> and <i>v</i>? Is it then unique?</li><li>What is det(<i>u</i>, <i>v</i>) = <i>u</i><sub>1</sub><i>v</i><sub>2</sub> − <i>u</i><sub>2</sub><i>v</i><sub>1</sub> in that case?</li><li>How many vectors do you need at least to span the plane? At most how many can be independent?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p><b>Definitions.</b> A (real) <i>vector space</i> is a set <i>E</i> with an addition and a multiplication by reals obeying the usual rules (ℝ², ℝ³, polynomials, functions…). A <i>subspace</i> is a non-empty subset closed under addition and scalar multiplication. A family (<i>v</i><sub>1</sub>,…,<i>v<sub>k</sub></i>) is <i>linearly independent</i> if λ<sub>1</sub><i>v</i><sub>1</sub> + … + λ<sub><i>k</i></sub><i>v<sub>k</sub></i> = 0 has only the zero solution; it is <i>spanning</i> if every vector is a linear combination; a <i>basis</i> is an independent spanning family.</p>
+<div class="thm"><p><b>Theorem 1 (ℝ²).</b> Two vectors <i>u</i>, <i>v</i> of ℝ² form a basis if and only if det(<i>u</i>, <i>v</i>) ≠ 0. In that case every <i>w</i> is written uniquely <i>w</i> = α<i>u</i> + β<i>v</i>, with α = (<i>w</i><sub>1</sub><i>v</i><sub>2</sub> − <i>w</i><sub>2</sub><i>v</i><sub>1</sub>)/det, β = (<i>u</i><sub>1</sub><i>w</i><sub>2</sub> − <i>u</i><sub>2</sub><i>w</i><sub>1</sub>)/det.</p></div>
+<p><b>Proof.</b> If det ≠ 0, the system α<i>u</i><sub>1</sub> + β<i>v</i><sub>1</sub> = <i>w</i><sub>1</sub>, α<i>u</i><sub>2</sub> + β<i>v</i><sub>2</sub> = <i>w</i><sub>2</sub> has a unique solution, given by the Cramer formulas above (check by substitution). Existence for every <i>w</i>: spanning; uniqueness for <i>w</i> = 0: independence. If det = 0, then <i>v</i><sub>2</sub><i>u</i> − <i>u</i><sub>2</sub><i>v</i> = (0, 0) and <i>v</i><sub>1</sub><i>u</i> − <i>u</i><sub>1</sub><i>v</i> = (0, 0): if one of <i>v</i><sub>2</sub>, <i>u</i><sub>2</sub>, <i>v</i><sub>1</sub>, <i>u</i><sub>1</sub> is non-zero, this is a non-trivial relation; otherwise <i>u</i> = <i>v</i> = 0 and 1·<i>u</i> + 0·<i>v</i> = 0. In every case the family is dependent. ∎</p>
+<div class="thm"><p><b>Theorem 2.</b> Three vectors of ℝ² are always dependent. Hence every basis of ℝ² has exactly 2 elements: the <i>dimension</i> of ℝ² is 2.</p></div>
+<p><b>Proof.</b> Let <i>u</i>, <i>v</i>, <i>w</i>. If (<i>u</i>, <i>v</i>) is dependent, so is the family. Otherwise (<i>u</i>, <i>v</i>) is a basis by Theorem 1: <i>w</i> = α<i>u</i> + β<i>v</i>, i.e. α<i>u</i> + β<i>v</i> − <i>w</i> = 0 is a non-trivial relation. A single vector spans only a line, and three vectors are never independent: every basis has 2 elements. ∎</p>
+<p><b>In ℝ³.</b> Same statement: the dimension is 3; (<i>e</i><sub>1</sub>, <i>e</i><sub>2</sub>, <i>e</i><sub>3</sub>) is the standard basis, and (1,0,0), (1,1,0), (1,1,1) is another basis (see the exercises). In general, if <i>E</i> is spanned by <i>m</i> vectors, every independent family has at most <i>m</i> elements (Steinitz exchange lemma, admitted here): all bases of a finite-dimensional space have the same size.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Is ((1, 2), (3, 4)) a basis of ℝ²? Coordinates of (5, 6)?</p><details><summary>Show the solution</summary><p>det = 1·4 − 2·3 = −2 ≠ 0: a basis. Solve α + 3β = 5, 2α + 4β = 6: α = 5 − 3β, 10 − 6β + 4β = 6, β = 2, α = −1. Check: −(1, 2) + 2(3, 4) = (5, 6). ✓</p></details></div><div class="ex"><p>Show that <i>F</i> = {(<i>x</i>, <i>y</i>, <i>z</i>) : <i>x</i> + <i>y</i> + <i>z</i> = 0} is a subspace of ℝ³; give a basis and the dimension.</p><details><summary>Show the solution</summary><p>0 ∈ <i>F</i>; if <i>x</i> + <i>y</i> + <i>z</i> = 0 and <i>x</i>′ + <i>y</i>′ + <i>z</i>′ = 0, the sum and multiples satisfy the same equation: subspace. Let <i>a</i> = (1, −1, 0), <i>b</i> = (0, 1, −1). Spanning: (<i>x</i>, <i>y</i>, <i>z</i>) with <i>z</i> = −<i>x</i> − <i>y</i> equals <i>x a</i> + (<i>x</i> + <i>y</i>) <i>b</i> = (<i>x</i>, −<i>x</i> + <i>x</i> + <i>y</i>, −<i>x</i> − <i>y</i>). Independent: α<i>a</i> + β<i>b</i> = (α, −α + β, −β) = 0 ⇒ α = β = 0. Dimension 2.</p></details></div><div class="ex"><p>In ℝ³, show that (1, 0, 0), (1, 1, 0), (1, 1, 1) is a basis.</p><details><summary>Show the solution</summary><p>Independent: α(1,0,0) + β(1,1,0) + γ(1,1,1) = (α + β + γ, β + γ, γ) = 0 ⇒ γ = 0, then β = 0, then α = 0. Spanning: for (<i>x</i>, <i>y</i>, <i>z</i>) take γ = <i>z</i>, β = <i>y</i> − <i>z</i>, α = <i>x</i> − <i>y</i>. Three independent vectors in a 3-dimensional space: a basis.</p></details></div><div class="ex"><p>Is {(<i>x</i>, <i>y</i>) ∈ ℝ² : <i>xy</i> = 0} a subspace?</p><details><summary>Show the solution</summary><p>No: (1, 0) and (0, 1) belong to it but their sum (1, 1) does not (1 × 1 ≠ 0).</p></details></div><div class="ex"><p>Find a dependence relation among (1, 2), (3, 4), (5, 6).</p><details><summary>Show the solution</summary><p>For instance (1, 2) − 2(3, 4) + (5, 6) = (1 − 6 + 5, 2 − 8 + 6) = (0, 0). ✓ (Consistent with Theorem 2.)</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>
