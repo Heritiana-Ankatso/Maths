@@ -339,4 +339,352 @@
     button(ctl, T.reset, function () { st.n = 0; st.k = 0; update(); });
     update();
   };
+  /* ================= new figures (lessons 11-18) ================= */
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var r = a % b; a = b; b = r; } return a; }
+  function sn(v) { return v < 0 ? '\u2212' + Math.abs(v) : String(v); }
+  function par(v) { return v < 0 ? '(' + sn(v) + ')' : String(v); }
+  function psn(v) { return v < 0 ? '(\u2212' + Math.abs(v) + ')' : '(+' + v + ')'; }
+
+  /* ---------- decimals: place value and fractions ---------- */
+  labs['mg-decimal'] = function (root) {
+    var sep = L.lang === 'en' ? '.' : ',';
+    var T = t({
+      fr: { n: 'Unités', t: 'Dixièmes', h: 'Centièmes', alt: 'Carré de 100 cases (un entier) et droite graduée entre deux entiers',
+        out: function (d, num, den, sf) { return d + ' = ' + num + '/' + den + (sf ? ' = ' + sf : '') + ' · ' + 'valeur = ' + d; } },
+      mg: { n: 'Isa manontolo', t: 'Ampahasampolo (1/10)', h: 'Ampahanjato (1/100)', alt: 'Efamira misy efamira kely 100 (iray manontolo) sy tsipika misy fanisana eo anelanelan’ny isa manontolo roa',
+        out: function (d, num, den, sf) { return d + ' = ' + num + '/' + den + (sf ? ' = ' + sf : ''); } },
+      en: { n: 'Units', t: 'Tenths', h: 'Hundredths', alt: 'Square of 100 cells (one whole) and a number line between two whole numbers',
+        out: function (d, num, den, sf) { return d + ' = ' + num + '/' + den + (sf ? ' = ' + sf : ''); } }
+    });
+    var st = { n: 2, t: 3, h: 5 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 290, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    function update() {
+      g.textContent = '';
+      var k = 16, x0 = 20, y0 = 10, i, j;
+      for (i = 0; i < 10; i++) for (j = 0; j < 10; j++) {
+        var on = i < st.t || (i === st.t && j >= 10 - st.h);
+        svgEl('rect', { x: x0 + i * k, y: y0 + j * k, width: k, height: k, 'class': on ? 'sq1' : 'tri', 'stroke-width': 1 }, g);
+      }
+      var lx = 210, lw = 170, ly = 120;
+      line(g, lx, ly, lx + lw, ly, 'axis');
+      for (i = 0; i <= 10; i++) line(g, lx + i * lw / 10, ly - (i % 5 === 0 ? 8 : 4), lx + i * lw / 10, ly + (i % 5 === 0 ? 8 : 4), 'axis');
+      text(g, String(st.n), lx, ly + 24); text(g, String(st.n + 1), lx + lw, ly + 24);
+      var v = (st.t * 10 + st.h) / 100;
+      svgEl('circle', { cx: lx + v * lw, cy: ly, r: 6, 'class': 'pt' }, g);
+      var num = st.n * 100 + st.t * 10 + st.h, den = 100, d = gcd(num, den);
+      var ds = st.n + sep + st.t + st.h;
+      text(g, ds, lx + lw / 2, 70);
+      out.textContent = T.out(ds, num, den, d > 1 ? (num / d) + '/' + (den / d) : '');
+    }
+    slider(ctl, T.n, 0, 9, 1, st.n, function (v) { st.n = v; update(); });
+    slider(ctl, T.t, 0, 9, 1, st.t, function (v) { st.t = v; update(); });
+    slider(ctl, T.h, 0, 9, 1, st.h, function (v) { st.h = v; update(); });
+    update();
+  };
+
+  /* ---------- relative numbers on a number line ---------- */
+  labs['mg-signed'] = function (root) {
+    var T = t({
+      fr: { a: 'Départ a', b: 'Nombre b', alt: 'Droite graduée de −16 à 16 avec deux flèches partant de a',
+        out: function (a, b, s, d, dist) { return psn(a).replace('(+', '(') + ' + ' + psn(b) + ' = ' + s + ' · ' + psn(a).replace('(+', '(') + ' − ' + psn(b) + ' = ' + d + ' · distance entre a et b = ' + dist; } },
+      mg: { a: 'Fiandohana a', b: 'Isa b', alt: 'Tsipika misy fanisana hatramin’ny −16 ka hatramin’ny 16 misy zana-tsipika roa mivoaka avy amin’ny a',
+        out: function (a, b, s, d, dist) { return psn(a).replace('(+', '(') + ' + ' + psn(b) + ' = ' + s + ' · ' + psn(a).replace('(+', '(') + ' − ' + psn(b) + ' = ' + d + ' · elanelana eo amin’ny a sy b = ' + dist; } },
+      en: { a: 'Start a', b: 'Number b', alt: 'Number line from −16 to 16 with two arrows starting at a',
+        out: function (a, b, s, d, dist) { return psn(a).replace('(+', '(') + ' + ' + psn(b) + ' = ' + s + ' · ' + psn(a).replace('(+', '(') + ' − ' + psn(b) + ' = ' + d + ' · distance between a and b = ' + dist; } }
+    });
+    var st = { a: -3, b: 5 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 200, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    var ox = 200, u = 11.5, oy = 100;
+    function X(v) { return ox + v * u; }
+    function update() {
+      g.textContent = '';
+      line(g, X(-16), oy, X(16), oy, 'axis');
+      for (var i = -16; i <= 16; i++) {
+        line(g, X(i), oy - (i % 4 === 0 ? 6 : 3), X(i), oy + (i % 4 === 0 ? 6 : 3), 'axis');
+        if (i % 4 === 0) text(g, sn(i), X(i), oy + 22);
+      }
+      var s = st.a + st.b, d = st.a - st.b;
+      var l1 = line(g, X(st.a), oy - 26, X(s), oy - 26, 'seg'); l1.setAttribute('stroke-width', 3);
+      var l2 = line(g, X(st.a), oy + 44, X(d), oy + 44, 'tangent'); l2.setAttribute('stroke-width', 3);
+      line(g, X(st.a), oy - 26, X(st.a), oy, 'dash'); line(g, X(s), oy - 26, X(s), oy, 'dash');
+      line(g, X(st.a), oy + 44, X(st.a), oy, 'dash'); line(g, X(d), oy + 44, X(d), oy, 'dash');
+      svgEl('circle', { cx: X(st.a), cy: oy, r: 6, 'class': 'dot' }, g);
+      svgEl('circle', { cx: X(s), cy: oy, r: 6, 'class': 'pt' }, g);
+      svgEl('circle', { cx: X(d), cy: oy, r: 6, 'class': 'pt2' }, g);
+      out.textContent = T.out(st.a, st.b, sn(s), sn(d), Math.abs(st.a - st.b));
+    }
+    slider(ctl, T.a, -8, 8, 1, st.a, function (v) { st.a = v; update(); });
+    slider(ctl, T.b, -8, 8, 1, st.b, function (v) { st.b = v; update(); });
+    update();
+  };
+
+  /* ---------- powers and square roots ---------- */
+  labs['mg-power'] = function (root) {
+    var T = t({
+      fr: { b: 'Base b', n: 'Exposant n', alt: 'Carré de côté b découpé en b × b petits carrés',
+        out: function (b, n, prod, v, sq) { return b + '^' + n + ' = ' + prod + ' = ' + v + ' · ' + b + '² = ' + sq + ' et √' + sq + ' = ' + b; } },
+      mg: { b: 'Fototra b', n: 'Herin’isa n', alt: 'Efamira manana lafiny b zarazaraina ho efamira kely b × b',
+        out: function (b, n, prod, v, sq) { return b + '^' + n + ' = ' + prod + ' = ' + v + ' · ' + b + '² = ' + sq + ' ary √' + sq + ' = ' + b; } },
+      en: { b: 'Base b', n: 'Exponent n', alt: 'Square of side b cut into b × b small squares',
+        out: function (b, n, prod, v, sq) { return b + '^' + n + ' = ' + prod + ' = ' + v + ' · ' + b + '² = ' + sq + ' and √' + sq + ' = ' + b; } }
+    });
+    var st = { b: 4, n: 3 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 250, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    function update() {
+      g.textContent = '';
+      var k = 18, x0 = 20, y0 = 16;
+      for (var i = 0; i < st.b; i++) for (var j = 0; j < st.b; j++) svgEl('rect', { x: x0 + i * k, y: y0 + j * k, width: k, height: k, 'class': 'sq1' }, g);
+      text(g, st.b + ' × ' + st.b + ' = ' + st.b * st.b, x0 + st.b * k + 90, y0 + 30, 'middle');
+      var prod = [], v = 1, i2;
+      for (i2 = 0; i2 < st.n; i2++) { prod.push(st.b); v *= st.b; }
+      out.textContent = T.out(st.b, st.n, st.n === 0 ? '1' : prod.join(' × '), ar(v), st.b * st.b);
+    }
+    slider(ctl, T.b, 1, 12, 1, st.b, function (v) { st.b = v; update(); });
+    slider(ctl, T.n, 0, 5, 1, st.n, function (v) { st.n = v; update(); });
+    update();
+  };
+
+  /* ---------- system of two equations, graphically ---------- */
+  labs['mg-system'] = function (root) {
+    var T = t({
+      fr: { alt: 'Deux droites et leur point d’intersection',
+        one: function (x, y) { return 'Une seule solution : x = ' + x + ' et y = ' + y + ' (point d’intersection).'; },
+        far: function (x, y) { return 'Une seule solution : x = ' + x + ' et y = ' + y + ' (hors de la fenêtre).'; },
+        par: 'Droites parallèles distinctes : aucune solution.', same: 'Même droite : une infinité de solutions.',
+        d1: 'Droite 1 : y = ', d2: 'Droite 2 : y = ' },
+      mg: { alt: 'Tsipika roa sy ny teboka misy azy roa',
+        one: function (x, y) { return 'Vahaolana iray ihany : x = ' + x + ' ary y = ' + y + ' (teboka iray tapahin’ny tsipika roa).'; },
+        far: function (x, y) { return 'Vahaolana iray ihany : x = ' + x + ' ary y = ' + y + ' (ivelan’ny sary).'; },
+        par: 'Tsipika mifanitsy, tsy mitovy : tsy misy vahaolana.', same: 'Tsipika iray ihany : vahaolana tsy manam-petra.',
+        d1: 'Tsipika 1 : y = ', d2: 'Tsipika 2 : y = ' },
+      en: { alt: 'Two lines and their intersection point',
+        one: function (x, y) { return 'One solution only: x = ' + x + ' and y = ' + y + ' (intersection point).'; },
+        far: function (x, y) { return 'One solution only: x = ' + x + ' and y = ' + y + ' (outside the window).'; },
+        par: 'Distinct parallel lines: no solution.', same: 'Same line: infinitely many solutions.',
+        d1: 'Line 1: y = ', d2: 'Line 2: y = ' }
+    });
+    var st = { a1: 2, b1: 1, a2: -1, b2: 4 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 300, T.alt);
+    var out = readout(root);
+    var W = 400, H = 300, ox = 200, oy = 150, sx = 33.33, sy = 18.75;
+    grid(svg, W, H, ox, oy, sx, sy, [-6, 6], [-8, 8]);
+    var l1 = line(svg, 0, 0, 0, 0, 'curve'), l2 = line(svg, 0, 0, 0, 0, 'seg');
+    l1.setAttribute('stroke-width', 3); l2.setAttribute('stroke-width', 3);
+    var P = svgEl('circle', { r: 7, 'class': 'pt2' }, svg);
+    function put(l, a, b) {
+      l.setAttribute('x1', ox - 6 * sx); l.setAttribute('y1', oy - (b - 6 * a) * sy);
+      l.setAttribute('x2', ox + 6 * sx); l.setAttribute('y2', oy - (b + 6 * a) * sy);
+    }
+    function eq(a, b) { return fmt(a, 1) + '·x' + sg(b); }
+    function update() {
+      put(l1, st.a1, st.b1); put(l2, st.a2, st.b2);
+      var msg;
+      P.setAttribute('cx', -99);
+      if (st.a1 === st.a2) { msg = st.b1 === st.b2 ? T.same : T.par; }
+      else {
+        var x = (st.b2 - st.b1) / (st.a1 - st.a2), y = st.a1 * x + st.b1;
+        if (Math.abs(x) <= 6 && Math.abs(y) <= 8) { P.setAttribute('cx', ox + x * sx); P.setAttribute('cy', oy - y * sy); msg = T.one(fmt(x, 2), fmt(y, 2)); }
+        else msg = T.far(fmt(x, 2), fmt(y, 2));
+      }
+      out.textContent = T.d1 + eq(st.a1, st.b1) + ' · ' + T.d2 + eq(st.a2, st.b2) + ' · ' + msg;
+    }
+    slider(ctl, 'a₁', -3, 3, 0.5, st.a1, function (v) { st.a1 = v; update(); });
+    slider(ctl, 'b₁', -6, 6, 1, st.b1, function (v) { st.b1 = v; update(); });
+    slider(ctl, 'a₂', -3, 3, 0.5, st.a2, function (v) { st.a2 = v; update(); });
+    slider(ctl, 'b₂', -6, 6, 1, st.b2, function (v) { st.b2 = v; update(); });
+    update();
+  };
+
+  /* ---------- right-triangle trigonometry ---------- */
+  labs['mg-trigo'] = function (root) {
+    var T = t({
+      fr: { a: 'Angle α (°)', h: 'Hypoténuse (m)', alt: 'Triangle rectangle d’angle α',
+        hyp: 'hypoténuse', opp: 'côté opposé', adj: 'côté adjacent',
+        out: function (a, h, o, d, s, c, tn) { return 'α = ' + a + '° · hypoténuse = ' + h + ' · opposé = ' + o + ' · adjacent = ' + d + ' · sin α = opposé/hypoténuse = ' + s + ' · cos α = adjacent/hypoténuse = ' + c + ' · tan α = opposé/adjacent = ' + tn; } },
+      mg: { a: 'Zoro α (°)', h: 'Hypoténuse (m)', alt: 'Telozoro mahitsizoro manana zoro α',
+        hyp: 'hypoténuse', opp: 'lafiny mifanohitra', adj: 'lafiny mifanila',
+        out: function (a, h, o, d, s, c, tn) { return 'α = ' + a + '° · hypoténuse = ' + h + ' · mifanohitra = ' + o + ' · mifanila = ' + d + ' · sin α = mifanohitra/hypoténuse = ' + s + ' · cos α = mifanila/hypoténuse = ' + c + ' · tan α = mifanohitra/mifanila = ' + tn; } },
+      en: { a: 'Angle α (°)', h: 'Hypotenuse (m)', alt: 'Right triangle with angle α',
+        hyp: 'hypotenuse', opp: 'opposite side', adj: 'adjacent side',
+        out: function (a, h, o, d, s, c, tn) { return 'α = ' + a + '° · hypotenuse = ' + h + ' · opposite = ' + o + ' · adjacent = ' + d + ' · sin α = opposite/hypotenuse = ' + s + ' · cos α = adjacent/hypotenuse = ' + c + ' · tan α = opposite/adjacent = ' + tn; } }
+    });
+    var st = { a: 35, h: 10 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 260, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    function update() {
+      g.textContent = '';
+      var al = st.a * Math.PI / 180, k = 12, x0 = 90, y0 = 230;
+      var adj = st.h * Math.cos(al), opp = st.h * Math.sin(al);
+      var A = [x0, y0], B = [x0 + adj * k, y0], C = [x0 + adj * k, y0 - opp * k];
+      svgEl('polygon', { points: [A, B, C].join(' '), 'class': 'tri' }, g);
+      svgEl('polyline', { points: [[B[0] - 12, B[1]], [B[0] - 12, B[1] - 12], [B[0], B[1] - 12]].join(' '), fill: 'none', stroke: 'currentColor' }, g);
+      svgEl('path', { d: 'M ' + (x0 + 34) + ' ' + y0 + ' A 34 34 0 0 0 ' + (x0 + 34 * Math.cos(al)) + ' ' + (y0 - 34 * Math.sin(al)), fill: 'none', stroke: 'currentColor' }, g);
+      text(g, 'α', x0 + 46, y0 - 6, 'start');
+      text(g, T.adj, (A[0] + B[0]) / 2, y0 + 18);
+      text(g, T.opp, B[0] + 8, (B[1] + C[1]) / 2, 'start');
+      text(g, T.hyp, (A[0] + C[0]) / 2 - 10, (A[1] + C[1]) / 2 - 10, 'end');
+      out.textContent = T.out(st.a, fmt(st.h, 1), fmt(opp, 2), fmt(adj, 2), fmt(Math.sin(al), 3), fmt(Math.cos(al), 3), fmt(Math.tan(al), 3));
+    }
+    slider(ctl, T.a, 5, 85, 1, st.a, function (v) { st.a = v; update(); });
+    slider(ctl, T.h, 5, 15, 1, st.h, function (v) { st.h = v; update(); });
+    update();
+  };
+
+  /* ---------- circle: circumference and area ---------- */
+  labs['mg-circle'] = function (root) {
+    var T = t({
+      fr: { r: 'Rayon r (m)', alt: 'Cercle de rayon r avec son diamètre',
+        out: function (d, c, a, q) { return 'diamètre = ' + d + ' m · circonférence = 2πr = ' + c + ' m · aire = πr² = ' + a + ' m² · circonférence ÷ diamètre = ' + q; } },
+      mg: { r: 'Taratra r (m)', alt: 'Boribory manana taratra r sy ny savaivony',
+        out: function (d, c, a, q) { return 'savaivony = ' + d + ' m · manodidina = 2πr = ' + c + ' m · velarana = πr² = ' + a + ' m² · manodidina ÷ savaivony = ' + q; } },
+      en: { r: 'Radius r (m)', alt: 'Circle of radius r with its diameter',
+        out: function (d, c, a, q) { return 'diameter = ' + d + ' m · circumference = 2πr = ' + c + ' m · area = πr² = ' + a + ' m² · circumference ÷ diameter = ' + q; } }
+    });
+    var st = { r: 5 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 290, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    function update() {
+      g.textContent = '';
+      var k = 13, cx = 200, cy = 145, R = st.r * k;
+      svgEl('circle', { cx: cx, cy: cy, r: R, 'class': 'tri' }, g);
+      line(g, cx - R, cy, cx + R, cy, 'seg');
+      svgEl('circle', { cx: cx, cy: cy, r: 4, 'class': 'dot' }, g);
+      text(g, 'r', cx + R / 2, cy - 8);
+      var d = 2 * st.r, c = 2 * Math.PI * st.r, a = Math.PI * st.r * st.r;
+      out.textContent = T.out(fmt(d, 1), fmt(c, 2), fmt(a, 2), fmt(c / d, 4));
+    }
+    slider(ctl, T.r, 1, 10, 0.5, st.r, function (v) { st.r = v; update(); });
+    update();
+  };
+
+  /* ---------- volume: cylinder and rectangular prism (barrel, rice store) ---------- */
+  labs['mg-volume'] = function (root) {
+    var T = t({
+      fr: { shape: 'Solide', cyl: 'Cylindre (fût)', box: 'Prisme droit (caisse)', r: 'Rayon (dm)', l: 'Longueur (dm)', w: 'Largeur (dm)', h: 'Hauteur (dm)',
+        alt: 'Solide en perspective : cylindre ou prisme droit',
+        oc: function (b, v, l) { return 'aire de la base = πr² = ' + b + ' dm² · volume = base × hauteur = ' + v + ' dm³ = ' + l + ' litres'; },
+        ob: function (b, v, l) { return 'aire de la base = longueur × largeur = ' + b + ' dm² · volume = base × hauteur = ' + v + ' dm³ = ' + l + ' litres'; } },
+      mg: { shape: 'Zavatra', cyl: 'Silindra (barika)', box: 'Prisma mahitsy (boaty)', r: 'Taratra (dm)', l: 'Lavany (dm)', w: 'Sakany (dm)', h: 'Haavo (dm)',
+        alt: 'Zavatra telo refy : silindra na prisma mahitsy',
+        oc: function (b, v, l) { return 'velaran’ny fototra = πr² = ' + b + ' dm² · volume = velaran’ny fototra × haavo = ' + v + ' dm³ = ' + l + ' litatra'; },
+        ob: function (b, v, l) { return 'velaran’ny fototra = lavany × sakany = ' + b + ' dm² · volume = velaran’ny fototra × haavo = ' + v + ' dm³ = ' + l + ' litatra'; } },
+      en: { shape: 'Solid', cyl: 'Cylinder (barrel)', box: 'Right prism (box)', r: 'Radius (dm)', l: 'Length (dm)', w: 'Width (dm)', h: 'Height (dm)',
+        alt: 'Solid in perspective: cylinder or right prism',
+        oc: function (b, v, l) { return 'base area = πr² = ' + b + ' dm² · volume = base × height = ' + v + ' dm³ = ' + l + ' litres'; },
+        ob: function (b, v, l) { return 'base area = length × width = ' + b + ' dm² · volume = base × height = ' + v + ' dm³ = ' + l + ' litres'; } }
+    });
+    var st = { cyl: true, p: 3, q: 4, h: 7 };
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 270, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    var wrap = html('div', { 'class': 'ctl' }, ctl);
+    var sid = 'mg-vol-shape';
+    html('label', { 'for': sid }, wrap, T.shape);
+    var sel = html('select', { id: sid }, wrap);
+    html('option', { value: 'cyl' }, sel, T.cyl); html('option', { value: 'box' }, sel, T.box);
+    var sp = slider(ctl, T.r, 1, 5, 1, st.p, function (v) { st.p = v; update(); });
+    var sq = slider(ctl, T.w, 1, 10, 1, st.q, function (v) { st.q = v; update(); });
+    slider(ctl, T.h, 1, 10, 1, st.h, function (v) { st.h = v; update(); });
+    var lblP = sp.input.parentNode.querySelector('label'), wrapQ = sq.input.parentNode;
+    function update() {
+      g.textContent = '';
+      var k = 16, yb = 245, cx = 200, h = st.h * k;
+      var base, vol;
+      if (st.cyl) {
+        var rx = st.p * k, ry = rx * 0.3;
+        svgEl('path', { d: 'M ' + (cx - rx) + ' ' + (yb - h) + ' L ' + (cx - rx) + ' ' + yb + ' A ' + rx + ' ' + ry + ' 0 0 0 ' + (cx + rx) + ' ' + yb + ' L ' + (cx + rx) + ' ' + (yb - h) + ' Z', 'class': 'sq1' }, g);
+        svgEl('ellipse', { cx: cx, cy: yb - h, rx: rx, ry: ry, 'class': 'sq3' }, g);
+        base = Math.PI * st.p * st.p; vol = base * st.h;
+        out.textContent = T.oc(fmt(base, 2), fmt(vol, 1), fmt(vol, 1));
+      } else {
+        var lw = st.p * k, dx = st.q * 8, dy = st.q * 5, x0 = cx - (lw + dx) / 2;
+        svgEl('rect', { x: x0, y: yb - h, width: lw, height: h, 'class': 'sq1' }, g);
+        svgEl('polygon', { points: [[x0, yb - h], [x0 + dx, yb - h - dy], [x0 + lw + dx, yb - h - dy], [x0 + lw, yb - h]].join(' '), 'class': 'sq3' }, g);
+        svgEl('polygon', { points: [[x0 + lw, yb - h], [x0 + lw + dx, yb - h - dy], [x0 + lw + dx, yb - dy], [x0 + lw, yb]].join(' '), 'class': 'sq2' }, g);
+        base = st.p * st.q; vol = base * st.h;
+        out.textContent = T.ob(fmt(base, 0), fmt(vol, 0), fmt(vol, 0));
+      }
+    }
+    function mode() {
+      st.cyl = sel.value === 'cyl';
+      lblP.textContent = st.cyl ? T.r : T.l;
+      sp.input.max = st.cyl ? 5 : 10;
+      if (st.cyl && st.p > 5) { st.p = 5; setSlider(sp, 5); }
+      wrapQ.style.display = st.cyl ? 'none' : '';
+      update();
+    }
+    sel.addEventListener('change', mode);
+    mode();
+  };
+
+  /* ---------- inequalities: a·x + b (op) c on a number line ---------- */
+  labs['mg-ineq'] = function (root) {
+    var T = t({
+      fr: { a: 'a', b: 'b', c: 'c', x: 'Essai pour x', op: 'Signe', alt: 'Droite graduée avec l’ensemble des solutions colorié',
+        sol: 'Solutions : ', all: 'Toutes les valeurs de x conviennent (a = 0 et l’inégalité est vraie).', none: 'Aucune valeur de x ne convient (a = 0 et l’inégalité est fausse).',
+        yes: 'vrai', no: 'faux',
+        out: function (x, lhs, op, c, v, s) { return 'Essai x = ' + x + ' : a·x + b = ' + lhs + ' ' + op + ' ' + c + ' est ' + v + ' · ' + s; } },
+      mg: { a: 'a', b: 'b', c: 'c', x: 'Andrana ho an’ny x', op: 'Famantarana', alt: 'Tsipika misy fanisana, voaloko ny vahaolana',
+        sol: 'Vahaolana : ', all: 'Mety ny x rehetra (a = 0 ary marina ny tsy fitoviana).', none: 'Tsy misy x mety (a = 0 ary diso ny tsy fitoviana).',
+        yes: 'marina', no: 'diso',
+        out: function (x, lhs, op, c, v, s) { return 'Andrana x = ' + x + ' : a·x + b = ' + lhs + ' ' + op + ' ' + c + ' dia ' + v + ' · ' + s; } },
+      en: { a: 'a', b: 'b', c: 'c', x: 'Trial value for x', op: 'Sign', alt: 'Number line with the solution set coloured',
+        sol: 'Solutions: ', all: 'Every x works (a = 0 and the inequality is true).', none: 'No x works (a = 0 and the inequality is false).',
+        yes: 'true', no: 'false',
+        out: function (x, lhs, op, c, v, s) { return 'Trial x = ' + x + ': a·x + b = ' + lhs + ' ' + op + ' ' + c + ' is ' + v + ' · ' + s; } }
+    });
+    var st = { a: 2, b: 1, c: 9, x: 2, op: '<=' };
+    var sym = { '<': '<', '<=': '\u2264', '>': '>', '>=': '\u2265' };
+    var flip = { '<': '>', '<=': '>=', '>': '<', '>=': '<=' };
+    function test(l, op, r) { return op === '<' ? l < r : op === '<=' ? l <= r : op === '>' ? l > r : l >= r; }
+    var ctl = html('div', { 'class': 'controls' }, root);
+    var svg = frame(root, 400, 150, T.alt);
+    var out = readout(root);
+    var g = svgEl('g', {}, svg);
+    var ox = 200, u = 17, oy = 80;
+    function X(v) { return ox + v * u; }
+    function update() {
+      g.textContent = '';
+      line(g, X(-11), oy, X(11), oy, 'axis');
+      for (var i = -10; i <= 10; i++) { line(g, X(i), oy - 4, X(i), oy + 4, 'axis'); if (i % 5 === 0) text(g, sn(i), X(i), oy + 24); }
+      var sol;
+      if (st.a === 0) { sol = test(st.b, st.op, st.c) ? T.all : T.none; if (test(st.b, st.op, st.c)) svgEl('rect', { x: X(-11), y: oy - 8, width: 22 * u, height: 16, 'class': 'sq1' }, g); }
+      else {
+        var r = (st.c - st.b) / st.a, o2 = st.a > 0 ? st.op : flip[st.op];
+        var right = o2 === '>' || o2 === '>=';
+        svgEl('rect', { x: right ? X(r) : X(-11), y: oy - 8, width: right ? X(11) - X(r) : X(r) - X(-11), height: 16, 'class': 'sq1' }, g);
+        var incl = o2 === '<=' || o2 === '>=';
+        svgEl('circle', { cx: X(r), cy: oy, r: 6, 'class': incl ? 'pt' : 'tri', 'stroke-width': 2 }, g);
+        sol = T.sol + 'x ' + sym[o2] + ' ' + fmt(r, 2);
+      }
+      var lhs = st.a * st.x + st.b, ok = test(lhs, st.op, st.c);
+      svgEl('circle', { cx: X(st.x), cy: oy - 30, r: 6, 'class': ok ? 'pt2' : 'dot' }, g);
+      out.textContent = T.out(fmt(st.x, 1), fmt(lhs, 2), sym[st.op], st.c, ok ? T.yes : T.no, sol);
+    }
+    slider(ctl, T.a, -4, 4, 1, st.a, function (v) { st.a = v; update(); });
+    slider(ctl, T.b, -10, 10, 1, st.b, function (v) { st.b = v; update(); });
+    slider(ctl, T.c, -10, 10, 1, st.c, function (v) { st.c = v; update(); });
+    var w2 = html('div', { 'class': 'ctl' }, ctl);
+    html('label', { 'for': 'mg-ineq-op' }, w2, T.op);
+    var sel = html('select', { id: 'mg-ineq-op' }, w2);
+    ['<', '<=', '>', '>='].forEach(function (o) { var op = html('option', { value: o }, sel, sym[o]); if (o === st.op) op.selected = true; });
+    sel.addEventListener('change', function () { st.op = sel.value; update(); });
+    slider(ctl, T.x, -10, 10, 0.5, st.x, function (v) { st.x = v; update(); });
+    update();
+  };
 })();

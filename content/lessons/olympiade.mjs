@@ -28,7 +28,7 @@ const base = [
   },
   mg: {
   title: 'Porofo tsy misy teny : 1 + 3 + 5 + … = n²', level: 'Aritmetika',
-  observe: '<p>Ovay ny <i>n</i>. Ny sosona tsirairay miendrika L (manga sy volomboasary mifandimby) dia manampy isa tsy mifamadika.</p>',
+  observe: '<p>Ovay ny <i>n</i>. Ny sosona tsirairay miendrika L (manga sy volomboasary mifandimby) dia manampy isa impair.</p>',
   conjecture: '<ul><li>Firy ny efamira ao amin’ny sosona faha-<i>k</i> ?</li><li>Inona ny formula ho an’ny fitambaran’ny <i>n</i> voalohany ?</li></ul>',
   formalise: '<div class="thm"><p><b>Fanambarana.</b> 1 + 3 + 5 + … + (2<i>n</i> − 1) = <i>n</i>².</p></div><p><b>Porofo.</b> Ny sosona faha-<i>k</i> dia L misy efamira <i>k</i> mitsivalana sy <i>k</i> − 1 mitsangana : 2<i>k</i> − 1. Rehefa atambatra ny sosona <i>n</i> voalohany dia tonga efamira <i>n</i> × <i>n</i>.</p>'
   },
@@ -43,6 +43,7 @@ const base = [
 import { addons } from './olympiade-a.mjs';
 import b from './olympiade-b.mjs';
 import c from './olympiade-c.mjs';
+import { more as mgMore, full as mgFull } from './olympiade-mg.mjs';
 
 const merged = base.map((l) => {
   const out = { ...l };
@@ -53,4 +54,10 @@ const merged = base.map((l) => {
   return out;
 });
 
-export default [...merged, ...b, ...c];
+for (const l of merged) {
+  const m = mgMore[l.id];
+  if (m && l.mg) l.mg = { ...l.mg, formalise: l.mg.formalise + m.formaliseMore, practice: m.practice };
+}
+const withMg = [...b, ...c].map((l) => (mgFull[l.id] ? { ...l, mg: mgFull[l.id] } : l));
+
+export default [...merged, ...withMg];

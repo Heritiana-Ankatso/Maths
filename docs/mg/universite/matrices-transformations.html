@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matrice 2 × 2 : fiovan’ny plan · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/matrices-transformations.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/universite/matrices-transformations.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Fototry ny oniversite</a> › Matrice 2 × 2 : fiovan’ny plan</p>
+<h1>Matrice 2 × 2 : fiovan’ny plan</h1><p><span class="tag">Haavo</span>Aljebra linéaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Ovay ny <i>a</i>, <i>b</i>, <i>c</i>, <i>d</i> na ampiasao ny bokotra. Ny efamira iray (carré unité, volomboasary), ny litera F (manga) ary ny grille dia miova. Ny vecteur mena sy maitso dia sarin’ny <i>e</i><sub>1</sub> = (1, 0) sy <i>e</i><sub>2</sub> = (0, 1). Andramo ny fihodinana, ny cisaillement, ny symétrie. Aiza no mahatratra ireo vecteur ireo ? Ampitahao amin’ny tsanganan’ny matrice.</p><div class="lab" data-lab="adv-matrix"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Inona ny fifandraisana eo amin’ny tsanganan’ny matrice [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] sy ny sarin’ny <i>e</i><sub>1</sub>, <i>e</i><sub>2</sub> ?</li><li>Mijanona tsipika ve ny tsipikan’ny grille ? Mijanona parallélogramme ve ny quadrillage ?</li><li>Raha ampiharina fiovana iray dia avy eo iray hafa, mitovy ve ny valiny rehefa atakalo ny filaharana ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><p>Ny matrice <i>A</i> = [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] dia miasa amin’ny vecteur <i>v</i> = (<i>x</i>, <i>y</i>) araka ny <i>Av</i> = (<i>ax</i> + <i>by</i>, <i>cx</i> + <i>dy</i>).</p>
+<div class="thm"><p><b>Propozisiona 1 (linéarité).</b> <i>A</i>(λ<i>u</i> + μ<i>v</i>) = λ<i>Au</i> + μ<i>Av</i>. Manokana, <i>A</i>(<i>x</i>, <i>y</i>) = <i>x</i>·<i>Ae</i><sub>1</sub> + <i>y</i>·<i>Ae</i><sub>2</sub> : <b>ny tsanganan’ny <i>A</i> dia ny sarin’ny <i>e</i><sub>1</sub> sy <i>e</i><sub>2</sub></b>.</p></div>
+<p><b>Porofo.</b> Ho an’ny <i>u</i> = (<i>x</i>, <i>y</i>), <i>v</i> = (<i>x′</i>, <i>y′</i>) : <i>A</i>(λ<i>u</i> + μ<i>v</i>) dia manana coordonnée voalohany <i>a</i>(λ<i>x</i> + μ<i>x′</i>) + <i>b</i>(λ<i>y</i> + μ<i>y′</i>) = λ(<i>ax</i> + <i>by</i>) + μ(<i>ax′</i> + <i>by′</i>), ary toy izany koa ny faharoa. Avy eo <i>Ae</i><sub>1</sub> = (<i>a</i>, <i>c</i>) sy <i>Ae</i><sub>2</sub> = (<i>b</i>, <i>d</i>). ∎ Vokatra : ny tsipika dia lasa tsipika (na teboka) ary ny parallélogramme lasa parallélogramme : <i>A</i>(<i>p</i> + <i>t</i>·<i>w</i>) = <i>Ap</i> + <i>t</i>·<i>Aw</i>.</p>
+<div class="thm"><p><b>Propozisiona 2 (composition).</b> Raha <i>B</i> = [[<i>e</i>, <i>f</i>], [<i>g</i>, <i>h</i>]], dia <i>B</i>(<i>Av</i>) = (<i>BA</i>)<i>v</i>, misy <i>BA</i> = [[<i>ea</i> + <i>fc</i>, <i>eb</i> + <i>fd</i>], [<i>ga</i> + <i>hc</i>, <i>gb</i> + <i>hd</i>]].</p></div>
+<p><b>Porofo.</b> <i>Av</i> = (<i>ax</i> + <i>by</i>, <i>cx</i> + <i>dy</i>), avy eo <i>B</i>(<i>Av</i>) = (<i>e</i>(<i>ax</i> + <i>by</i>) + <i>f</i>(<i>cx</i> + <i>dy</i>), <i>g</i>(<i>ax</i> + <i>by</i>) + <i>h</i>(<i>cx</i> + <i>dy</i>)), izay ny coordonnée voalohany dia (<i>ea</i> + <i>fc</i>)<i>x</i> + (<i>eb</i> + <i>fd</i>)<i>y</i>, sns. ∎ Ny vokatry ny matrice dia composition ny fiovana. <b>Tsy commutatif</b> izy : jereo ny fanazaran-tena 2.</p>
+<div class="thm"><p><b>Propozisiona 3 (fihodinana).</b> Ny fihodinana zoro θ dia manana matrice <i>R</i><sub>θ</sub> = [[cos θ, −sin θ], [sin θ, cos θ]], ary <i>R</i><sub>θ</sub><i>R</i><sub>φ</sub> = <i>R</i><sub>θ+φ</sub>.</p></div>
+<p><b>Porofo.</b> Ny sarin’ny <i>e</i><sub>1</sub> = (1, 0) hodinina θ dia (cos θ, sin θ), ny an’ny <i>e</i><sub>2</sub> dia (−sin θ, cos θ) ; farany amin’ny propozisiona 1. Ny vokatra dia manome, ao amin’ny toerana (1,1) sy (2,1), cos θ cos φ − sin θ sin φ sy sin θ cos φ + cos θ sin φ ; ampitahao amin’ny tsanganana voalohany an’ny <i>R</i><sub>θ+φ</sub> : hita ny formula fampiana cos(θ + φ) = cos θ cos φ − sin θ sin φ sy sin(θ + φ) = sin θ cos φ + cos θ sin φ. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Kajio ny sarin’ny (1, 2) amin’ny [[2, 1], [0, 3]].</p><details><summary>Jereo ny vahaolana</summary><p>(2·1 + 1·2, 0·1 + 3·2) = (4, 6).</p></details></div><div class="ex"><p>Ny <i>R</i> = [[0, −1], [1, 0]] (fihodinana 90°) ary <i>F</i> = [[1, 0], [0, −1]] (symétrie ny axe <i>x</i>). Kajio ny <i>RF</i> sy <i>FR</i>. Mitovy ve izy ireo ?</p><details><summary>Jereo ny vahaolana</summary><p><i>RF</i> = [[0·1 + (−1)·0, 0·0 + (−1)(−1)], [1·1 + 0·0, 1·0 + 0·(−1)]] = [[0, 1], [1, 0]] (symétrie ny tsipika <i>y</i> = <i>x</i>). <i>FR</i> = [[1·0 + 0·1, 1·(−1) + 0·0], [0·0 + (−1)·1, 0·(−1) + (−1)·0]] = [[0, −1], [−1, 0]] (symétrie ny <i>y</i> = −<i>x</i>). Tsy mitovy izy ireo : <i>RF</i> ≠ <i>FR</i>.</p></details></div><div class="ex"><p>Ny <i>S</i><sub><i>k</i></sub> = [[1, <i>k</i>], [0, 1]] (cisaillement). Kajio ny <i>S</i><sub><i>k</i></sub><i>S</i><sub><i>m</i></sub>. Avy amin’izany, ataovy ny <i>S</i><sub><i>k</i></sub><sup><i>n</i></sup>.</p><details><summary>Jereo ny vahaolana</summary><p><i>S</i><sub><i>k</i></sub><i>S</i><sub><i>m</i></sub> = [[1, <i>m</i> + <i>k</i>], [0, 1]] = <i>S</i><sub><i>k</i>+<i>m</i></sub>. Amin’ny famerimberenana, <i>S</i><sub><i>k</i></sub><sup><i>n</i></sup> = <i>S</i><sub><i>nk</i></sub>.</p></details></div><div class="ex"><p>Tadiavo matrice <i>A</i> ≠ 0 izay <i>A</i>² = 0. Inona no valiny ho an’ny fanambarana « <i>AB</i> = 0 ⇒ <i>A</i> = 0 na <i>B</i> = 0 » ?</p><details><summary>Jereo ny vahaolana</summary><p><i>A</i> = [[0, 1], [0, 0]] : <i>A</i>² = [[0·0 + 1·0, 0·1 + 1·0], [0, 0]] = 0. Io fanambarana io, marina ho an’ny isa, dia diso ho an’ny matrice. (Geometrikany, <i>A</i> dia mampandeha ny plan manontolo any amin’ny axe <i>x</i>, ary ny axe <i>x</i> any amin’ny 0.)</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Efamira sy congruence : izay tsy azon’ny efamira atao · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/carres-modulo.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/olympiade/carres-modulo.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Olympiada</a> › Efamira sy congruence : izay tsy azon’ny efamira atao</p>
+<h1>Efamira sy congruence : izay tsy azon’ny efamira atao</h1><p><span class="tag">Haavo</span>Teoria ny isa</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Amin’ny curseur, misafidiana ny module <i>m</i> = 3, 4, 5, 8, 10, 9. Ny efamira maitso dia ny sisa azon’ny efamira tanteraka (carré parfait) ananana modulo <i>m</i>. Firy izy ? Inona ny sisa voarara ?</p><div class="lab" data-lab="adv-residues"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Modulo 4, inona no sisa azon’ny efamira ananana ? Modulo 8 ? Modulo 10 (chiffre farany) ?</li><li>Raha tsy maintsy mifanaraka amin’ny 3 modulo 4 ny <i>x</i>² + <i>y</i>², azo atao ve izany ?</li><li>Ahoana no ahafahana mampiasa lisitra efamira voarara hanaporofoana fa tsy manana vahaolana isa manontolo ny equation iray ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><div class="thm"><p><b>Propozisiona.</b> Ho an’ny isa manontolo <i>x</i> rehetra : <i>x</i>² ≡ 0 na 1 (mod 4) ; <i>x</i>² ≡ 0 na 1 (mod 3) ; <i>x</i>² ≡ 0, 1 na 4 (mod 8) ; ary raha impair ny <i>x</i>, <i>x</i>² ≡ 1 (mod 8).</p></div>
+<p><b>Porofo.</b> Raha <i>x</i> = 2<i>q</i>, <i>x</i>² = 4<i>q</i>² ≡ 0 ; raha <i>x</i> = 2<i>q</i> + 1, <i>x</i>² = 4<i>q</i>(<i>q</i> + 1) + 1 ≡ 1 (mod 4), ary na dia (mod 8) aza satria pair ny <i>q</i>(<i>q</i> + 1). Modulo 3, <i>x</i> = 3<i>q</i> + <i>r</i> misy <i>r</i> ∈ {0, 1, 2} dia manome <i>x</i>² ≡ <i>r</i>² ∈ {0, 1, 4} ≡ {0, 1, 1}. Modulo 8, ampy ny mikajy ny efamira an’ny 0, …, 7 : 0, 1, 4, 1, 0, 1, 4, 1. ∎</p>
+<div class="thm"><p><b>Teorema.</b> Ny isa manontolo <i>n</i> ≡ 3 (mod 4) dia tsy fitambaran’efamira roa.</p></div>
+<p><b>Porofo.</b> Modulo 4, <i>x</i>² + <i>y</i>² ∈ {0 + 0, 0 + 1, 1 + 0, 1 + 1} = {0, 1, 2}. Tsy 3 mihitsy. ∎</p>
+<p><b>Fomba.</b> Mba hanaporofoana fa tsy manana vahaolana ny equation diophantienne iray : misafidiana module <i>m</i>, manisa ny sanda azo atao ho an’ny lafiny tsirairay modulo <i>m</i>, ary mijery fa tsy mihaona izy ireo. Ny safidin’ny <i>m</i> (matetika 3, 4, 5, 7, 8, 9) dia tarihin’ny tabilao toy ny ao amin’ny sary.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Asehoy fa tsy fitambaran’efamira roa ny 2027.</p><details><summary>Jereo ny vahaolana</summary><p>2027 = 4·506 + 3 ≡ 3 (mod 4), ka araka ny teorema dia tsy fitambaran’efamira roa izy.</p></details></div><div class="ex"><p>Asehoy fa tsy mifarana amin’ny 2, 3, 7 na 8 mihitsy ny efamira tanteraka.</p><details><summary>Jereo ny vahaolana</summary><p>Ny fanisa farany an’ny <i>x</i>² dia ny sisan’ny <i>x</i>² modulo 10, izay miankina amin’ny sisan’ny <i>x</i> ihany : ny efamira an’ny 0, …, 9 dia 0, 1, 4, 9, 16, 25, 36, 49, 64, 81, izay manana sisa 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. Ny andiana sisa azo atao dia {0, 1, 4, 5, 6, 9} : tsy misy efamira mifarana amin’ny 2, 3, 7 na 8. ∎</p></details></div><div class="ex"><p>Asehoy fa tsy misy efamira tanteraka ao amin’ny filaharana 11, 111, 1111, …</p><details><summary>Jereo ny vahaolana</summary><p>Ny isa toy izany (roa na mihoatra ny fanisa) dia 100<i>a</i> + 11 misy <i>a</i> isa manontolo ; satria azo zaraina amin’ny 4 ny 100, dia ≡ 11 ≡ 3 (mod 4). Nefa ny efamira dia ≡ 0 na 1 (mod 4). ∎</p></details></div><div class="ex"><p>Tadiavo ny isa manontolo <i>x</i>, <i>y</i>, <i>z</i> rehetra izay <i>x</i>² + <i>y</i>² = 3<i>z</i>².</p><details><summary>Jereo ny vahaolana</summary><p>Ny vahaolana tokana dia (0, 0, 0). Andeha atao hoe misy vahaolana tsy zero, ary raisina ny iray izay kely indrindra ny |<i>z</i>|. Modulo 3, <i>x</i>² + <i>y</i>² ≡ 0 ; satria 0 na 1 ny efamira modulo 3, dia 0 ny fitambarana raha <i>x</i>² ≡ <i>y</i>² ≡ 0 ihany, ka 3 | <i>x</i> sy 3 | <i>y</i>. Soraty ho <i>x</i> = 3<i>x′</i>, <i>y</i> = 3<i>y′</i> : 9(<i>x′</i>² + <i>y′</i>²) = 3<i>z</i>², izany hoe 3(<i>x′</i>² + <i>y′</i>²) = <i>z</i>², ka 3 | <i>z</i>² ary 3 | <i>z</i> (raha <i>z</i> = 3<i>z′</i>, dia <i>x′</i>² + <i>y′</i>² = 3<i>z′</i>²). Manome vahaolana (<i>x′</i>, <i>y′</i>, <i>z′</i>) misy |<i>z′</i>| &lt; |<i>z</i>| (satria <i>z</i> ≠ 0) izany, ka mifanohitra amin’ny hoe kely indrindra ny |<i>z</i>|. Dia <i>z</i> = 0 ary <i>x</i> = <i>y</i> = 0. (Izany no antsoina hoe <i>descente infinie</i>.)</p></details></div><div class="ex"><p>Asehoy fa tsy manana vahaolana isa manontolo ny <i>x</i>³ + <i>y</i>³ + <i>z</i>³ = <i>n</i> raha <i>n</i> ≡ 4 na 5 (mod 9).</p><details><summary>Jereo ny vahaolana</summary><p>Soraty ho <i>x</i> = 3<i>q</i> + <i>r</i> misy <i>r</i> ∈ {−1, 0, 1}. Dia <i>x</i>³ = 27<i>q</i>³ + 27<i>q</i>²<i>r</i> + 9<i>qr</i>² + <i>r</i>³ ≡ <i>r</i>³ = <i>r</i> (mod 9). Ny cube dia ≡ −1, 0 na 1 modulo 9. Ny fitambaran’ny cube telo dia ≡ <i>s</i> misy <i>s</i> ∈ {−3, …, 3}, izany hoe ≡ 6, 7, 8, 0, 1, 2 na 3 : tsy 4 na 5 mihitsy. ∎</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

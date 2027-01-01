@@ -38,7 +38,9 @@
       fr: { n: 'Départ n', r: function (n, s, m, f) { return 'n = ' + n + ' : ' + s + ' étapes pour atteindre 1 · maximum atteint : ' + m + ' · début : ' + f; },
         desc: 'Trajectoire de Collatz (échelle logarithmique)', odd: 'impair : ×3 + 1', even: 'pair : ÷2' },
       en: { n: 'Start n', r: function (n, s, m, f) { return 'n = ' + n + ': ' + s + ' steps to reach 1 · maximum reached: ' + m + ' · start: ' + f; },
-        desc: 'Collatz trajectory (logarithmic scale)', odd: 'odd: ×3 + 1', even: 'even: ÷2' }
+        desc: 'Collatz trajectory (logarithmic scale)', odd: 'odd: ×3 + 1', even: 'even: ÷2' },
+      mg: { n: 'Fanombohana n', r: function (n, s, m, f) { return 'n = ' + n + ' : dingana ' + s + ' mba hahatratra ny 1 · sanda ambony indrindra tratra : ' + m + ' · fanombohana : ' + f; },
+        desc: 'Lalan’ny Collatz (refy logaritmika)', odd: 'impair : ×3 + 1', even: 'pair : ÷2' }
     });
     var ctl = controls(root);
     var svg = frame(root, 400, 260, T.desc);
@@ -80,11 +82,16 @@
         hint: 'Click (or press Enter on) a square to remove or restore it.',
         r: function (b, w, v) { return 'Dark squares: ' + b + ' · light squares: ' + w + ' — ' + v; },
         no: 'domino tiling impossible (each domino covers one square of each colour).',
-        yes: 'tiling found (coloured dominoes).', none: 'the counts are equal, but no tiling exists (exhaustive search).', stop: 'the counts are equal; search stopped.' }
+        yes: 'tiling found (coloured dominoes).', none: 'the counts are equal, but no tiling exists (exhaustive search).', stop: 'the counts are equal; search stopped.' },
+      mg: { corners: 'Esory ny zoro roa mifanohitra', mixed: 'Esory ny efamira roa tsy mitovy loko', reset: 'Averina ny efamira rehetra',
+        hint: 'Tsindrio (na Entrée) ny efamira iray mba hanesorana na hampiverenana azy.',
+        r: function (b, w, v) { return 'Efamira mainty : ' + b + ' · efamira mazava : ' + w + ' — ' + v; },
+        no: 'tsy azo atao ny fandrakofana amin’ny domino (ny domino tsirairay dia mandrakotra efamira iray amin’ny loko tsirairay).',
+        yes: 'hita ny fandrakofana (domino misy loko).', none: 'mitovy ny isa, nefa tsy misy fandrakofana (fikarohana feno).', stop: 'mitovy ny isa ; nijanona ny fikarohana.' }
     });
     var ctl = controls(root);
     html('p', { 'class': 'hint' }, root, T.hint);
-    var svg = frame(root, 300, 300, 'Chessboard');
+    var svg = frame(root, 300, 300, t({ fr: 'Damier', mg: 'Damier', en: 'Chessboard' }));
     var out = readout(root);
     var removed = []; for (var i = 0; i < 64; i++) removed.push(false);
     var cells = [], over = svgEl('g', {}, svg), C = 36, X0 = 6, Y0 = 6;
@@ -149,10 +156,12 @@
       fr: { n: 'Modulo n', a: 'Multiplicateur a',
         r: function (n, a, g, inv) { return 'n = ' + n + ', a = ' + a + ' · pgcd(a, n) = ' + g + ' · valeurs distinctes de a·k mod n : ' + (n / g) + ' · ' + (g === 1 ? 'a est inversible, a⁻¹ = ' + inv + ' (a·' + inv + ' ≡ 1)' : 'a n’est pas inversible'); } },
       en: { n: 'Modulo n', a: 'Multiplier a',
-        r: function (n, a, g, inv) { return 'n = ' + n + ', a = ' + a + ' · gcd(a, n) = ' + g + ' · distinct values of a·k mod n: ' + (n / g) + ' · ' + (g === 1 ? 'a is invertible, a⁻¹ = ' + inv + ' (a·' + inv + ' ≡ 1)' : 'a is not invertible'); } }
+        r: function (n, a, g, inv) { return 'n = ' + n + ', a = ' + a + ' · gcd(a, n) = ' + g + ' · distinct values of a·k mod n: ' + (n / g) + ' · ' + (g === 1 ? 'a is invertible, a⁻¹ = ' + inv + ' (a·' + inv + ' ≡ 1)' : 'a is not invertible'); } },
+      mg: { n: 'Modulo n', a: 'Mpampitombo a',
+        r: function (n, a, g, inv) { return 'n = ' + n + ', a = ' + a + ' · pgcd(a, n) = ' + g + ' · sanda samy hafa an’ny a·k mod n : ' + (n / g) + ' · ' + (g === 1 ? 'inversible ny a, a⁻¹ = ' + inv + ' (a·' + inv + ' ≡ 1)' : 'tsy inversible ny a'); } }
     });
     var ctl = controls(root);
-    var svg = frame(root, 400, 320, 'Modular multiplication');
+    var svg = frame(root, 400, 320, t({ fr: 'Multiplication modulaire', mg: 'Fampitomboana modulaire', en: 'Modular multiplication' }));
     var out = readout(root);
     var g = svgEl('g', {}, svg), n = 12, a = 5;
     var sn = slider(ctl, T.n, 2, 60, 1, n, function (v) { n = v; sa.input.max = n - 1; if (a > n - 1) { a = n - 1; setSlider(sa, a); } update(); });
@@ -186,7 +195,9 @@
       fr: { seq: 'Suite', eps: 'ε',
         r: function (lim, eps, N, none, far) { return 'Limite proposée ℓ = ' + lim + ', ε = ' + eps + ' · ' + (none ? 'aucun rang N ne convient : il y a toujours des termes hors de la bande.' : (far ? 'N > 40 : le rang cherché sort de la fenêtre.' : 'à partir de N = ' + N + ', tous les termes sont dans la bande (vérifié jusqu’à n = 1000).')); } },
       en: { seq: 'Sequence', eps: 'ε',
-        r: function (lim, eps, N, none, far) { return 'Proposed limit ℓ = ' + lim + ', ε = ' + eps + ' · ' + (none ? 'no rank N works: some terms always lie outside the band.' : (far ? 'N > 40: the rank is beyond the window.' : 'from N = ' + N + ' on, all terms lie in the band (checked up to n = 1000).')); } }
+        r: function (lim, eps, N, none, far) { return 'Proposed limit ℓ = ' + lim + ', ε = ' + eps + ' · ' + (none ? 'no rank N works: some terms always lie outside the band.' : (far ? 'N > 40: the rank is beyond the window.' : 'from N = ' + N + ' on, all terms lie in the band (checked up to n = 1000).')); } },
+      mg: { seq: 'Suite', eps: 'ε',
+        r: function (lim, eps, N, none, far) { return 'Limite atao ℓ = ' + lim + ', ε = ' + eps + ' · ' + (none ? 'tsy misy laharana N mety : misy foana teny any ivelan’ny bande.' : (far ? 'N > 40 : mihoatra ny faritra aseho ny laharana tadiavina.' : 'manomboka amin’ny N = ' + N + ', ao anaty bande ny teny rehetra (nohamarinina hatramin’ny n = 1000).')); } }
     });
     var seqs = [
       { nm: '1/n', v: function (n) { return 1 / n; }, d: function (n) { return 1 / n; }, l: 0 },
@@ -198,7 +209,7 @@
     var ctl = controls(root);
     select(ctl, T.seq, seqs.map(function (s) { return s.nm; }), function (i) { cur = i; update(); });
     slider(ctl, T.eps, 0.05, 1, 0.01, eps, function (v) { eps = Math.round(v * 100) / 100; update(); });
-    var svg = frame(root, 400, 300, 'Sequence');
+    var svg = frame(root, 400, 300, t({ fr: 'Suite et bande ε', mg: 'Suite sy bande ε', en: 'Sequence and ε band' }));
     var out = readout(root), g = svgEl('g', {}, svg);
     function Y(v) { return 250 - (v + 1.5) / 4 * 230; }
     function X(n) { return 25 + (n - 1) * 9.2; }
@@ -227,7 +238,9 @@
       fr: { f: 'Fonction', n: 'Rectangles n', rule: 'Hauteur', rules: ['gauche', 'droite', 'milieu'],
         r: function (s, I, e, n) { return 'n = ' + n + ' · somme = ' + s + ' · intégrale exacte = ' + I + ' · écart = ' + e; } },
       en: { f: 'Function', n: 'Rectangles n', rule: 'Height', rules: ['left', 'right', 'midpoint'],
-        r: function (s, I, e, n) { return 'n = ' + n + ' · sum = ' + s + ' · exact integral = ' + I + ' · gap = ' + e; } }
+        r: function (s, I, e, n) { return 'n = ' + n + ' · sum = ' + s + ' · exact integral = ' + I + ' · gap = ' + e; } },
+      mg: { f: 'Fiasa', n: 'Efatra-zoro mahitsizoro n', rule: 'Haavo', rules: ['havia', 'havanana', 'afovoany'],
+        r: function (s, I, e, n) { return 'n = ' + n + ' · fitambarana = ' + s + ' · integrale marina = ' + I + ' · elanelana = ' + e; } }
     });
     var fs = [
       { nm: 'x² [0, 2]', f: function (x) { return x * x; }, a: 0, b: 2, I: 8 / 3, ym: 4.4 },
@@ -241,7 +254,7 @@
     select(ctl, T.f, fs.map(function (o) { return o.nm; }), function (i) { cur = i; update(); });
     slider(ctl, T.n, 1, 100, 1, n, function (v) { n = Math.round(v); update(); });
     select(ctl, T.rule, T.rules, function (i) { rule = i; update(); });
-    var svg = frame(root, 400, 280, 'Riemann sum');
+    var svg = frame(root, 400, 280, t({ fr: 'Somme de Riemann', mg: 'Fitambaran’i Riemann', en: 'Riemann sum' }));
     var out = readout(root), g = svgEl('g', {}, svg);
     function update() {
       g.textContent = ''; var o = fs[cur], w = (o.b - o.a) / n, S = 0;
@@ -269,7 +282,10 @@
         pos: 'orientation conservée', neg: 'orientation inversée (le F est retourné)', zero: 'det = 0 : le plan est écrasé sur une droite (ou un point), non inversible.' },
       en: { pre: ['Identity', 'Rotation 30°', 'Shear', 'Stretch', 'Reflection', 'Projection (not invertible)'],
         r: function (d, ar, o) { return 'det = ' + d + ' · area of the image of the unit square = |det| = ' + ar + ' · ' + o; },
-        pos: 'orientation preserved', neg: 'orientation reversed (the F is flipped)', zero: 'det = 0: the plane is flattened onto a line (or a point), not invertible.' }
+        pos: 'orientation preserved', neg: 'orientation reversed (the F is flipped)', zero: 'det = 0: the plane is flattened onto a line (or a point), not invertible.' },
+      mg: { pre: ['Identité', 'Fihodinana 30°', 'Cisaillement', 'Fivelarana (étirement)', 'Symétrie', 'Projection (tsy inversible)'],
+        r: function (d, ar, o) { return 'det = ' + d + ' · velaran’ny sarin’ny carré unité = |det| = ' + ar + ' · ' + o; },
+        pos: 'voatahiry ny orientation', neg: 'nivadika ny orientation (mivadika ny F)', zero: 'det = 0 : voahenjana ho tsipika (na teboka) ny plan, tsy inversible.' }
     });
     var m = [1, 0, 0, 1]; // a b c d : matrix [[a,b],[c,d]]
     var ctl = controls(root), sl = [];
@@ -277,7 +293,7 @@
     var pc = controls(root);
     var presets = [[1, 0, 0, 1], [0.866, -0.5, 0.5, 0.866], [1, 1, 0, 1], [2, 0, 0, 0.5], [1, 0, 0, -1], [1, 0, 0, 0]];
     T.pre.forEach(function (nm, i) { button(pc, nm, function () { m = presets[i].slice(); for (var k = 0; k < 4; k++) setSlider(sl[k], m[k]); update(); }); });
-    var svg = frame(root, 400, 300, '2×2 matrix');
+    var svg = frame(root, 400, 300, t({ fr: 'Matrice 2×2', mg: 'Matrice 2×2', en: '2×2 matrix' }));
     var out = readout(root), g = svgEl('g', {}, svg);
     var Fp = [[.15, .1], [.35, .1], [.35, .4], [.6, .4], [.6, .55], [.35, .55], [.35, .7], [.7, .7], [.7, .85], [.15, .85]];
     var s = 44;
@@ -310,13 +326,16 @@
         r: function (p, c, m, gu, dmin, bound) { return p + ' points, ' + c + ' cases · case la plus remplie : ' + m + ' (garanti ≥ ⌈' + p + '/' + c + '⌉ = ' + gu + ') · plus petite distance : ' + dmin + ' · deux points d’une même case sont à distance ≤ √2/' + bound.k + ' ≈ ' + bound.v + '.'; } },
       en: { k: 'Boxes per side k', rnd: 'Add a random point', fill: 'Put k² + 1 points', clear: 'Clear',
         hint: 'Click inside the square to place a point, or use the buttons.',
-        r: function (p, c, m, gu, dmin, bound) { return p + ' points, ' + c + ' boxes · fullest box: ' + m + ' (guaranteed ≥ ⌈' + p + '/' + c + '⌉ = ' + gu + ') · smallest distance: ' + dmin + ' · two points in the same box are at distance ≤ √2/' + bound.k + ' ≈ ' + bound.v + '.'; } }
+        r: function (p, c, m, gu, dmin, bound) { return p + ' points, ' + c + ' boxes · fullest box: ' + m + ' (guaranteed ≥ ⌈' + p + '/' + c + '⌉ = ' + gu + ') · smallest distance: ' + dmin + ' · two points in the same box are at distance ≤ √2/' + bound.k + ' ≈ ' + bound.v + '.'; } },
+      mg: { k: 'Tiroir isaky ny lafiny k', rnd: 'Ampio teboka kisendrasendra', fill: 'Apetaho ny k² + 1 teboka', clear: 'Fafao',
+        hint: 'Tsindrio ao anaty efamira mba hametraka teboka, na ampiasao ny bokotra.',
+        r: function (p, c, m, gu, dmin, bound) { return p + ' teboka, ' + c + ' tiroir · tiroir feno indrindra : ' + m + ' (azo antoka ≥ ⌈' + p + '/' + c + '⌉ = ' + gu + ') · elanelana kely indrindra : ' + dmin + ' · ny teboka roa ao anaty tiroir iray dia manana elanelana ≤ √2/' + bound.k + ' ≈ ' + bound.v + '.'; } }
     });
     var k = 2, pts = [];
     var ctl = controls(root);
     slider(ctl, T.k, 1, 6, 1, k, function (v) { k = Math.round(v); update(); });
     html('p', { 'class': 'hint' }, root, T.hint);
-    var svg = frame(root, 320, 320, 'Unit square'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 320, 320, t({ fr: 'Carré unité', mg: 'Efamira lafiny 1', en: 'Unit square' })), out = readout(root), g = svgEl('g', {}, svg);
     var S0 = 10, SZ = 300;
     svg.addEventListener('click', function (e) {
       var p = L.toSvg(svg, e), x = (p.x - S0) / SZ, y = (p.y - S0) / SZ;
@@ -347,10 +366,13 @@
         r: function (hg, go, ratio) { return 'G centre de gravité · O centre du cercle circonscrit · H orthocentre · HG = ' + hg + ', GO = ' + go + ', HG / GO = ' + ratio; } },
       en: { hint: 'Drag the vertices A, B, C (mouse, finger, arrows).', deg: 'Flat triangle: the centres are undefined.',
         eq: 'Equilateral triangle: G, O and H coincide.',
-        r: function (hg, go, ratio) { return 'G centroid · O circumcentre · H orthocentre · HG = ' + hg + ', GO = ' + go + ', HG / GO = ' + ratio; } }
+        r: function (hg, go, ratio) { return 'G centroid · O circumcentre · H orthocentre · HG = ' + hg + ', GO = ' + go + ', HG / GO = ' + ratio; } },
+      mg: { hint: 'Afindrao ny tampon’ny telozoro A, B, C (totozy, rantsan-tànana, tsipìka).', deg: 'Telozoro fisaka : tsy voafaritra ny foibe.',
+        eq: 'Telozoro mitovy lafiny telo : iray ny G, O ary H.',
+        r: function (hg, go, ratio) { return 'G centre de gravité · O foibe ny boribory manodidina · H orthocentre · HG = ' + hg + ', GO = ' + go + ', HG / GO = ' + ratio; } }
     });
     html('p', { 'class': 'hint' }, root, T.hint);
-    var svg = frame(root, 400, 300, 'Euler line'), out = readout(root);
+    var svg = frame(root, 400, 300, t({ fr: 'Droite d’Euler', mg: 'Tsipika Euler', en: 'Euler line' })), out = readout(root);
     var P = [[90, 230], [320, 240], [170, 50]], names = ['A', 'B', 'C'];
     var g = svgEl('g', {}, svg), hs = [];
     var lbls = [];
@@ -394,12 +416,13 @@
   L.labs['adv-amgm'] = function (root) {
     var T = t({
       fr: { r: function (a, b, am, gm, gap) { return 'a = ' + a + ', b = ' + b + ' · moyenne arithmétique (a+b)/2 = ' + am + ' · moyenne géométrique √(ab) = ' + gm + ' · écart = ' + gap; } },
-      en: { r: function (a, b, am, gm, gap) { return 'a = ' + a + ', b = ' + b + ' · arithmetic mean (a+b)/2 = ' + am + ' · geometric mean √(ab) = ' + gm + ' · gap = ' + gap; } }
+      en: { r: function (a, b, am, gm, gap) { return 'a = ' + a + ', b = ' + b + ' · arithmetic mean (a+b)/2 = ' + am + ' · geometric mean √(ab) = ' + gm + ' · gap = ' + gap; } },
+      mg: { r: function (a, b, am, gm, gap) { return 'a = ' + a + ', b = ' + b + ' · salan’isa aritmetika (a+b)/2 = ' + am + ' · salan’isa jeometrika √(ab) = ' + gm + ' · elanelana = ' + gap; } }
     });
     var a = 2, b = 6, ctl = controls(root);
     slider(ctl, 'a', 0.2, 8, 0.1, a, function (v) { a = Math.round(v * 10) / 10; update(); });
     slider(ctl, 'b', 0.2, 8, 0.1, b, function (v) { b = Math.round(v * 10) / 10; update(); });
-    var svg = frame(root, 400, 240, 'AM-GM'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 400, 240, t({ fr: 'Inégalité arithmético-géométrique', mg: 'Tsy fitoviana aritmetika-jeometrika', en: 'AM–GM inequality' })), out = readout(root), g = svgEl('g', {}, svg);
     function update() {
       g.textContent = '';
       var sc = 360 / (a + b), x0 = 20, y0 = 210, R = (a + b) / 2 * sc, cx = x0 + R, dx = x0 + a * sc;
@@ -424,12 +447,14 @@
       fr: { n: 'n (côté 2ⁿ)', hint: 'Cliquez (ou Entrée) sur une case : c’est la case retirée.',
         r: function (s, c, q) { return 'Plateau ' + s + ' × ' + s + ', une case retirée · ' + c + ' cases restantes = 3 × ' + q + ' triominos en L (vérifié par le programme).'; } },
       en: { n: 'n (side 2ⁿ)', hint: 'Click (or press Enter on) a square: it is the removed square.',
-        r: function (s, c, q) { return s + ' × ' + s + ' board, one square removed · ' + c + ' remaining squares = 3 × ' + q + ' L-trominoes (checked by the program).'; } }
+        r: function (s, c, q) { return s + ' × ' + s + ' board, one square removed · ' + c + ' remaining squares = 3 × ' + q + ' L-trominoes (checked by the program).'; } },
+      mg: { n: 'n (lafiny 2ⁿ)', hint: 'Tsindrio (na Entrée) efamira iray : io no efamira esorina.',
+        r: function (s, c, q) { return 'Damier ' + s + ' × ' + s + ', esorina efamira iray · efamira sisa ' + c + ' = 3 × ' + q + ' triomino miendrika L (nohamarinin’ny programa).'; } }
     });
     var n = 3, hole = [2, 5], ctl = controls(root);
     slider(ctl, T.n, 1, 4, 1, n, function (v) { n = Math.round(v); hole = [Math.min(hole[0], (1 << n) - 1), Math.min(hole[1], (1 << n) - 1)]; update(); });
     html('p', { 'class': 'hint' }, root, T.hint);
-    var svg = frame(root, 300, 300, 'Tromino tiling'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 300, 300, t({ fr: 'Pavage par triominos', mg: 'Fandrakofana amin’ny triomino', en: 'Tromino tiling' })), out = readout(root), g = svgEl('g', {}, svg);
     function solve(grid, r0, c0, size, hr, hc, ctr) {
       if (size === 1) return;
       var h = size / 2, id = ++ctr.n;
@@ -470,7 +495,10 @@
         r: function (a, b, i, u, o) { return '|A| = ' + a + ', |B| = ' + b + ', |A ∩ B| = ' + i + ', |A ∪ B| = ' + a + ' + ' + b + ' − ' + i + ' = ' + u + ' · en dehors : ' + o + ' = 30 − ' + u + ' (= |Ā ∩ B̄|, loi de De Morgan).'; } },
       en: { A: 'Set A', B: 'Set B',
         props: ['multiples of 2', 'multiples of 3', 'multiples of 5', 'prime numbers', 'perfect squares', 'odd numbers', 'numbers ≤ 10'],
-        r: function (a, b, i, u, o) { return '|A| = ' + a + ', |B| = ' + b + ', |A ∩ B| = ' + i + ', |A ∪ B| = ' + a + ' + ' + b + ' − ' + i + ' = ' + u + ' · outside: ' + o + ' = 30 − ' + u + ' (= |Ā ∩ B̄|, De Morgan).'; } }
+        r: function (a, b, i, u, o) { return '|A| = ' + a + ', |B| = ' + b + ', |A ∩ B| = ' + i + ', |A ∪ B| = ' + a + ' + ' + b + ' − ' + i + ' = ' + u + ' · outside: ' + o + ' = 30 − ' + u + ' (= |Ā ∩ B̄|, De Morgan).'; } },
+      mg: { A: 'Ensemble A', B: 'Ensemble B',
+        props: ['isa azo zaraina amin’ny 2', 'isa azo zaraina amin’ny 3', 'isa azo zaraina amin’ny 5', 'isa voalohany', 'efamira tanteraka', 'isa impair', 'isa ≤ 10'],
+        r: function (a, b, i, u, o) { return '|A| = ' + a + ', |B| = ' + b + ', |A ∩ B| = ' + i + ', |A ∪ B| = ' + a + ' + ' + b + ' − ' + i + ' = ' + u + ' · any ivelany : ' + o + ' = 30 − ' + u + ' (= |Ā ∩ B̄|, lalàn’i De Morgan).'; } }
     });
     function isPrime(n) { if (n < 2) return false; for (var d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; }
     var tests = [function (n) { return n % 2 === 0; }, function (n) { return n % 3 === 0; }, function (n) { return n % 5 === 0; }, isPrime,
@@ -478,7 +506,7 @@
     var ia = 0, ib = 1, ctl = controls(root);
     select(ctl, T.A, T.props, function (i) { ia = i; update(); }).value = 0;
     select(ctl, T.B, T.props, function (i) { ib = i; update(); }).value = 1;
-    var svg = frame(root, 420, 270, 'Venn diagram'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 420, 270, t({ fr: 'Diagramme de Venn', mg: 'Diagramme de Venn', en: 'Venn diagram' })), out = readout(root), g = svgEl('g', {}, svg);
     var cA = [160, 135], cB = [260, 135], Rr = 100;
     function inC(c, x, y) { return Math.hypot(x - c[0], y - c[1]) < Rr - 8; }
     function outC(c, x, y) { return Math.hypot(x - c[0], y - c[1]) > Rr + 8; }
@@ -512,21 +540,23 @@
   /* ================= Continuity: epsilon-delta ================= */
   L.labs['adv-delta'] = function (root) {
     var T = t({
-      fr: { f: 'Fonction', a: 'Point a', eps: 'ε',
+      fr: { f: 'Fonction', a: 'Point a', eps: 'ε', step: 'marche : 0 si x<1, 1 si x≥1',
         r: function (fa, eps, d) { return 'f(a) = ' + fa + ', ε = ' + eps + ' · ' + (d === 0 ? 'aucun δ > 0 ne convient : f n’est pas continue en a.' : 'δ maximal ≈ ' + d + ' (le rectangle vert reste dans la bande horizontale).'); } },
-      en: { f: 'Function', a: 'Point a', eps: 'ε',
-        r: function (fa, eps, d) { return 'f(a) = ' + fa + ', ε = ' + eps + ' · ' + (d === 0 ? 'no δ > 0 works: f is not continuous at a.' : 'largest δ ≈ ' + d + ' (the green box stays inside the horizontal band).'); } }
+      en: { f: 'Function', a: 'Point a', eps: 'ε', step: 'step: 0 if x<1, 1 if x≥1',
+        r: function (fa, eps, d) { return 'f(a) = ' + fa + ', ε = ' + eps + ' · ' + (d === 0 ? 'no δ > 0 works: f is not continuous at a.' : 'largest δ ≈ ' + d + ' (the green box stays inside the horizontal band).'); } },
+      mg: { f: 'Fiasa', a: 'Teboka a', eps: 'ε', step: 'marika : 0 raha x<1, 1 raha x≥1',
+        r: function (fa, eps, d) { return 'f(a) = ' + fa + ', ε = ' + eps + ' · ' + (d === 0 ? 'tsy misy δ > 0 mety : tsy continue ao amin’ny a ny f.' : 'δ lehibe indrindra ≈ ' + d + ' (mijanona ao anaty bande mitsivalana ny efatra-zoro mahitsizoro maitso).'); } }
     });
     var fs = [
       { nm: 'x²', f: function (x) { return x * x; }, y0: -0.5, y1: 9.5, dom: 0 },
       { nm: '√x', f: function (x) { return Math.sqrt(x); }, y0: -0.2, y1: 2, dom: 0 },
-      { nm: 'marche : 0 si x<1, 1 si x≥1', f: function (x) { return x < 1 ? 0 : 1; }, y0: -0.5, y1: 1.5, dom: -1e9 }
+      { nm: T.step, f: function (x) { return x < 1 ? 0 : 1; }, y0: -0.5, y1: 1.5, dom: -1e9 }
     ];
     var cur = 0, a = 1.5, eps = 0.5, ctl = controls(root);
     select(ctl, T.f, fs.map(function (o) { return o.nm; }), function (i) { cur = i; update(); });
     slider(ctl, T.a, 0.1, 2.9, 0.05, a, function (v) { a = Math.round(v * 100) / 100; update(); });
     slider(ctl, T.eps, 0.05, 1, 0.05, eps, function (v) { eps = Math.round(v * 100) / 100; update(); });
-    var svg = frame(root, 400, 300, 'Continuity'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 400, 300, t({ fr: 'Continuité', mg: 'Continuité', en: 'Continuity' })), out = readout(root), g = svgEl('g', {}, svg);
     function update() {
       g.textContent = ''; var o = fs[cur], fa = o.f(a);
       function X(x) { return 20 + x / 3 * 360; } function Y(y) { return 275 - (y - o.y0) / (o.y1 - o.y0) * 255; }
@@ -558,12 +588,13 @@
   L.labs['adv-residues'] = function (root) {
     var T = t({
       fr: { m: 'Modulo m', r: function (m, list, c) { return 'Carrés modulo ' + m + ' : {' + list + '} — ' + c + ' résidus sur ' + m + '.'; }, cap: 'Les cases colorées sont les restes r tels que x² ≡ r (mod m) a une solution.' },
-      en: { m: 'Modulo m', r: function (m, list, c) { return 'Squares modulo ' + m + ': {' + list + '} — ' + c + ' residues out of ' + m + '.'; }, cap: 'Coloured cells are the remainders r for which x² ≡ r (mod m) has a solution.' }
+      en: { m: 'Modulo m', r: function (m, list, c) { return 'Squares modulo ' + m + ': {' + list + '} — ' + c + ' residues out of ' + m + '.'; }, cap: 'Coloured cells are the remainders r for which x² ≡ r (mod m) has a solution.' },
+      mg: { m: 'Modulo m', r: function (m, list, c) { return 'Efamira modulo ' + m + ' : {' + list + '} — sisa ' + c + ' amin’ny ' + m + '.'; }, cap: 'Ny efamira misy loko dia ny sisa r izay manana vahaolana ny x² ≡ r (mod m).' }
     });
     var ctl = controls(root);
     slider(ctl, T.m, 2, 40, 1, 8, function (v) { update(Math.round(v)); });
     html('p', { 'class': 'hint' }, root, T.cap);
-    var svg = frame(root, 420, 150, 'Squares mod m'), out = readout(root), g = svgEl('g', {}, svg);
+    var svg = frame(root, 420, 150, t({ fr: 'Carrés modulo m', mg: 'Efamira modulo m', en: 'Squares mod m' })), out = readout(root), g = svgEl('g', {}, svg);
     function update(m) {
       g.textContent = '';
       var sq = {}, list = [], x;

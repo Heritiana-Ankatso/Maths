@@ -43,6 +43,7 @@ const base = [
 import { addons } from './universite-a.mjs';
 import b from './universite-b.mjs';
 import c from './universite-c.mjs';
+import { more as mgMore, full as mgFull } from './universite-mg.mjs';
 
 const merged = base.map((l) => {
   const out = { ...l };
@@ -53,4 +54,10 @@ const merged = base.map((l) => {
   return out;
 });
 
-export default [...merged, ...b, ...c];
+for (const l of merged) {
+  const m = mgMore[l.id];
+  if (m && l.mg) l.mg = { ...l.mg, formalise: l.mg.formalise + m.formaliseMore, practice: m.practice };
+}
+const withMg = [...b, ...c].map((l) => (mgFull[l.id] ? { ...l, mg: mgFull[l.id] } : l));
+
+export default [...merged, ...withMg];

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continuité sy teorema momba ny sanda afovoany · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/continuite-tvi.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/universite/continuite-tvi.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Fototry ny oniversite</a> › Continuité sy teorema momba ny sanda afovoany</p>
+<h1>Continuité sy teorema momba ny sanda afovoany</h1><p><span class="tag">Haavo</span>Analiza</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Azo ovaina ny teboka <i>a</i> sy ny tolérance ε (bande mitsivalana volomboasary manodidina ny <i>f</i>(<i>a</i>)). Ny programa dia mitady ny δ lehibe indrindra izay ho an’ny <i>x</i> rehetra ao amin’ny bande mitsangana maitso |<i>x</i> − <i>a</i>| &lt; δ, dia mijanona ao amin’ny bande volomboasary ny curve. Andramo ny <i>x</i>² amin’ny teboka <i>a</i> maromaro : ahoana no itovian’ny δ arakaraka ny <i>a</i> sy ε ? Avy eo safidio ny fiasa « marika » ary apetraho amin’ny 1 ny <i>a</i>.</p><div class="lab" data-lab="adv-delta"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Rehefa mihena ny ε, mihena ve ny δ ? Saika mifanitsy ve ?</li><li>Ho an’ny marika ao amin’ny <i>a</i> = 1, misy δ mety ve ho an’ny ε &lt; 1 ?</li><li>Raha miala amin’ny ratsy mankany amin’ny tsara ny fiasa continue iray, azony ilaozana ve ny sanda 0 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><div class="thm"><p><b>Famaritana.</b> Ny <i>f</i> dia continue ao amin’ny <i>a</i> raha ∀ε &gt; 0, ∃δ &gt; 0, ∀<i>x</i>, |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε.</p></div>
+<p><b>Ohatra.</b> Continue ao amin’ny <i>a</i> ny <i>f</i>(<i>x</i>) = <i>x</i>². Misy |<i>x</i>² − <i>a</i>²| = |<i>x</i> − <i>a</i>||<i>x</i> + <i>a</i>|. Raha |<i>x</i> − <i>a</i>| &lt; 1 dia |<i>x</i> + <i>a</i>| ≤ |<i>x</i> − <i>a</i>| + 2|<i>a</i>| &lt; 2|<i>a</i>| + 1. Amin’ny δ = min(1, ε/(2|<i>a</i>| + 1)), |<i>x</i> − <i>a</i>| &lt; δ dia manome |<i>x</i>² − <i>a</i>²| &lt; ε. Hita ao amin’ny sary fa miankina amin’ny <i>a</i> ny δ : arakaraka ny mitombo ny fiolahana no mihena ny δ.</p>
+<p><b>Ohatra mifanohitra.</b> Ny marika <i>f</i>(<i>x</i>) = 0 ho an’ny <i>x</i> &lt; 1, 1 ho an’ny <i>x</i> ≥ 1 dia tsy continue ao amin’ny 1 : ho an’ny ε = ½ sy δ &gt; 0 rehetra, ny teboka <i>x</i> = 1 − δ/2 dia mahafeno |<i>x</i> − 1| &lt; δ nefa |<i>f</i>(<i>x</i>) − <i>f</i>(1)| = 1 ≥ ε.</p>
+<div class="thm"><p><b>Teorema momba ny sanda afovoany (TVI).</b> Ny <i>f</i> dia continue ao amin’ny [<i>a</i>, <i>b</i>] misy <i>f</i>(<i>a</i>) &lt; 0 &lt; <i>f</i>(<i>b</i>). Dia misy <i>c</i> ∈ (<i>a</i>, <i>b</i>) izay <i>f</i>(<i>c</i>) = 0.</p></div>
+<p><b>Porofo.</b> Atao <i>S</i> = {<i>x</i> ∈ [<i>a</i>, <i>b</i>] : <i>f</i>(<i>x</i>) &lt; 0}. Ao amin’ny <i>S</i> ny <i>a</i> ary voafetra ambony amin’ny <i>b</i> izy, ka manana borne supérieure <i>c</i> ∈ [<i>a</i>, <i>b</i>] (toetran’ny borne supérieure ao amin’ny ℝ).</p>
+<p><i>Tranga <i>f</i>(<i>c</i>) &lt; 0.</i> Dia <i>c</i> ≠ <i>b</i> (satria <i>f</i>(<i>b</i>) &gt; 0). Araka ny continuité ao amin’ny <i>c</i> miaraka amin’ny ε = −<i>f</i>(<i>c</i>) &gt; 0, misy δ &gt; 0 izay <i>f</i>(<i>x</i>) &lt; 0 ho an’ny |<i>x</i> − <i>c</i>| &lt; δ. Ny teboka <i>x</i> = min(<i>b</i>, <i>c</i> + δ/2) &gt; <i>c</i> dia ao amin’ny <i>S</i>, izay mifanohitra amin’ny <i>c</i> = sup <i>S</i>.</p>
+<p><i>Tranga <i>f</i>(<i>c</i>) &gt; 0.</i> Dia <i>c</i> ≠ <i>a</i>. Araka ny continuité miaraka amin’ny ε = <i>f</i>(<i>c</i>), misy δ &gt; 0 izay <i>f</i>(<i>x</i>) &gt; 0 ho an’ny |<i>x</i> − <i>c</i>| &lt; δ. Nefa ny <i>c</i> = sup <i>S</i> dia manome <i>s</i> ∈ <i>S</i> misy <i>c</i> − δ &lt; <i>s</i> ≤ <i>c</i>, ka <i>f</i>(<i>s</i>) &lt; 0 sady <i>f</i>(<i>s</i>) &gt; 0 : tsy mety.</p>
+<p>Mijanona <i>f</i>(<i>c</i>) = 0, ary <i>c</i> ≠ <i>a</i>, <i>b</i> satria <i>f</i>(<i>a</i>) ≠ 0 ≠ <i>f</i>(<i>b</i>). ∎ (Ny tranga <i>f</i>(<i>a</i>) &gt; 0 &gt; <i>f</i>(<i>b</i>) dia vahaolana amin’ny −<i>f</i>.)</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Ho an’ny <i>f</i>(<i>x</i>) = 3<i>x</i> + 1, tadiavo ny δ arakaraka ny ε izay manaporofo ny continuité amin’ny teboka rehetra.</p><details><summary>Jereo ny vahaolana</summary><p>|<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| = 3|<i>x</i> − <i>a</i>|. Amin’ny δ = ε/3 : |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε. (Eto, tsy miankina amin’ny <i>a</i> ny δ.)</p></details></div><div class="ex"><p>Ho an’ny <i>f</i>(<i>x</i>) = <i>x</i>² ao amin’ny <i>a</i> = 2 ary ε = 0,1, omeo δ mety.</p><details><summary>Jereo ny vahaolana</summary><p>δ = min(1, 0,1/(2·2 + 1)) = min(1, 0,02) = 0,02. Fanamarinana : ho an’ny |<i>x</i> − 2| &lt; 0,02, |<i>x</i>² − 4| = |<i>x</i> − 2||<i>x</i> + 2| &lt; 0,02 × 4,02 = 0,0804 &lt; 0,1. (Ny δ lehibe indrindra azo atao dia √4,1 − 2 ≈ 0,0248, ary azonao jerena ao amin’ny sary.)</p></details></div><div class="ex"><p>Asehoy fa tsy continue ao amin’ny 0 ny <i>f</i>(<i>x</i>) = 1 raha <i>x</i> ≥ 0, 0 raha <i>x</i> &lt; 0.</p><details><summary>Jereo ny vahaolana</summary><p>Alao ε = ½. Ho an’ny δ &gt; 0 rehetra, ny teboka <i>x</i> = −δ/2 dia mahafeno |<i>x</i> − 0| &lt; δ sy |<i>f</i>(<i>x</i>) − <i>f</i>(0)| = |0 − 1| = 1 ≥ ½. Tsy misy δ mety ho an’io ε io. ∎</p></details></div><div class="ex"><p>Asehoy fa misy vahaolana ao amin’ny (0, 1) ny equation cos <i>x</i> = <i>x</i>.</p><details><summary>Jereo ny vahaolana</summary><p>Continue ny <i>g</i>(<i>x</i>) = cos <i>x</i> − <i>x</i>. <i>g</i>(0) = 1 &gt; 0 ary <i>g</i>(1) = cos 1 − 1 &lt; 0 satria cos 1 &lt; 1. Araka ny teorema momba ny sanda afovoany (ampiharina amin’ny −<i>g</i>), misy <i>c</i> ∈ (0, 1) izay <i>g</i>(<i>c</i>) = 0. ∎</p></details></div><div class="ex"><p>Ny <i>f</i> : [0, 1] → [0, 1] dia continue. Asehoy fa misy <i>c</i> izay <i>f</i>(<i>c</i>) = <i>c</i> (teboka raikitra, point fixe).</p><details><summary>Jereo ny vahaolana</summary><p>Atao <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>x</i>, continue. <i>g</i>(0) = <i>f</i>(0) ≥ 0 ary <i>g</i>(1) = <i>f</i>(1) − 1 ≤ 0. Raha <i>g</i>(0) = 0 na <i>g</i>(1) = 0, mety ny <i>c</i> = 0 na 1. Raha tsy izany, <i>g</i>(0) &gt; 0 &gt; <i>g</i>(1) ary ny TVI (amin’ny −<i>g</i>) dia manome <i>c</i> ∈ (0, 1) izay <i>g</i>(<i>c</i>) = 0. ∎</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

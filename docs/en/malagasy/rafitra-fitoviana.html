@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Systems of two equations in two unknowns · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/rafitra-fitoviana.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/rafitra-fitoviana.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Systems of two equations in two unknowns</p>
+<h1>Systems of two equations in two unknowns</h1><p><span class="tag">Level</span>Intermediate</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The blue line is <i>y</i> = <i>a</i><sub>1</sub><i>x</i> + <i>b</i><sub>1</sub>, the orange one is <i>y</i> = <i>a</i><sub>2</sub><i>x</i> + <i>b</i><sub>2</sub>. Change the four sliders. The green point is where the two lines meet.</p><p>Try two parallel lines (same <i>a</i>), then two identical lines.</p><div class="lab" data-lab="mg-system"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When the lines cross, how many points do they share? What do they mean for <i>x</i> and <i>y</i>?</li><li>When they are parallel, is there a solution?</li><li>When they coincide, how many solutions are there?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p>A <b>system</b> is made of two equations to be satisfied together: <i>a</i><i>x</i> + <i>b</i><i>y</i> = <i>c</i> and <i>a′</i><i>x</i> + <i>b′</i><i>y</i> = <i>c′</i>. A solution is a pair (<i>x</i> ; <i>y</i>) satisfying both. If <i>b</i> ≠ 0, the first equation is a line; the solutions are the points common to the two lines.</p><div class="thm"><p><b>Theorem.</b> Let <i>D</i> = <i>a</i><i>b′</i> − <i>a′</i><i>b</i>. If <i>D</i> ≠ 0, the system has exactly one solution: <i>x</i> = (<i>c</i><i>b′</i> − <i>c′</i><i>b</i>)/<i>D</i> and <i>y</i> = (<i>a</i><i>c′</i> − <i>a′</i><i>c</i>)/<i>D</i>. If <i>D</i> = 0, there is either no solution (distinct parallel lines) or infinitely many (identical lines).</p></div><p><b>Proof.</b> Multiply the first equation by <i>b′</i> and the second by <i>b</i>: <i>ab′x</i> + <i>bb′y</i> = <i>cb′</i> and <i>a′bx</i> + <i>bb′y</i> = <i>c′b</i>. Subtracting: <i>D</i>·<i>x</i> = <i>cb′</i> − <i>c′b</i>. Likewise, multiplying by <i>a′</i> and <i>a</i> and subtracting: <i>D</i>·<i>y</i> = <i>ac′</i> − <i>a′c</i>. If <i>D</i> ≠ 0, only this pair is possible. And it works: <i>a</i>(<i>cb′</i> − <i>c′b</i>) + <i>b</i>(<i>ac′</i> − <i>a′c</i>) = <i>c</i>(<i>ab′</i> − <i>a′b</i>) = <i>cD</i>, and similarly for the second equation. If <i>D</i> = 0, the two lines have the same slope: they are parallel (no common point) or identical (all points common).</p><p><b>Two methods.</b> <i>Substitution</i>: express <i>y</i> from the first equation and replace it in the second. <i>Elimination</i>: multiply the equations so that the coefficients of <i>x</i> (or <i>y</i>) match, then subtract.</p><p><b>Example.</b> <i>y</i> = 2<i>x</i> + 1 and <i>y</i> = −<i>x</i> + 4. 2<i>x</i> + 1 = −<i>x</i> + 4 ⇒ 3<i>x</i> = 3 ⇒ <i>x</i> = 1 and <i>y</i> = 3. The lines meet at (1 ; 3).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Solve <i>x</i> + <i>y</i> = 10 and <i>x</i> − <i>y</i> = 2.</p><details><summary>Show the solution</summary><p>Add: 2<i>x</i> = 12, so <i>x</i> = 6, then <i>y</i> = 10 − 6 = 4. Check: 6 − 4 = 2. ✓</p></details></div><div class="ex"><p>At the market, 2 kg of rice and 1 kg of beans cost 7 000 Ar. 1 kg of rice and 3 kg of beans cost 6 500 Ar. What is the price of one kilo of each?</p><details><summary>Show the solution</summary><p><i>r</i> = price of rice, <i>h</i> = price of beans. 2<i>r</i> + <i>h</i> = 7 000 and <i>r</i> + 3<i>h</i> = 6 500. From the first: <i>h</i> = 7 000 − 2<i>r</i>. In the second: <i>r</i> + 21 000 − 6<i>r</i> = 6 500, so −5<i>r</i> = −14 500 and <i>r</i> = 2 900. <i>h</i> = 7 000 − 5 800 = 1 200. Rice 2 900 Ar/kg, beans 1 200 Ar/kg. Check: 2 900 + 3 × 1 200 = 6 500. ✓</p></details></div><div class="ex"><p>In a pen there are hens and zebu: 20 heads and 56 legs. How many hens and how many zebu?</p><details><summary>Show the solution</summary><p><i>c</i> + <i>z</i> = 20 and 2<i>c</i> + 4<i>z</i> = 56. Divide the second by 2: <i>c</i> + 2<i>z</i> = 28. Subtract the first: <i>z</i> = 8, so <i>c</i> = 12. 12 hens and 8 zebu. Check: 24 + 32 = 56. ✓</p></details></div><div class="ex"><p>Calculate <i>D</i> for the system 2<i>x</i> + 3<i>y</i> = 6 and 4<i>x</i> + 6<i>y</i> = 7. Conclusion? Same question for 2<i>x</i> + 3<i>y</i> = 6 and 4<i>x</i> + 6<i>y</i> = 12.</p><details><summary>Show the solution</summary><p><i>D</i> = 2×6 − 4×3 = 0 in both cases. First system: 4<i>x</i> + 6<i>y</i> = 2(2<i>x</i> + 3<i>y</i>) = 12, but we want 7: impossible, no solution. Second system: the second equation is twice the first, so it is the same line: infinitely many solutions.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

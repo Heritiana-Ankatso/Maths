@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Right-triangle trigonometry · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/trigonometrie-triangle-rectangle.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Right-triangle trigonometry</p>
+<h1>Right-triangle trigonometry</h1><p><span class="tag">Level</span>Year 10 (Troisième)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Triangle <i>ABC</i> has a right angle at <i>B</i>. The side opposite angle <i>A</i> is [<i>BC</i>], the adjacent side is [<i>AB</i>]. Vary angle <i>A</i>, then the length of the hypotenuse. Read the three ratios under the figure.</p><div class="lab" data-lab="fr-trigo"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When you change only the size of the triangle (the hypotenuse), which ratios change? which do not?</li><li>For which angle is opposite = adjacent? What are sin and cos then?</li><li>What relation seems to link sin² A and cos² A (add them with a calculator)?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definitions.</b> In a right triangle, for an acute angle <i>A</i>: cos <i>A</i> = adjacent/hypotenuse, sin <i>A</i> = opposite/hypotenuse, tan <i>A</i> = opposite/adjacent.</p></div>
+<div class="thm"><p><b>Theorem.</b> (1) These ratios depend only on the angle <i>A</i>, not on the size of the triangle. (2) tan <i>A</i> = sin <i>A</i>/cos <i>A</i>. (3) cos² <i>A</i> + sin² <i>A</i> = 1.</p></div>
+<p><b>Proof.</b> (1) Let <i>ABC</i> and <i>AB′C′</i> be two right triangles with the same angle <i>A</i>; place them with <i>B′</i> on [<i>AB</i>] and <i>C′</i> on [<i>AC</i>]. Lines (<i>B′C′</i>) and (<i>BC</i>) are both perpendicular to (<i>AB</i>), hence parallel, and Thales gives <i>AB′</i>/<i>AB</i> = <i>AC′</i>/<i>AC</i> = <i>B′C′</i>/<i>BC</i>. Swapping terms: <i>AB′</i>/<i>AC′</i> = <i>AB</i>/<i>AC</i>, <i>B′C′</i>/<i>AC′</i> = <i>BC</i>/<i>AC</i>, etc.</p>
+<p>(2) With <i>o</i> the opposite, <i>a</i> the adjacent, <i>h</i> the hypotenuse: (<i>o</i>/<i>h</i>)/(<i>a</i>/<i>h</i>) = <i>o</i>/<i>a</i>. (3) (<i>a</i>/<i>h</i>)² + (<i>o</i>/<i>h</i>)² = (<i>a</i>² + <i>o</i>²)/<i>h</i>² = <i>h</i>²/<i>h</i>² = 1 by Pythagoras’ theorem. ∎</p>
+<p><b>Exact values.</b> An equilateral triangle of side 2 has height √(4 − 1) = √3; it splits into two right triangles with sides 1, √3, 2 and angles of 30° and 60°. Hence sin 30° = cos 60° = 1/2, cos 30° = sin 60° = √3/2, tan 30° = 1/√3. A square of side 1 cut along its diagonal √2 gives sin 45° = cos 45° = 1/√2 = √2/2 and tan 45° = 1.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>In triangle <i>ABC</i>, right-angled at <i>B</i>, <i>AC</i> = 10 cm and angle <i>A</i> = 35°. Find <i>BC</i> and <i>AB</i> (to the nearest hundredth).</p><details><summary>Show the solution</summary><p><i>BC</i> = <i>AC</i> × sin 35° = 10 × 0.5736 ≈ <b>5.74 cm</b>. <i>AB</i> = <i>AC</i> × cos 35° = 10 × 0.8192 ≈ <b>8.19 cm</b>. Check with Pythagoras: 5.74² + 8.19² ≈ 32.9 + 67.1 = 100 ✓.</p></details></div><div class="ex"><p>A right triangle has sides of 5 cm and 12 cm around the right angle. Find the angle opposite the 12 cm side (to the nearest 0.1°).</p><details><summary>Show the solution</summary><p>tan <i>x</i> = 12/5 = 2.4, so <i>x</i> = arctan 2.4 ≈ <b>67.4°</b>. (The hypotenuse is 13: cos <i>x</i> = 5/13 gives the same angle.)</p></details></div><div class="ex"><p>An observer stands 20 m from the foot of a mast and sees its top at an angle of 40° above the horizontal. How tall is the mast?</p><details><summary>Show the solution</summary><p>tan 40° = height/20 so height = 20 × tan 40° ≈ 20 × 0.8391 ≈ <b>16.8 m</b> (eye height not counted).</p></details></div><div class="ex"><p>The acute angle <i>x</i> satisfies sin <i>x</i> = 3/5. Find cos <i>x</i> and tan <i>x</i> without a calculator.</p><details><summary>Show the solution</summary><p>cos² <i>x</i> = 1 − 9/25 = 16/25, and cos <i>x</i> &gt; 0 because <i>x</i> is acute: cos <i>x</i> = <b>4/5</b>. tan <i>x</i> = (3/5)/(4/5) = <b>3/4</b>.</p></details></div><div class="ex"><p>Show that (sin <i>A</i> + cos <i>A</i>)² = 1 + 2 sin <i>A</i> cos <i>A</i>.</p><details><summary>Show the solution</summary><p>(sin <i>A</i> + cos <i>A</i>)² = sin² <i>A</i> + 2 sin <i>A</i> cos <i>A</i> + cos² <i>A</i> = (sin² <i>A</i> + cos² <i>A</i>) + 2 sin <i>A</i> cos <i>A</i> = 1 + 2 sin <i>A</i> cos <i>A</i>. ∎</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
