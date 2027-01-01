@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Échantillonnage et fluctuation · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/echantillonnage-fluctuation.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Échantillonnage et fluctuation</p>
+<h1>Échantillonnage et fluctuation</h1><p><span class="tag">Niveau</span>Seconde</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>On tire 100 échantillons de taille <i>n</i> dans une population où la proportion d’un caractère est <i>p</i>. Chaque point est la fréquence observée dans un échantillon. La bande verte est l’intervalle [<i>p</i> − 1/√<i>n</i> ; <i>p</i> + 1/√<i>n</i>].</p><p>Faites varier <i>n</i> (25, 100, 400, 1600) et <i>p</i>, cliquez plusieurs fois sur « Simuler » et notez le nombre d’échantillons dans la bande.</p><div class="lab" data-lab="frd-echantillon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand <i>n</i> grandit, que devient la largeur du nuage de points ?</li><li>Combien d’échantillons sur 100 sortent de la bande, en général ?</li><li>Si une fréquence observée est hors de la bande, que peut-on penser de la valeur supposée de <i>p</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Propriété (admise en partie).</b> Si <i>p</i> ∈ [0,2 ; 0,8] et <i>n</i> ≥ 25, la fréquence <i>f</i> d’un échantillon aléatoire de taille <i>n</i> appartient à <i>I</i> = [<i>p</i> − 1/√<i>n</i> ; <i>p</i> + 1/√<i>n</i>] avec une probabilité d’au moins 0,95. <i>I</i> est un <b>intervalle de fluctuation au seuil de 95 %</b>.</p></div>
+<div class="thm"><p><b>Règle de décision.</b> On fait l’hypothèse que la proportion vaut <i>p</i>. Si la fréquence observée <i>f</i> est hors de <i>I</i>, on <b>rejette</b> l’hypothèse (avec un risque d’erreur d’environ 5 %) ; sinon on ne la rejette pas, ce qui ne prouve pas qu’elle soit vraie.</p></div>
+<div class="thm"><p><b>Estimation.</b> Si <i>f</i> est la fréquence observée, [<i>f</i> − 1/√<i>n</i> ; <i>f</i> + 1/√<i>n</i>] est un <b>intervalle de confiance</b> de <i>p</i> au niveau 95 % (au moins).</p></div>
+<p><b>Explication.</b> Pour <i>n</i> grand, la loi binomiale est proche d’une loi normale d’écart-type √(<i>p</i>(1 − <i>p</i>)/<i>n</i>), et 95 % des fréquences sont à moins de 1,96 écart-type de <i>p</i> (ce résultat est admis à ce niveau). Or <i>p</i>(1 − <i>p</i>) ≤ 1/4 (car 1/4 − <i>p</i>(1 − <i>p</i>) = (<i>p</i> − 1/2)² ≥ 0), donc 1,96 √(<i>p</i>(1 − <i>p</i>)/<i>n</i>) ≤ 1,96 × 1/(2√<i>n</i>) = 0,98/√<i>n</i> &lt; 1/√<i>n</i> : l’intervalle proposé est un peu plus large que l’intervalle à 1,96 σ, donc sa probabilité est au moins 0,95. Pour l’estimation : <i>f</i> ∈ [<i>p</i> − 1/√<i>n</i> ; <i>p</i> + 1/√<i>n</i>] ⇔ <i>p</i> ∈ [<i>f</i> − 1/√<i>n</i> ; <i>f</i> + 1/√<i>n</i>], deux écritures équivalentes d’|<i>f</i> − <i>p</i>| ≤ 1/√<i>n</i>.</p>
+<p><b>Conséquence.</b> La largeur 2/√<i>n</i> est divisée par 2 quand <i>n</i> est multiplié par 4 : pour gagner une décimale de précision il faut 100 fois plus de données.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Une urne contient, dit-on, 50 % de boules rouges. On tire 100 boules (avec remise) : 63 sont rouges. Rejette-t-on l’hypothèse ?</p><details><summary>Voir la solution</summary><p><i>I</i> = [0,5 − 0,1 ; 0,5 + 0,1] = [0,4 ; 0,6]. <i>f</i> = 0,63 ∉ <i>I</i> : on <b>rejette</b> l’hypothèse <i>p</i> = 0,5 (risque d’environ 5 %).</p></details></div><div class="ex"><p>Une pièce est lancée 400 fois : 228 « pile ». La pièce est-elle équilibrée ?</p><details><summary>Voir la solution</summary><p><i>f</i> = 228/400 = 0,57. <i>I</i> = [0,5 − 1/20 ; 0,5 + 1/20] = [0,45 ; 0,55]. 0,57 ∉ <i>I</i> : on soupçonne que la pièce est <b>truquée</b> (au seuil de 5 %).</p></details></div><div class="ex"><p>Un sondage sur 1 000 personnes donne 54 % d’opinions favorables. Donner un intervalle de confiance. Peut-on affirmer qu’une majorité est favorable ?</p><details><summary>Voir la solution</summary><p>1/√1000 ≈ 0,0316. Intervalle : [0,54 − 0,0316 ; 0,54 + 0,0316] ≈ <b>[0,508 ; 0,572]</b>. La borne inférieure dépasse 0,5 : avec une confiance d’au moins 95 %, la majorité est favorable.</p></details></div><div class="ex"><p>Quelle taille d’échantillon faut-il pour que l’intervalle de confiance ait une demi-largeur au plus 0,02 ?</p><details><summary>Voir la solution</summary><p>1/√<i>n</i> ≤ 0,02 ⇔ √<i>n</i> ≥ 50 ⇔ <i>n</i> ≥ <b>2 500</b>.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

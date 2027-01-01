@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algorithms: variables and loops (Euclid, threshold search) · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/algorithmique-boucles-variables.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Algorithms: variables and loops (Euclid, threshold search)</p>
+<h1>Algorithms: variables and loops (Euclid, threshold search)</h1><p><span class="tag">Level</span>Year 10 (Seconde)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The figure runs a small Python program <b>step by step</b>: the highlighted line has just been executed, the table shows the variables. Choose “Euclid’s algorithm”, keep <i>a</i> = 84 and <i>b</i> = 36, click “Next step” until the end. Repeat with other values.</p><p>Then choose “Threshold search”: a capital of €1000 invested at <i>t</i>% a year; how many years to reach the target? Try <i>t</i> = 1, 3, 10.</p><div class="lab" data-lab="frd-algo"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What does Euclid’s program compute? What do you notice about the values of <i>b</i>?</li><li>Why does the “while” loop stop?</li><li>In the threshold search, what is <i>n</i> at the end, and how can we justify it?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Vocabulary.</b> A <b>variable</b> is a name for a value; the <b>assignment</b> <code>x = expression</code> evaluates the expression with the current values and stores the result in <i>x</i>. A loop <code>while condition:</code> repeats its block as long as the condition is true; <code>for i in range(1, n+1):</code> repeats it for <i>i</i> = 1, …, <i>n</i>.</p></div>
+<div class="thm"><p><b>Theorem (Euclid).</b> For integers <i>a</i> ≥ <i>b</i> &gt; 0, GCD(<i>a</i>, <i>b</i>) = GCD(<i>b</i>, <i>r</i>) where <i>r</i> is the remainder of <i>a</i> divided by <i>b</i>. The program in the figure terminates and prints GCD(<i>a</i>, <i>b</i>).</p></div>
+<p><b>Proof.</b> Write <i>a</i> = <i>bq</i> + <i>r</i>. Any common divisor of <i>a</i> and <i>b</i> divides <i>a</i> − <i>bq</i> = <i>r</i>; any common divisor of <i>b</i> and <i>r</i> divides <i>bq</i> + <i>r</i> = <i>a</i>. So the pairs (<i>a</i>, <i>b</i>) and (<i>b</i>, <i>r</i>) have the same common divisors, hence the same GCD. At each turn <i>b</i> is replaced by <i>r</i> &lt; <i>b</i>: the values of <i>b</i> form a <b>strictly decreasing</b> sequence of non-negative integers, which cannot be infinite: the loop stops, with <i>b</i> = 0. Then GCD(<i>a</i>, 0) = <i>a</i>, which is the original GCD (invariant: the GCD of (<i>a</i>, <i>b</i>) never changes). ∎</p>
+<div class="thm"><p><b>Method: invariant and termination.</b> To prove a loop, look for (i) an <b>invariant</b> property true before the loop and preserved at each turn, (ii) an integer quantity that <b>decreases</b> (or an increasing sequence that eventually crosses the condition).</p></div>
+<p><b>Example: threshold search.</b> The program computes <i>c</i> = 1000 × <i>q</i><sup><i>n</i></sup> (with <i>q</i> = 1 + <i>t</i>/100); the invariant is “<i>c</i> = 1000 <i>q</i><sup><i>n</i></sup>”. Since <i>q</i> &gt; 1, <i>c</i> grows without bound, so the condition <i>c</i> &lt; target eventually fails. The program prints the <b>smallest</b> <i>n</i> with 1000 <i>q</i><sup><i>n</i></sup> ≥ target, because <i>c</i> is increasing and the test is made before each new year. Example: 1000 × 1.03<sup>23</sup> ≈ 1973.59 &lt; 2000 ≤ 1000 × 1.03<sup>24</sup> ≈ 2032.79, so <i>n</i> = 24.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Run Euclid’s algorithm by hand for <i>a</i> = 252, <i>b</i> = 198.</p><details><summary>Show the solution</summary><p>252 % 198 = 54, so (<i>a</i>, <i>b</i>) = (198, 54). 198 % 54 = 36 → (54, 36). 54 % 36 = 18 → (36, 18). 36 % 18 = 0 → (18, 0). The program prints <b>18</b> = GCD(252, 198).</p></details></div><div class="ex"><p>A capital of €1000 is invested at 3% a year. How many years are needed to exceed €2000? Check with the figure and explain why the program cannot run forever.</p><details><summary>Show the solution</summary><p>1000 × 1.03<sup><i>n</i></sup> ≥ 2000 ⇔ <i>n</i> ≥ ln 2/ln 1.03 ≈ 23.45, so <i>n</i> = <b>24</b> (1000 × 1.03<sup>23</sup> ≈ 1973.59; 1000 × 1.03<sup>24</sup> ≈ 2032.79). The capital is multiplied by 1.03 &gt; 1 each turn: it tends to +∞ and passes 2000 after finitely many turns.</p></details></div><div class="ex"><p>Write a Python program printing the smallest integer <i>n</i> with <i>n</i>² &gt; 500.</p><details><summary>Show the solution</summary><p><code>n = 0</code><br><code>while n * n &lt;= 500:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;n = n + 1</code><br><code>print(n)</code></p><p>Since 22² = 484 ≤ 500 and 23² = 529 &gt; 500, it prints <b>23</b>. Termination: <i>n</i>² increases and passes 500.</p></details></div><div class="ex"><p>Prove that the program “<code>s = 0</code>; <code>for i in range(1, n+1): s = s + i</code>” ends with <i>s</i> = <i>n</i>(<i>n</i> + 1)/2. Compute it for <i>n</i> = 100.</p><details><summary>Show the solution</summary><p>Invariant: after turn <i>i</i>, <i>s</i> = <i>i</i>(<i>i</i> + 1)/2. Before the loop (<i>i</i> = 0), <i>s</i> = 0 ✓. If true at turn <i>i</i> − 1, then <i>s</i> = (<i>i</i> − 1)<i>i</i>/2 + <i>i</i> = <i>i</i>(<i>i</i> − 1 + 2)/2 = <i>i</i>(<i>i</i> + 1)/2 ✓. At the last turn, <i>i</i> = <i>n</i>. For <i>n</i> = 100: 100 × 101/2 = <b>5050</b>.</p></details></div><div class="ex"><p>What happens if the rate in the threshold program is replaced by 0%? How can it be fixed?</p><details><summary>Show the solution</summary><p>With <i>q</i> = 1, <i>c</i> stays at 1000: the condition <i>c</i> &lt; 2000 stays true and the loop <b>never</b> stops (infinite loop). Check beforehand that the rate is strictly positive, or cap the number of turns.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

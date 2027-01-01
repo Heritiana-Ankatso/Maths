@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sampling, fluctuation interval and the law of large numbers · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/echantillonnage-fluctuation-grands-nombres.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Sampling, fluctuation interval and the law of large numbers</p>
+<h1>Sampling, fluctuation interval and the law of large numbers</h1><p><span class="tag">Level</span>Year 12 (Première → Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>An urn contains a proportion <i>p</i> of red balls. Each “sample” is <i>n</i> draws with replacement, simulated by the computer; we record the frequency of red. Click “Draw 100 samples”: each dot is an observed frequency. The green band is the 95 % fluctuation interval.</p><p>Read the percentage of samples inside the band. Then increase <i>n</i> (10, 100, 1000…) and watch the width of the band and the spread of the dots. Change <i>p</i>.</p><div class="lab" data-lab="fre-fluctuation"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What percentage of the frequencies fall in the band? Is it always about the same?</li><li>How does the width of the band depend on <i>n</i>? What sample size halves it?</li><li>What happens to the observed frequency when <i>n</i> is very large?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> Let <i>X</i> ~ B(<i>n</i>, <i>p</i>) and <i>F</i> = <i>X</i>/<i>n</i> the frequency. Then E(<i>F</i>) = <i>p</i> and V(<i>F</i>) = <i>p</i>(1 − <i>p</i>)/<i>n</i>. The (asymptotic) 95 % <b>fluctuation interval</b> is [<i>p</i> − 1.96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>), <i>p</i> + 1.96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>)]: for large <i>n</i>, <i>P</i>(<i>F</i> lies in this interval) ≈ 0.95. <i>(Accepted result: normal approximation of the binomial law; in practice used for <i>n</i> ≥ 30, <i>np</i> ≥ 5, <i>n</i>(1 − <i>p</i>) ≥ 5.)</i></p></div>
+<div class="thm"><p><b>Theorem (Chebyshev inequality and law of large numbers).</b> For any variable <i>Y</i> with mean <i>m</i> and variance <i>V</i> and any <i>δ</i> &gt; 0: <i>P</i>(|<i>Y</i> − <i>m</i>| ≥ <i>δ</i>) ≤ <i>V</i>/<i>δ</i>². Hence for the frequency <i>F</i> of a sample of size <i>n</i>: <i>P</i>(|<i>F</i> − <i>p</i>| ≥ <i>δ</i>) ≤ <i>p</i>(1 − <i>p</i>)/(<i>nδ</i>²) ≤ 1/(4<i>nδ</i>²) → 0 as <i>n</i> → +∞.</p></div>
+<p><b>Proof.</b> V = Σ<i>p<sub>i</sub></i>(<i>y<sub>i</sub></i> − <i>m</i>)² ≥ Σ<sub>|<i>y<sub>i</sub></i>−<i>m</i>|≥<i>δ</i></sub> <i>p<sub>i</sub></i>(<i>y<sub>i</sub></i> − <i>m</i>)² ≥ <i>δ</i>² Σ<sub>|<i>y<sub>i</sub></i>−<i>m</i>|≥<i>δ</i></sub> <i>p<sub>i</sub></i> = <i>δ</i>² <i>P</i>(|<i>Y</i> − <i>m</i>| ≥ <i>δ</i>). For <i>F</i> apply the inequality with V(<i>F</i>) = <i>p</i>(1 − <i>p</i>)/<i>n</i> (variance of <i>X</i> is <i>np</i>(1 − <i>p</i>), then V(<i>X</i>/<i>n</i>) = V(<i>X</i>)/<i>n</i>²) and <i>p</i>(1 − <i>p</i>) ≤ 1/4. ∎</p>
+<p><b>Interpretation.</b> The width of the interval is proportional to 1/√<i>n</i>: quadrupling <i>n</i> halves the width. And whatever precision <i>δ</i> is asked, the probability that the frequency strays further tends to 0: this is the <b>(weak) law of large numbers</b>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>For <i>p</i> = 0.5 and <i>n</i> = 100, give the 95 % fluctuation interval.</p><details><summary>Show the solution</summary><p>√(0.5 × 0.5/100) = 0.05; 1.96 × 0.05 = 0.098. Interval: <b>[0.402, 0.598]</b>.</p></details></div><div class="ex"><p>A coin is tossed 1000 times and gives 540 heads. At the 95 % level, can we reject the hypothesis that the coin is fair?</p><details><summary>Show the solution</summary><p>Under <i>p</i> = 0.5: 1.96√(0.25/1000) ≈ 0.031, interval <b>[0.469, 0.531]</b>. The observed frequency 0.54 is outside: we <b>reject</b> the hypothesis, with about a 5 % risk of being wrong (even a fair coin leaves the interval about 5 % of the time).</p></details></div><div class="ex"><p>By Chebyshev’s inequality, what size <i>n</i> guarantees that the frequency of a sample differs from <i>p</i> by less than 0.05 with probability at least 0.95?</p><details><summary>Show the solution</summary><p>We want <i>P</i>(|<i>F</i> − <i>p</i>| ≥ 0.05) ≤ 0.05. It suffices that 1/(4<i>n</i> × 0.05²) ≤ 0.05, i.e. <i>n</i> ≥ 1/(4 × 0.0025 × 0.05) = <b>2000</b>. (The fluctuation interval would give <i>n</i> ≈ 385 for <i>p</i> = 0.5: Chebyshev is safe but pessimistic.)</p></details></div><div class="ex"><p>In a poll of 1000 people, 620 support a proposal. Is this consistent with a true proportion <i>p</i> = 0.6 in the population?</p><details><summary>Show the solution</summary><p>1.96√(0.6 × 0.4/1000) ≈ 0.0304, interval <b>[0.570, 0.630]</b>. The frequency 0.62 is inside: the result is <b>consistent</b> with <i>p</i> = 0.6.</p></details></div><div class="ex"><p>By what factor must the sample size be multiplied for the width of the fluctuation interval to be divided by 3?</p><details><summary>Show the solution</summary><p>The width is 2 × 1.96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>), proportional to 1/√<i>n</i>. To divide it by 3 we need √<i>n</i> multiplied by 3, so <i>n</i> multiplied by <b>9</b>. (Check on the figure: <i>n</i> = 100, then <i>n</i> = 900.)</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

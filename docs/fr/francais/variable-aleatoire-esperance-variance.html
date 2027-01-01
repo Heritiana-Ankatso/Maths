@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variables aléatoires : espérance et variance · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/variable-aleatoire-esperance-variance.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Variables aléatoires : espérance et variance</p>
+<h1>Variables aléatoires : espérance et variance</h1><p><span class="tag">Niveau</span>Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Une variable aléatoire <i>X</i> prend les valeurs 0, 1, 2, 3 avec des probabilités proportionnelles aux poids choisis. Le triangle orange marque l’espérance, la bande verte va de E(<i>X</i>) − σ à E(<i>X</i>) + σ.</p><p>Modifiez les poids : où se place le triangle ? Quand la bande est-elle étroite ? Puis modifiez <i>a</i> et <i>b</i> : le second graphique montre <i>Y</i> = <i>aX</i> + <i>b</i>. Comparez E(<i>Y</i>), V(<i>Y</i>) avec E(<i>X</i>), V(<i>X</i>).</p><div class="lab" data-lab="fre-variable"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment l’espérance se calcule-t-elle à partir des probabilités ? Est-ce une « moyenne pondérée » ?</li><li>Que devient E(<i>Y</i>) quand on passe de <i>X</i> à <i>aX</i> + <i>b</i> ? Et V(<i>Y</i>) ?</li><li>Pourquoi <i>b</i> ne change-t-il pas la variance ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définitions.</b> Pour <i>X</i> de loi (<i>x<sub>i</sub></i>, <i>p<sub>i</sub></i>) : E(<i>X</i>) = Σ <i>p<sub>i</sub></i><i>x<sub>i</sub></i>, V(<i>X</i>) = Σ <i>p<sub>i</sub></i>(<i>x<sub>i</sub></i> − E(<i>X</i>))² et σ(<i>X</i>) = √V(<i>X</i>).</p></div>
+<div class="thm"><p><b>Théorème.</b> (1) V(<i>X</i>) = E(<i>X</i>²) − E(<i>X</i>)². (2) Pour <i>a</i>, <i>b</i> réels : E(<i>aX</i> + <i>b</i>) = <i>a</i>E(<i>X</i>) + <i>b</i>, V(<i>aX</i> + <i>b</i>) = <i>a</i>²V(<i>X</i>), σ(<i>aX</i> + <i>b</i>) = |<i>a</i>|σ(<i>X</i>).</p></div>
+<p><b>Preuve.</b> Notons <i>m</i> = E(<i>X</i>) ; Σ<i>p<sub>i</sub></i> = 1. (1) Σ<i>p<sub>i</sub></i>(<i>x<sub>i</sub></i> − <i>m</i>)² = Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i>² − 2<i>m</i>Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i> + <i>m</i>²Σ<i>p<sub>i</sub></i> = E(<i>X</i>²) − 2<i>m</i>² + <i>m</i>² = E(<i>X</i>²) − <i>m</i>².</p>
+<p>(2) E(<i>aX</i> + <i>b</i>) = Σ<i>p<sub>i</sub></i>(<i>ax<sub>i</sub></i> + <i>b</i>) = <i>a</i>Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i> + <i>b</i>Σ<i>p<sub>i</sub></i> = <i>am</i> + <i>b</i>. Alors (<i>ax<sub>i</sub></i> + <i>b</i>) − (<i>am</i> + <i>b</i>) = <i>a</i>(<i>x<sub>i</sub></i> − <i>m</i>), d’où V(<i>aX</i> + <i>b</i>) = Σ<i>p<sub>i</sub></i><i>a</i>²(<i>x<sub>i</sub></i> − <i>m</i>)² = <i>a</i>²V(<i>X</i>). ∎</p>
+<p><b>Lecture.</b> L’espérance est la valeur moyenne obtenue sur un très grand nombre de répétitions (voir la leçon sur la loi des grands nombres) ; l’écart-type mesure la dispersion autour d’elle. Décaler toutes les valeurs de <i>b</i> déplace la moyenne mais pas la dispersion.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>La loi de <i>X</i> est : <i>P</i>(0) = 0,1 ; <i>P</i>(1) = 0,2 ; <i>P</i>(2) = 0,4 ; <i>P</i>(3) = 0,3. Calculer E(<i>X</i>), V(<i>X</i>) et σ(<i>X</i>).</p><details><summary>Voir la solution</summary><p>E(<i>X</i>) = 0 + 0,2 + 0,8 + 0,9 = <b>1,9</b>. E(<i>X</i>²) = 0 + 0,2 + 1,6 + 2,7 = 4,5. V(<i>X</i>) = 4,5 − 1,9² = 4,5 − 3,61 = <b>0,89</b>, σ = √0,89 ≈ <b>0,943</b>. (Réglez les poids 1, 2, 4, 3 dans la figure.)</p></details></div><div class="ex"><p>On mise 1 € et on lance un dé équilibré : on gagne 6 € (net) si le 6 sort, sinon on perd la mise. Soit <i>G</i> le gain algébrique. Calculer E(<i>G</i>) et V(<i>G</i>). Le jeu est-il favorable au joueur ?</p><details><summary>Voir la solution</summary><p><i>G</i> = 6 avec probabilité 1/6, <i>G</i> = −1 avec probabilité 5/6. E(<i>G</i>) = 6/6 − 5/6 = <b>1/6</b> ≈ 0,17 € &gt; 0 : le jeu est (légèrement) favorable. E(<i>G</i>²) = (36 + 5)/6 = 41/6, V(<i>G</i>) = 41/6 − 1/36 = 245/36 ≈ <b>6,81</b> (fort risque pour un gain moyen faible).</p></details></div><div class="ex"><p>Avec la loi de l’exercice 1, soit <i>Y</i> = 3<i>X</i> − 2. Calculer E(<i>Y</i>), V(<i>Y</i>) et σ(<i>Y</i>).</p><details><summary>Voir la solution</summary><p>E(<i>Y</i>) = 3 × 1,9 − 2 = <b>3,7</b>. V(<i>Y</i>) = 3² × 0,89 = <b>8,01</b>. σ(<i>Y</i>) = 3 × 0,943 ≈ <b>2,83</b>.</p></details></div><div class="ex"><p><i>X</i> suit une loi de Bernoulli de paramètre <i>p</i> (<i>X</i> = 1 avec probabilité <i>p</i>, 0 sinon). Calculer E(<i>X</i>) et V(<i>X</i>), puis trouver la valeur de <i>p</i> qui rend V(<i>X</i>) maximale.</p><details><summary>Voir la solution</summary><p>E(<i>X</i>) = <b><i>p</i></b>. Comme <i>X</i>² = <i>X</i>, E(<i>X</i>²) = <i>p</i> et V(<i>X</i>) = <i>p</i> − <i>p</i>² = <b><i>p</i>(1 − <i>p</i>)</b>. Or <i>p</i>(1 − <i>p</i>) = 1/4 − (<i>p</i> − 1/2)² ≤ 1/4, avec égalité pour <b><i>p</i> = 1/2</b> : l’incertitude est maximale pour une pièce équilibrée.</p></details></div><div class="ex"><p>On lance deux dés équilibrés indépendants ; soit <i>S</i> la somme. Sachant que pour un dé E = 7/2 et V = 35/12, donner E(<i>S</i>) et V(<i>S</i>) (on admet que l’espérance d’une somme est la somme des espérances, et que pour deux variables indépendantes la variance de la somme est la somme des variances). Vérifier par un calcul direct les valeurs données pour un dé.</p><details><summary>Voir la solution</summary><p>E(<i>S</i>) = 7/2 + 7/2 = <b>7</b> ; V(<i>S</i>) = 35/12 + 35/12 = <b>35/6</b> ≈ 5,83, σ ≈ 2,42. Vérification du dé : E = (1 + … + 6)/6 = 21/6 = 7/2 ; E(<i>X</i>²) = 91/6 ; V = 91/6 − 49/4 = (182 − 147)/12 = 35/12 ✓.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

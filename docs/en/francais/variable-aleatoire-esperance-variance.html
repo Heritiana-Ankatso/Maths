@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Random variables: expected value and variance · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/variable-aleatoire-esperance-variance.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Random variables: expected value and variance</p>
+<h1>Random variables: expected value and variance</h1><p><span class="tag">Level</span>Year 12 (Première)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A random variable <i>X</i> takes the values 0, 1, 2, 3 with probabilities proportional to the chosen weights. The orange triangle marks the expected value, the green band goes from E(<i>X</i>) − σ to E(<i>X</i>) + σ.</p><p>Change the weights: where does the triangle go? When is the band narrow? Then change <i>a</i> and <i>b</i>: the second chart shows <i>Y</i> = <i>aX</i> + <i>b</i>. Compare E(<i>Y</i>), V(<i>Y</i>) with E(<i>X</i>), V(<i>X</i>).</p><div class="lab" data-lab="fre-variable"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How is the expected value computed from the probabilities? Is it a “weighted average”?</li><li>What happens to E(<i>Y</i>) when passing from <i>X</i> to <i>aX</i> + <i>b</i>? And to V(<i>Y</i>)?</li><li>Why does <i>b</i> not change the variance?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definitions.</b> For <i>X</i> with distribution (<i>x<sub>i</sub></i>, <i>p<sub>i</sub></i>): E(<i>X</i>) = Σ <i>p<sub>i</sub></i><i>x<sub>i</sub></i>, V(<i>X</i>) = Σ <i>p<sub>i</sub></i>(<i>x<sub>i</sub></i> − E(<i>X</i>))² and σ(<i>X</i>) = √V(<i>X</i>).</p></div>
+<div class="thm"><p><b>Theorem.</b> (1) V(<i>X</i>) = E(<i>X</i>²) − E(<i>X</i>)². (2) For real <i>a</i>, <i>b</i>: E(<i>aX</i> + <i>b</i>) = <i>a</i>E(<i>X</i>) + <i>b</i>, V(<i>aX</i> + <i>b</i>) = <i>a</i>²V(<i>X</i>), σ(<i>aX</i> + <i>b</i>) = |<i>a</i>|σ(<i>X</i>).</p></div>
+<p><b>Proof.</b> Write <i>m</i> = E(<i>X</i>); Σ<i>p<sub>i</sub></i> = 1. (1) Σ<i>p<sub>i</sub></i>(<i>x<sub>i</sub></i> − <i>m</i>)² = Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i>² − 2<i>m</i>Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i> + <i>m</i>²Σ<i>p<sub>i</sub></i> = E(<i>X</i>²) − 2<i>m</i>² + <i>m</i>² = E(<i>X</i>²) − <i>m</i>².</p>
+<p>(2) E(<i>aX</i> + <i>b</i>) = Σ<i>p<sub>i</sub></i>(<i>ax<sub>i</sub></i> + <i>b</i>) = <i>a</i>Σ<i>p<sub>i</sub></i><i>x<sub>i</sub></i> + <i>b</i>Σ<i>p<sub>i</sub></i> = <i>am</i> + <i>b</i>. Then (<i>ax<sub>i</sub></i> + <i>b</i>) − (<i>am</i> + <i>b</i>) = <i>a</i>(<i>x<sub>i</sub></i> − <i>m</i>), so V(<i>aX</i> + <i>b</i>) = Σ<i>p<sub>i</sub></i><i>a</i>²(<i>x<sub>i</sub></i> − <i>m</i>)² = <i>a</i>²V(<i>X</i>). ∎</p>
+<p><b>Reading.</b> The expected value is the average obtained over a very large number of repetitions (see the lesson on the law of large numbers); the standard deviation measures the spread around it. Shifting all values by <i>b</i> moves the mean but not the spread.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>The distribution of <i>X</i> is: <i>P</i>(0) = 0.1; <i>P</i>(1) = 0.2; <i>P</i>(2) = 0.4; <i>P</i>(3) = 0.3. Compute E(<i>X</i>), V(<i>X</i>) and σ(<i>X</i>).</p><details><summary>Show the solution</summary><p>E(<i>X</i>) = 0 + 0.2 + 0.8 + 0.9 = <b>1.9</b>. E(<i>X</i>²) = 0 + 0.2 + 1.6 + 2.7 = 4.5. V(<i>X</i>) = 4.5 − 1.9² = 4.5 − 3.61 = <b>0.89</b>, σ = √0.89 ≈ <b>0.943</b>. (Set the weights 1, 2, 4, 3 in the figure.)</p></details></div><div class="ex"><p>You stake €1 and roll a fair die: you win €6 (net) if a 6 comes up, otherwise you lose the stake. Let <i>G</i> be the net gain. Compute E(<i>G</i>) and V(<i>G</i>). Is the game favourable to the player?</p><details><summary>Show the solution</summary><p><i>G</i> = 6 with probability 1/6, <i>G</i> = −1 with probability 5/6. E(<i>G</i>) = 6/6 − 5/6 = <b>1/6</b> ≈ 0.17 € &gt; 0: the game is (slightly) favourable. E(<i>G</i>²) = (36 + 5)/6 = 41/6, V(<i>G</i>) = 41/6 − 1/36 = 245/36 ≈ <b>6.81</b> (large risk for a small mean gain).</p></details></div><div class="ex"><p>With the distribution of exercise 1, let <i>Y</i> = 3<i>X</i> − 2. Compute E(<i>Y</i>), V(<i>Y</i>) and σ(<i>Y</i>).</p><details><summary>Show the solution</summary><p>E(<i>Y</i>) = 3 × 1.9 − 2 = <b>3.7</b>. V(<i>Y</i>) = 3² × 0.89 = <b>8.01</b>. σ(<i>Y</i>) = 3 × 0.943 ≈ <b>2.83</b>.</p></details></div><div class="ex"><p><i>X</i> follows a Bernoulli law with parameter <i>p</i> (<i>X</i> = 1 with probability <i>p</i>, 0 otherwise). Compute E(<i>X</i>) and V(<i>X</i>), then find the value of <i>p</i> maximising V(<i>X</i>).</p><details><summary>Show the solution</summary><p>E(<i>X</i>) = <b><i>p</i></b>. Since <i>X</i>² = <i>X</i>, E(<i>X</i>²) = <i>p</i> and V(<i>X</i>) = <i>p</i> − <i>p</i>² = <b><i>p</i>(1 − <i>p</i>)</b>. Now <i>p</i>(1 − <i>p</i>) = 1/4 − (<i>p</i> − 1/2)² ≤ 1/4, with equality for <b><i>p</i> = 1/2</b>: uncertainty is greatest for a fair coin.</p></details></div><div class="ex"><p>Two independent fair dice are rolled; let <i>S</i> be the sum. Knowing that for one die E = 7/2 and V = 35/12, give E(<i>S</i>) and V(<i>S</i>) (accept that the mean of a sum is the sum of the means, and that for independent variables the variance of a sum is the sum of the variances). Check the die values by direct computation.</p><details><summary>Show the solution</summary><p>E(<i>S</i>) = 7/2 + 7/2 = <b>7</b>; V(<i>S</i>) = 35/12 + 35/12 = <b>35/6</b> ≈ 5.83, σ ≈ 2.42. Die check: E = (1 + … + 6)/6 = 21/6 = 7/2; E(<i>X</i>²) = 91/6; V = 91/6 − 49/4 = (182 − 147)/12 = 35/12 ✓.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

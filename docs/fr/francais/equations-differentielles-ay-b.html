@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations différentielles y′ = ay et y′ = ay + b · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/equations-differentielles-ay-b.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Équations différentielles y′ = ay et y′ = ay + b</p>
+<h1>Équations différentielles y′ = ay et y′ = ay + b</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les petits traits forment le <b>champ de pentes</b> : en chaque point (<i>x</i> ; <i>y</i>), le trait a pour pente <i>ay</i> + <i>b</i>. La courbe épaisse suit ces traits depuis le point de départ <i>y</i>(0). Commencez avec <i>b</i> = 0.</p><p>Faites varier <i>a</i> (positif puis négatif), <i>y</i>(0), puis <i>b</i>. Repérez la droite en pointillés (l’équilibre) et ce que devient la courbe loin de l’origine.</p><div class="lab" data-lab="fre-equadiff"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour <i>b</i> = 0, quelle forme ont les solutions ? Que vaut <i>y</i>(0) dans la formule ?</li><li>Où se situe la droite d’équilibre en fonction de <i>a</i> et <i>b</i> ? Que devient la solution si on part exactement dessus ?</li><li>Selon le signe de <i>a</i>, les solutions se rapprochent-elles ou s’éloignent-elles de l’équilibre ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> (1) Les solutions de <i>y</i>′ = <i>ay</i> (<i>a</i> réel) sur ℝ sont les fonctions <i>x</i> ↦ <i>C</i>e<sup><i>ax</i></sup>, <i>C</i> réel.<br>(2) Si <i>a</i> ≠ 0, les solutions de <i>y</i>′ = <i>ay</i> + <i>b</i> sont <i>x</i> ↦ <i>C</i>e<sup><i>ax</i></sup> − <i>b</i>/<i>a</i>.<br>(3) Pour tous <i>x</i><sub>0</sub>, <i>y</i><sub>0</sub>, il existe une unique solution telle que <i>y</i>(<i>x</i><sub>0</sub>) = <i>y</i><sub>0</sub>.</p></div>
+<p><b>Preuve.</b> (1) Les fonctions <i>C</i>e<sup><i>ax</i></sup> conviennent : (<i>C</i>e<sup><i>ax</i></sup>)′ = <i>aC</i>e<sup><i>ax</i></sup>. Réciproquement, soit <i>y</i> une solution et <i>h</i>(<i>x</i>) = <i>y</i>(<i>x</i>)e<sup>−<i>ax</i></sup>. Alors <i>h</i>′ = (<i>y</i>′ − <i>ay</i>)e<sup>−<i>ax</i></sup> = 0, donc <i>h</i> est constante égale à un réel <i>C</i> et <i>y</i> = <i>C</i>e<sup><i>ax</i></sup>.</p>
+<p>(2) <i>y</i> est solution de <i>y</i>′ = <i>ay</i> + <i>b</i> ⇔ <i>z</i> = <i>y</i> + <i>b</i>/<i>a</i> vérifie <i>z</i>′ = <i>y</i>′ = <i>ay</i> + <i>b</i> = <i>a</i>(<i>y</i> + <i>b</i>/<i>a</i>) = <i>az</i> ⇔ (d’après (1)) <i>z</i> = <i>C</i>e<sup><i>ax</i></sup> ⇔ <i>y</i> = <i>C</i>e<sup><i>ax</i></sup> − <i>b</i>/<i>a</i>. La constante <i>y</i> = −<i>b</i>/<i>a</i> (pour <i>C</i> = 0) est la solution d’<b>équilibre</b>.</p>
+<p>(3) Pour (2) : <i>y</i>(<i>x</i><sub>0</sub>) = <i>y</i><sub>0</sub> ⇔ <i>C</i>e<sup><i>ax</i><sub>0</sub></sup> = <i>y</i><sub>0</sub> + <i>b</i>/<i>a</i> ⇔ <i>C</i> = (<i>y</i><sub>0</sub> + <i>b</i>/<i>a</i>)e<sup>−<i>ax</i><sub>0</sub></sup> : une seule valeur de <i>C</i>. Le cas (1) est identique avec <i>b</i> = 0. ∎</p>
+<p><b>Comportement.</b> Si <i>a</i> &lt; 0, e<sup><i>ax</i></sup> → 0 en +∞ : toute solution tend vers l’équilibre −<i>b</i>/<i>a</i>. Si <i>a</i> &gt; 0, |<i>y</i> + <i>b</i>/<i>a</i>| = |<i>C</i>|e<sup><i>ax</i></sup> croît : l’équilibre est instable. Si <i>a</i> = 0 et <i>b</i> ≠ 0, <i>y</i> = <i>bx</i> + <i>C</i> (droites).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Résoudre <i>y</i>′ = 3<i>y</i> avec <i>y</i>(0) = 2.</p><details><summary>Voir la solution</summary><p><i>y</i> = <i>C</i>e<sup>3<i>x</i></sup> et <i>y</i>(0) = <i>C</i> = 2 : <b><i>y</i> = 2e<sup>3<i>x</i></sup></b>.</p></details></div><div class="ex"><p>Résoudre <i>y</i>′ = −2<i>y</i> + 4 avec <i>y</i>(0) = −1.</p><details><summary>Voir la solution</summary><p>Ici <i>a</i> = −2, <i>b</i> = 4, équilibre −<i>b</i>/<i>a</i> = 2. <i>y</i> = <i>C</i>e<sup>−2<i>x</i></sup> + 2, et <i>y</i>(0) = <i>C</i> + 2 = −1 donne <i>C</i> = −3 : <b><i>y</i> = −3e<sup>−2<i>x</i></sup> + 2</b>. Elle tend vers 2 en +∞ (<i>a</i> &lt; 0).</p></details></div><div class="ex"><p>Un objet à 90 °C est placé dans une pièce à 20 °C. Sa température <i>T</i>(<i>t</i>) (en minutes) vérifie <i>T</i>′ = −0,1(<i>T</i> − 20). Déterminer <i>T</i>(<i>t</i>), puis l’instant où <i>T</i> = 40 °C.</p><details><summary>Voir la solution</summary><p><i>T</i>′ = −0,1<i>T</i> + 2 : <i>a</i> = −0,1, équilibre 2/0,1 = 20. <i>T</i> = <i>C</i>e<sup>−0,1<i>t</i></sup> + 20 avec <i>T</i>(0) = 90 donc <i>C</i> = 70 : <b><i>T</i>(<i>t</i>) = 70e<sup>−0,1<i>t</i></sup> + 20</b>. <i>T</i> = 40 ⇔ e<sup>−0,1<i>t</i></sup> = 20/70 = 2/7 ⇔ <i>t</i> = 10 ln(7/2) ≈ <b>12,5 minutes</b>.</p></details></div><div class="ex"><p>Soit <i>y</i> la solution de <i>y</i>′ = 2<i>y</i> + 1 telle que <i>y</i>(0) = 0. Trouver <i>y</i>(<i>x</i>) puis résoudre <i>y</i>(<i>x</i>) = 1.</p><details><summary>Voir la solution</summary><p>Équilibre −1/2 : <i>y</i> = <i>C</i>e<sup>2<i>x</i></sup> − 1/2, <i>y</i>(0) = 0 ⇒ <i>C</i> = 1/2. Donc <b><i>y</i>(<i>x</i>) = (e<sup>2<i>x</i></sup> − 1)/2</b>. <i>y</i>(<i>x</i>) = 1 ⇔ e<sup>2<i>x</i></sup> = 3 ⇔ <i>x</i> = (ln 3)/2 ≈ <b>0,549</b>.</p></details></div><div class="ex"><p>Soit <i>y</i> une solution de <i>y</i>′ = <i>ay</i>. Montrer que <i>x</i> ↦ <i>y</i>(<i>x</i>)<i>y</i>(−<i>x</i>) est constante. En déduire que si <i>y</i>(0) ≠ 0, alors <i>y</i> ne s’annule jamais (sans utiliser la forme <i>C</i>e<sup><i>ax</i></sup>).</p><details><summary>Voir la solution</summary><p>Posons <i>p</i>(<i>x</i>) = <i>y</i>(<i>x</i>)<i>y</i>(−<i>x</i>). Alors <i>p</i>′(<i>x</i>) = <i>y</i>′(<i>x</i>)<i>y</i>(−<i>x</i>) − <i>y</i>(<i>x</i>)<i>y</i>′(−<i>x</i>) = <i>ay</i>(<i>x</i>)<i>y</i>(−<i>x</i>) − <i>y</i>(<i>x</i>) × <i>ay</i>(−<i>x</i>) = 0. Donc <i>p</i> est constante, égale à <i>p</i>(0) = <i>y</i>(0)². Si <i>y</i>(<i>x</i><sub>1</sub>) = 0 pour un <i>x</i><sub>1</sub>, alors <i>p</i>(<i>x</i><sub>1</sub>) = 0 = <i>y</i>(0)², d’où <i>y</i>(0) = 0. Par contraposée, <b><i>y</i>(0) ≠ 0 ⇒ <i>y</i> ne s’annule jamais</b>.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

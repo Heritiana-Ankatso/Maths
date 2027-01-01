@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof by induction and sequences defined by recurrence · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/recurrence-suites-monotones.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Proof by induction and sequences defined by recurrence</p>
+<h1>Proof by induction and sequences defined by recurrence</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The sequence is defined by <i>u</i><sub><i>n</i>+1</sub> = <i>f</i>(<i>u<sub>n</sub></i>). On the graph of <i>f</i>, start from <i>u</i><sub>0</sub> on the horizontal axis, go up to the curve, then across to the line <i>y</i> = <i>x</i> (dashed): this carries <i>u</i><sub>1</sub> back to the axis. Vary <i>n</i> to unroll the staircase.</p><p>With <i>f</i>(<i>x</i>) = √(<i>x</i> + <i>k</i>), take <i>k</i> = 2 then <i>u</i><sub>0</sub> = 0.5 then 3.5. Which value does the sequence approach? Then switch to <i>f</i>(<i>x</i>) = 2<i>k</i>/(1 + <i>x</i>).</p><div class="lab" data-lab="fre-recurrence"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>The green point is the intersection of the curve and the line <i>y</i> = <i>x</i>. How is it related to the limit of the sequence?</li><li>For <i>f</i> = √(<i>x</i> + <i>k</i>), is the sequence monotone? Under which condition on <i>u</i><sub>0</sub> is it increasing or decreasing?</li><li>How do we prove a property “for all <i>n</i>” such as 0 ≤ <i>u<sub>n</sub></i> ≤ 2?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Principle of induction.</b> Let <i>P</i>(<i>n</i>) be a statement. If (base case) <i>P</i>(<i>n</i><sub>0</sub>) is true and if (inductive step) for all <i>n</i> ≥ <i>n</i><sub>0</sub>, <i>P</i>(<i>n</i>) ⇒ <i>P</i>(<i>n</i> + 1), then <i>P</i>(<i>n</i>) is true for all <i>n</i> ≥ <i>n</i><sub>0</sub>. <i>(Axiom of the natural numbers, accepted.)</i></p></div>
+<div class="thm"><p><b>Monotone convergence theorem</b> <i>(accepted)</i>. Every increasing sequence bounded above converges; every decreasing sequence bounded below converges.</p></div>
+<div class="thm"><p><b>Limit theorem.</b> If <i>u</i><sub><i>n</i>+1</sub> = <i>f</i>(<i>u<sub>n</sub></i>) with <i>f</i> continuous and (<i>u<sub>n</sub></i>) converges to <i>L</i>, then <i>L</i> = <i>f</i>(<i>L</i>).</p></div>
+<p><b>Complete example.</b> <i>u</i><sub>0</sub> = 0 and <i>u</i><sub><i>n</i>+1</sub> = √(2 + <i>u<sub>n</sub></i>). We prove by induction <i>P</i>(<i>n</i>): 0 ≤ <i>u<sub>n</sub></i> ≤ <i>u</i><sub><i>n</i>+1</sub> ≤ 2.</p>
+<p><i>Base case.</i> <i>u</i><sub>0</sub> = 0, <i>u</i><sub>1</sub> = √2 ≈ 1.41: 0 ≤ 0 ≤ √2 ≤ 2 ✓.<br><i>Inductive step.</i> Assume 0 ≤ <i>u<sub>n</sub></i> ≤ <i>u</i><sub><i>n</i>+1</sub> ≤ 2. Adding 2: 2 ≤ 2 + <i>u<sub>n</sub></i> ≤ 2 + <i>u</i><sub><i>n</i>+1</sub> ≤ 4, and the square root is increasing: √2 ≤ <i>u</i><sub><i>n</i>+1</sub> ≤ <i>u</i><sub><i>n</i>+2</sub> ≤ 2. Since 0 ≤ √2, we get 0 ≤ <i>u</i><sub><i>n</i>+1</sub> ≤ <i>u</i><sub><i>n</i>+2</sub> ≤ 2: <i>P</i>(<i>n</i> + 1) ✓.<br><i>Conclusion.</i> The sequence is increasing and bounded by 2: it converges to some <i>L</i> ∈ [0, 2]. By continuity of the square root, <i>L</i> = √(2 + <i>L</i>), i.e. <i>L</i>² − <i>L</i> − 2 = 0, (<i>L</i> − 2)(<i>L</i> + 1) = 0. Since <i>L</i> ≥ 0, <b><i>L</i> = 2</b>. ∎</p>
+<p><b>Proof of the limit theorem.</b> <i>u</i><sub><i>n</i>+1</sub> → <i>L</i> too; by continuity <i>f</i>(<i>u<sub>n</sub></i>) → <i>f</i>(<i>L</i>); by uniqueness of limits, <i>L</i> = <i>f</i>(<i>L</i>). ∎ Warning: this only gives the <i>possible</i> limits; you must first prove that the sequence converges.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Prove by induction that for every integer <i>n</i> ≥ 1: 1 + 2 + … + <i>n</i> = <i>n</i>(<i>n</i> + 1)/2.</p><details><summary>Show the solution</summary><p><i>Base</i>: <i>n</i> = 1, 1 = 1 × 2/2 ✓. <i>Step</i>: if 1 + … + <i>n</i> = <i>n</i>(<i>n</i> + 1)/2, then 1 + … + <i>n</i> + (<i>n</i> + 1) = <i>n</i>(<i>n</i> + 1)/2 + (<i>n</i> + 1) = (<i>n</i> + 1)(<i>n</i> + 2)/2, the formula at rank <i>n</i> + 1 ✓. Conclusion: true for all <i>n</i> ≥ 1.</p></details></div><div class="ex"><p>Prove by induction that 3<sup><i>n</i></sup> ≥ 2<i>n</i> + 1 for every integer <i>n</i> ≥ 0.</p><details><summary>Show the solution</summary><p><i>Base</i>: 3⁰ = 1 ≥ 1 ✓. <i>Step</i>: if 3<sup><i>n</i></sup> ≥ 2<i>n</i> + 1, then 3<sup><i>n</i>+1</sup> = 3 × 3<sup><i>n</i></sup> ≥ 6<i>n</i> + 3 ≥ 2<i>n</i> + 3 = 2(<i>n</i> + 1) + 1 (since 4<i>n</i> ≥ 0) ✓.</p></details></div><div class="ex"><p><i>u</i><sub>0</sub> = 1 and <i>u</i><sub><i>n</i>+1</sub> = <i>u<sub>n</sub></i>/2 + 1. Show that <i>u<sub>n</sub></i> &lt; 2 for all <i>n</i>, that (<i>u<sub>n</sub></i>) is increasing, and find its limit.</p><details><summary>Show the solution</summary><p><i>u<sub>n</sub></i> &lt; 2: true for <i>n</i> = 0; if <i>u<sub>n</sub></i> &lt; 2 then <i>u</i><sub><i>n</i>+1</sub> = <i>u<sub>n</sub></i>/2 + 1 &lt; 1 + 1 = 2 ✓. Monotonic: <i>u</i><sub><i>n</i>+1</sub> − <i>u<sub>n</sub></i> = 1 − <i>u<sub>n</sub></i>/2 = (2 − <i>u<sub>n</sub></i>)/2 &gt; 0. Increasing and bounded above: it converges to <i>L</i> with <i>L</i> = <i>L</i>/2 + 1, so <b><i>L</i> = 2</b>. (Check: <i>v<sub>n</sub></i> = 2 − <i>u<sub>n</sub></i> satisfies <i>v</i><sub><i>n</i>+1</sub> = <i>v<sub>n</sub></i>/2, <i>v<sub>n</sub></i> = (1/2)<sup><i>n</i></sup> → 0.)</p></details></div><div class="ex"><p>Show that for every integer <i>n</i> ≥ 0, 4<sup><i>n</i></sup> − 1 is divisible by 3.</p><details><summary>Show the solution</summary><p><i>Base</i>: 4⁰ − 1 = 0 = 3 × 0 ✓. <i>Step</i>: if 4<sup><i>n</i></sup> − 1 = 3<i>k</i>, then 4<sup><i>n</i>+1</sup> − 1 = 4(3<i>k</i> + 1) − 1 = 12<i>k</i> + 3 = 3(4<i>k</i> + 1) ✓.</p></details></div><div class="ex"><p><i>u</i><sub>0</sub> = 1 and <i>u</i><sub><i>n</i>+1</sub> = 2<i>u<sub>n</sub></i> + 1. Conjecture a formula for <i>u<sub>n</sub></i>, prove it, and give the limit of the sequence.</p><details><summary>Show the solution</summary><p>Computing: 1, 3, 7, 15, … Conjecture <i>u<sub>n</sub></i> = 2<sup><i>n</i>+1</sup> − 1. <i>Base</i>: 2¹ − 1 = 1 ✓. <i>Step</i>: if <i>u<sub>n</sub></i> = 2<sup><i>n</i>+1</sup> − 1 then <i>u</i><sub><i>n</i>+1</sub> = 2(2<sup><i>n</i>+1</sup> − 1) + 1 = 2<sup><i>n</i>+2</sup> − 1 ✓. So <i>u<sub>n</sub></i> → <b>+∞</b> (the equation <i>L</i> = 2<i>L</i> + 1 gives <i>L</i> = −1, but the sequence does not converge: a candidate limit is not enough).</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

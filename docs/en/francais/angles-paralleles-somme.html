@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angles, parallel lines and the angle sum · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/angles-paralleles-somme.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Angles, parallel lines and the angle sum</p>
+<h1>Angles, parallel lines and the angle sum</h1><p><span class="tag">Level</span>Year 8 → Year 9 (Cinquième → Quatrième)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>In the “two lines and a transversal” mode, pick a pair of angles (<b>corresponding</b>, <b>alternate interior</b>, <b>co-interior</b>) and change the angle θ of the transversal. Read both measures. Then tilt the line <i>d</i>₂ with the slider: what happens to the measures?</p><p>Switch to the “triangle and parallel” mode: move <i>A</i>, <i>B</i>, <i>C</i> and watch the sum of the three angles.</p><div class="lab" data-lab="frd-angles"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When <i>d</i>₁ ∥ <i>d</i>₂, which pairs of angles are equal? Which add up to 180°?</li><li>When <i>d</i>₂ is tilted, can alternate interior angles stay equal?</li><li>What is the sum of the angles of a triangle, whatever the points <i>A</i>, <i>B</i>, <i>C</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Accepted property (starting point).</b> Two lines cut by a transversal are parallel if and only if the <b>corresponding</b> angles are equal.</p></div>
+<div class="thm"><p><b>Theorem.</b> A transversal cuts <i>d</i>₁ and <i>d</i>₂.</p><ol><li>If <i>d</i>₁ ∥ <i>d</i>₂, the <b>alternate interior</b> angles are equal and the <b>co-interior</b> angles are supplementary (sum 180°). Conversely, if alternate interior angles are equal, then <i>d</i>₁ ∥ <i>d</i>₂.</li><li>The angles of a triangle add up to 180°.</li><li>An exterior angle of a triangle equals the sum of the two non-adjacent interior angles.</li></ol></div>
+<p><b>Proof.</b> (1) Let <i>α</i> be the alternate interior angle at <i>P</i><sub>1</sub> and <i>β</i> its alternate partner at <i>P</i><sub>2</sub>. The angle <i>β</i> is <b>vertically opposite</b> to an angle <i>γ</i> at <i>P</i><sub>2</sub>, so <i>β</i> = <i>γ</i>. Now <i>γ</i> and <i>α</i> are corresponding. If <i>d</i>₁ ∥ <i>d</i>₂, the accepted property gives <i>γ</i> = <i>α</i>, hence <i>β</i> = <i>α</i>. Conversely, if <i>β</i> = <i>α</i> then <i>γ</i> = <i>β</i> = <i>α</i>: corresponding angles are equal, so the lines are parallel. For co-interior angles <i>α</i> and <i>δ</i>: <i>δ</i> and <i>β</i> make a straight angle, so <i>δ</i> = 180° − <i>β</i> = 180° − <i>α</i>.</p>
+<p>(2) Take <i>ABC</i> and the parallel to (<i>AB</i>) through <i>C</i>. With the transversal (<i>AC</i>), the angle this parallel makes with [<i>CA</i>] (on the side opposite to <i>B</i>) is alternate interior to <i>Â</i>, so it equals <i>Â</i>. Likewise, with the transversal (<i>BC</i>), the angle on the other side equals <i>B̂</i>. Around <i>C</i>, the three angles <i>Â</i>, <i>Ĉ</i>, <i>B̂</i> make a straight angle: <i>Â</i> + <i>B̂</i> + <i>Ĉ</i> = 180°.</p>
+<p>(3) If <i>D</i> lies on (<i>BC</i>) beyond <i>C</i>, the exterior angle <i>ACD</i> equals 180° − <i>Ĉ</i> (straight angle) = <i>Â</i> + <i>B̂</i> by (2). ∎</p>
+<p><b>Corollary.</b> The angles of a convex <i>n</i>-gon add up to (<i>n</i> − 2) × 180°: cut it into <i>n</i> − 2 triangles from one vertex.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Two parallel lines are cut by a transversal; one of the eight angles measures 65°. Give the other seven.</p><details><summary>Show the solution</summary><p>Vertically opposite angles are equal, adjacent angles are supplementary, and corresponding angles are equal (parallel lines). So four angles are <b>65°</b> and four are 180° − 65° = <b>115°</b>.</p></details></div><div class="ex"><p>A triangle <i>ABC</i> has <i>Â</i> = 48° and <i>B̂</i> = 73°. Find <i>Ĉ</i>. If <i>ABC</i> is isosceles at <i>A</i> with <i>Â</i> = 40°, find <i>B̂</i>.</p><details><summary>Show the solution</summary><p><i>Ĉ</i> = 180° − 48° − 73° = <b>59°</b>. Isosceles at <i>A</i>: <i>B̂</i> = <i>Ĉ</i>, so 2<i>B̂</i> = 180° − 40° = 140° and <i>B̂</i> = <b>70°</b>.</p></details></div><div class="ex"><p>Lines (<i>AB</i>) and (<i>CD</i>) are cut by the transversal (<i>AC</i>). Alternate interior angles measure 70° and 70° in one case, 70° and 75° in another. What can you conclude?</p><details><summary>Show the solution</summary><p>Case 1: equal alternate interior angles, so (<i>AB</i>) ∥ (<i>CD</i>) (converse). Case 2: 70° ≠ 75°, so the lines are <b>not parallel</b> (otherwise these angles would be equal).</p></details></div><div class="ex"><p>A triangle has two angles of 50° and 60°. What is the exterior angle at the third vertex? Prove the result without computing the third angle.</p><details><summary>Show the solution</summary><p>The exterior angle is 50° + 60° = <b>110°</b>. Proof: the interior angle at the third vertex is 180° − 50° − 60° = 70°, and the exterior angle is its supplement: 180° − 70° = 110°. In general, 180° − <i>Ĉ</i> = <i>Â</i> + <i>B̂</i> because <i>Â</i> + <i>B̂</i> + <i>Ĉ</i> = 180°.</p></details></div><div class="ex"><p>Prove that the angles of a convex quadrilateral add up to 360°, then find the angle of a regular hexagon.</p><details><summary>Show the solution</summary><p>The diagonal [<i>AC</i>] cuts the quadrilateral <i>ABCD</i> into two triangles <i>ABC</i> and <i>ACD</i>. The total of all angles is 2 × 180° = <b>360°</b> (the angles at <i>A</i> and <i>C</i> split up). Hexagon: (6 − 2) × 180° = 720°, so 720° ÷ 6 = <b>120°</b> per angle (six equal angles).</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

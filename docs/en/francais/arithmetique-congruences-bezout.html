@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmetic: congruences and Bézout’s theorem · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/arithmetique-congruences-bezout.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Arithmetic: congruences and Bézout’s theorem</p>
+<h1>Arithmetic: congruences and Bézout’s theorem</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The dots are the residues 0, 1, …, <i>m</i> − 1 placed on a circle. The polygon joins the multiples 0, <i>a</i>, 2<i>a</i>, 3<i>a</i>… <b>modulo <i>m</i></b>. Start with <i>a</i> = 7 and <i>m</i> = 12: every residue is reached. Try <i>a</i> = 8, <i>m</i> = 12, then <i>a</i> = 5, <i>m</i> = 12; <i>a</i> = 6, <i>m</i> = 15.</p><p>Read gcd(<i>a</i>, <i>m</i>), the number of residues reached, the Bézout relation and the inverse if there is one.</p><div class="lab" data-lab="fre-bezout"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How many residues do the multiples of <i>a</i> reach, in terms of gcd(<i>a</i>, <i>m</i>)?</li><li>When are all residues reached? What does “1 is reached” mean for <i>a</i>?</li><li>How is the relation <i>a</i>·<i>u</i> + <i>m</i>·<i>v</i> = gcd linked to the inverse of <i>a</i> modulo <i>m</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> <i>a</i> ≡ <i>b</i> (mod <i>m</i>) if <i>m</i> divides <i>a</i> − <i>b</i>, i.e. if <i>a</i> and <i>b</i> leave the same remainder on division by <i>m</i>. Congruences are compatible with addition and multiplication: if <i>a</i> ≡ <i>a′</i> and <i>b</i> ≡ <i>b′</i> (mod <i>m</i>), then <i>a</i> + <i>b</i> ≡ <i>a′</i> + <i>b′</i>, <i>ab</i> ≡ <i>a′b′</i> and <i>a<sup>k</sup></i> ≡ <i>a′<sup>k</sup></i>.</p></div>
+<div class="thm"><p><b>Bézout’s theorem.</b> Let <i>a</i>, <i>b</i> be integers, not both zero, and <i>g</i> = gcd(<i>a</i>, <i>b</i>). There exist integers <i>u</i>, <i>v</i> with <i>au</i> + <i>bv</i> = <i>g</i>. In particular <i>a</i> and <i>b</i> are coprime if and only if there exist <i>u</i>, <i>v</i> with <i>au</i> + <i>bv</i> = 1.</p></div>
+<p><b>Proof.</b> The set <i>E</i> = {<i>ax</i> + <i>by</i> : <i>x</i>, <i>y</i> ∈ ℤ} contains positive integers (<i>a</i>² + <i>b</i>² &gt; 0); let <i>d</i> be its smallest positive element, <i>d</i> = <i>au</i> + <i>bv</i>. Euclidean division of <i>a</i> by <i>d</i>: <i>a</i> = <i>qd</i> + <i>r</i>, 0 ≤ <i>r</i> &lt; <i>d</i>. Then <i>r</i> = <i>a</i> − <i>q</i>(<i>au</i> + <i>bv</i>) ∈ <i>E</i> and <i>r</i> &lt; <i>d</i>: by minimality <i>r</i> = 0, so <i>d</i> divides <i>a</i>; likewise <i>d</i> divides <i>b</i>. So <i>d</i> ≤ <i>g</i> (a common divisor); and <i>g</i> divides <i>au</i> + <i>bv</i> = <i>d</i>, so <i>g</i> ≤ <i>d</i>. Hence <i>d</i> = <i>g</i>. Finally, if <i>au</i> + <i>bv</i> = 1 every common divisor divides 1, so gcd = 1. ∎</p>
+<div class="thm"><p><b>Corollaries.</b> (<i>Gauss</i>) If <i>a</i> divides <i>bc</i> and gcd(<i>a</i>, <i>b</i>) = 1, then <i>a</i> divides <i>c</i>. (<i>Inverse</i>) <i>a</i> is invertible modulo <i>m</i> (there is <i>u</i> with <i>au</i> ≡ 1 (mod <i>m</i>)) if and only if gcd(<i>a</i>, <i>m</i>) = 1; it is found with the extended Euclidean algorithm. (<i>Equation</i>) <i>ax</i> ≡ <i>c</i> (mod <i>m</i>) has solutions if and only if gcd(<i>a</i>, <i>m</i>) divides <i>c</i>.</p></div>
+<p><b>Proof.</b> Gauss: 1 = <i>au</i> + <i>bv</i> gives <i>c</i> = <i>acu</i> + <i>bcv</i>, a sum of two multiples of <i>a</i>. Inverse: if <i>au</i> + <i>mv</i> = 1 then <i>au</i> ≡ 1 (mod <i>m</i>); conversely <i>au</i> ≡ 1 means <i>au</i> − 1 = <i>mk</i>, so <i>au</i> − <i>mk</i> = 1 and gcd = 1. Equation: <i>ax</i> ≡ <i>c</i> ⇔ <i>ax</i> − <i>my</i> = <i>c</i> for some integer <i>y</i>, and <i>ax</i> + <i>m</i>(−<i>y</i>) runs through exactly the multiples of <i>g</i> (Bézout). ∎ <i>On the figure:</i> the multiples of <i>a</i> modulo <i>m</i> reach <i>m</i>/gcd(<i>a</i>, <i>m</i>) residues (this is the additive order of <i>a</i>; its full justification is not given here).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Find the last two digits of 7<sup>100</sup>.</p><details><summary>Show the solution</summary><p>7² = 49, 7⁴ = 2401 ≡ 1 (mod 100). So 7<sup>100</sup> = (7⁴)<sup>25</sup> ≡ 1<sup>25</sup> = 1 (mod 100): the last two digits are <b>01</b>.</p></details></div><div class="ex"><p>Using Euclid’s algorithm, find <i>u</i>, <i>v</i> with 35<i>u</i> + 12<i>v</i> = 1, then the inverse of 35 modulo 12.</p><details><summary>Show the solution</summary><p>35 = 2 × 12 + 11; 12 = 1 × 11 + 1. So 1 = 12 − 11 = 12 − (35 − 2 × 12) = 3 × 12 − 35, i.e. <b>35 × (−1) + 12 × 3 = 1</b>. Thus 35 × (−1) ≡ 1 (mod 12): the inverse is −1 ≡ <b>11</b> (mod 12). Check: 35 × 11 = 385 = 32 × 12 + 1 ✓.</p></details></div><div class="ex"><p>Solve 7<i>x</i> ≡ 3 (mod 12).</p><details><summary>Show the solution</summary><p>gcd(7, 12) = 1: 7 is invertible. 7 × 7 = 49 = 4 × 12 + 1, so the inverse of 7 is 7. Multiplying by 7: <i>x</i> ≡ 21 ≡ 9 (mod 12). Solution: <b><i>x</i> ≡ 9 (mod 12)</b>. Check: 7 × 9 = 63 = 5 × 12 + 3 ✓.</p></details></div><div class="ex"><p>Show that the square of an integer is congruent to 0 or 1 modulo 4. Deduce that 2027 is not a sum of two integer squares.</p><details><summary>Show the solution</summary><p>Modulo 4, <i>n</i> ≡ 0, 1, 2 or 3; <i>n</i>² ≡ 0, 1, 4 ≡ 0, 9 ≡ 1. So <i>x</i>² + <i>y</i>² ≡ 0, 1 or 2 (mod 4), never 3. But 2027 = 4 × 506 + 3 ≡ 3 (mod 4): <b>2027 is not a sum of two squares</b>.</p></details></div><div class="ex"><p>Solve in ℤ² the equation 15<i>x</i> + 21<i>y</i> = 9.</p><details><summary>Show the solution</summary><p>gcd(15, 21) = 3 divides 9: divide by 3: 5<i>x</i> + 7<i>y</i> = 3. Bézout: 5 × 3 + 7 × (−2) = 1, so (<i>x</i><sub>0</sub>, <i>y</i><sub>0</sub>) = (9, −6) satisfies 5 × 9 + 7 × (−6) = 45 − 42 = 3. If (<i>x</i>, <i>y</i>) is another solution: 5(<i>x</i> − 9) = −7(<i>y</i> + 6); 7 divides 5(<i>x</i> − 9) with gcd(7, 5) = 1, so (Gauss) <i>x</i> − 9 = 7<i>k</i>, then <i>y</i> + 6 = −5<i>k</i>. Solutions: <b>(9 + 7<i>k</i>, −6 − 5<i>k</i>), <i>k</i> ∈ ℤ</b>.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repérage dans le plan, distance et milieu · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/reperage-distance-plan.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Repérage dans le plan, distance et milieu</p>
+<h1>Repérage dans le plan, distance et milieu</h1><p><span class="tag">Niveau</span>Cinquième → Seconde</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Trois points à coordonnées entières sont placés dans un repère orthonormé. Déplacez-les et lisez <i>AB</i>², <i>AC</i>², <i>BC</i>², le milieu de [<i>AB</i>] et la nature du triangle. Le triangle en pointillés est le triangle rectangle qui donne <i>AB</i>.</p><p>Placez les points pour obtenir un triangle isocèle, puis un triangle rectangle.</p><div class="lab" data-lab="frd-repere"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment calculer <i>AB</i>² à partir des coordonnées de <i>A</i> et <i>B</i> ?</li><li>Quel lien entre les trois carrés <i>AB</i>², <i>AC</i>², <i>BC</i>² quand le triangle est rectangle ?</li><li>Comment obtenir le milieu de [<i>AB</i>] ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans un repère orthonormé, avec <i>A</i>(<i>x<sub>A</sub></i> ; <i>y<sub>A</sub></i>) et <i>B</i>(<i>x<sub>B</sub></i> ; <i>y<sub>B</sub></i>) :</p><ol><li><i>AB</i> = √((<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>)² + (<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>)²).</li><li>Le milieu de [<i>AB</i>] est <i>M</i>((<i>x<sub>A</sub></i> + <i>x<sub>B</sub></i>)/2 ; (<i>y<sub>A</sub></i> + <i>y<sub>B</sub></i>)/2).</li><li>Le cercle de centre Ω(<i>a</i> ; <i>b</i>) et de rayon <i>r</i> est l’ensemble des points (<i>x</i> ; <i>y</i>) tels que (<i>x</i> − <i>a</i>)² + (<i>y</i> − <i>b</i>)² = <i>r</i>².</li><li>Le triangle <i>ABC</i> est rectangle en <i>A</i> si et seulement si <i>AB</i>² + <i>AC</i>² = <i>BC</i>².</li></ol></div>
+<p><b>Preuve.</b> (1) Soit <i>H</i>(<i>x<sub>B</sub></i> ; <i>y<sub>A</sub></i>). Le triangle <i>AHB</i> est rectangle en <i>H</i> (<i>AH</i> est horizontal, <i>HB</i> vertical, le repère est orthogonal) avec <i>AH</i> = |<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>| et <i>HB</i> = |<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>| (le repère est normé). Le théorème de Pythagore donne <i>AB</i>². (Si <i>H</i> = <i>A</i> ou <i>B</i>, la formule est évidente.)</p>
+<p>(2) Posons <i>M</i> comme indiqué. Par (1), <i>AM</i>² = ((<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>)/2)² + ((<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>)/2)² = <i>AB</i>²/4, et de même <i>MB</i>² = <i>AB</i>²/4. Donc <i>AM</i> = <i>MB</i> = <i>AB</i>/2, d’où <i>AM</i> + <i>MB</i> = <i>AB</i> : égalité dans l’inégalité triangulaire, donc <i>M</i> est sur [<i>AB</i>], équidistant des extrémités : c’est le milieu.</p>
+<p>(3) Par (1), la distance de (<i>x</i> ; <i>y</i>) à Ω est √((<i>x</i> − <i>a</i>)² + (<i>y</i> − <i>b</i>)²), égale à <i>r</i> si et seulement si son carré vaut <i>r</i>² (<i>r</i> &gt; 0).</p>
+<p>(4) Théorème de Pythagore et sa réciproque, appliqués avec les carrés calculés par (1). ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><i>A</i>(−2 ; 1) et <i>B</i>(4 ; 9). Calculer <i>AB</i> et le milieu de [<i>AB</i>].</p><details><summary>Voir la solution</summary><p><i>AB</i>² = 6² + 8² = 100, <i>AB</i> = <b>10</b>. Milieu : ((−2 + 4)/2 ; (1 + 9)/2) = <b>(1 ; 5)</b>.</p></details></div><div class="ex"><p><i>A</i>(0 ; 0), <i>B</i>(4 ; 3), <i>C</i>(−3 ; 4). Quelle est la nature du triangle <i>ABC</i> ?</p><details><summary>Voir la solution</summary><p><i>AB</i>² = 16 + 9 = 25, <i>AC</i>² = 9 + 16 = 25, <i>BC</i>² = 49 + 1 = 50. <i>AB</i> = <i>AC</i> : isocèle en <i>A</i>. <i>AB</i>² + <i>AC</i>² = 50 = <i>BC</i>² : rectangle en <i>A</i>. Le triangle est <b>rectangle isocèle en <i>A</i></b>.</p></details></div><div class="ex"><p>Trouver le point <i>M</i> de l’axe des abscisses équidistant de <i>A</i>(1 ; 3) et <i>B</i>(5 ; 1).</p><details><summary>Voir la solution</summary><p><i>M</i>(<i>x</i> ; 0). <i>MA</i>² = (<i>x</i> − 1)² + 9, <i>MB</i>² = (<i>x</i> − 5)² + 1. Égalité : <i>x</i>² − 2<i>x</i> + 10 = <i>x</i>² − 10<i>x</i> + 26, donc 8<i>x</i> = 16 et <i>x</i> = 2. <b><i>M</i>(2 ; 0)</b> ; vérification : <i>MA</i>² = 1 + 9 = 10 = <i>MB</i>² = 9 + 1.</p></details></div><div class="ex"><p><i>A</i>(1 ; 1), <i>B</i>(5 ; 2), <i>C</i>(6 ; 6), <i>D</i>(2 ; 5). Montrer que <i>ABCD</i> est un losange, mais pas un carré.</p><details><summary>Voir la solution</summary><p>Milieu de [<i>AC</i>] : (3,5 ; 3,5) ; milieu de [<i>BD</i>] : (3,5 ; 3,5) : parallélogramme. <i>AB</i>² = 16 + 1 = 17 et <i>BC</i>² = 1 + 16 = 17 : deux côtés consécutifs égaux, donc losange. Diagonales : <i>AC</i>² = 50, <i>BD</i>² = 9 + 9 = 18 ≠ 50 : pas un rectangle, donc <b>pas un carré</b>.</p></details></div><div class="ex"><p>Combien de points à coordonnées entières le cercle de centre <i>O</i>(0 ; 0) et de rayon 5 contient-il ?</p><details><summary>Voir la solution</summary><p>On cherche <i>x</i>² + <i>y</i>² = 25 avec |<i>x</i>|, |<i>y</i>| ≤ 5. Les carrés possibles : 0, 1, 4, 9, 16, 25. Décompositions de 25 : 0 + 25, 9 + 16, 16 + 9, 25 + 0. Points : (±5 ; 0), (0 ; ±5) soit 4 points ; (±3 ; ±4), (±4 ; ±3) soit 8 points. Total : <b>12 points</b>.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

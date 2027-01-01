@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quartiles, diagramme en boîte et écart-type · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/quartiles-boite-ecart-type.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Quartiles, diagramme en boîte et écart-type</p>
+<h1>Quartiles, diagramme en boîte et écart-type</h1><p><span class="tag">Niveau</span>Seconde</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Une série de 12 valeurs est représentée par des points et par un diagramme en boîte : les moustaches vont du minimum au maximum, la boîte de <i>Q</i>₁ à <i>Q</i>₃, le trait épais est la médiane. Le triangle vert est la moyenne, le tireté vert l’intervalle moyenne ± σ.</p><p>Changez de série, puis déplacez le curseur de la plus grande valeur. Quelles quantités bougent ? lesquelles restent fixes ?</p><div class="lab" data-lab="frd-boite"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle proportion de la série se trouve dans la boîte ?</li><li>Une valeur extrême modifie-t-elle plus la médiane ou la moyenne ? l’écart interquartile ou l’écart-type ?</li><li>Deux séries de même moyenne peuvent-elles avoir des écarts-types très différents ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définitions.</b> Pour une série de <i>n</i> valeurs rangées par ordre croissant : la <b>médiane</b> partage la série en deux moitiés ; le <b>premier quartile</b> <i>Q</i>₁ est la plus petite valeur de la série telle qu’au moins 25 % des valeurs lui soient inférieures ou égales ; <i>Q</i>₃ est la plus petite valeur telle qu’au moins 75 % des valeurs lui soient inférieures ou égales. L’<b>écart interquartile</b> est <i>Q</i>₃ − <i>Q</i>₁. La <b>variance</b> est <i>V</i> = (1/<i>n</i>) Σ (<i>x<sub>i</sub></i> − <i>m</i>)² et l’<b>écart-type</b> σ = √<i>V</i>, où <i>m</i> est la moyenne.</p></div>
+<div class="thm"><p><b>Théorème.</b></p><ol><li><i>Q</i>₁ est la valeur de rang ⌈<i>n</i>/4⌉ et <i>Q</i>₃ celle de rang ⌈3<i>n</i>/4⌉ ; plus de 50 % des valeurs sont dans [<i>Q</i>₁ ; <i>Q</i>₃].</li><li><i>V</i> = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − <i>m</i>².</li><li>Si <i>y<sub>i</sub></i> = <i>a x<sub>i</sub></i> + <i>b</i>, alors la moyenne devient <i>am</i> + <i>b</i> et l’écart-type |<i>a</i>|σ.</li></ol></div>
+<p><b>Preuve.</b> (1) Le rang <i>k</i> est le plus petit entier avec <i>k</i>/<i>n</i> ≥ 1/4, soit <i>k</i> = ⌈<i>n</i>/4⌉ ; idem pour 3/4. Les valeurs strictement inférieures à <i>Q</i>₁ occupent des rangs &lt; ⌈<i>n</i>/4⌉ : leur proportion est &lt; 25 %. Les valeurs strictement supérieures à <i>Q</i>₃ sont au plus 25 %. Les valeurs hors de [<i>Q</i>₁ ; <i>Q</i>₃] sont donc en proportion &lt; 25 % + 25 % = 50 %, et plus de 50 % sont dans la boîte.</p>
+<p>(2) (1/<i>n</i>) Σ (<i>x<sub>i</sub></i> − <i>m</i>)² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − 2<i>m</i> · (1/<i>n</i>) Σ <i>x<sub>i</sub></i> + <i>m</i>² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − 2<i>m</i>² + <i>m</i>² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − <i>m</i>².</p>
+<p>(3) La moyenne des <i>y<sub>i</sub></i> est <i>am</i> + <i>b</i> (linéarité). Alors <i>y<sub>i</sub></i> − (<i>am</i> + <i>b</i>) = <i>a</i>(<i>x<sub>i</sub></i> − <i>m</i>), donc la variance est <i>a</i>²<i>V</i> et l’écart-type √(<i>a</i>²<i>V</i>) = |<i>a</i>|σ. ∎</p>
+<p><b>Lecture.</b> Médiane et quartiles sont <i>robustes</i> : ils ne changent pas quand la plus grande valeur grandit. Moyenne et écart-type ne le sont pas.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Série : 3, 5, 6, 8, 9, 12, 14, 15, 17, 20. Donner médiane, <i>Q</i>₁, <i>Q</i>₃ et l’écart interquartile.</p><details><summary>Voir la solution</summary><p><i>n</i> = 10. Médiane : (9 + 12)/2 = <b>10,5</b>. <i>Q</i>₁ : rang ⌈2,5⌉ = 3, donc <b>6</b>. <i>Q</i>₃ : rang ⌈7,5⌉ = 8, donc <b>15</b>. Écart interquartile : 15 − 6 = <b>9</b>.</p></details></div><div class="ex"><p>Calculer la moyenne et l’écart-type de 2, 4, 4, 4, 5, 5, 7, 9.</p><details><summary>Voir la solution</summary><p>Somme = 40, <i>m</i> = 5. Somme des carrés = 4 + 16 + 16 + 16 + 25 + 25 + 49 + 81 = 232, donc <i>V</i> = 232/8 − 25 = 29 − 25 = 4 et σ = <b>2</b>.</p></details></div><div class="ex"><p>Deux classes ont la même moyenne 12 : les notes de <i>A</i> sont 11, 12, 12, 13 ; celles de <i>B</i> sont 4, 10, 14, 20. Comparer leurs écarts-types et commenter.</p><details><summary>Voir la solution</summary><p>Classe <i>A</i> : <i>V</i> = (1 + 0 + 0 + 1)/4 = 0,5, σ<sub><i>A</i></sub> = √0,5 ≈ <b>0,71</b>. Classe <i>B</i> : <i>V</i> = (64 + 4 + 4 + 64)/4 = 34, σ<sub><i>B</i></sub> = √34 ≈ <b>5,83</b>. Même moyenne, mais les notes de <i>B</i> sont beaucoup plus dispersées.</p></details></div><div class="ex"><p>Des températures en °C ont pour moyenne 20 et écart-type 3. Donner moyenne et écart-type en °F, sachant que <i>F</i> = 1,8 <i>C</i> + 32.</p><details><summary>Voir la solution</summary><p>Par le théorème (3), avec <i>a</i> = 1,8 et <i>b</i> = 32 : moyenne = 1,8 × 20 + 32 = <b>68 °F</b> ; écart-type = 1,8 × 3 = <b>5,4 °F</b> (le décalage <i>b</i> ne change pas la dispersion).</p></details></div><div class="ex"><p>La série 3, 4, 5, 6, 7 reçoit une sixième valeur, 100. Comparer avant/après moyenne, médiane, <i>Q</i>₁, <i>Q</i>₃.</p><details><summary>Voir la solution</summary><p>Avant : moyenne 5, médiane 5, <i>Q</i>₁ = rang ⌈1,25⌉ = 2 : 4 ; <i>Q</i>₃ = rang ⌈3,75⌉ = 4 : 6. Après (<i>n</i> = 6) : moyenne = 125/6 ≈ <b>20,8</b> ; médiane = (5 + 6)/2 = <b>5,5</b> ; <i>Q</i>₁ = rang ⌈1,5⌉ = 2 : <b>4</b> ; <i>Q</i>₃ = rang ⌈4,5⌉ = 5 : <b>7</b>. La moyenne est multipliée par plus de 4, médiane et quartiles bougent à peine.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -292,3 +292,5 @@ Malagasy (only if a native speaker checks it; I am not fully confident in the gr
 1. Remove or soften any existing "conforme au programme" / "aligned" claims; use the wording above.
 2. If the user wants to claim Malagasy alignment: ask for the official PE/PS maths documents (the digital library at plateforme.education.mg has the category, but its document list did not load for me). Then redo §2.2.
 3. Priority missing lessons: French statistics (quartiles, box plots, standard deviation), random variables (Première), convexity and sin/cos derivatives (Terminale), algorithmique/Python, angles and parallels (collège), geometric problems and sampling (Seconde), IB Topics 4-5 review.
+
+> Update: after this check, 20 more French lessons were added (angles and parallels, central symmetry, coordinates, quartiles and standard deviation, sampling, algorithmics, logic, nets and sections, rotations and homotheties, linear functions, trigonometric derivatives, convexity, differential equations, integration by parts, random variables, fluctuation, decimal logarithm, recurrence, planes in space, congruences). The gap list above predates them.

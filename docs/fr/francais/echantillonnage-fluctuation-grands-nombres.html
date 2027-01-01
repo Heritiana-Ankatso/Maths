@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Échantillonnage, intervalle de fluctuation et loi des grands nombres · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/echantillonnage-fluctuation-grands-nombres.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Échantillonnage, intervalle de fluctuation et loi des grands nombres</p>
+<h1>Échantillonnage, intervalle de fluctuation et loi des grands nombres</h1><p><span class="tag">Niveau</span>Première → Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Une urne contient une proportion <i>p</i> de boules rouges. Chaque « échantillon » est un tirage avec remise de <i>n</i> boules, simulé par l’ordinateur ; on note la fréquence de rouge. Cliquez sur « Tirer 100 échantillons » : chaque point est une fréquence observée. La bande verte est l’intervalle de fluctuation à 95 %.</p><p>Lisez le pourcentage d’échantillons dans la bande. Puis augmentez <i>n</i> (10, 100, 1000…) et observez la largeur de la bande et la dispersion des points. Changez <i>p</i>.</p><div class="lab" data-lab="fre-fluctuation"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel pourcentage des fréquences tombe dans la bande ? Est-ce toujours à peu près le même ?</li><li>Comment la largeur de la bande dépend-elle de <i>n</i> ? Quelle taille d’échantillon faut-il pour la diviser par 2 ?</li><li>Que devient la fréquence observée quand <i>n</i> est très grand ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Soit <i>X</i> ~ B(<i>n</i> ; <i>p</i>) et <i>F</i> = <i>X</i>/<i>n</i> la fréquence. On a E(<i>F</i>) = <i>p</i> et V(<i>F</i>) = <i>p</i>(1 − <i>p</i>)/<i>n</i>. L’<b>intervalle de fluctuation</b> à 95 % (asymptotique) est [<i>p</i> − 1,96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>) ; <i>p</i> + 1,96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>)] : pour <i>n</i> grand, <i>P</i>(<i>F</i> appartient à cet intervalle) ≈ 0,95. <i>(Résultat admis : approximation de la loi binomiale par la loi normale ; en pratique on l’utilise pour <i>n</i> ≥ 30, <i>np</i> ≥ 5, <i>n</i>(1 − <i>p</i>) ≥ 5.)</i></p></div>
+<div class="thm"><p><b>Théorème (inégalité de Bienaymé–Tchebychev et loi des grands nombres).</b> Pour toute variable <i>Y</i> d’espérance <i>m</i> et de variance <i>V</i> et tout <i>δ</i> &gt; 0 : <i>P</i>(|<i>Y</i> − <i>m</i>| ≥ <i>δ</i>) ≤ <i>V</i>/<i>δ</i>². Par conséquent, pour la fréquence <i>F</i> d’un échantillon de taille <i>n</i> : <i>P</i>(|<i>F</i> − <i>p</i>| ≥ <i>δ</i>) ≤ <i>p</i>(1 − <i>p</i>)/(<i>nδ</i>²) ≤ 1/(4<i>nδ</i>²) → 0 quand <i>n</i> → +∞.</p></div>
+<p><b>Preuve.</b> V = Σ<i>p<sub>i</sub></i>(<i>y<sub>i</sub></i> − <i>m</i>)² ≥ Σ<sub>|<i>y<sub>i</sub></i>−<i>m</i>|≥<i>δ</i></sub> <i>p<sub>i</sub></i>(<i>y<sub>i</sub></i> − <i>m</i>)² ≥ <i>δ</i>² Σ<sub>|<i>y<sub>i</sub></i>−<i>m</i>|≥<i>δ</i></sub> <i>p<sub>i</sub></i> = <i>δ</i>² <i>P</i>(|<i>Y</i> − <i>m</i>| ≥ <i>δ</i>). Pour <i>F</i> on applique l’inégalité avec V(<i>F</i>) = <i>p</i>(1 − <i>p</i>)/<i>n</i> (variance de <i>X</i> = <i>np</i>(1 − <i>p</i>), puis V(<i>X</i>/<i>n</i>) = V(<i>X</i>)/<i>n</i>²) et <i>p</i>(1 − <i>p</i>) ≤ 1/4. ∎</p>
+<p><b>Interprétation.</b> La largeur de l’intervalle est proportionnelle à 1/√<i>n</i> : quadrupler <i>n</i> divise la largeur par 2. Et quelle que soit la précision <i>δ</i> demandée, la probabilité que la fréquence s’en écarte tend vers 0 : c’est la <b>loi (faible) des grands nombres</b>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Pour <i>p</i> = 0,5 et <i>n</i> = 100, donner l’intervalle de fluctuation à 95 %.</p><details><summary>Voir la solution</summary><p>√(0,5 × 0,5/100) = 0,05 ; 1,96 × 0,05 = 0,098. Intervalle : <b>[0,402 ; 0,598]</b>.</p></details></div><div class="ex"><p>Une pièce est lancée 1000 fois et donne 540 « pile ». Au seuil de 95 %, peut-on rejeter l’hypothèse que la pièce est équilibrée ?</p><details><summary>Voir la solution</summary><p>Sous l’hypothèse <i>p</i> = 0,5 : 1,96√(0,25/1000) ≈ 0,031, intervalle <b>[0,469 ; 0,531]</b>. La fréquence observée 0,54 est à l’extérieur : on <b>rejette</b> l’hypothèse avec un risque d’environ 5 % de se tromper (si la pièce est équilibrée, on a quand même environ 5 % de chances de sortir de l’intervalle).</p></details></div><div class="ex"><p>D’après Bienaymé–Tchebychev, quelle taille <i>n</i> garantit que la fréquence d’un échantillon s’écarte de <i>p</i> de moins de 0,05 avec une probabilité d’au moins 0,95 ?</p><details><summary>Voir la solution</summary><p>On veut <i>P</i>(|<i>F</i> − <i>p</i>| ≥ 0,05) ≤ 0,05. Il suffit que 1/(4<i>n</i> × 0,05²) ≤ 0,05, soit <i>n</i> ≥ 1/(4 × 0,0025 × 0,05) = <b>2000</b>. (L’intervalle de fluctuation donnerait <i>n</i> ≈ 385 pour <i>p</i> = 0,5 : Tchebychev est sûr mais pessimiste.)</p></details></div><div class="ex"><p>Lors d’un sondage de 1000 personnes, 620 soutiennent une proposition. Le résultat est-il compatible avec une proportion réelle <i>p</i> = 0,6 dans la population ?</p><details><summary>Voir la solution</summary><p>1,96√(0,6 × 0,4/1000) ≈ 0,0304, intervalle <b>[0,570 ; 0,630]</b>. La fréquence 0,62 est à l’intérieur : le résultat est <b>compatible</b> avec <i>p</i> = 0,6.</p></details></div><div class="ex"><p>De quel facteur faut-il multiplier la taille de l’échantillon pour que la largeur de l’intervalle de fluctuation soit divisée par 3 ?</p><details><summary>Voir la solution</summary><p>La largeur est 2 × 1,96√(<i>p</i>(1 − <i>p</i>)/<i>n</i>), proportionnelle à 1/√<i>n</i>. Pour la diviser par 3 il faut √<i>n</i> multiplié par 3, donc <i>n</i> multiplié par <b>9</b>. (Vérifiez sur la figure : <i>n</i> = 100 puis <i>n</i> = 900.)</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

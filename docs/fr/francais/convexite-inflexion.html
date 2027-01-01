@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convexité et points d’inflexion · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/convexite-inflexion.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Convexité et points d’inflexion</p>
+<h1>Convexité et points d’inflexion</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i> et déplacez <i>x</i><sub>0</sub> de gauche à droite. Suivez la tangente, le signe de <i>f</i>″(<i>x</i><sub>0</sub>) et la position locale de la courbe par rapport à la tangente.</p><p>Repérez les cercles creux (points d’inflexion) : que se passe-t-il pour la tangente lorsque <i>x</i><sub>0</sub> les traverse ? Refaites l’expérience avec les autres fonctions.</p><div class="lab" data-lab="fre-convexite"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand la courbe est-elle au-dessus de ses tangentes ? Quel est alors le signe de <i>f</i>″ ?</li><li>Que se passe-t-il exactement en un point d’inflexion ?</li><li><i>f</i>″(<i>x</i><sub>0</sub>) = 0 suffit-il pour avoir un point d’inflexion ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Une fonction <i>f</i> est <b>convexe</b> sur un intervalle <i>I</i> si, pour tous <i>a</i>, <i>b</i> de <i>I</i> et tout <i>t</i> ∈ [0 ; 1], <i>f</i>((1 − <i>t</i>)<i>a</i> + <i>tb</i>) ≤ (1 − <i>t</i>)<i>f</i>(<i>a</i>) + <i>t f</i>(<i>b</i>) (la courbe est sous ses cordes). Elle est <b>concave</b> si −<i>f</i> est convexe. Un <b>point d’inflexion</b> est un point où la courbe passe de convexe à concave (ou inversement).</p></div>
+<div class="thm"><p><b>Théorème.</b> Soit <i>f</i> deux fois dérivable sur <i>I</i>. Si <i>f</i>″ ≥ 0 sur <i>I</i>, alors <i>f</i> est au-dessus de chacune de ses tangentes sur <i>I</i>, et <i>f</i> est convexe. Si <i>f</i>″ s’annule en changeant de signe en <i>c</i>, alors le point d’abscisse <i>c</i> est un point d’inflexion.</p></div>
+<p><b>Preuve.</b> Soit <i>a</i> ∈ <i>I</i> et <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>) − <i>f</i>′(<i>a</i>)(<i>x</i> − <i>a</i>) (écart à la tangente en <i>a</i>). Alors <i>g</i>′(<i>x</i>) = <i>f</i>′(<i>x</i>) − <i>f</i>′(<i>a</i>). Comme <i>f</i>″ ≥ 0, <i>f</i>′ est croissante : <i>g</i>′ ≤ 0 pour <i>x</i> ≤ <i>a</i> et <i>g</i>′ ≥ 0 pour <i>x</i> ≥ <i>a</i>. Donc <i>g</i> a un minimum en <i>a</i>, où <i>g</i>(<i>a</i>) = 0 : <i>g</i> ≥ 0, c’est-à-dire <i>f</i>(<i>x</i>) ≥ <i>T<sub>a</sub></i>(<i>x</i>) où <i>T<sub>a</sub></i> est la tangente en <i>a</i>.</p>
+<p>Convexité : soient <i>a</i> &lt; <i>b</i>, <i>t</i> ∈ [0 ; 1], <i>c</i> = (1 − <i>t</i>)<i>a</i> + <i>tb</i> et <i>T</i> = <i>T<sub>c</sub></i>. Alors <i>f</i>(<i>a</i>) ≥ <i>T</i>(<i>a</i>) et <i>f</i>(<i>b</i>) ≥ <i>T</i>(<i>b</i>), donc (1 − <i>t</i>)<i>f</i>(<i>a</i>) + <i>t f</i>(<i>b</i>) ≥ (1 − <i>t</i>)<i>T</i>(<i>a</i>) + <i>t T</i>(<i>b</i>) = <i>T</i>(<i>c</i>) car <i>T</i> est affine, et <i>T</i>(<i>c</i>) = <i>f</i>(<i>c</i>). ∎</p>
+<p>Pour l’inflexion : si <i>f</i>″ change de signe en <i>c</i>, la courbe passe de convexe à concave (ou inversement) en <i>c</i> par ce qui précède appliqué à <i>f</i> et −<i>f</i> ; la tangente en <i>c</i> est alors au-dessous de la courbe d’un côté et au-dessus de l’autre : <b>elle traverse la courbe</b>. ∎</p>
+<p><b>Attention.</b> <i>f</i>″(<i>c</i>) = 0 ne suffit pas : <i>f</i>(<i>x</i>) = <i>x</i>⁴ a <i>f</i>″(0) = 0 mais <i>f</i>″ = 12<i>x</i>² ≥ 0 ne change pas de signe ; pas d’inflexion.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Étudier la convexité de <i>f</i>(<i>x</i>) = <i>x</i>³ − 6<i>x</i>² + 5 et trouver son point d’inflexion.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = 3<i>x</i>² − 12<i>x</i>, <i>f</i>″(<i>x</i>) = 6<i>x</i> − 12 = 6(<i>x</i> − 2). <i>f</i>″ &lt; 0 sur ]−∞ ; 2[ : <i>f</i> concave ; <i>f</i>″ &gt; 0 sur ]2 ; +∞[ : <i>f</i> convexe. <i>f</i>″ change de signe en 2 : point d’inflexion <b>(2 ; −11)</b> car <i>f</i>(2) = 8 − 24 + 5 = −11.</p></details></div><div class="ex"><p>Montrer que <i>f</i>(<i>x</i>) = e<sup>−<i>x</i>²</sup> a deux points d’inflexion et les déterminer.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = −2<i>x</i> e<sup>−<i>x</i>²</sup>, <i>f</i>″(<i>x</i>) = (−2 + 4<i>x</i>²) e<sup>−<i>x</i>²</sup>. Comme e<sup>−<i>x</i>²</sup> &gt; 0, le signe de <i>f</i>″ est celui de 4<i>x</i>² − 2, qui s’annule en changeant de signe en <b>±1/√2</b> (≈ ±0,707) : <i>f</i> est convexe pour |<i>x</i>| &gt; 1/√2 et concave entre. Les points d’inflexion sont (±1/√2 ; e<sup>−1/2</sup>).</p></details></div><div class="ex"><p>Montrer que ln est concave sur ]0 ; +∞[, puis que pour <i>a</i>, <i>b</i> &gt; 0 : √(<i>ab</i>) ≤ (<i>a</i> + <i>b</i>)/2.</p><details><summary>Voir la solution</summary><p>ln′(<i>x</i>) = 1/<i>x</i>, ln″(<i>x</i>) = −1/<i>x</i>² &lt; 0 : ln est concave. Avec <i>t</i> = 1/2 dans la définition (sens inversé pour une fonction concave) : ln((<i>a</i> + <i>b</i>)/2) ≥ (ln <i>a</i> + ln <i>b</i>)/2 = ln √(<i>ab</i>). Comme ln est croissante, <b>(<i>a</i> + <i>b</i>)/2 ≥ √(<i>ab</i>)</b>.</p></details></div><div class="ex"><p>Montrer que <i>f</i>(<i>x</i>) = <i>x</i>⁴ n’a aucun point d’inflexion bien que <i>f</i>″(0) = 0.</p><details><summary>Voir la solution</summary><p><i>f</i>″(<i>x</i>) = 12<i>x</i>² ≥ 0 pour tout <i>x</i> : <i>f</i>″ s’annule en 0 sans changer de signe. <i>f</i> est convexe sur ℝ, la tangente en 0 (l’axe des abscisses) reste sous la courbe : <b>pas d’inflexion</b>.</p></details></div><div class="ex"><p>En utilisant la convexité de exp, montrer que e<sup><i>x</i></sup> ≥ <i>x</i> + 1 pour tout réel <i>x</i>.</p><details><summary>Voir la solution</summary><p>exp″ = exp &gt; 0 : exp est convexe sur ℝ, donc au-dessus de sa tangente en 0. Cette tangente a pour équation <i>y</i> = exp(0) + exp′(0)(<i>x</i> − 0) = 1 + <i>x</i>. D’où <b>e<sup><i>x</i></sup> ≥ 1 + <i>x</i></b>, avec égalité seulement en 0.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

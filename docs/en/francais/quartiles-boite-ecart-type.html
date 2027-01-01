@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quartiles, box plots and standard deviation · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/quartiles-boite-ecart-type.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Quartiles, box plots and standard deviation</p>
+<h1>Quartiles, box plots and standard deviation</h1><p><span class="tag">Level</span>Year 10 (Seconde)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A series of 12 values is shown as dots and as a box plot: the whiskers go from the minimum to the maximum, the box from <i>Q</i>₁ to <i>Q</i>₃, the thick bar is the median. The green triangle is the mean, the green dashes are the interval mean ± σ.</p><p>Change the series, then move the slider for the largest value. Which quantities move? Which stay fixed?</p><div class="lab" data-lab="frd-boite"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What share of the series lies inside the box?</li><li>Does an extreme value change the median or the mean more? The interquartile range or the standard deviation?</li><li>Can two series with the same mean have very different standard deviations?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definitions.</b> For <i>n</i> values sorted in increasing order: the <b>median</b> splits the series into two halves; the <b>first quartile</b> <i>Q</i>₁ is the smallest value of the series such that at least 25% of the values are less than or equal to it; <i>Q</i>₃ is the smallest value such that at least 75% of the values are less than or equal to it. The <b>interquartile range</b> is <i>Q</i>₃ − <i>Q</i>₁. The <b>variance</b> is <i>V</i> = (1/<i>n</i>) Σ (<i>x<sub>i</sub></i> − <i>m</i>)² and the <b>standard deviation</b> σ = √<i>V</i>, where <i>m</i> is the mean.</p></div>
+<div class="thm"><p><b>Theorem.</b></p><ol><li><i>Q</i>₁ is the value of rank ⌈<i>n</i>/4⌉ and <i>Q</i>₃ the value of rank ⌈3<i>n</i>/4⌉; more than 50% of the values lie in [<i>Q</i>₁, <i>Q</i>₃].</li><li><i>V</i> = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − <i>m</i>².</li><li>If <i>y<sub>i</sub></i> = <i>a x<sub>i</sub></i> + <i>b</i>, the mean becomes <i>am</i> + <i>b</i> and the standard deviation |<i>a</i>|σ.</li></ol></div>
+<p><b>Proof.</b> (1) The rank <i>k</i> is the least integer with <i>k</i>/<i>n</i> ≥ 1/4, i.e. <i>k</i> = ⌈<i>n</i>/4⌉; same for 3/4. Values strictly below <i>Q</i>₁ have ranks &lt; ⌈<i>n</i>/4⌉: their share is &lt; 25%. Values strictly above <i>Q</i>₃ are at most 25%. So values outside [<i>Q</i>₁, <i>Q</i>₃] are &lt; 25% + 25% = 50%, and more than 50% are inside the box.</p>
+<p>(2) (1/<i>n</i>) Σ (<i>x<sub>i</sub></i> − <i>m</i>)² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − 2<i>m</i> · (1/<i>n</i>) Σ <i>x<sub>i</sub></i> + <i>m</i>² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − 2<i>m</i>² + <i>m</i>² = (1/<i>n</i>) Σ <i>x<sub>i</sub></i>² − <i>m</i>².</p>
+<p>(3) The mean of the <i>y<sub>i</sub></i> is <i>am</i> + <i>b</i> (linearity). Then <i>y<sub>i</sub></i> − (<i>am</i> + <i>b</i>) = <i>a</i>(<i>x<sub>i</sub></i> − <i>m</i>), so the variance is <i>a</i>²<i>V</i> and the standard deviation √(<i>a</i>²<i>V</i>) = |<i>a</i>|σ. ∎</p>
+<p><b>Reading.</b> The median and quartiles are <i>robust</i>: they do not change when the largest value grows. The mean and standard deviation are not.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Series: 3, 5, 6, 8, 9, 12, 14, 15, 17, 20. Find the median, <i>Q</i>₁, <i>Q</i>₃ and the interquartile range.</p><details><summary>Show the solution</summary><p><i>n</i> = 10. Median: (9 + 12)/2 = <b>10.5</b>. <i>Q</i>₁: rank ⌈2.5⌉ = 3, so <b>6</b>. <i>Q</i>₃: rank ⌈7.5⌉ = 8, so <b>15</b>. Interquartile range: 15 − 6 = <b>9</b>.</p></details></div><div class="ex"><p>Compute the mean and standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.</p><details><summary>Show the solution</summary><p>Sum = 40, <i>m</i> = 5. Sum of squares = 4 + 16 + 16 + 16 + 25 + 25 + 49 + 81 = 232, so <i>V</i> = 232/8 − 25 = 29 − 25 = 4 and σ = <b>2</b>.</p></details></div><div class="ex"><p>Two classes have the same mean 12: class <i>A</i> has marks 11, 12, 12, 13; class <i>B</i> has 4, 10, 14, 20. Compare their standard deviations and comment.</p><details><summary>Show the solution</summary><p>Class <i>A</i>: <i>V</i> = (1 + 0 + 0 + 1)/4 = 0.5, σ<sub><i>A</i></sub> = √0.5 ≈ <b>0.71</b>. Class <i>B</i>: <i>V</i> = (64 + 4 + 4 + 64)/4 = 34, σ<sub><i>B</i></sub> = √34 ≈ <b>5.83</b>. Same mean, but the marks of <i>B</i> are far more spread out.</p></details></div><div class="ex"><p>Temperatures in °C have mean 20 and standard deviation 3. Give the mean and standard deviation in °F, given <i>F</i> = 1.8 <i>C</i> + 32.</p><details><summary>Show the solution</summary><p>By theorem (3) with <i>a</i> = 1.8 and <i>b</i> = 32: mean = 1.8 × 20 + 32 = <b>68 °F</b>; standard deviation = 1.8 × 3 = <b>5.4 °F</b> (the shift <i>b</i> does not change the spread).</p></details></div><div class="ex"><p>The series 3, 4, 5, 6, 7 receives a sixth value, 100. Compare the mean, median, <i>Q</i>₁, <i>Q</i>₃ before and after.</p><details><summary>Show the solution</summary><p>Before: mean 5, median 5, <i>Q</i>₁ = rank ⌈1.25⌉ = 2: 4; <i>Q</i>₃ = rank ⌈3.75⌉ = 4: 6. After (<i>n</i> = 6): mean = 125/6 ≈ <b>20.8</b>; median = (5 + 6)/2 = <b>5.5</b>; <i>Q</i>₁ = rank ⌈1.5⌉ = 2: <b>4</b>; <i>Q</i>₃ = rank ⌈4.5⌉ = 5: <b>7</b>. The mean is multiplied by more than 4; the median and quartiles hardly move.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
