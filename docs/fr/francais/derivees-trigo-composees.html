@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dérivées de sin, cos et des fonctions composées · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/derivees-trigo-composees.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Dérivées de sin, cos et des fonctions composées</p>
+<h1>Dérivées de sin, cos et des fonctions composées</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez <i>f</i>(<i>x</i>) = sin <i>x</i>, déplacez <i>x</i><sub>0</sub> et regardez la tangente. Lisez la pente numérique (calculée avec un tout petit <i>h</i>) et comparez-la à la valeur de la formule. Essayez ensuite cos <i>x</i>.</p><p>Passez à sin(<i>ax</i> + <i>b</i>) : faites varier <i>a</i> puis <i>b</i>. Que devient la pente en <i>x</i><sub>0</sub> ? Regardez aussi (<i>ax</i> + <i>b</i>)³.</p><div class="lab" data-lab="fre-derivee"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle fonction donne la pente de sin ? celle de cos ? (Regardez où la tangente est horizontale.)</li><li>Quand on remplace <i>x</i> par <i>ax</i> + <i>b</i>, par quel facteur la pente est-elle multipliée ? Le décalage <i>b</i> joue-t-il un rôle ?</li><li>Peut-on deviner la dérivée de (<i>ax</i> + <i>b</i>)³ ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Les fonctions sin et cos sont dérivables sur ℝ et sin′ = cos, cos′ = −sin.</p></div>
+<p><b>Preuve.</b> On admet lim<sub><i>h</i>→0</sub> sin <i>h</i>/<i>h</i> = 1 (elle découle de sin <i>h</i> &lt; <i>h</i> &lt; tan <i>h</i> pour 0 &lt; <i>h</i> &lt; π/2, inégalité d’aires sur le cercle trigonométrique). Alors (cos <i>h</i> − 1)/<i>h</i> = −sin²<i>h</i> / (<i>h</i>(1 + cos <i>h</i>)) = −(sin <i>h</i>/<i>h</i>) × sin <i>h</i>/(1 + cos <i>h</i>) → −1 × 0 = 0. Avec les formules d’addition : (sin(<i>x</i> + <i>h</i>) − sin <i>x</i>)/<i>h</i> = sin <i>x</i> · (cos <i>h</i> − 1)/<i>h</i> + cos <i>x</i> · sin <i>h</i>/<i>h</i> → cos <i>x</i>. De même (cos(<i>x</i> + <i>h</i>) − cos <i>x</i>)/<i>h</i> = cos <i>x</i> · (cos <i>h</i> − 1)/<i>h</i> − sin <i>x</i> · sin <i>h</i>/<i>h</i> → −sin <i>x</i>. ∎</p>
+<div class="thm"><p><b>Théorème (composée).</b> Si <i>u</i> est dérivable en <i>x</i> et <i>g</i> dérivable en <i>u</i>(<i>x</i>), alors <i>g</i>∘<i>u</i> est dérivable en <i>x</i> et (<i>g</i>∘<i>u</i>)′(<i>x</i>) = <i>u</i>′(<i>x</i>) × <i>g</i>′(<i>u</i>(<i>x</i>)). En particulier :</p><ul><li>(<i>g</i>(<i>ax</i> + <i>b</i>))′ = <i>a</i> <i>g</i>′(<i>ax</i> + <i>b</i>) ;</li><li>(sin <i>u</i>)′ = <i>u</i>′ cos <i>u</i>, (cos <i>u</i>)′ = −<i>u</i>′ sin <i>u</i>, (<i>u<sup>n</sup></i>)′ = <i>n u</i>′ <i>u</i><sup><i>n</i>−1</sup>, (e<sup><i>u</i></sup>)′ = <i>u</i>′ e<sup><i>u</i></sup>, (√<i>u</i>)′ = <i>u</i>′/(2√<i>u</i>) (où <i>u</i> &gt; 0).</li></ul></div>
+<p><b>Esquisse de preuve</b> (non rigoureuse : on suppose <i>u</i>(<i>x</i> + <i>h</i>) ≠ <i>u</i>(<i>x</i>) pour <i>h</i> petit non nul ; le cas général demande une écriture avec un développement limité du premier ordre). Posons <i>k</i> = <i>u</i>(<i>x</i> + <i>h</i>) − <i>u</i>(<i>x</i>) ; alors <i>k</i> → 0 avec <i>h</i> et <br>(<i>g</i>(<i>u</i>(<i>x</i> + <i>h</i>)) − <i>g</i>(<i>u</i>(<i>x</i>)))/<i>h</i> = [(<i>g</i>(<i>u</i>(<i>x</i>) + <i>k</i>) − <i>g</i>(<i>u</i>(<i>x</i>)))/<i>k</i>] × [<i>k</i>/<i>h</i>] → <i>g</i>′(<i>u</i>(<i>x</i>)) × <i>u</i>′(<i>x</i>). Les formules particulières s’en déduisent en prenant <i>g</i> = sin, cos, <i>t</i> ↦ <i>t<sup>n</sup></i>, exp, √.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dériver <i>f</i>(<i>x</i>) = sin(3<i>x</i> − 1) et calculer <i>f</i>′(1/3).</p><details><summary>Voir la solution</summary><p><i>u</i>(<i>x</i>) = 3<i>x</i> − 1, <i>u</i>′ = 3 : <i>f</i>′(<i>x</i>) = 3 cos(3<i>x</i> − 1). En <i>x</i> = 1/3 : 3 cos 0 = <b>3</b>.</p></details></div><div class="ex"><p>Dériver <i>f</i>(<i>x</i>) = cos²<i>x</i> puis <i>g</i>(<i>x</i>) = e<sup>sin <i>x</i></sup>. Donner l’équation de la tangente à la courbe de <i>g</i> en 0.</p><details><summary>Voir la solution</summary><p><i>f</i> = <i>u</i>² avec <i>u</i> = cos : <i>f</i>′ = 2 cos <i>x</i> × (−sin <i>x</i>) = <b>−sin 2<i>x</i></b>. <i>g</i> = e<sup><i>u</i></sup> avec <i>u</i> = sin : <i>g</i>′(<i>x</i>) = cos <i>x</i> · e<sup>sin <i>x</i></sup>. <i>g</i>(0) = e⁰ = 1 et <i>g</i>′(0) = 1 × 1 = 1 : tangente <b><i>y</i> = <i>x</i> + 1</b>.</p></details></div><div class="ex"><p>Étudier les variations de <i>f</i>(<i>x</i>) = sin <i>x</i> + cos <i>x</i> sur [0 ; 2π] et donner ses extremums.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = cos <i>x</i> − sin <i>x</i> = 0 ⇔ tan <i>x</i> = 1 (ou cos <i>x</i> = sin <i>x</i>) ⇔ <i>x</i> = π/4 ou 5π/4 sur [0 ; 2π]. On a <i>f</i>′(0) = 1 &gt; 0, <i>f</i>′(π) = −1 &lt; 0, <i>f</i>′(3π/2) = 0 − (−1) = 1 &gt; 0 : <i>f</i> croît sur [0 ; π/4], décroît sur [π/4 ; 5π/4], croît sur [5π/4 ; 2π]. <i>f</i>(π/4) = √2/2 + √2/2 = <b>√2</b> (maximum) et <i>f</i>(5π/4) = <b>−√2</b> (minimum).</p></details></div><div class="ex"><p>Soit <i>f</i>(<i>x</i>) = <i>x</i> − sin <i>x</i>. Montrer que sin <i>x</i> ≤ <i>x</i> pour tout <i>x</i> ≥ 0.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = 1 − cos <i>x</i> ≥ 0 car cos <i>x</i> ≤ 1 : <i>f</i> est croissante sur [0 ; +∞[. Comme <i>f</i>(0) = 0, on a <i>f</i>(<i>x</i>) ≥ 0, c’est-à-dire <b>sin <i>x</i> ≤ <i>x</i></b> pour <i>x</i> ≥ 0.</p></details></div><div class="ex"><p>Dériver <i>f</i>(<i>x</i>) = √(1 + sin²<i>x</i>) et <i>g</i>(<i>x</i>) = (2<i>x</i> + 1)⁴ cos(<i>x</i>²).</p><details><summary>Voir la solution</summary><p>Pour <i>f</i> : <i>u</i> = 1 + sin²<i>x</i> &gt; 0, <i>u</i>′ = 2 sin <i>x</i> cos <i>x</i> = sin 2<i>x</i>, donc <i>f</i>′(<i>x</i>) = sin 2<i>x</i> / (2√(1 + sin²<i>x</i>)). Pour <i>g</i>, produit <i>pq</i> avec <i>p</i> = (2<i>x</i> + 1)⁴ (<i>p</i>′ = 8(2<i>x</i> + 1)³) et <i>q</i> = cos(<i>x</i>²) (<i>q</i>′ = −2<i>x</i> sin(<i>x</i>²)) : <b><i>g</i>′(<i>x</i>) = 8(2<i>x</i> + 1)³ cos(<i>x</i>²) − 2<i>x</i>(2<i>x</i> + 1)⁴ sin(<i>x</i>²)</b>.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convexity and inflection points · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/convexite-inflexion.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Convexity and inflection points</p>
+<h1>Convexity and inflection points</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i> and move <i>x</i><sub>0</sub> from left to right. Follow the tangent, the sign of <i>f</i>″(<i>x</i><sub>0</sub>) and the local position of the curve relative to the tangent.</p><p>Spot the hollow circles (inflection points): what happens to the tangent as <i>x</i><sub>0</sub> crosses them? Repeat with the other functions.</p><div class="lab" data-lab="fre-convexite"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When is the curve above its tangents? What is the sign of <i>f</i>″ then?</li><li>What exactly happens at an inflection point?</li><li>Is <i>f</i>″(<i>x</i><sub>0</sub>) = 0 enough for an inflection point?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> A function <i>f</i> is <b>convex</b> on an interval <i>I</i> if for all <i>a</i>, <i>b</i> in <i>I</i> and all <i>t</i> ∈ [0, 1], <i>f</i>((1 − <i>t</i>)<i>a</i> + <i>tb</i>) ≤ (1 − <i>t</i>)<i>f</i>(<i>a</i>) + <i>t f</i>(<i>b</i>) (the graph lies below its chords). It is <b>concave</b> if −<i>f</i> is convex. An <b>inflection point</b> is a point where the graph changes from convex to concave (or the reverse).</p></div>
+<div class="thm"><p><b>Theorem.</b> Let <i>f</i> be twice differentiable on <i>I</i>. If <i>f</i>″ ≥ 0 on <i>I</i>, then <i>f</i> lies above each of its tangents on <i>I</i>, and <i>f</i> is convex. If <i>f</i>″ vanishes and changes sign at <i>c</i>, then the point with abscissa <i>c</i> is an inflection point.</p></div>
+<p><b>Proof.</b> Let <i>a</i> ∈ <i>I</i> and <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>) − <i>f</i>′(<i>a</i>)(<i>x</i> − <i>a</i>) (gap to the tangent at <i>a</i>). Then <i>g</i>′(<i>x</i>) = <i>f</i>′(<i>x</i>) − <i>f</i>′(<i>a</i>). Since <i>f</i>″ ≥ 0, <i>f</i>′ is increasing: <i>g</i>′ ≤ 0 for <i>x</i> ≤ <i>a</i> and <i>g</i>′ ≥ 0 for <i>x</i> ≥ <i>a</i>. So <i>g</i> has a minimum at <i>a</i>, where <i>g</i>(<i>a</i>) = 0: <i>g</i> ≥ 0, i.e. <i>f</i>(<i>x</i>) ≥ <i>T<sub>a</sub></i>(<i>x</i>) where <i>T<sub>a</sub></i> is the tangent at <i>a</i>.</p>
+<p>Convexity: let <i>a</i> &lt; <i>b</i>, <i>t</i> ∈ [0, 1], <i>c</i> = (1 − <i>t</i>)<i>a</i> + <i>tb</i> and <i>T</i> = <i>T<sub>c</sub></i>. Then <i>f</i>(<i>a</i>) ≥ <i>T</i>(<i>a</i>) and <i>f</i>(<i>b</i>) ≥ <i>T</i>(<i>b</i>), so (1 − <i>t</i>)<i>f</i>(<i>a</i>) + <i>t f</i>(<i>b</i>) ≥ (1 − <i>t</i>)<i>T</i>(<i>a</i>) + <i>t T</i>(<i>b</i>) = <i>T</i>(<i>c</i>) because <i>T</i> is affine, and <i>T</i>(<i>c</i>) = <i>f</i>(<i>c</i>). ∎</p>
+<p>For the inflection: if <i>f</i>″ changes sign at <i>c</i>, the graph switches between convex and concave at <i>c</i> by the above applied to <i>f</i> and −<i>f</i>; the tangent at <i>c</i> is then below the curve on one side and above it on the other: <b>it crosses the curve</b>. ∎</p>
+<p><b>Warning.</b> <i>f</i>″(<i>c</i>) = 0 is not enough: <i>f</i>(<i>x</i>) = <i>x</i>⁴ has <i>f</i>″(0) = 0 but <i>f</i>″ = 12<i>x</i>² ≥ 0 does not change sign; no inflection.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Study the convexity of <i>f</i>(<i>x</i>) = <i>x</i>³ − 6<i>x</i>² + 5 and find its inflection point.</p><details><summary>Show the solution</summary><p><i>f</i>′(<i>x</i>) = 3<i>x</i>² − 12<i>x</i>, <i>f</i>″(<i>x</i>) = 6<i>x</i> − 12 = 6(<i>x</i> − 2). <i>f</i>″ &lt; 0 on ]−∞, 2[: concave; <i>f</i>″ &gt; 0 on ]2, +∞[: convex. <i>f</i>″ changes sign at 2: inflection point <b>(2, −11)</b> since <i>f</i>(2) = 8 − 24 + 5 = −11.</p></details></div><div class="ex"><p>Show that <i>f</i>(<i>x</i>) = e<sup>−<i>x</i>²</sup> has two inflection points and find them.</p><details><summary>Show the solution</summary><p><i>f</i>′(<i>x</i>) = −2<i>x</i> e<sup>−<i>x</i>²</sup>, <i>f</i>″(<i>x</i>) = (−2 + 4<i>x</i>²) e<sup>−<i>x</i>²</sup>. Since e<sup>−<i>x</i>²</sup> &gt; 0, <i>f</i>″ has the sign of 4<i>x</i>² − 2, which vanishes and changes sign at <b>±1/√2</b> (≈ ±0.707): <i>f</i> is convex for |<i>x</i>| &gt; 1/√2 and concave in between. The inflection points are (±1/√2, e<sup>−1/2</sup>).</p></details></div><div class="ex"><p>Show that ln is concave on ]0, +∞[, then that for <i>a</i>, <i>b</i> &gt; 0: √(<i>ab</i>) ≤ (<i>a</i> + <i>b</i>)/2.</p><details><summary>Show the solution</summary><p>ln′(<i>x</i>) = 1/<i>x</i>, ln″(<i>x</i>) = −1/<i>x</i>² &lt; 0: ln is concave. Taking <i>t</i> = 1/2 in the definition (inequality reversed for a concave function): ln((<i>a</i> + <i>b</i>)/2) ≥ (ln <i>a</i> + ln <i>b</i>)/2 = ln √(<i>ab</i>). Since ln is increasing, <b>(<i>a</i> + <i>b</i>)/2 ≥ √(<i>ab</i>)</b>.</p></details></div><div class="ex"><p>Show that <i>f</i>(<i>x</i>) = <i>x</i>⁴ has no inflection point although <i>f</i>″(0) = 0.</p><details><summary>Show the solution</summary><p><i>f</i>″(<i>x</i>) = 12<i>x</i>² ≥ 0 for all <i>x</i>: <i>f</i>″ vanishes at 0 without changing sign. <i>f</i> is convex on ℝ and the tangent at 0 (the <i>x</i>-axis) stays below the curve: <b>no inflection</b>.</p></details></div><div class="ex"><p>Using the convexity of exp, show that e<sup><i>x</i></sup> ≥ <i>x</i> + 1 for every real <i>x</i>.</p><details><summary>Show the solution</summary><p>exp″ = exp &gt; 0: exp is convex on ℝ, hence above its tangent at 0. That tangent is <i>y</i> = exp(0) + exp′(0)(<i>x</i> − 0) = 1 + <i>x</i>. Therefore <b>e<sup><i>x</i></sup> ≥ 1 + <i>x</i></b>, with equality only at 0.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

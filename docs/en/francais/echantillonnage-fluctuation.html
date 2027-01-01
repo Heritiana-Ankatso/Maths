@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sampling and fluctuation · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/echantillonnage-fluctuation.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Sampling and fluctuation</p>
+<h1>Sampling and fluctuation</h1><p><span class="tag">Level</span>Year 10 (Seconde)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>We draw 100 samples of size <i>n</i> from a population in which the proportion with some trait is <i>p</i>. Each dot is the frequency observed in one sample. The green band is the interval [<i>p</i> − 1/√<i>n</i>, <i>p</i> + 1/√<i>n</i>].</p><p>Change <i>n</i> (25, 100, 400, 1600) and <i>p</i>, click “Simulate” several times and note how many samples fall in the band.</p><div class="lab" data-lab="frd-echantillon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>As <i>n</i> grows, what happens to the width of the cloud of dots?</li><li>How many samples out of 100 fall outside the band, typically?</li><li>If an observed frequency is outside the band, what can you think of the assumed value of <i>p</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Property (partly accepted).</b> If <i>p</i> ∈ [0.2, 0.8] and <i>n</i> ≥ 25, the frequency <i>f</i> of a random sample of size <i>n</i> lies in <i>I</i> = [<i>p</i> − 1/√<i>n</i>, <i>p</i> + 1/√<i>n</i>] with probability at least 0.95. <i>I</i> is a <b>95% fluctuation interval</b>.</p></div>
+<div class="thm"><p><b>Decision rule.</b> Assume the proportion is <i>p</i>. If the observed frequency <i>f</i> is outside <i>I</i>, <b>reject</b> the assumption (with an error risk of about 5%); otherwise do not reject it, which does not prove it true.</p></div>
+<div class="thm"><p><b>Estimation.</b> If <i>f</i> is the observed frequency, [<i>f</i> − 1/√<i>n</i>, <i>f</i> + 1/√<i>n</i>] is a <b>confidence interval</b> for <i>p</i> at level 95% (at least).</p></div>
+<p><b>Explanation.</b> For large <i>n</i> the binomial law is close to a normal law with standard deviation √(<i>p</i>(1 − <i>p</i>)/<i>n</i>), and 95% of the frequencies are within 1.96 standard deviations of <i>p</i> (accepted at this level). Now <i>p</i>(1 − <i>p</i>) ≤ 1/4 (because 1/4 − <i>p</i>(1 − <i>p</i>) = (<i>p</i> − 1/2)² ≥ 0), so 1.96 √(<i>p</i>(1 − <i>p</i>)/<i>n</i>) ≤ 1.96 × 1/(2√<i>n</i>) = 0.98/√<i>n</i> &lt; 1/√<i>n</i>: the proposed interval is slightly wider than the 1.96 σ interval, so its probability is at least 0.95. For the estimation: <i>f</i> ∈ [<i>p</i> − 1/√<i>n</i>, <i>p</i> + 1/√<i>n</i>] ⇔ <i>p</i> ∈ [<i>f</i> − 1/√<i>n</i>, <i>f</i> + 1/√<i>n</i>], two ways of writing |<i>f</i> − <i>p</i>| ≤ 1/√<i>n</i>.</p>
+<p><b>Consequence.</b> The width 2/√<i>n</i> is halved when <i>n</i> is multiplied by 4: one more decimal of precision needs 100 times more data.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>An urn is said to hold 50% red balls. We draw 100 balls (with replacement): 63 are red. Do we reject the claim?</p><details><summary>Show the solution</summary><p><i>I</i> = [0.5 − 0.1, 0.5 + 0.1] = [0.4, 0.6]. <i>f</i> = 0.63 ∉ <i>I</i>: we <b>reject</b> <i>p</i> = 0.5 (risk about 5%).</p></details></div><div class="ex"><p>A coin is tossed 400 times: 228 heads. Is the coin fair?</p><details><summary>Show the solution</summary><p><i>f</i> = 228/400 = 0.57. <i>I</i> = [0.5 − 1/20, 0.5 + 1/20] = [0.45, 0.55]. 0.57 ∉ <i>I</i>: we suspect the coin is <b>biased</b> (5% level).</p></details></div><div class="ex"><p>A poll of 1,000 people gives 54% in favour. Give a confidence interval. Can we say a majority is in favour?</p><details><summary>Show the solution</summary><p>1/√1000 ≈ 0.0316. Interval: [0.54 − 0.0316, 0.54 + 0.0316] ≈ <b>[0.508, 0.572]</b>. The lower bound exceeds 0.5: with at least 95% confidence, a majority is in favour.</p></details></div><div class="ex"><p>What sample size makes the confidence interval’s half-width at most 0.02?</p><details><summary>Show the solution</summary><p>1/√<i>n</i> ≤ 0.02 ⇔ √<i>n</i> ≥ 50 ⇔ <i>n</i> ≥ <b>2,500</b>.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

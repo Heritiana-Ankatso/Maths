@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angles, droites parallèles et somme des angles · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/angles-paralleles-somme.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Angles, droites parallèles et somme des angles</p>
+<h1>Angles, droites parallèles et somme des angles</h1><p><span class="tag">Niveau</span>Cinquième → Quatrième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Dans le mode « deux droites et une sécante », choisissez une paire d’angles (<b>correspondants</b>, <b>alternes-internes</b>, <b>co-internes</b>) et faites varier l’angle θ de la sécante. Lisez les deux mesures. Puis inclinez la droite <i>d</i>₂ avec le curseur : que deviennent les mesures ?</p><p>Passez ensuite au mode « triangle et parallèle » : déplacez <i>A</i>, <i>B</i>, <i>C</i> et regardez la somme des trois angles.</p><div class="lab" data-lab="frd-angles"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand <i>d</i>₁ ∥ <i>d</i>₂, quelles paires d’angles sont égales ? lesquelles ont pour somme 180° ?</li><li>Quand <i>d</i>₂ est inclinée, les angles alternes-internes peuvent-ils rester égaux ?</li><li>Quelle est la somme des angles d’un triangle, quels que soient les points <i>A</i>, <i>B</i>, <i>C</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Propriété admise (point de départ).</b> Deux droites coupées par une sécante sont parallèles si et seulement si les angles <b>correspondants</b> sont égaux.</p></div>
+<div class="thm"><p><b>Théorème.</b> Soit une sécante qui coupe <i>d</i>₁ et <i>d</i>₂.</p><ol><li>Si <i>d</i>₁ ∥ <i>d</i>₂, les angles <b>alternes-internes</b> sont égaux et les angles <b>co-internes</b> sont supplémentaires (somme 180°). Réciproquement, si des angles alternes-internes sont égaux, <i>d</i>₁ ∥ <i>d</i>₂.</li><li>La somme des angles d’un triangle est 180°.</li><li>Un angle extérieur d’un triangle est égal à la somme des deux angles intérieurs non adjacents.</li></ol></div>
+<p><b>Preuve.</b> (1) Notons <i>α</i> l’angle alterne-interne situé en <i>P</i><sub>1</sub>, et <i>β</i> son alterne-interne en <i>P</i><sub>2</sub>. L’angle <i>β</i> est <b>opposé par le sommet</b> à un angle <i>γ</i> en <i>P</i><sub>2</sub>, donc <i>β</i> = <i>γ</i>. Or <i>γ</i> et <i>α</i> sont correspondants. Si <i>d</i>₁ ∥ <i>d</i>₂, la propriété admise donne <i>γ</i> = <i>α</i>, donc <i>β</i> = <i>α</i>. Réciproquement, si <i>β</i> = <i>α</i>, alors <i>γ</i> = <i>β</i> = <i>α</i> : les correspondants sont égaux et les droites sont parallèles. Les angles co-internes <i>α</i> et <i>δ</i> : <i>δ</i> et <i>β</i> forment un angle plat, donc <i>δ</i> = 180° − <i>β</i> = 180° − <i>α</i>.</p>
+<p>(2) Soit <i>ABC</i> et la parallèle à (<i>AB</i>) passant par <i>C</i>. Avec la sécante (<i>AC</i>), l’angle que fait cette parallèle avec [<i>CA</i>] (du côté opposé à <i>B</i>) est alterne-interne avec l’angle <i>Â</i> : il vaut <i>Â</i>. De même, avec la sécante (<i>BC</i>), l’angle de l’autre côté vaut <i>B̂</i>. Autour de <i>C</i>, les trois angles <i>Â</i>, <i>Ĉ</i>, <i>B̂</i> forment un angle plat : <i>Â</i> + <i>B̂</i> + <i>Ĉ</i> = 180°.</p>
+<p>(3) Si <i>D</i> est sur (<i>BC</i>) après <i>C</i>, l’angle extérieur <i>ACD</i> vaut 180° − <i>Ĉ</i> (angle plat) = <i>Â</i> + <i>B̂</i> d’après (2). ∎</p>
+<p><b>Corollaire.</b> La somme des angles d’un polygone convexe à <i>n</i> côtés est (<i>n</i> − 2) × 180° : on le découpe en <i>n</i> − 2 triangles à partir d’un sommet.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Deux droites parallèles sont coupées par une sécante ; un des huit angles mesure 65°. Donner les sept autres.</p><details><summary>Voir la solution</summary><p>Les angles opposés par le sommet sont égaux, les angles adjacents sont supplémentaires, et les correspondants sont égaux (parallèles). Il y a donc quatre angles de <b>65°</b> et quatre angles de 180° − 65° = <b>115°</b>.</p></details></div><div class="ex"><p>Un triangle <i>ABC</i> a <i>Â</i> = 48° et <i>B̂</i> = 73°. Calculer <i>Ĉ</i>. Si <i>ABC</i> est isocèle en <i>A</i> avec <i>Â</i> = 40°, calculer <i>B̂</i>.</p><details><summary>Voir la solution</summary><p><i>Ĉ</i> = 180° − 48° − 73° = <b>59°</b>. Isocèle en <i>A</i> : <i>B̂</i> = <i>Ĉ</i>, donc 2<i>B̂</i> = 180° − 40° = 140° et <i>B̂</i> = <b>70°</b>.</p></details></div><div class="ex"><p>Les droites (<i>AB</i>) et (<i>CD</i>) sont coupées par la sécante (<i>AC</i>). Des angles alternes-internes mesurent 70° et 70° dans un cas, 70° et 75° dans un autre. Que peut-on dire ?</p><details><summary>Voir la solution</summary><p>Cas 1 : alternes-internes égaux, donc (<i>AB</i>) ∥ (<i>CD</i>) (réciproque). Cas 2 : 70° ≠ 75°, donc les droites ne sont <b>pas parallèles</b> (sinon ces angles seraient égaux).</p></details></div><div class="ex"><p>Un triangle a deux angles de 50° et 60°. Quelle est la mesure de l’angle extérieur au troisième sommet ? Redémontrer le résultat sans calculer le troisième angle.</p><details><summary>Voir la solution</summary><p>L’angle extérieur vaut 50° + 60° = <b>110°</b>. Preuve : l’angle intérieur au troisième sommet est 180° − 50° − 60° = 70°, et l’angle extérieur est son supplémentaire : 180° − 70° = 110°. En général, 180° − <i>Ĉ</i> = <i>Â</i> + <i>B̂</i> car <i>Â</i> + <i>B̂</i> + <i>Ĉ</i> = 180°.</p></details></div><div class="ex"><p>Démontrer que la somme des angles d’un quadrilatère convexe est 360°, puis calculer l’angle d’un hexagone régulier.</p><details><summary>Voir la solution</summary><p>La diagonale [<i>AC</i>] coupe le quadrilatère <i>ABCD</i> en deux triangles <i>ABC</i> et <i>ACD</i>. La somme de tous les angles est 2 × 180° = <b>360°</b> (les angles en <i>A</i> et en <i>C</i> se décomposent). Hexagone : (6 − 2) × 180° = 720°, soit 720° ÷ 6 = <b>120°</b> par angle (6 angles égaux).</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

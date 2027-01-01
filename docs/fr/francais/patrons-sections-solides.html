@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patrons et sections de solides · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/patrons-sections-solides.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Patrons et sections de solides</p>
+<h1>Patrons et sections de solides</h1><p><span class="tag">Niveau</span>Quatrième → Troisième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez un solide et faites varier ses dimensions : la figure dessine son <b>patron</b> (le solide « déplié ») et la ligne de résultat donne l’aire et le volume. Pour le cône, regardez l’angle du secteur. Choisissez enfin « section du cône parallèle à la base » et déplacez le curseur <i>k</i> : le disque orange est la section.</p><div class="lab" data-lab="frd-patrons"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelles formes entrent dans le patron d’un cylindre ? d’un cône ? Quelles longueurs doivent être égales pour que le patron se referme ?</li><li>Quand on coupe un cône par un plan parallèle à la base, quelle est la forme de la section ?</li><li>Si le rayon de la section vaut <i>k</i> fois celui de la base, par combien l’aire de la section est-elle multipliée ? le volume du petit cône ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème (patrons).</b></p><ol><li>Pavé droit <i>a</i> × <i>b</i> × <i>c</i> : six rectangles, aire 2(<i>ab</i> + <i>bc</i> + <i>ca</i>), volume <i>abc</i>.</li><li>Cylindre de rayon <i>r</i> et de hauteur <i>h</i> : un rectangle 2π<i>r</i> × <i>h</i> et deux disques ; aire latérale 2π<i>rh</i>, aire totale 2π<i>r</i>(<i>r</i> + <i>h</i>), volume π<i>r</i>²<i>h</i>.</li><li>Cône de rayon <i>r</i> et de hauteur <i>h</i>, de génératrice <i>g</i> = √(<i>r</i>² + <i>h</i>²) : un disque et un <b>secteur</b> de rayon <i>g</i> et d’angle 360° × <i>r</i>/<i>g</i> ; aire latérale π<i>rg</i>, volume π<i>r</i>²<i>h</i>/3.</li></ol></div>
+<div class="thm"><p><b>Théorème (sections).</b> Un cône (ou une pyramide) de sommet <i>S</i> est coupé par un plan parallèle à la base, à la distance <i>k</i> × <i>h</i> de <i>S</i> (0 &lt; <i>k</i> &lt; 1). Alors la section est une <b>réduction</b> de la base de rapport <i>k</i> : les longueurs sont multipliées par <i>k</i>, l’aire par <i>k</i>², et le petit cône (ou la petite pyramide) a un volume <i>k</i>³ fois celui du grand. De plus : la section d’un pavé par un plan parallèle à une face est un rectangle identique à cette face ; celle d’un cylindre par un plan perpendiculaire à l’axe est un disque de même rayon, par un plan contenant l’axe un rectangle <i>2r</i> × <i>h</i> ; celle d’une sphère est un cercle.</p></div>
+<p><b>Preuve.</b> (1) et (2) : le patron se recolle, les aires s’additionnent. Dans le cylindre, le rectangle s’enroule sur le cercle de base : sa largeur est le périmètre 2π<i>r</i>. (3) Le secteur s’enroule sur le cercle de base : la longueur de son arc, (<i>θ</i>/360°) × 2π<i>g</i>, doit valoir 2π<i>r</i>, d’où <i>θ</i> = 360° × <i>r</i>/<i>g</i>. Son aire est (<i>θ</i>/360°) × π<i>g</i>² = (<i>r</i>/<i>g</i>) π<i>g</i>² = π<i>rg</i>.</p>
+<p>Sections. Dans un plan contenant l’axe [<i>SO</i>], le théorème de Thalès dans les triangles <i>SO′M′</i> et <i>SOM</i> (avec <i>O′</i> sur [<i>SO</i>], <i>M′</i> sur [<i>SM</i>], (<i>O′M′</i>) ∥ (<i>OM</i>)) donne <i>O′M′</i>/<i>OM</i> = <i>SO′</i>/<i>SO</i> = <i>k</i>. Le rayon de la section est donc <i>kr</i> et la section est un disque ; son aire est π(<i>kr</i>)² = <i>k</i>² π<i>r</i>². Le petit cône a pour rayon <i>kr</i> et pour hauteur <i>kh</i> : son volume est (1/3)π(<i>kr</i>)²(<i>kh</i>) = <i>k</i>³ (1/3)π<i>r</i>²<i>h</i>. Pour une pyramide, même raisonnement avec la base : chaque longueur est multipliée par <i>k</i>. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Un pavé droit mesure 4 cm × 3 cm × 2 cm. Calculer son aire totale et son volume.</p><details><summary>Voir la solution</summary><p>Aire = 2(4 × 3 + 3 × 2 + 2 × 4) = 2(12 + 6 + 8) = <b>52 cm²</b>. Volume = 4 × 3 × 2 = <b>24 cm³</b>.</p></details></div><div class="ex"><p>Cône de rayon 3 cm et de hauteur 4 cm : calculer la génératrice, l’angle du secteur du patron, l’aire latérale et le volume.</p><details><summary>Voir la solution</summary><p><i>g</i> = √(9 + 16) = <b>5 cm</b>. Angle = 360° × 3/5 = <b>216°</b>. Aire latérale = π × 3 × 5 = 15π ≈ <b>47,1 cm²</b>. Volume = π × 9 × 4/3 = 12π ≈ <b>37,7 cm³</b>.</p></details></div><div class="ex"><p>Cylindre de rayon 2 cm et de hauteur 5 cm : dimensions du patron, aire totale, aire de la section par un plan contenant l’axe.</p><details><summary>Voir la solution</summary><p>Rectangle 4π × 5 cm (≈ 12,57 × 5) et deux disques de rayon 2. Aire latérale 20π, bases 2 × 4π = 8π, aire totale <b>28π ≈ 87,96 cm²</b>. Section par l’axe : rectangle 4 × 5, aire <b>20 cm²</b>.</p></details></div><div class="ex"><p>Une pyramide de hauteur 12 cm a une base d’aire 90 cm². On la coupe par un plan parallèle à la base, à 4 cm du sommet. Calculer l’aire de la section et les volumes de la petite pyramide et du tronc.</p><details><summary>Voir la solution</summary><p><i>k</i> = 4/12 = 1/3. Aire de la section = 90/9 = <b>10 cm²</b>. Volume total = (1/3) × 90 × 12 = 360 cm³. Petite pyramide : 360/27 = 40/3 ≈ <b>13,3 cm³</b>. Tronc : 360 − 40/3 = 1040/3 ≈ <b>346,7 cm³</b>.</p></details></div><div class="ex"><p>Un verre conique (sommet en bas) de hauteur 12 cm et de rayon 6 cm est rempli d’eau jusqu’à la moitié de sa hauteur. Quel volume d’eau contient-il ?</p><details><summary>Voir la solution</summary><p>L’eau forme un petit cône de rapport <i>k</i> = 1/2 : volume = <i>k</i>³ × volume du verre = (1/8) × (1/3)π × 36 × 12 = (1/8) × 144π = <b>18π ≈ 56,5 cm³</b> (soit seulement 1/8 du verre).</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

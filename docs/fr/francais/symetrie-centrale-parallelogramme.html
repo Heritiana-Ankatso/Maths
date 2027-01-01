@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Symétrie centrale et parallélogramme · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/symetrie-centrale-parallelogramme.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Symétrie centrale et parallélogramme</p>
+<h1>Symétrie centrale et parallélogramme</h1><p><span class="tag">Niveau</span>Cinquième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le point <i>A′</i> est le symétrique de <i>A</i> par rapport à <i>O</i>, de même pour <i>B′</i>. Déplacez <i>O</i>, <i>A</i>, <i>B</i> et observez le quadrilatère <i>ABA′B′</i>.</p><p>Essayez de placer <i>A</i> et <i>B</i> pour que <i>OA</i> = <i>OB</i>, puis pour que (<i>OA</i>) ⊥ (<i>OB</i>), puis les deux à la fois. Lisez la nature du quadrilatère.</p><div class="lab" data-lab="frd-symcentrale"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que dire de <i>O</i> par rapport à [<i>AA′</i>] et [<i>BB′</i>] ?</li><li>Comparez les longueurs <i>AB</i> et <i>A′B′</i>, et les directions de (<i>AB</i>) et (<i>A′B′</i>).</li><li>Quand <i>ABA′B′</i> est-il un rectangle ? un losange ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Le symétrique de <i>A</i> par rapport à <i>O</i> est le point <i>A′</i> tel que <i>O</i> est le milieu de [<i>AA′</i>].</p></div>
+<div class="thm"><p><b>Théorème.</b></p><ol><li>La symétrie centrale conserve les longueurs, l’alignement et les angles ; l’image d’une droite est une droite <b>parallèle</b>.</li><li>Un quadrilatère est un parallélogramme si et seulement si ses diagonales ont <b>même milieu</b>.</li><li>Un parallélogramme est un rectangle si et seulement si ses diagonales ont même longueur ; c’est un losange si et seulement si ses diagonales sont perpendiculaires.</li></ol></div>
+<p><b>Preuve.</b> (1) Soient <i>M</i>, <i>N</i> et leurs symétriques <i>M′</i>, <i>N′</i> par rapport à <i>O</i> (<i>O</i> non aligné avec <i>M</i>, <i>N</i>). Les triangles <i>OMN</i> et <i>OM′N′</i> ont <i>OM</i> = <i>OM′</i>, <i>ON</i> = <i>ON′</i> et des angles en <i>O</i> opposés par le sommet, donc égaux : ils sont isométriques, d’où <i>MN</i> = <i>M′N′</i> et <i>ÔMN</i> = <i>ÔM′N′</i>. Ces deux angles sont alternes-internes pour les droites (<i>MN</i>), (<i>M′N′</i>) et la sécante (<i>MM′</i>) : elles sont parallèles (réciproque de la leçon sur les angles).</p>
+<p>(2) Si les diagonales [<i>AC</i>] et [<i>BD</i>] ont même milieu <i>O</i>, alors <i>C</i> et <i>D</i> sont les symétriques de <i>A</i> et <i>B</i> : par (1), (<i>AB</i>) ∥ (<i>CD</i>) et (<i>BC</i>) ∥ (<i>DA</i>) (même argument avec <i>B</i>, <i>C</i>) : c’est un parallélogramme. Réciproquement, soit <i>ABCD</i> un parallélogramme, <i>O</i> le milieu de [<i>AC</i>] et <i>D′</i> le symétrique de <i>B</i> par rapport à <i>O</i>. Par ce qui précède, <i>ABCD′</i> est un parallélogramme : (<i>CD′</i>) est la parallèle à (<i>AB</i>) passant par <i>C</i>, et (<i>AD′</i>) la parallèle à (<i>BC</i>) passant par <i>A</i>. Ce sont aussi les droites (<i>CD</i>) et (<i>AD</i>) ; elles se coupent en un seul point, donc <i>D′</i> = <i>D</i> et <i>O</i> est le milieu de [<i>BD</i>].</p>
+<p>(3) Les diagonales d’un parallélogramme ont même milieu <i>O</i>. Elles sont égales ⇔ <i>OA</i> = <i>OB</i> ; alors le triangle <i>AOB</i> est isocèle, et les triangles <i>ABC</i> et <i>BAD</i> ont <i>AB</i> commun, <i>BC</i> = <i>AD</i>, <i>AC</i> = <i>BD</i> : ils sont isométriques, donc <i>ÂBC</i> = <i>B̂AD</i> ; ces angles sont co-internes pour (<i>AD</i>) ∥ (<i>BC</i>), donc de somme 180° : chacun vaut 90°. Réciproquement un rectangle a ses diagonales égales (triangles rectangles <i>ABC</i>, <i>BAD</i>, même preuve). Si <i>AC</i> ⊥ <i>BD</i>, (<i>OB</i>) est hauteur et médiane du triangle <i>ABC</i>, qui est donc isocèle en <i>B</i> : <i>AB</i> = <i>BC</i>, le parallélogramme est un losange ; la réciproque se démontre en lisant l’argument à l’envers (médiane d’un triangle isocèle = hauteur). ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dans un repère, <i>O</i>(1 ; 2) et <i>A</i>(4 ; 3). Calculer les coordonnées du symétrique <i>A′</i> de <i>A</i> par rapport à <i>O</i>.</p><details><summary>Voir la solution</summary><p><i>O</i> est le milieu de [<i>AA′</i>] : 1 = (4 + <i>x′</i>)/2 donc <i>x′</i> = −2 ; 2 = (3 + <i>y′</i>)/2 donc <i>y′</i> = 1. <b><i>A′</i>(−2 ; 1)</b>.</p></details></div><div class="ex"><p><i>A</i>(−1 ; 0), <i>B</i>(3 ; 1), <i>C</i>(4 ; 4). Trouver <i>D</i> pour que <i>ABCD</i> soit un parallélogramme et le vérifier.</p><details><summary>Voir la solution</summary><p>Les diagonales [<i>AC</i>] et [<i>BD</i>] ont même milieu. Milieu de [<i>AC</i>] : (1,5 ; 2). <i>D</i> est le symétrique de <i>B</i> : <i>x<sub>D</sub></i> = 2 × 1,5 − 3 = 0, <i>y<sub>D</sub></i> = 2 × 2 − 1 = 3 : <b><i>D</i>(0 ; 3)</b>. Vérification : le déplacement de <i>A</i> vers <i>B</i> est (4 ; 1), de <i>D</i> vers <i>C</i> aussi (4 − 0 ; 4 − 3) = (4 ; 1). ✓</p></details></div><div class="ex"><p>Démontrer qu’un quadrilatère dont les diagonales ont même milieu et même longueur est un rectangle.</p><details><summary>Voir la solution</summary><p>Même milieu : parallélogramme (théorème, 2). Diagonales égales : rectangle (théorème, 3).</p></details></div><div class="ex"><p>Démontrer que le symétrique d’un cercle de centre <i>A</i> et de rayon <i>r</i> par rapport à <i>O</i> est le cercle de centre <i>A′</i> et de rayon <i>r</i>.</p><details><summary>Voir la solution</summary><p>Soit <i>M</i> sur le cercle (<i>AM</i> = <i>r</i>) et <i>M′</i> son symétrique. La symétrie conserve les longueurs : <i>A′M′</i> = <i>AM</i> = <i>r</i>, donc <i>M′</i> est sur le cercle de centre <i>A′</i>, rayon <i>r</i>. Réciproquement tout point <i>N</i> de ce cercle est le symétrique de son propre symétrique, qui est sur le premier cercle.</p></details></div><div class="ex"><p><i>ABCD</i> est un parallélogramme avec <i>AB</i> = <i>AD</i>. Montrer que ses diagonales sont perpendiculaires.</p><details><summary>Voir la solution</summary><p>Soit <i>O</i> le milieu de [<i>BD</i>] (et de [<i>AC</i>]). Le triangle <i>ABD</i> est isocèle en <i>A</i> : la médiane (<i>AO</i>) est aussi hauteur, donc (<i>AC</i>) ⊥ (<i>BD</i>). <i>ABCD</i> est un losange.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

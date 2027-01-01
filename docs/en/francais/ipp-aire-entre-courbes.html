@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration by parts and area between two curves · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/ipp-aire-entre-courbes.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Integration by parts and area between two curves</p>
+<h1>Integration by parts and area between two curves</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The graphs of <i>f</i>(<i>x</i>) = <i>x</i>e<sup><i>x</i></sup> (orange) and <i>g</i>(<i>x</i>) = e<sup><i>x</i></sup> (blue) cross at <i>x</i> = 1. Move the bounds <i>a</i> and <i>b</i>: the blue zone is the area where <i>g</i> &gt; <i>f</i>, the orange zone where <i>f</i> &gt; <i>g</i>.</p><p>Compare the numerical value of the total area with the exact value in the readout. What is the area when [<i>a</i>, <i>b</i>] contains 1? Is it just |∫(<i>g</i> − <i>f</i>)|?</p><div class="lab" data-lab="fre-aire"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>If <i>g</i> ≥ <i>f</i> on [<i>a</i>, <i>b</i>], how is the area between the curves written with an integral?</li><li>And if the curves cross inside the interval?</li><li>How can we find an antiderivative of <i>x</i>e<sup><i>x</i></sup>? (Try (<i>x</i> − 1)e<sup><i>x</i></sup> and differentiate.)</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (integration by parts).</b> If <i>u</i> and <i>v</i> are differentiable with continuous derivatives on [<i>a</i>, <i>b</i>], then ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>u</i>(<i>x</i>)<i>v</i>′(<i>x</i>) d<i>x</i> = [<i>u</i>(<i>x</i>)<i>v</i>(<i>x</i>)]<sub><i>a</i></sub><sup><i>b</i></sup> − ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>u</i>′(<i>x</i>)<i>v</i>(<i>x</i>) d<i>x</i>.</p></div>
+<p><b>Proof.</b> (<i>uv</i>)′ = <i>u</i>′<i>v</i> + <i>uv</i>′. Integrating over [<i>a</i>, <i>b</i>]: [<i>uv</i>]<sub><i>a</i></sub><sup><i>b</i></sup> = ∫<i>u</i>′<i>v</i> + ∫<i>uv</i>′. ∎</p>
+<div class="thm"><p><b>Theorem (area between two curves).</b> If <i>f</i> and <i>g</i> are continuous on [<i>a</i>, <i>b</i>], the area of the region between their graphs and the lines <i>x</i> = <i>a</i>, <i>x</i> = <i>b</i> (in area units) is ∫<sub><i>a</i></sub><sup><i>b</i></sup> |<i>g</i>(<i>x</i>) − <i>f</i>(<i>x</i>)| d<i>x</i>. If <i>g</i> ≥ <i>f</i> on [<i>a</i>, <i>b</i>], it is ∫(<i>g</i> − <i>f</i>). Otherwise split at the abscissas where the curves cross.</p></div>
+<p><b>Application to the figure.</b> <i>g</i> − <i>f</i> = (1 − <i>x</i>)e<sup><i>x</i></sup>, positive for <i>x</i> &lt; 1 and negative for <i>x</i> &gt; 1. By parts with <i>u</i> = 1 − <i>x</i> and <i>v</i>′ = e<sup><i>x</i></sup>: ∫(1 − <i>x</i>)e<sup><i>x</i></sup> d<i>x</i> = (1 − <i>x</i>)e<sup><i>x</i></sup> + ∫e<sup><i>x</i></sup> d<i>x</i> = (2 − <i>x</i>)e<sup><i>x</i></sup> = <i>H</i>(<i>x</i>). Check: <i>H</i>′ = −e<sup><i>x</i></sup> + (2 − <i>x</i>)e<sup><i>x</i></sup> = (1 − <i>x</i>)e<sup><i>x</i></sup> ✓. For <i>a</i> &lt; 1 &lt; <i>b</i> the area is (<i>H</i>(1) − <i>H</i>(<i>a</i>)) + (<i>H</i>(1) − <i>H</i>(<i>b</i>)).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Compute ∫<sub>0</sub><sup>1</sup> <i>x</i>e<sup><i>x</i></sup> d<i>x</i>.</p><details><summary>Show the solution</summary><p><i>u</i> = <i>x</i>, <i>v</i>′ = e<sup><i>x</i></sup>, <i>u</i>′ = 1, <i>v</i> = e<sup><i>x</i></sup>: [<i>x</i>e<sup><i>x</i></sup>]<sub>0</sub><sup>1</sup> − ∫<sub>0</sub><sup>1</sup> e<sup><i>x</i></sup> d<i>x</i> = e − (e − 1) = <b>1</b>.</p></details></div><div class="ex"><p>Compute ∫<sub>1</sub><sup>e</sup> ln <i>x</i> d<i>x</i> by writing ln <i>x</i> = ln <i>x</i> × 1.</p><details><summary>Show the solution</summary><p><i>u</i> = ln <i>x</i>, <i>v</i>′ = 1; <i>u</i>′ = 1/<i>x</i>, <i>v</i> = <i>x</i>: [<i>x</i> ln <i>x</i>]<sub>1</sub><sup>e</sup> − ∫<sub>1</sub><sup>e</sup> 1 d<i>x</i> = (e − 0) − (e − 1) = <b>1</b>.</p></details></div><div class="ex"><p>Compute ∫<sub>0</sub><sup>π</sup> <i>x</i> sin <i>x</i> d<i>x</i>.</p><details><summary>Show the solution</summary><p><i>u</i> = <i>x</i>, <i>v</i>′ = sin <i>x</i>, <i>v</i> = −cos <i>x</i>: [−<i>x</i> cos <i>x</i>]<sub>0</sub><sup>π</sup> + ∫<sub>0</sub><sup>π</sup> cos <i>x</i> d<i>x</i> = (π − 0) + [sin <i>x</i>]<sub>0</sub><sup>π</sup> = <b>π</b>.</p></details></div><div class="ex"><p>Compute ∫<sub>0</sub><sup>1</sup> <i>x</i>²e<sup><i>x</i></sup> d<i>x</i> (two integrations by parts).</p><details><summary>Show the solution</summary><p>With <i>u</i> = <i>x</i>²: [<i>x</i>²e<sup><i>x</i></sup>]<sub>0</sub><sup>1</sup> − 2∫<sub>0</sub><sup>1</sup> <i>x</i>e<sup><i>x</i></sup> d<i>x</i> = e − 2 × 1 (integral of exercise 1) = <b>e − 2</b> ≈ 0.718.</p></details></div><div class="ex"><p>Find the area of the region between the graphs of <i>f</i>(<i>x</i>) = <i>x</i>e<sup><i>x</i></sup> and <i>g</i>(<i>x</i>) = e<sup><i>x</i></sup> for 0 ≤ <i>x</i> ≤ 2. (Check with the figure: <i>a</i> = 0, <i>b</i> = 2.)</p><details><summary>Show the solution</summary><p><i>g</i> − <i>f</i> = (1 − <i>x</i>)e<sup><i>x</i></sup>, positive on [0, 1], negative on [1, 2]. With <i>H</i>(<i>x</i>) = (2 − <i>x</i>)e<sup><i>x</i></sup>: <i>H</i>(0) = 2, <i>H</i>(1) = e, <i>H</i>(2) = 0. Area = (<i>H</i>(1) − <i>H</i>(0)) + (<i>H</i>(1) − <i>H</i>(2)) = (e − 2) + e = <b>2e − 2</b> ≈ 3.437 area units. (Without splitting we would get <i>H</i>(2) − <i>H</i>(0) = −2: wrong for an area.)</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

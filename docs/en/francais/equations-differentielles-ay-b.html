@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differential equations y′ = ay and y′ = ay + b · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/equations-differentielles-ay-b.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Differential equations y′ = ay and y′ = ay + b</p>
+<h1>Differential equations y′ = ay and y′ = ay + b</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The small dashes form the <b>slope field</b>: at each point (<i>x</i>, <i>y</i>) the dash has slope <i>ay</i> + <i>b</i>. The thick curve follows these dashes from the starting point <i>y</i>(0). Begin with <i>b</i> = 0.</p><p>Vary <i>a</i> (positive, then negative), <i>y</i>(0), then <i>b</i>. Find the dashed line (the equilibrium) and see what the curve does far from the origin.</p><div class="lab" data-lab="fre-equadiff"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For <i>b</i> = 0, what shape do the solutions have? What is <i>y</i>(0) in the formula?</li><li>Where is the equilibrium line in terms of <i>a</i> and <i>b</i>? What happens if you start exactly on it?</li><li>Depending on the sign of <i>a</i>, do solutions approach or leave the equilibrium?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> (1) The solutions of <i>y</i>′ = <i>ay</i> (<i>a</i> real) on ℝ are the functions <i>x</i> ↦ <i>C</i>e<sup><i>ax</i></sup>, <i>C</i> real.<br>(2) If <i>a</i> ≠ 0, the solutions of <i>y</i>′ = <i>ay</i> + <i>b</i> are <i>x</i> ↦ <i>C</i>e<sup><i>ax</i></sup> − <i>b</i>/<i>a</i>.<br>(3) For all <i>x</i><sub>0</sub>, <i>y</i><sub>0</sub> there is exactly one solution with <i>y</i>(<i>x</i><sub>0</sub>) = <i>y</i><sub>0</sub>.</p></div>
+<p><b>Proof.</b> (1) The functions <i>C</i>e<sup><i>ax</i></sup> work: (<i>C</i>e<sup><i>ax</i></sup>)′ = <i>aC</i>e<sup><i>ax</i></sup>. Conversely let <i>y</i> be a solution and <i>h</i>(<i>x</i>) = <i>y</i>(<i>x</i>)e<sup>−<i>ax</i></sup>. Then <i>h</i>′ = (<i>y</i>′ − <i>ay</i>)e<sup>−<i>ax</i></sup> = 0, so <i>h</i> is a constant <i>C</i> and <i>y</i> = <i>C</i>e<sup><i>ax</i></sup>.</p>
+<p>(2) <i>y</i> solves <i>y</i>′ = <i>ay</i> + <i>b</i> ⇔ <i>z</i> = <i>y</i> + <i>b</i>/<i>a</i> satisfies <i>z</i>′ = <i>y</i>′ = <i>ay</i> + <i>b</i> = <i>a</i>(<i>y</i> + <i>b</i>/<i>a</i>) = <i>az</i> ⇔ (by (1)) <i>z</i> = <i>C</i>e<sup><i>ax</i></sup> ⇔ <i>y</i> = <i>C</i>e<sup><i>ax</i></sup> − <i>b</i>/<i>a</i>. The constant <i>y</i> = −<i>b</i>/<i>a</i> (<i>C</i> = 0) is the <b>equilibrium</b> solution.</p>
+<p>(3) For (2): <i>y</i>(<i>x</i><sub>0</sub>) = <i>y</i><sub>0</sub> ⇔ <i>C</i>e<sup><i>ax</i><sub>0</sub></sup> = <i>y</i><sub>0</sub> + <i>b</i>/<i>a</i> ⇔ <i>C</i> = (<i>y</i><sub>0</sub> + <i>b</i>/<i>a</i>)e<sup>−<i>ax</i><sub>0</sub></sup>: a single value of <i>C</i>. Case (1) is the same with <i>b</i> = 0. ∎</p>
+<p><b>Behaviour.</b> If <i>a</i> &lt; 0, e<sup><i>ax</i></sup> → 0 at +∞: every solution tends to the equilibrium −<i>b</i>/<i>a</i>. If <i>a</i> &gt; 0, |<i>y</i> + <i>b</i>/<i>a</i>| = |<i>C</i>|e<sup><i>ax</i></sup> grows: the equilibrium is unstable. If <i>a</i> = 0 and <i>b</i> ≠ 0, <i>y</i> = <i>bx</i> + <i>C</i> (straight lines).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Solve <i>y</i>′ = 3<i>y</i> with <i>y</i>(0) = 2.</p><details><summary>Show the solution</summary><p><i>y</i> = <i>C</i>e<sup>3<i>x</i></sup> and <i>y</i>(0) = <i>C</i> = 2: <b><i>y</i> = 2e<sup>3<i>x</i></sup></b>.</p></details></div><div class="ex"><p>Solve <i>y</i>′ = −2<i>y</i> + 4 with <i>y</i>(0) = −1.</p><details><summary>Show the solution</summary><p>Here <i>a</i> = −2, <i>b</i> = 4, equilibrium −<i>b</i>/<i>a</i> = 2. <i>y</i> = <i>C</i>e<sup>−2<i>x</i></sup> + 2, and <i>y</i>(0) = <i>C</i> + 2 = −1 gives <i>C</i> = −3: <b><i>y</i> = −3e<sup>−2<i>x</i></sup> + 2</b>. It tends to 2 at +∞ (<i>a</i> &lt; 0).</p></details></div><div class="ex"><p>An object at 90 °C is placed in a room at 20 °C. Its temperature <i>T</i>(<i>t</i>) (<i>t</i> in minutes) satisfies <i>T</i>′ = −0.1(<i>T</i> − 20). Find <i>T</i>(<i>t</i>), then the time when <i>T</i> = 40 °C.</p><details><summary>Show the solution</summary><p><i>T</i>′ = −0.1<i>T</i> + 2: <i>a</i> = −0.1, equilibrium 2/0.1 = 20. <i>T</i> = <i>C</i>e<sup>−0.1<i>t</i></sup> + 20 with <i>T</i>(0) = 90 so <i>C</i> = 70: <b><i>T</i>(<i>t</i>) = 70e<sup>−0.1<i>t</i></sup> + 20</b>. <i>T</i> = 40 ⇔ e<sup>−0.1<i>t</i></sup> = 20/70 = 2/7 ⇔ <i>t</i> = 10 ln(7/2) ≈ <b>12.5 minutes</b>.</p></details></div><div class="ex"><p>Let <i>y</i> be the solution of <i>y</i>′ = 2<i>y</i> + 1 with <i>y</i>(0) = 0. Find <i>y</i>(<i>x</i>), then solve <i>y</i>(<i>x</i>) = 1.</p><details><summary>Show the solution</summary><p>Equilibrium −1/2: <i>y</i> = <i>C</i>e<sup>2<i>x</i></sup> − 1/2, <i>y</i>(0) = 0 ⇒ <i>C</i> = 1/2. So <b><i>y</i>(<i>x</i>) = (e<sup>2<i>x</i></sup> − 1)/2</b>. <i>y</i>(<i>x</i>) = 1 ⇔ e<sup>2<i>x</i></sup> = 3 ⇔ <i>x</i> = (ln 3)/2 ≈ <b>0.549</b>.</p></details></div><div class="ex"><p>Let <i>y</i> be a solution of <i>y</i>′ = <i>ay</i>. Show that <i>x</i> ↦ <i>y</i>(<i>x</i>)<i>y</i>(−<i>x</i>) is constant. Deduce that if <i>y</i>(0) ≠ 0 then <i>y</i> never vanishes (without using the form <i>C</i>e<sup><i>ax</i></sup>).</p><details><summary>Show the solution</summary><p>Let <i>p</i>(<i>x</i>) = <i>y</i>(<i>x</i>)<i>y</i>(−<i>x</i>). Then <i>p</i>′(<i>x</i>) = <i>y</i>′(<i>x</i>)<i>y</i>(−<i>x</i>) − <i>y</i>(<i>x</i>)<i>y</i>′(−<i>x</i>) = <i>ay</i>(<i>x</i>)<i>y</i>(−<i>x</i>) − <i>y</i>(<i>x</i>) × <i>ay</i>(−<i>x</i>) = 0. So <i>p</i> is constant, equal to <i>p</i>(0) = <i>y</i>(0)². If <i>y</i>(<i>x</i><sub>1</sub>) = 0 for some <i>x</i><sub>1</sub>, then <i>p</i>(<i>x</i><sub>1</sub>) = 0 = <i>y</i>(0)², so <i>y</i>(0) = 0. By contraposition, <b><i>y</i>(0) ≠ 0 ⇒ <i>y</i> never vanishes</b>.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

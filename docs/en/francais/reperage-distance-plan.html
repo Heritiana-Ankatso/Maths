@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coordinates in the plane, distance and midpoint · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/reperage-distance-plan.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Coordinates in the plane, distance and midpoint</p>
+<h1>Coordinates in the plane, distance and midpoint</h1><p><span class="tag">Level</span>Year 8 → Year 11 (Cinquième → Seconde)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Three points with integer coordinates sit in an orthonormal frame. Move them and read <i>AB</i>², <i>AC</i>², <i>BC</i>², the midpoint of [<i>AB</i>] and the nature of the triangle. The dashed right triangle is the one that gives <i>AB</i>.</p><p>Place the points to get an isosceles triangle, then a right-angled one.</p><div class="lab" data-lab="frd-repere"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How do you compute <i>AB</i>² from the coordinates of <i>A</i> and <i>B</i>?</li><li>What relation holds between <i>AB</i>², <i>AC</i>², <i>BC</i>² when the triangle is right-angled?</li><li>How do you get the midpoint of [<i>AB</i>]?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> In an orthonormal frame, with <i>A</i>(<i>x<sub>A</sub></i>, <i>y<sub>A</sub></i>) and <i>B</i>(<i>x<sub>B</sub></i>, <i>y<sub>B</sub></i>):</p><ol><li><i>AB</i> = √((<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>)² + (<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>)²).</li><li>The midpoint of [<i>AB</i>] is <i>M</i>((<i>x<sub>A</sub></i> + <i>x<sub>B</sub></i>)/2, (<i>y<sub>A</sub></i> + <i>y<sub>B</sub></i>)/2).</li><li>The circle with centre Ω(<i>a</i>, <i>b</i>) and radius <i>r</i> is the set of points (<i>x</i>, <i>y</i>) with (<i>x</i> − <i>a</i>)² + (<i>y</i> − <i>b</i>)² = <i>r</i>².</li><li>Triangle <i>ABC</i> is right-angled at <i>A</i> if and only if <i>AB</i>² + <i>AC</i>² = <i>BC</i>².</li></ol></div>
+<p><b>Proof.</b> (1) Let <i>H</i>(<i>x<sub>B</sub></i>, <i>y<sub>A</sub></i>). Triangle <i>AHB</i> is right-angled at <i>H</i> (<i>AH</i> is horizontal, <i>HB</i> vertical; the frame is orthogonal) with <i>AH</i> = |<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>| and <i>HB</i> = |<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>| (the frame is normed). Pythagoras gives <i>AB</i>². (If <i>H</i> = <i>A</i> or <i>B</i>, the formula is obvious.)</p>
+<p>(2) Define <i>M</i> as stated. By (1), <i>AM</i>² = ((<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>)/2)² + ((<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>)/2)² = <i>AB</i>²/4, and likewise <i>MB</i>² = <i>AB</i>²/4. So <i>AM</i> = <i>MB</i> = <i>AB</i>/2 and <i>AM</i> + <i>MB</i> = <i>AB</i>: equality in the triangle inequality, so <i>M</i> is on [<i>AB</i>], equidistant from the ends: the midpoint.</p>
+<p>(3) By (1), the distance from (<i>x</i>, <i>y</i>) to Ω is √((<i>x</i> − <i>a</i>)² + (<i>y</i> − <i>b</i>)²), which equals <i>r</i> if and only if its square is <i>r</i>² (<i>r</i> &gt; 0).</p>
+<p>(4) Pythagoras’ theorem and its converse, applied with the squares computed by (1). ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><i>A</i>(−2, 1) and <i>B</i>(4, 9). Find <i>AB</i> and the midpoint of [<i>AB</i>].</p><details><summary>Show the solution</summary><p><i>AB</i>² = 6² + 8² = 100, <i>AB</i> = <b>10</b>. Midpoint: ((−2 + 4)/2, (1 + 9)/2) = <b>(1, 5)</b>.</p></details></div><div class="ex"><p><i>A</i>(0, 0), <i>B</i>(4, 3), <i>C</i>(−3, 4). What kind of triangle is <i>ABC</i>?</p><details><summary>Show the solution</summary><p><i>AB</i>² = 16 + 9 = 25, <i>AC</i>² = 9 + 16 = 25, <i>BC</i>² = 49 + 1 = 50. <i>AB</i> = <i>AC</i>: isosceles at <i>A</i>. <i>AB</i>² + <i>AC</i>² = 50 = <i>BC</i>²: right-angled at <i>A</i>. The triangle is <b>right isosceles at <i>A</i></b>.</p></details></div><div class="ex"><p>Find the point <i>M</i> on the x-axis equidistant from <i>A</i>(1, 3) and <i>B</i>(5, 1).</p><details><summary>Show the solution</summary><p><i>M</i>(<i>x</i>, 0). <i>MA</i>² = (<i>x</i> − 1)² + 9, <i>MB</i>² = (<i>x</i> − 5)² + 1. Equating: <i>x</i>² − 2<i>x</i> + 10 = <i>x</i>² − 10<i>x</i> + 26, so 8<i>x</i> = 16 and <i>x</i> = 2. <b><i>M</i>(2, 0)</b>; check: <i>MA</i>² = 1 + 9 = 10 = <i>MB</i>² = 9 + 1.</p></details></div><div class="ex"><p><i>A</i>(1, 1), <i>B</i>(5, 2), <i>C</i>(6, 6), <i>D</i>(2, 5). Show that <i>ABCD</i> is a rhombus but not a square.</p><details><summary>Show the solution</summary><p>Midpoint of [<i>AC</i>]: (3.5, 3.5); midpoint of [<i>BD</i>]: (3.5, 3.5): a parallelogram. <i>AB</i>² = 16 + 1 = 17 and <i>BC</i>² = 1 + 16 = 17: two consecutive sides are equal, so it is a rhombus. Diagonals: <i>AC</i>² = 50, <i>BD</i>² = 9 + 9 = 18 ≠ 50: not a rectangle, hence <b>not a square</b>.</p></details></div><div class="ex"><p>How many points with integer coordinates lie on the circle with centre <i>O</i>(0, 0) and radius 5?</p><details><summary>Show the solution</summary><p>We need <i>x</i>² + <i>y</i>² = 25 with |<i>x</i>|, |<i>y</i>| ≤ 5. Possible squares: 0, 1, 4, 9, 16, 25. Decompositions of 25: 0 + 25, 9 + 16, 16 + 9, 25 + 0. Points: (±5, 0), (0, ±5), that is 4 points; (±3, ±4), (±4, ±3), that is 8 points. Total: <b>12 points</b>.</p></details></div></section>
+<div class="notice"><p>These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

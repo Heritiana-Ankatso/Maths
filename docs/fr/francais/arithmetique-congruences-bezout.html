@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmétique : congruences et théorème de Bézout · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/arithmetique-congruences-bezout.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Arithmétique : congruences et théorème de Bézout</p>
+<h1>Arithmétique : congruences et théorème de Bézout</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les points sont les restes 0, 1, …, <i>m</i> − 1 placés sur un cercle. Le polygone relie les multiples 0, <i>a</i>, 2<i>a</i>, 3<i>a</i>… <b>modulo <i>m</i></b>. Commencez avec <i>a</i> = 7 et <i>m</i> = 12 : tous les restes sont atteints. Essayez <i>a</i> = 8, <i>m</i> = 12, puis <i>a</i> = 5, <i>m</i> = 12 ; <i>a</i> = 6, <i>m</i> = 15.</p><p>Lisez pgcd(<i>a</i>, <i>m</i>), le nombre de restes atteints, la relation de Bézout et l’éventuel inverse.</p><div class="lab" data-lab="fre-bezout"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Combien de restes les multiples de <i>a</i> atteignent-ils, en fonction de pgcd(<i>a</i>, <i>m</i>) ?</li><li>Quand tous les restes sont-ils atteints ? Que signifie alors « 1 est atteint » pour <i>a</i> ?</li><li>Quel lien entre la relation <i>a</i>·<i>u</i> + <i>m</i>·<i>v</i> = pgcd et l’inverse de <i>a</i> modulo <i>m</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> <i>a</i> ≡ <i>b</i> (mod <i>m</i>) si <i>m</i> divise <i>a</i> − <i>b</i>, c’est-à-dire si <i>a</i> et <i>b</i> ont le même reste dans la division par <i>m</i>. Les congruences sont compatibles avec l’addition et la multiplication : si <i>a</i> ≡ <i>a′</i> et <i>b</i> ≡ <i>b′</i> (mod <i>m</i>), alors <i>a</i> + <i>b</i> ≡ <i>a′</i> + <i>b′</i>, <i>ab</i> ≡ <i>a′b′</i> et <i>a<sup>k</sup></i> ≡ <i>a′<sup>k</sup></i>.</p></div>
+<div class="thm"><p><b>Théorème de Bézout.</b> Soient <i>a</i>, <i>b</i> des entiers non tous deux nuls et <i>g</i> = pgcd(<i>a</i>, <i>b</i>). Il existe des entiers <i>u</i>, <i>v</i> tels que <i>au</i> + <i>bv</i> = <i>g</i>. En particulier <i>a</i> et <i>b</i> sont premiers entre eux si et seulement si il existe <i>u</i>, <i>v</i> avec <i>au</i> + <i>bv</i> = 1.</p></div>
+<p><b>Preuve.</b> L’ensemble <i>E</i> = {<i>ax</i> + <i>by</i> : <i>x</i>, <i>y</i> ∈ ℤ} contient des entiers strictement positifs (<i>a</i>² + <i>b</i>² &gt; 0) ; soit <i>d</i> son plus petit élément strictement positif, <i>d</i> = <i>au</i> + <i>bv</i>. Division euclidienne de <i>a</i> par <i>d</i> : <i>a</i> = <i>qd</i> + <i>r</i>, 0 ≤ <i>r</i> &lt; <i>d</i>. Alors <i>r</i> = <i>a</i> − <i>q</i>(<i>au</i> + <i>bv</i>) ∈ <i>E</i> et <i>r</i> &lt; <i>d</i> : par minimalité, <i>r</i> = 0, donc <i>d</i> divise <i>a</i> ; de même <i>d</i> divise <i>b</i>. Ainsi <i>d</i> ≤ <i>g</i> (diviseur commun) ; et <i>g</i> divise <i>au</i> + <i>bv</i> = <i>d</i>, donc <i>g</i> ≤ <i>d</i>. D’où <i>d</i> = <i>g</i>. Enfin, si <i>au</i> + <i>bv</i> = 1 tout diviseur commun divise 1, donc pgcd = 1. ∎</p>
+<div class="thm"><p><b>Corollaires.</b> (<i>Gauss</i>) Si <i>a</i> divise <i>bc</i> et pgcd(<i>a</i>, <i>b</i>) = 1, alors <i>a</i> divise <i>c</i>. (<i>Inverse</i>) <i>a</i> est inversible modulo <i>m</i> (il existe <i>u</i> avec <i>au</i> ≡ 1 (mod <i>m</i>)) si et seulement si pgcd(<i>a</i>, <i>m</i>) = 1 ; on l’obtient par l’algorithme d’Euclide étendu. (<i>Équation</i>) <i>ax</i> ≡ <i>c</i> (mod <i>m</i>) a des solutions si et seulement si pgcd(<i>a</i>, <i>m</i>) divise <i>c</i>.</p></div>
+<p><b>Preuve.</b> Gauss : 1 = <i>au</i> + <i>bv</i> donne <i>c</i> = <i>acu</i> + <i>bcv</i>, somme de deux multiples de <i>a</i>. Inverse : si <i>au</i> + <i>mv</i> = 1 alors <i>au</i> ≡ 1 (mod <i>m</i>) ; réciproquement <i>au</i> ≡ 1 signifie <i>au</i> − 1 = <i>mk</i>, donc <i>au</i> − <i>mk</i> = 1 et pgcd = 1. Équation : <i>ax</i> ≡ <i>c</i> ⇔ <i>ax</i> − <i>my</i> = <i>c</i> pour un entier <i>y</i>, et <i>ax</i> + <i>m</i>(−<i>y</i>) parcourt exactement les multiples de <i>g</i> (Bézout). ∎ <i>Sur la figure :</i> les multiples de <i>a</i> modulo <i>m</i> atteignent <i>m</i>/pgcd(<i>a</i>, <i>m</i>) restes (ce nombre est l’ordre additif de <i>a</i> ; sa justification complète n’est pas donnée ici).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Trouver les deux derniers chiffres de 7<sup>100</sup>.</p><details><summary>Voir la solution</summary><p>7² = 49, 7⁴ = 2401 ≡ 1 (mod 100). Donc 7<sup>100</sup> = (7⁴)<sup>25</sup> ≡ 1<sup>25</sup> = 1 (mod 100) : les deux derniers chiffres sont <b>01</b>.</p></details></div><div class="ex"><p>Par l’algorithme d’Euclide, trouver <i>u</i>, <i>v</i> tels que 35<i>u</i> + 12<i>v</i> = 1, puis l’inverse de 35 modulo 12.</p><details><summary>Voir la solution</summary><p>35 = 2 × 12 + 11 ; 12 = 1 × 11 + 1. Donc 1 = 12 − 11 = 12 − (35 − 2 × 12) = 3 × 12 − 35, soit <b>35 × (−1) + 12 × 3 = 1</b>. Ainsi 35 × (−1) ≡ 1 (mod 12) : l’inverse est −1 ≡ <b>11</b> (mod 12). Contrôle : 35 × 11 = 385 = 32 × 12 + 1 ✓.</p></details></div><div class="ex"><p>Résoudre 7<i>x</i> ≡ 3 (mod 12).</p><details><summary>Voir la solution</summary><p>pgcd(7, 12) = 1 : 7 est inversible. 7 × 7 = 49 = 4 × 12 + 1, donc l’inverse de 7 est 7. En multipliant par 7 : <i>x</i> ≡ 21 ≡ 9 (mod 12). Solution : <b><i>x</i> ≡ 9 (mod 12)</b>. Contrôle : 7 × 9 = 63 = 5 × 12 + 3 ✓.</p></details></div><div class="ex"><p>Montrer que le carré d’un entier est congru à 0 ou 1 modulo 4. En déduire que 2027 n’est pas la somme de deux carrés d’entiers.</p><details><summary>Voir la solution</summary><p>Modulo 4, <i>n</i> ≡ 0, 1, 2 ou 3 ; <i>n</i>² ≡ 0, 1, 4 ≡ 0, 9 ≡ 1. Donc <i>x</i>² + <i>y</i>² ≡ 0, 1 ou 2 (mod 4), jamais 3. Or 2027 = 4 × 506 + 3 ≡ 3 (mod 4) : <b>2027 n’est pas une somme de deux carrés</b>.</p></details></div><div class="ex"><p>Résoudre dans ℤ² l’équation 15<i>x</i> + 21<i>y</i> = 9.</p><details><summary>Voir la solution</summary><p>pgcd(15, 21) = 3 divise 9 : on divise par 3 : 5<i>x</i> + 7<i>y</i> = 3. Bézout : 5 × 3 + 7 × (−2) = 1, donc (<i>x</i><sub>0</sub>, <i>y</i><sub>0</sub>) = (9 ; −6) vérifie 5 × 9 + 7 × (−6) = 45 − 42 = 3. Si (<i>x</i>, <i>y</i>) est une autre solution : 5(<i>x</i> − 9) = −7(<i>y</i> + 6) ; 7 divise 5(<i>x</i> − 9) avec pgcd(7, 5) = 1, donc (Gauss) <i>x</i> − 9 = 7<i>k</i>, puis <i>y</i> + 6 = −5<i>k</i>. Solutions : <b>(9 + 7<i>k</i> ; −6 − 5<i>k</i>), <i>k</i> ∈ ℤ</b>.</p></details></div></section>
+<div class="notice"><p>Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
