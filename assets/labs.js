@@ -26,8 +26,6 @@
       angs: function (a, b, c, s) { return 'Angles : ' + a + '° + ' + b + '° + ' + c + '° = ' + s + '°'; },
       fn: 'Fonction', hzero: 'h = 0 : la sécante n’existe pas. Approchez-vous de 0 sans l’atteindre.',
       tang: function (h, m, d) { return 'Pente de la sécante (h = ' + h + ') : ' + m + ' · pente de la tangente : ' + d; },
-      start: 'Départ', rnd: 'Au hasard',
-      coll: function (n, steps, peak) { return 'Départ ' + n + ' : ' + steps + ' étapes pour atteindre 1, maximum atteint : ' + peak + '.'; },
       r1d: 'Lancer 1 fois', r100: 'Lancer 100 fois', r1000: 'Lancer 1000 fois', reset: 'Effacer',
       dice: function (n, best) { return n === 0 ? 'Aucun lancer pour l’instant. Lancez deux dés !' : n + ' lancers de deux dés. Somme la plus fréquente : ' + best + '. Les points ● montrent la probabilité théorique.'; },
       sumLbl: 'Somme des deux dés', odd: function (n, s) { return s + ' = ' + n + '²'; },
@@ -43,8 +41,6 @@
       angs: function (a, b, c, s) { return 'Zoro : ' + a + '° + ' + b + '° + ' + c + '° = ' + s + '°'; },
       fn: 'Fiasa', hzero: 'h = 0 : tsy misy ny tsipika manapaka. Manakaiky ny 0 nefa aza tonga mihitsy.',
       tang: function (h, m, d) { return 'Fiolahan’ny tsipika manapaka (h = ' + h + ') : ' + m + ' · fiolahan’ny tangente : ' + d; },
-      start: 'Fanombohana', rnd: 'Kisendrasendra',
-      coll: function (n, steps, peak) { return 'Fanombohana ' + n + ' : dingana ' + steps + ' vao tonga amin’ny 1, ny avo indrindra : ' + peak + '.'; },
       r1d: 'Manipy indray mandeha', r100: 'Manipy in-100', r1000: 'Manipy in-1000', reset: 'Fafao',
       dice: function (n, best) { return n === 0 ? 'Mbola tsy nisy fanipy. Tsindrio ny bokotra mba hanipy kasa roa !' : 'Fanipy ' + n + ' ny kasa roa. Fitambarana miseho matetika indrindra : ' + best + '. Ny ● dia ny mety hitranga araka ny teoria.'; },
       sumLbl: 'Fitambaran’ny kasa roa', odd: function (n, s) { return s + ' = ' + n + '²'; },
@@ -60,8 +56,6 @@
       angs: function (a, b, c, s) { return 'Angles: ' + a + '° + ' + b + '° + ' + c + '° = ' + s + '°'; },
       fn: 'Function', hzero: 'h = 0: the secant does not exist. Get close to 0 without reaching it.',
       tang: function (h, m, d) { return 'Secant slope (h = ' + h + '): ' + m + ' · tangent slope: ' + d; },
-      start: 'Start', rnd: 'Random',
-      coll: function (n, steps, peak) { return 'Start ' + n + ': ' + steps + ' steps to reach 1, highest value: ' + peak + '.'; },
       r1d: 'Roll once', r100: 'Roll 100 times', r1000: 'Roll 1000 times', reset: 'Clear',
       dice: function (n, best) { return n === 0 ? 'No rolls yet. Roll two dice!' : n + ' rolls of two dice. Most frequent sum: ' + best + '. The ● dots show the theoretical probability.'; },
       sumLbl: 'Sum of the two dice', odd: function (n, s) { return s + ' = ' + n + '²'; },
@@ -317,29 +311,6 @@
     }
     slider(ctl, 'x₀', -3, 3, 0.1, st.x0, function (v) { st.x0 = v; update(); });
     slider(ctl, 'h', -2, 2, 0.01, st.h, function (v) { st.h = v; update(); });
-    update();
-  };
-
-  labs.collatz = function (root) {
-    var ctl = html('div', { 'class': 'controls' }, root);
-    var wrap = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'lab-n' }, wrap, T.start);
-    var inp = html('input', { id: 'lab-n', type: 'number', min: 1, max: 1000000, step: 1, value: 27 }, wrap);
-    button(ctl, T.rnd, function () { inp.value = 1 + Math.floor(Math.random() * 9999); update(); });
-    var svg = frame(root, 400, 240, 'Collatz');
-    var out = readout(root);
-    var path = svgEl('path', { 'class': 'curve', fill: 'none' }, svg);
-    function update() {
-      var n = clamp(Math.floor(+inp.value) || 1, 1, 1000000), seq = [n], v = n;
-      while (v !== 1 && seq.length < 5000) { v = v % 2 === 0 ? v / 2 : 3 * v + 1; seq.push(v); }
-      var peak = Math.max.apply(null, seq), L = Math.log(peak + 1), d = '';
-      seq.forEach(function (y, i) {
-        d += (d ? 'L' : 'M') + (10 + i * 380 / Math.max(1, seq.length - 1)).toFixed(1) + ' ' + (225 - Math.log(y + 1) / L * 205).toFixed(1);
-      });
-      path.setAttribute('d', d);
-      out.textContent = T.coll(n, seq.length - 1, peak);
-    }
-    inp.addEventListener('input', update);
     update();
   };
 

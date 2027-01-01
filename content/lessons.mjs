@@ -64,6 +64,14 @@ export const LESSONS = [
   formalise: '<div class="thm"><p><b>Definition.</b> <i>f′</i>(<i>a</i>) = lim<sub><i>h</i>→0</sub> (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i>. The gradient of the tangent at x = <i>a</i> is <i>f′</i>(<i>a</i>).</p></div><p><b>Show that</b> if <i>f</i>(x) = x³ then <i>f′</i>(x) = 3x². <i>Answer.</i> ((x + <i>h</i>)³ − x³)/<i>h</i> = (3x²<i>h</i> + 3x<i>h</i>² + <i>h</i>³)/<i>h</i> = 3x² + 3x<i>h</i> + <i>h</i>², which tends to 3x². This is the power rule d/dx xⁿ = nxⁿ⁻¹ for n = 3.</p>'
 } },
 
+/* ================= PEARSON EDEXCEL ================= */
+{ id: 'pearson-angles', track: 'pearson', lab: 'angles', en: {
+  title: 'Angle facts and why they hold', level: 'International GCSE · Geometry',
+  observe: '<p>Drag the vertices of the triangle. Read each angle and the sum below the figure.</p>',
+  conjecture: '<ul><li>What is the sum of the interior angles, whatever the triangle?</li><li>Extend one side of the triangle. What can you say about the exterior angle compared with the two interior angles it is not next to?</li><li>Write both ideas as sentences.</li></ul>',
+  formalise: '<div class="thm"><p><b>Angle facts.</b> The interior angles of a triangle add up to 180°. An exterior angle equals the sum of the two opposite interior angles.</p></div><p><b>Proof of the second fact.</b> Let the interior angles be <i>a</i>, <i>b</i>, <i>c</i>, and extend the side beside <i>c</i>. The exterior angle <i>e</i> and <i>c</i> lie on a straight line, so <i>e</i> + <i>c</i> = 180°. Since <i>a</i> + <i>b</i> + <i>c</i> = 180°, we get <i>e</i> = <i>a</i> + <i>b</i>.</p><p><b>Exam habit.</b> When a question says “give reasons”, write each fact in words (“angles on a straight line add to 180°”) next to the step that uses it.</p>'
+} },
+
 /* ================= SAT ================= */
 { id: 'sat-quadratics', track: 'sat', lab: 'parabola', en: {
   title: 'Quadratics: solutions, vertex and the discriminant', level: 'Advanced Math',

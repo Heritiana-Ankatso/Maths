@@ -1,9 +1,8 @@
 // Static site generator. Usage: node build.mjs   (writes ./docs)
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANGS, LANG_NAMES, UI, TRACKS, COLLECTIONS, LABS } from './content/ui.mjs';
+import { LANGS, LANG_NAMES, UI, TRACKS, GROUPS, METHOD } from './content/ui.mjs';
 import { LESSONS } from './content/lessons.mjs';
-import { ITEMS } from './content/collections.mjs';
 
 const OUT = 'docs';
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -15,8 +14,7 @@ function add(key, lang, file) { if (!reg.has(key)) reg.set(key, {}); reg.get(key
 for (const l of LANGS) {
   add('home', l, `${l}/index.html`);
   for (const t of TRACKS) add(`track:${t.id}`, l, `${l}/${t.id}/index.html`);
-  for (const c of COLLECTIONS) add(`coll:${c.id}`, l, `${l}/${c.id}/index.html`);
-  for (const lab of LABS) add(`lab:${lab.id}`, l, `${l}/laboratoire/${lab.id}.html`);
+  add('method', l, `${l}/method.html`);
 }
 for (const ls of LESSONS) for (const l of LANGS) if (ls[l]) add(`lesson:${ls.id}`, l, `${l}/${ls.track}/${ls.id}.html`);
 
@@ -43,7 +41,7 @@ function layout({ lang, file, key, title, body }) {
 <a class="skip" href="#main">${u.skip}</a>
 <header class="site"><div class="wrap">
 <a class="brand" href="${home}">${u.site}<small>${u.tagline}</small></a>
-<nav class="main" aria-label="${u.home}"><a href="${home}">${u.home}</a><a href="${home}#tracks">${u.tracks}</a><a href="${home}#collections">${u.collections}</a></nav>
+<nav class="main" aria-label="${u.home}"><a href="${home}">${u.home}</a><a href="${home}#tracks">${u.tracks}</a><a href="${rel(file, `${lang}/method.html`)}">${u.method}</a></nav>
 <nav class="lang" aria-label="Language / Langue / Fiteny">${sw}</nav>
 </div></header>
 <main id="main"><div class="wrap">
@@ -69,18 +67,18 @@ const labDiv = (id) => `<div class="lab" data-lab="${id}"></div>`;
 /* ---- home pages ---- */
 for (const l of LANGS) {
   const u = UI[l], file = `${l}/index.html`;
-  const trackCards = TRACKS.map((t) => {
+  const card = (t) => {
     const langs = LANGS.filter((x) => LESSONS.some((ls) => ls.track === t.id && ls[x]));
     const tags = langs.map((x) => `<span class="tag">${LANG_NAMES[x]}</span>`).join('');
     return `<li><a class="t" href="${rel(file, `${l}/${t.id}/index.html`)}">${esc(t.title[l])}</a><p>${esc(t.desc[l])}</p><p>${tags}</p></li>`;
-  }).join('');
-  const collCards = COLLECTIONS.map((c) => `<li><a class="t" href="${rel(file, `${l}/${c.id}/index.html`)}">${esc(c.title[l])}</a><p>${esc(c.desc[l])}</p></li>`).join('');
+  };
+  const groups = Object.keys(GROUPS).map((g) => `<h3>${esc(GROUPS[g][l])}</h3><ul class="cards">${TRACKS.filter((t) => t.group === g).map(card).join('')}</ul>`).join('');
   const body = `<h1>${u.site} · ${u.tagline}</h1>
 <p class="lead">${u.intro}</p>
-<h2>${u.method}</h2>
+<h2>${u.methodTitle}</h2>
 <div class="steps3">${['observe', 'conjecture', 'formalise'].map((s, i) => `<div><b>${i + 1}. ${u.steps[s]}</b>${u.stepsText[s]}</div>`).join('')}</div>
-<h2 id="tracks">${u.tracks}</h2><ul class="cards">${trackCards}</ul>
-<h2 id="collections">${u.collections}</h2><ul class="cards">${collCards}</ul>`;
+<p><a href="${rel(file, `${l}/method.html`)}">${u.method} →</a></p>
+<h2 id="tracks">${u.tracks}</h2>${groups}`;
   write(file, layout({ lang: l, file, key: 'home', title: u.home, body }));
 }
 
@@ -122,27 +120,10 @@ ${sec('formalise', 3, c.formalise)}
   write(file, layout({ lang: l, file, key: `lesson:${ls.id}`, title: c.title, body }));
 }
 
-/* ---- collections ---- */
-for (const c of COLLECTIONS) for (const l of LANGS) {
-  const u = UI[l], file = `${l}/${c.id}/index.html`;
-  let body = `${crumbs(file, l, [[c.title[l]]])}<h1>${esc(c.title[l])}</h1><p class="lead">${esc(c.desc[l])}</p>`;
-  if (c.id === 'laboratoire') {
-    body += `<ul class="cards">${LABS.map((lab) => `<li><a class="t" href="${lab.id}.html">${esc(lab.title[l])}</a><p>${esc(lab.desc[l])}</p></li>`).join('')}</ul>`;
-  } else {
-    const items = ITEMS[c.id][l] || [];
-    body += items.map((it) => `<h2>${esc(it.t)}</h2>${it.h}${it.a ? `<details><summary>${u.solution}</summary>${it.a}</details>` : ''}`).join('');
-  }
-  write(file, layout({ lang: l, file, key: `coll:${c.id}`, title: c.title[l], body }));
-}
-for (const lab of LABS) for (const l of LANGS) {
-  const u = UI[l], file = `${l}/laboratoire/${lab.id}.html`;
-  const used = LESSONS.filter((ls) => ls.lab === lab.id && ls[l]);
-  const coll = COLLECTIONS.find((c) => c.id === 'laboratoire');
-  const body = `${crumbs(file, l, [[coll.title[l], `${l}/laboratoire/index.html`], [lab.title[l]]])}
-<h1>${esc(lab.title[l])}</h1><p class="lead">${esc(lab.desc[l])}</p>
-${labDiv(lab.id)}<p>${u.labPrompt}</p>
-${used.length ? `<h2>${u.used}</h2><ul>${used.map((ls) => `<li><a href="${rel(file, `${l}/${ls.track}/${ls.id}.html`)}">${esc(ls[l].title)}</a></li>`).join('')}</ul>` : ''}`;
-  write(file, layout({ lang: l, file, key: `lab:${lab.id}`, title: lab.title[l], body }));
+/* ---- method page ---- */
+for (const l of LANGS) {
+  const u = UI[l], file = `${l}/method.html`;
+  write(file, layout({ lang: l, file, key: 'method', title: u.methodTitle, body: `${crumbs(file, l, [[u.methodTitle]])}<h1>${u.methodTitle}</h1>${METHOD[l]}` }));
 }
 
 /* ---- assets ---- */
