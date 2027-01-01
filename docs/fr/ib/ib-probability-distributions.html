@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lois de probabilité, espérance et probabilité conditionnelle · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-probability-distributions.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Lois de probabilité, espérance et probabilité conditionnelle</p>
+<h1>Lois de probabilité, espérance et probabilité conditionnelle</h1><p><span class="tag">Niveau</span>Statistiques et probabilités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les barres montrent la loi binomiale B(<i>n</i> ; <i>p</i>) : la probabilité d’avoir <i>x</i> succès en <i>n</i> épreuves indépendantes. Les barres orange correspondent à <i>x</i> ≥ <i>k</i>. Déplacez <i>p</i> et <i>n</i> et regardez autour de quelle valeur les barres sont centrées.</p><p>Prenez <i>n</i> = 10, <i>p</i> = 0,3, <i>k</i> = 3. Lisez E(<i>X</i>), P(<i>X</i> ≥ 3) et la probabilité conditionnelle P(<i>X</i> ≥ 4 | <i>X</i> ≥ 3).</p><div class="lab" data-lab="ibs-prob"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comparez E(<i>X</i>) à <i>n</i> et <i>p</i>. Quelle est la règle ?</li><li>La probabilité conditionnelle P(<i>X</i> ≥ 4 | <i>X</i> ≥ 3) est-elle plus grande ou plus petite que P(<i>X</i> ≥ 4) ? Pourquoi ?</li><li>Comment varie la variance quand <i>p</i> s’approche de 0,5 ? de 0 ou de 1 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définitions.</b> Pour une variable aléatoire discrète <i>X</i> avec P(<i>X</i> = <i>x</i>) = <i>p</i><sub><i>x</i></sub> (Σ<i>p</i><sub><i>x</i></sub> = 1) : E(<i>X</i>) = Σ <i>x</i><i>p</i><sub><i>x</i></sub> ; Var(<i>X</i>) = E((<i>X</i> − μ)²) avec μ = E(<i>X</i>). Pour des événements <i>A</i>, <i>B</i> avec P(<i>B</i>) &gt; 0 : P(<i>A</i> | <i>B</i>) = P(<i>A</i> ∩ <i>B</i>)/P(<i>B</i>). <i>A</i> et <i>B</i> sont indépendants si et seulement si P(<i>A</i> ∩ <i>B</i>) = P(<i>A</i>)P(<i>B</i>).</p><p><b>Théorème.</b> (1) E(<i>aX</i> + <i>b</i>) = <i>a</i>E(<i>X</i>) + <i>b</i>. (2) Var(<i>X</i>) = E(<i>X</i>²) − μ². (3) Si <i>X</i> ~ B(<i>n</i> ; <i>p</i>), E(<i>X</i>) = <i>np</i>.</p></div>
+<p><b>Preuve.</b> (1) Σ(<i>ax</i> + <i>b</i>)<i>p</i><sub><i>x</i></sub> = <i>a</i>Σ<i>xp</i><sub><i>x</i></sub> + <i>b</i>Σ<i>p</i><sub><i>x</i></sub> = <i>a</i>E(<i>X</i>) + <i>b</i>. (2) E((<i>X</i> − μ)²) = E(<i>X</i>²) − 2μE(<i>X</i>) + μ² = E(<i>X</i>²) − μ². (3) Écrivons <i>X</i> = <i>I</i><sub>1</sub> + … + <i>I</i><sub><i>n</i></sub>, où <i>I</i><sub><i>j</i></sub> = 1 si l’épreuve <i>j</i> réussit et 0 sinon. Alors E(<i>I</i><sub><i>j</i></sub>) = 1·<i>p</i> + 0·(1 − <i>p</i>) = <i>p</i>, et l’espérance d’une somme est la somme des espérances, donc E(<i>X</i>) = <i>np</i>. ∎</p>
+<p><b>Conditionnement.</b> Comme P(<i>A</i> ∩ <i>B</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>), on obtient la formule de Bayes P(<i>B</i> | <i>A</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>) / P(<i>A</i>), avec P(<i>A</i>) = P(<i>A</i> | <i>B</i>)P(<i>B</i>) + P(<i>A</i> | <i>B</i>′)P(<i>B</i>′). Pour la loi binomiale, Var(<i>X</i>) = <i>np</i>(1 − <i>p</i>), maximale pour <i>p</i> = 0,5.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une variable aléatoire discrète vérifie P(<i>X</i> = <i>x</i>) = <i>kx</i> pour <i>x</i> = 1, 2, 3, 4. Calculer <i>k</i>, E(<i>X</i>) et Var(<i>X</i>).</p><details><summary>Voir la solution</summary><p>Σ = <i>k</i>(1 + 2 + 3 + 4) = 10<i>k</i> = 1, donc <i>k</i> = <b>0,1</b>. E(<i>X</i>) = (1 + 4 + 9 + 16)/10 = <b>3</b>. E(<i>X</i>²) = (1 + 8 + 27 + 64)/10 = 10, donc Var(<i>X</i>) = 10 − 3² = <b>1</b>.</p></details></div><div class="ex"><p><b>2.</b> Dans un jeu, on paie 3 € pour lancer un dé équilibré et on reçoit <i>r</i> € si le résultat <i>r</i> est pair, rien sinon. Calculer le gain espéré. Quelle mise rendrait le jeu équitable ?</p><details><summary>Voir la solution</summary><p>Gain espéré avant mise = (2 + 4 + 6)/6 = 2. Gain net espéré = 2 − 3 = <b>−1 €</b> (perte en moyenne). Un jeu équitable a un gain espéré nul : mise de <b>2 €</b>.</p></details></div><div class="ex"><p><b>3.</b> P(<i>A</i>) = 0,4, P(<i>B</i>) = 0,5 et P(<i>A</i> ∪ <i>B</i>) = 0,7. Calculer P(<i>A</i> ∩ <i>B</i>) et P(<i>A</i> | <i>B</i>). <i>A</i> et <i>B</i> sont-ils indépendants ?</p><details><summary>Voir la solution</summary><p>P(<i>A</i> ∩ <i>B</i>) = 0,4 + 0,5 − 0,7 = <b>0,2</b>. P(<i>A</i> | <i>B</i>) = 0,2/0,5 = <b>0,4</b>. Comme P(<i>A</i> | <i>B</i>) = P(<i>A</i>) (de façon équivalente 0,4 × 0,5 = 0,2), les événements sont <b>indépendants</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>X</i> ~ B(8 ; 0,3). Calculer (a) P(<i>X</i> = 2) ; (b) P(<i>X</i> ≥ 1) ; (c) P(<i>X</i> ≥ 2 | <i>X</i> ≥ 1). Donner 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>(a) C(8 ; 2)(0,3)²(0,7)<sup>6</sup> = 28 × 0,09 × 0,117649 = 0,29647… ≈ <b>0,296</b>.</p><p>(b) 1 − 0,7<sup>8</sup> = 1 − 0,057648 = 0,942352 ≈ <b>0,942</b>.</p><p>(c) P(<i>X</i> ≥ 2) = 1 − 0,7<sup>8</sup> − 8(0,3)(0,7)<sup>7</sup> = 0,942352 − 0,197650 = 0,744702. Comme {<i>X</i> ≥ 2} ⊂ {<i>X</i> ≥ 1}, P(<i>X</i> ≥ 2 | <i>X</i> ≥ 1) = 0,744702/0,942352 = 0,79026… ≈ <b>0,790</b>.</p></details></div><div class="ex"><p><b>5.</b> 1 % d’une population a une maladie. Un test est positif pour 95 % des malades et pour 4 % des personnes non malades. Une personne est testée positive. Calculer la probabilité qu’elle soit malade.</p><details><summary>Voir la solution</summary><p>Soit <i>D</i> = malade, + = test positif. P(+) = 0,95 × 0,01 + 0,04 × 0,99 = 0,0095 + 0,0396 = 0,0491. P(<i>D</i> | +) = 0,0095/0,0491 = 0,19348… ≈ <b>0,193</b>. Même après un test positif, la probabilité reste inférieure à 20 %, car la maladie est rare.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

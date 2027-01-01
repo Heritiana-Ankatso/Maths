@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ensembles et diagrammes de Venn · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-sets-venn.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Ensembles et diagrammes de Venn</p>
+<h1>Ensembles et diagrammes de Venn</h1><p><span class="tag">Niveau</span>International GCSE · Nombres et probabilités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Déplacez <i>n</i>(ξ), <i>n</i>(A), <i>n</i>(B) et <i>n</i>(A ∩ B). Le diagramme indique le nombre d’éléments de chaque région. Essayez de rendre l’intersection la plus grande possible, puis nulle. Notez ce que devient le nombre d’éléments hors des deux cercles.</p><div class="lab" data-lab="prb-venn"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment trouver le nombre d’éléments de A ∪ B à partir de <i>n</i>(A), <i>n</i>(B) et <i>n</i>(A ∩ B) ? Pourquoi faut-il soustraire ?</li><li>Comment trouver le nombre d’éléments dans aucun des deux ensembles ?</li><li>Quel lien y a-t-il entre (A ∪ B)′ et A′ ∩ B′ ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Notation.</b> ξ ensemble de référence ; A ∪ B (réunion : dans A ou B ou les deux) ; A ∩ B (intersection : dans les deux) ; A′ (complémentaire : dans ξ mais pas dans A) ; ∅ ensemble vide ; <i>x</i> ∈ A ; A ⊂ B (inclusion). <b>Dénombrement.</b> <i>n</i>(A ∪ B) = <i>n</i>(A) + <i>n</i>(B) − <i>n</i>(A ∩ B). <b>Lois de De Morgan.</b> (A ∪ B)′ = A′ ∩ B′ et (A ∩ B)′ = A′ ∪ B′.</p></div>
+<p><b>Preuve de la formule de dénombrement.</b> En comptant <i>n</i>(A) + <i>n</i>(B), on compte deux fois chaque élément de A ∩ B et une fois chaque autre élément de A ∪ B. En retirant une fois <i>n</i>(A ∩ B), chaque élément est compté exactement une fois.</p>
+<p><b>Preuve de (A ∪ B)′ = A′ ∩ B′.</b> Un élément est dans (A ∪ B)′ ⟺ il n’est pas dans A ∪ B ⟺ il n’est ni dans A <em>ni</em> dans B ⟺ il est dans A′ ∩ B′. ∎ La seconde loi se prouve de même en échangeant « ou » et « et ».</p>
+<p><b>Méthode.</b> On remplit d’abord l’intersection, puis les régions « seulement » par soustraction, puis l’extérieur à partir du total.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> ξ = {1, 2, …, 12}, A = {nombres pairs}, B = {multiples de 3}. Lister A ∩ B, A ∪ B et (A ∪ B)′.</p><details><summary>Voir la solution</summary><p>A = {2, 4, 6, 8, 10, 12}, B = {3, 6, 9, 12}. A ∩ B = <b>{6, 12}</b>. A ∪ B = <b>{2, 3, 4, 6, 8, 9, 10, 12}</b> (8 éléments = 6 + 4 − 2). (A ∪ B)′ = <b>{1, 5, 7, 11}</b>.</p></details></div><div class="ex"><p><b>2.</b> Dans une classe de 40 élèves, 25 étudient le français, 18 l’espagnol et 6 aucune des deux langues. Combien étudient les deux ? On choisit un élève au hasard : trouver la probabilité qu’il étudie le français mais pas l’espagnol.</p><details><summary>Voir la solution</summary><p>34 élèves étudient au moins une langue : 34 = 25 + 18 − <i>x</i>, donc <i>x</i> = <b>9</b>. Français seulement : 25 − 9 = 16. Probabilité = 16/40 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>3.</b> Dans un diagramme de Venn avec ξ = 57 personnes, 2<i>x</i> sont dans A seulement, <i>x</i> dans les deux, <i>x</i> + 6 dans B seulement et 2<i>x</i> − 3 dans aucun. Trouver <i>x</i> et la probabilité qu’une personne soit dans exactement un ensemble.</p><details><summary>Voir la solution</summary><p>Total : 2<i>x</i> + <i>x</i> + (<i>x</i> + 6) + (2<i>x</i> − 3) = 6<i>x</i> + 3 = 57, donc <i>x</i> = <b>9</b>. Régions : A seulement 18, les deux 9, B seulement 15, aucun 15 (18 + 9 + 15 + 15 = 57 ✓). Exactement un ensemble : 18 + 15 = 33, donc probabilité = 33/57 = <b>11/19</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>n</i>(A) = 20, <i>n</i>(B) = 15 et <i>n</i>(A ∪ B) = 27. Trouver <i>n</i>(A ∩ B), <i>n</i>(A′ ∩ B) et la proportion de A qui est aussi dans B.</p><details><summary>Voir la solution</summary><p>27 = 20 + 15 − <i>n</i>(A ∩ B), donc <i>n</i>(A ∩ B) = <b>8</b>. B seulement : 15 − 8 = <b>7</b> = <i>n</i>(A′ ∩ B). Proportion : 8/20 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>5.</b> Montrer, avec un diagramme de Venn ou une preuve, que (A ∩ B)′ = A′ ∪ B′.</p><details><summary>Voir la solution</summary><p>Un élément est dans (A ∩ B)′ ⟺ il n’est pas dans A et B à la fois ⟺ il n’est pas dans A <em>ou</em> il n’est pas dans B ⟺ il est dans A′ ∪ B′. ∎ Sur un diagramme, la région grisée hors de l’intersection est la réunion de « hors de A » et « hors de B ».</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volumes of revolution and area between curves · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/ib/ib-volumes-revolution.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Volumes of revolution and area between curves</p>
+<h1>Volumes of revolution and area between curves</h1><p><span class="tag">Level</span>Calculus</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The region under the curve from 0 to <i>b</i> is rotated about the <i>x</i>-axis. The rectangles mirror the flat discs that approximate the solid: each has radius <i>y</i> and thickness Δ<i>x</i>.</p><p>Choose <i>y</i> = <i>x</i>², <i>b</i> = 1.5. Move <i>N</i> from 1 to 40 and watch the disc total approach the exact volume in the text.</p><div class="lab" data-lab="ibs-volume"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What is the volume of one thin disc of radius <i>y</i> and thickness Δ<i>x</i>?</li><li>What happens to the total as <i>N</i> increases?</li><li>Which integral does the limit give? For <i>y</i> = √<i>x</i>, guess the exact volume formula in terms of <i>b</i> and compare with the readout.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> If <i>f</i> is continuous and <i>f</i>(<i>x</i>) ≥ 0 on [<i>a</i>, <i>b</i>], the solid formed by rotating the region under <i>y</i> = <i>f</i>(<i>x</i>) about the <i>x</i>-axis has volume <i>V</i> = π∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>y</i>² d<i>x</i>. If <i>f</i>(<i>x</i>) ≥ <i>g</i>(<i>x</i>) on [<i>a</i>, <i>b</i>], the area between the curves is ∫<sub><i>a</i></sub><sup><i>b</i></sup> (<i>f</i>(<i>x</i>) − <i>g</i>(<i>x</i>)) d<i>x</i>.</p></div>
+<p><b>Proof (sketch).</b> Split [<i>a</i>, <i>b</i>] into <i>N</i> strips of width Δ<i>x</i>. Rotating the strip at <i>x</i><sub><i>i</i></sub> gives approximately a disc of radius <i>f</i>(<i>x</i><sub><i>i</i></sub>), of volume π<i>f</i>(<i>x</i><sub><i>i</i></sub>)²Δ<i>x</i>. The sum Σ π<i>f</i>(<i>x</i><sub><i>i</i></sub>)²Δ<i>x</i> is a Riemann sum for π<i>f</i>², which converges to π∫<i>f</i>² d<i>x</i> as Δ<i>x</i> → 0. For the area, a strip has height <i>f</i>(<i>x</i><sub><i>i</i></sub>) − <i>g</i>(<i>x</i><sub><i>i</i></sub>) and the same limiting argument applies. ∎</p>
+<p><b>Using it.</b> (i) Find where curves meet by solving <i>f</i>(<i>x</i>) = <i>g</i>(<i>x</i>); these are the limits. (ii) For a region between <i>f</i> ≥ <i>g</i> ≥ 0 rotated about the <i>x</i>-axis, subtract volumes: <i>V</i> = π∫(<i>f</i>² − <i>g</i>²) d<i>x</i> (not π∫(<i>f</i> − <i>g</i>)²). (iii) Sketch first.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> The region under <i>y</i> = √<i>x</i> between <i>x</i> = 0 and <i>x</i> = 4 is rotated through 360° about the <i>x</i>-axis. Find the exact volume.</p><details><summary>Show the solution</summary><p><i>V</i> = π∫<sub>0</sub><sup>4</sup> (√<i>x</i>)² d<i>x</i> = π∫<sub>0</sub><sup>4</sup> <i>x</i> d<i>x</i> = π[<i>x</i>²/2]<sub>0</sub><sup>4</sup> = <b>8π</b> (≈ 25.1).</p></details></div><div class="ex"><p><b>2.</b> Find the area enclosed between <i>y</i> = <i>x</i> and <i>y</i> = <i>x</i>².</p><details><summary>Show the solution</summary><p><i>x</i> = <i>x</i>² ⇒ <i>x</i> = 0 or 1. On (0, 1), <i>x</i> ≥ <i>x</i>². Area = ∫<sub>0</sub><sup>1</sup> (<i>x</i> − <i>x</i>²) d<i>x</i> = [<i>x</i>²/2 − <i>x</i>³/3]<sub>0</sub><sup>1</sup> = 1/2 − 1/3 = <b>1/6</b>.</p></details></div><div class="ex"><p><b>3.</b> The region bounded by <i>y</i> = e<sup><i>x</i></sup>, the axes and <i>x</i> = 1 is rotated about the <i>x</i>-axis. Find the volume to 3 significant figures.</p><details><summary>Show the solution</summary><p><i>V</i> = π∫<sub>0</sub><sup>1</sup> e<sup>2<i>x</i></sup> d<i>x</i> = π[e<sup>2<i>x</i></sup>/2]<sub>0</sub><sup>1</sup> = π(e² − 1)/2 = π × 3.1945 = 10.036… ≈ <b>10.0</b>.</p></details></div><div class="ex"><p><b>4.</b> Let <i>R</i> be the region between <i>y</i> = 2<i>x</i> and <i>y</i> = <i>x</i>². (a) Find the area of <i>R</i>. (b) Find the volume when <i>R</i> is rotated about the <i>x</i>-axis, to 3 significant figures.</p><details><summary>Show the solution</summary><p>Intersections: 2<i>x</i> = <i>x</i>² ⇒ <i>x</i> = 0, 2; the line is above on (0, 2).</p><p>(a) Area = ∫<sub>0</sub><sup>2</sup> (2<i>x</i> − <i>x</i>²) d<i>x</i> = [<i>x</i>² − <i>x</i>³/3]<sub>0</sub><sup>2</sup> = 4 − 8/3 = <b>4/3</b>.</p><p>(b) <i>V</i> = π∫<sub>0</sub><sup>2</sup> (4<i>x</i>² − <i>x</i>⁴) d<i>x</i> = π[4<i>x</i>³/3 − <i>x</i>⁵/5]<sub>0</sub><sup>2</sup> = π(32/3 − 32/5) = 64π/15 = 13.40… ≈ <b>13.4</b>.</p></details></div><div class="ex"><p><b>5.</b> Rotate the semicircle <i>y</i> = √(<i>r</i>² − <i>x</i>²), −<i>r</i> ≤ <i>x</i> ≤ <i>r</i>, about the <i>x</i>-axis. Prove that the volume of the sphere is 4π<i>r</i>³/3.</p><details><summary>Show the solution</summary><p><i>V</i> = π∫<sub>−<i>r</i></sub><sup><i>r</i></sup> (<i>r</i>² − <i>x</i>²) d<i>x</i> = π[<i>r</i>²<i>x</i> − <i>x</i>³/3]<sub>−<i>r</i></sub><sup><i>r</i></sup> = π[(<i>r</i>³ − <i>r</i>³/3) − (−<i>r</i>³ + <i>r</i>³/3)] = π(2<i>r</i>³ − 2<i>r</i>³/3) = <b>4π<i>r</i>³/3</b>. ∎</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

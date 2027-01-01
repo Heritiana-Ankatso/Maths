@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probabilités discrètes : conditionnement, Bayes, espérance, variance · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/probabilites-discretes-bayes.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Probabilités discrètes : conditionnement, Bayes, espérance, variance</p>
+<h1>Probabilités discrètes : conditionnement, Bayes, espérance, variance</h1><p><span class="tag">Niveau</span>Probabilités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un test médical est appliqué à 10 000 personnes. La barre du haut montre la part de malades (rouge) ; celle du bas, parmi tous les tests positifs, la part de vrais positifs (vert) et de faux positifs (orange). Avec prévalence 1 %, sensibilité 95 % et 5 % de faux positifs, lisez la probabilité d’être malade sachant que le test est positif. Est-elle proche de 95 % ? Diminuez la prévalence, puis les faux positifs : que se passe-t-il ?</p><div class="lab" data-lab="add-bayes"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pourquoi la probabilité d’être malade sachant le test positif est-elle bien plus faible que la sensibilité ?</li><li>Quelles quantités faut-il pour la calculer ?</li><li>Comment la valeur change-t-elle quand la maladie devient plus fréquente ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p>Soit (Ω, P) un espace probabilisé fini. <b>Probabilité conditionnelle :</b> si P(<i>B</i>) &gt; 0, P(<i>A</i> | <i>B</i>) = P(<i>A</i> ∩ <i>B</i>)/P(<i>B</i>).</p>
+<div class="thm"><p><b>Probabilités totales et formule de Bayes.</b> Si <i>B</i><sub>1</sub>,…,<i>B<sub>k</sub></i> partitionnent Ω avec P(<i>B<sub>i</sub></i>) &gt; 0, alors P(<i>A</i>) = Σ P(<i>A</i> | <i>B<sub>i</sub></i>) P(<i>B<sub>i</sub></i>) et, si P(<i>A</i>) &gt; 0, P(<i>B<sub>j</sub></i> | <i>A</i>) = P(<i>A</i> | <i>B<sub>j</sub></i>) P(<i>B<sub>j</sub></i>) / Σ<sub><i>i</i></sub> P(<i>A</i> | <i>B<sub>i</sub></i>) P(<i>B<sub>i</sub></i>).</p></div>
+<p><b>Preuve.</b> <i>A</i> est la réunion disjointe des <i>A</i> ∩ <i>B<sub>i</sub></i>, et P(<i>A</i> ∩ <i>B<sub>i</sub></i>) = P(<i>A</i> | <i>B<sub>i</sub></i>) P(<i>B<sub>i</sub></i>) par définition ; d’où la première formule. Ensuite P(<i>B<sub>j</sub></i> | <i>A</i>) = P(<i>A</i> ∩ <i>B<sub>j</sub></i>)/P(<i>A</i>) = P(<i>A</i> | <i>B<sub>j</sub></i>)P(<i>B<sub>j</sub></i>)/P(<i>A</i>). ∎</p>
+<p><b>Dans la figure.</b> Avec <i>M</i> = « malade », <i>T</i> = « test positif », p = prévalence, s = sensibilité, f = taux de faux positifs : P(<i>M</i> | <i>T</i>) = <i>sp</i> / (<i>sp</i> + <i>f</i>(1 − <i>p</i>)). Pour <i>p</i> = 0,01, <i>s</i> = 0,95, <i>f</i> = 0,05 : 0,0095/(0,0095 + 0,0495) = 19/118 ≈ 16 %. Les faux positifs, issus de la grande population saine, dominent.</p>
+<p><b>Espérance et variance.</b> Pour une variable aléatoire <i>X</i> à valeurs finies, E(<i>X</i>) = Σ <i>x</i> P(<i>X</i> = <i>x</i>) = Σ<sub>ω</sub> <i>X</i>(ω)P({ω}) et Var(<i>X</i>) = E((<i>X</i> − E<i>X</i>)²).</p>
+<div class="thm"><p><b>Théorème.</b> (i) E(<i>X</i> + <i>Y</i>) = E<i>X</i> + E<i>Y</i> et E(λ<i>X</i>) = λE<i>X</i> (linéarité, sans indépendance). (ii) Var(<i>X</i>) = E(<i>X</i>²) − (E<i>X</i>)². (iii) Var(<i>aX</i> + <i>b</i>) = <i>a</i>² Var(<i>X</i>).</p></div>
+<p><b>Preuve.</b> (i) E(<i>X</i> + <i>Y</i>) = Σ<sub>ω</sub> (<i>X</i>(ω) + <i>Y</i>(ω))P({ω}) = E<i>X</i> + E<i>Y</i>. (ii) Avec μ = E<i>X</i> : E((<i>X</i> − μ)²) = E(<i>X</i>²) − 2μE<i>X</i> + μ² = E(<i>X</i>²) − μ². (iii) <i>aX</i> + <i>b</i> − E(<i>aX</i> + <i>b</i>) = <i>a</i>(<i>X</i> − μ), dont le carré a pour espérance <i>a</i>² Var(<i>X</i>). ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>On lance deux dés équilibrés. Quelle est la probabilité que la somme soit 8 sachant qu’au moins un dé affiche 6 ?</p><details><summary>Voir la solution</summary><p>Événement <i>B</i> : au moins un 6, 11 issues sur 36. Somme 8 avec au moins un 6 : (6, 2) et (2, 6), soit 2 issues. P = (2/36)/(11/36) = 2/11.</p></details></div><div class="ex"><p>Urne 1 : 3 rouges et 1 bleue ; urne 2 : 1 rouge et 3 bleues. On choisit une urne au hasard, puis une boule, qui est rouge. Probabilité que ce soit l’urne 1 ?</p><details><summary>Voir la solution</summary><p>Bayes : (½·¾)/(½·¾ + ½·¼) = (3/8)/(4/8) = 3/4.</p></details></div><div class="ex"><p>Calculer l’espérance et la variance du résultat d’un dé équilibré.</p><details><summary>Voir la solution</summary><p>E = (1 + … + 6)/6 = 7/2. E(<i>X</i>²) = (1 + 4 + 9 + 16 + 25 + 36)/6 = 91/6. Var = 91/6 − 49/4 = (182 − 147)/12 = 35/12.</p></details></div><div class="ex"><p>Une permutation de {1,…,<i>n</i>} est tirée au hasard. Quelle est l’espérance du nombre de points fixes ?</p><details><summary>Voir la solution</summary><p>Soit <i>X<sub>i</sub></i> l’indicatrice de « σ(<i>i</i>) = <i>i</i> » : P = (<i>n</i> − 1)!/<i>n</i>! = 1/<i>n</i>. Par linéarité, E(Σ <i>X<sub>i</sub></i>) = <i>n</i> · 1/<i>n</i> = 1, quel que soit <i>n</i>.</p></details></div><div class="ex"><p>Même test que dans la figure (prévalence 1 %, sensibilité 95 %, faux positifs 5 %). Calculer P(sain | test négatif).</p><details><summary>Voir la solution</summary><p>Sur 10 000 personnes : 100 malades, 9 900 sains. Tests négatifs : 5 malades (100 × 5 %) et 9 900 × 95 % = 9 405 sains. P(sain | négatif) = 9 405/(9 405 + 5) = 9 405/9 410 ≈ 99,95 %.</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

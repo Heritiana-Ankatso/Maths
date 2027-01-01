@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power of a point and the radical axis · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/puissance-point-axe-radical.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › Power of a point and the radical axis</p>
+<h1>Power of a point and the radical axis</h1><p><span class="tag">Level</span>Geometry · circles</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A circle with centre O and radius 3; a point P you place with the sliders; two lines through P whose angles you set. Each line meets the circle in two points (A, B for the first, C, D for the second). Watch the products PA·PB and PC·PD. Change the angle of the lines: what happens to each product? Compare them with |PO² − R²|.</p><div class="lab" data-lab="add-power"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Does the product PA·PB depend on the chosen line, or only on P?</li><li>Which expression in PO and R gives its value?</li><li>What happens when P is inside the circle? On the circle?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (power of a point).</b> Let a circle have centre O and radius <i>R</i>, and let P be a point. For every line through P meeting the circle at A and B (possibly equal, if tangent), PA·PB = |PO² − <i>R</i>²|. Moreover the dot product PA⃗·PB⃗ equals PO² − <i>R</i>²: positive if P is outside, negative inside.</p></div>
+<p><b>Proof.</b> Let <i>u</i> be a unit vector along the line. Its points are P + <i>tu</i>, and they lie on the circle when |P − O + <i>tu</i>|² = <i>R</i>², i.e. <i>t</i>² + 2<i>t</i> (<i>u</i>·(P − O)) + PO² − <i>R</i>² = 0. The two roots satisfy <i>t</i><sub>A</sub><i>t</i><sub>B</sub> = PO² − <i>R</i>² (product of roots). Now PA = |<i>t</i><sub>A</sub>|, PB = |<i>t</i><sub>B</sub>| and PA⃗·PB⃗ = <i>t</i><sub>A</sub><i>t</i><sub>B</sub>. ∎</p>
+<p><b>Special case.</b> If P is outside and T is a point of tangency, PT² = PO² − <i>R</i>² (Pythagoras, OT ⊥ PT): PT² = PA·PB.</p>
+<div class="thm"><p><b>Radical axis.</b> Let two circles have distinct centres O<sub>1</sub>, O<sub>2</sub> and radii <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>. The set of points X with equal power with respect to both circles is a line perpendicular to O<sub>1</sub>O<sub>2</sub>. If the circles meet at A and B, it is the line (AB). For three circles with non-collinear centres, the three radical axes are concurrent.</p></div>
+<p><b>Proof.</b> X has equal power if XO<sub>1</sub>² − <i>R</i><sub>1</sub>² = XO<sub>2</sub>² − <i>R</i><sub>2</sub>². In coordinates X = (<i>x</i>, <i>y</i>), the difference of the two sides is of first degree in <i>x</i>, <i>y</i> (the <i>x</i>² + <i>y</i>² terms cancel), with normal vector 2(O<sub>2</sub> − O<sub>1</sub>) ≠ 0: a line perpendicular to O<sub>1</sub>O<sub>2</sub>. If the circles meet at A, the power of A is 0 for both: A and B lie on the axis. For three circles, a point X where axes (1,2) and (2,3) meet has equal power for all three circles, so it lies on axis (1,3). Since the centres are not collinear, the axes are not parallel. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>From an outside point P, a secant meets a circle at A and B with PA = 4 and PB = 9. Find the tangent length PT.</p><details><summary>Show the solution</summary><p>PT² = PA·PB = 36, so PT = 6.</p></details></div><div class="ex"><p>Two chords [AB] and [CD] of a circle meet at an interior point P. PA = 2, PB = 6, PC = 3. Find PD.</p><details><summary>Show the solution</summary><p>PA·PB = PC·PD (power of P): 12 = 3 · PD, so PD = 4.</p></details></div><div class="ex"><p>A circle of radius 5 and a point P at distance 13 from the centre. Find the tangent length and check it with the secant through the centre.</p><details><summary>Show the solution</summary><p>PT² = 13² − 5² = 144, PT = 12. The secant through O meets the circle at A, B with PA = 13 − 5 = 8 and PB = 13 + 5 = 18: PA·PB = 144 = PT². ✓</p></details></div><div class="ex"><p>Two circles meet at A and B. A common tangent touches them at T<sub>1</sub> and T<sub>2</sub>. Show that line (AB) passes through the midpoint of [T<sub>1</sub>T<sub>2</sub>].</p><details><summary>Show the solution</summary><p>Let M be the intersection of (AB) with (T<sub>1</sub>T<sub>2</sub>). M is on the radical axis, so its power is the same for both circles: MT<sub>1</sub>² = MA·MB = MT<sub>2</sub>². So MT<sub>1</sub> = MT<sub>2</sub>: M is the midpoint. ∎</p></details></div><div class="ex"><p>Let A, B, C be non-collinear, P distinct from A, B, C, with P, A, B collinear and P, C, D collinear, such that PA⃗·PB⃗ = PC⃗·PD⃗ (dot products). Show that A, B, C, D are concyclic (lines (PA) and (PC) being distinct).</p><details><summary>Show the solution</summary><p>Let Γ be the circle through A, B, C. Line (PC) meets Γ again at D′ (D′ = C if tangent). By the theorem PC⃗·PD′⃗ is the power of P with respect to Γ, which is also PA⃗·PB⃗ (line (PA)). So PC⃗·PD′⃗ = PC⃗·PD⃗. Since D and D′ lie on line (PC) and PC ≠ 0, this gives PD′⃗ = PD⃗: D = D′ ∈ Γ. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laws of logarithms and exponential equations · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/ib/ib-log-equations.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Laws of logarithms and exponential equations</p>
+<h1>Laws of logarithms and exponential equations</h1><p><span class="tag">Level</span>Functions</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The blue curve is <i>y</i> = <i>a</i> × <i>b</i><sup><i>x</i></sup>; the dashed line is <i>y</i> = <i>c</i>. The orange point is where they meet, so its <i>x</i>-coordinate solves <i>a</i> × <i>b</i><sup><i>x</i></sup> = <i>c</i>.</p><p>Set <i>a</i> = 2, <i>b</i> = 2, and move <i>c</i> to 4, 8, 16, 32. Write down the <i>x</i>-values. Then try <i>c</i> = 20 and read how the solution is obtained with logarithms.</p><div class="lab" data-lab="ibs-logeq"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For <i>c</i> = 4, 8, 16, 32 what pattern do the solutions follow? Which operation turns “<i>c</i> doubles” into “<i>x</i> increases by 1”?</li><li>Can <i>c</i> ≤ 0 ever be reached? What does that say about the domain of a logarithm?</li><li>The readout checks that log(<i>a</i>) + log(<i>c</i>/<i>a</i>) = log(<i>c</i>). Which law of logarithms is this?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> Let <i>b</i> &gt; 0, <i>b</i> ≠ 1 and <i>m</i>, <i>n</i> &gt; 0. Then (1) log<sub><i>b</i></sub>(<i>mn</i>) = log<sub><i>b</i></sub><i>m</i> + log<sub><i>b</i></sub><i>n</i>; (2) log<sub><i>b</i></sub>(<i>m</i>/<i>n</i>) = log<sub><i>b</i></sub><i>m</i> − log<sub><i>b</i></sub><i>n</i>; (3) log<sub><i>b</i></sub>(<i>m</i><sup><i>k</i></sup>) = <i>k</i> log<sub><i>b</i></sub><i>m</i>. Consequently, for <i>a</i>, <i>c</i> &gt; 0, the equation <i>a</i> <i>b</i><sup><i>x</i></sup> = <i>c</i> has exactly one solution, <i>x</i> = ln(<i>c</i>/<i>a</i>) / ln <i>b</i>.</p></div>
+<p><b>Proof.</b> Put <i>p</i> = log<sub><i>b</i></sub><i>m</i> and <i>q</i> = log<sub><i>b</i></sub><i>n</i>, so <i>m</i> = <i>b</i><sup><i>p</i></sup>, <i>n</i> = <i>b</i><sup><i>q</i></sup>. (1) <i>mn</i> = <i>b</i><sup><i>p</i>+<i>q</i></sup>, so log<sub><i>b</i></sub>(<i>mn</i>) = <i>p</i> + <i>q</i>. (2) <i>m</i>/<i>n</i> = <i>b</i><sup><i>p</i>−<i>q</i></sup>, so log<sub><i>b</i></sub>(<i>m</i>/<i>n</i>) = <i>p</i> − <i>q</i>. (3) <i>m</i><sup><i>k</i></sup> = <i>b</i><sup><i>kp</i></sup>, so log<sub><i>b</i></sub>(<i>m</i><sup><i>k</i></sup>) = <i>kp</i>. For the equation: <i>a</i><i>b</i><sup><i>x</i></sup> = <i>c</i> ⇔ <i>b</i><sup><i>x</i></sup> = <i>c</i>/<i>a</i> ⇔ <i>x</i> ln <i>b</i> = ln(<i>c</i>/<i>a</i>) (taking ln is reversible because ln is one-to-one on positive numbers). Since ln <i>b</i> ≠ 0 we may divide. ∎</p>
+<p><b>Method for exam questions.</b> (i) Isolate the power, then take logarithms. (ii) For an equation with several logarithms, combine them with the laws into one logarithm, convert to exponential form, solve, and <b>reject any solution that makes an argument ≤ 0</b>. (iii) If the equation is quadratic in <i>b</i><sup><i>x</i></sup>, substitute <i>u</i> = <i>b</i><sup><i>x</i></sup> (<i>u</i> &gt; 0).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> Solve 3 × 2<sup><i>x</i></sup> = 50. Give the answer to 3 significant figures.</p><details><summary>Show the solution</summary><p>2<sup><i>x</i></sup> = 50/3, so <i>x</i> = ln(50/3) / ln 2 = 2.8134 / 0.69315 = 4.0589… ≈ <b>4.06</b>. Check: 3 × 2<sup>4.0589</sup> = 50 ✓.</p></details></div><div class="ex"><p><b>2.</b> Write 2 ln 6 − ln 9 in the form ln <i>k</i>, and hence in the form <i>p</i> ln 2.</p><details><summary>Show the solution</summary><p>2 ln 6 = ln 36, so 2 ln 6 − ln 9 = ln(36/9) = <b>ln 4</b>. Since 4 = 2², ln 4 = <b>2 ln 2</b>.</p></details></div><div class="ex"><p><b>3.</b> Solve log<sub>3</sub><i>x</i> + log<sub>3</sub>(<i>x</i> − 8) = 2.</p><details><summary>Show the solution</summary><p>log<sub>3</sub>(<i>x</i>(<i>x</i> − 8)) = 2, so <i>x</i>² − 8<i>x</i> = 3² = 9, i.e. <i>x</i>² − 8<i>x</i> − 9 = 0, (<i>x</i> − 9)(<i>x</i> + 1) = 0. Both logarithms need <i>x</i> &gt; 8, so <i>x</i> = −1 is rejected: <b><i>x</i> = 9</b>. Check: log<sub>3</sub>9 + log<sub>3</sub>1 = 2 + 0 ✓.</p></details></div><div class="ex"><p><b>4.</b> Solve 4<sup><i>x</i></sup> − 5 × 2<sup><i>x</i></sup> + 4 = 0.</p><details><summary>Show the solution</summary><p>4<sup><i>x</i></sup> = (2<sup><i>x</i></sup>)². Let <i>u</i> = 2<sup><i>x</i></sup> &gt; 0: <i>u</i>² − 5<i>u</i> + 4 = 0, (<i>u</i> − 1)(<i>u</i> − 4) = 0, so <i>u</i> = 1 or 4. Hence 2<sup><i>x</i></sup> = 1 or 4: <b><i>x</i> = 0 or <i>x</i> = 2</b>.</p></details></div><div class="ex"><p><b>5.</b> Solve 2<sup><i>x</i>+1</sup> = 3<sup><i>x</i></sup>. Give an exact answer, then a value to 3 significant figures.</p><details><summary>Show the solution</summary><p>Take ln: (<i>x</i> + 1) ln 2 = <i>x</i> ln 3, so <i>x</i>(ln 3 − ln 2) = ln 2. Exact: <b><i>x</i> = ln 2 / ln(3/2)</b> = 0.69315 / 0.40547 = 1.7095… ≈ <b>1.71</b>.</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

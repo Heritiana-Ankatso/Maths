@@ -14,6 +14,12 @@ import pearson from './lessons/pearson.mjs';
 import sat from './lessons/sat.mjs';
 import olympiade from './lessons/olympiade.mjs';
 import universite from './lessons/universite.mjs';
+import malagasyE from './lessons/malagasy-e.mjs';
+import pearsonB from './lessons/pearson-b.mjs';
+import ibB from './lessons/ib-b.mjs';
+import satB from './lessons/sat-b.mjs';
+import olympiadeD from './lessons/olympiade-d.mjs';
+import universiteD from './lessons/universite-d.mjs';
 
 const FR_BLOCKS = { ...frIbPearson, ...frSat };
-export const LESSONS = [...francais, ...francaisB, ...francaisC, ...francaisE, ...francaisD, ...malagasy, ...malagasyB, ...malagasyC, ...malagasyD, ...ib, ...pearson, ...sat, ...olympiade, ...universite].map((l) => (FR_BLOCKS[l.id] && !l.fr ? { ...l, fr: FR_BLOCKS[l.id] } : l));
+export const LESSONS = [...francais, ...francaisB, ...francaisC, ...francaisE, ...francaisD, ...malagasy, ...malagasyB, ...malagasyC, ...malagasyD, ...malagasyE, ...ib, ...ibB, ...pearson, ...pearsonB, ...sat, ...satB, ...olympiade, ...olympiadeD, ...universite, ...universiteD].map((l) => (FR_BLOCKS[l.id] && !l.fr ? { ...l, fr: FR_BLOCKS[l.id] } : l));

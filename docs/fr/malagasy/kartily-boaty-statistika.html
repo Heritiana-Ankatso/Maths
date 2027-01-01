@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quartiles et boîte à moustaches : les pluies mois par mois · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/kartily-boaty-statistika.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/kartily-boaty-statistika.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Quartiles et boîte à moustaches : les pluies mois par mois</p>
+<h1>Quartiles et boîte à moustaches : les pluies mois par mois</h1><p><span class="tag">Niveau</span>Collège</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La figure montre la pluie (mm) de chaque mois dans une ville (données d’exemple, pas des mesures officielles). Les points sont rangés par ordre croissant. Choisissez un mois avec le curseur « mois », puis modifiez sa valeur avec le curseur « pluie ». Observez la boîte à moustaches et la moyenne (▼).</p><p>Mettez 1 000 mm au mois le plus pluvieux et regardez ce qui change et ce qui ne change pas.</p><div class="lab" data-lab="mge-box"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelles valeurs partagent les données en deux moitiés (médiane) ? En quatre quarts (quartiles) ?</li><li>Quand la plus grande valeur devient énorme, que deviennent la moyenne, la médiane, les quartiles ?</li><li>Qui décrit le mieux la dispersion : l’étendue (max − min) ou l’écart interquartile ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définitions.</b> Pour <i>n</i> données rangées <i>x</i><sub>1</sub> ≤ … ≤ <i>x</i><sub><i>n</i></sub> : la <b>médiane</b> <i>Me</i> est la valeur centrale (ou la moyenne des deux valeurs centrales). Le <b>premier quartile</b> <i>Q</i><sub>1</sub> est <i>x</i><sub><i>k</i></sub> où <i>k</i> est le plus petit entier ≥ <i>n</i>/4. Le <b>troisième quartile</b> <i>Q</i><sub>3</sub> est <i>x</i><sub><i>k′</i></sub> où <i>k′</i> est le plus petit entier ≥ 3<i>n</i>/4. L’<b>écart interquartile</b> est <i>Q</i><sub>3</sub> − <i>Q</i><sub>1</sub>. La boîte à moustaches trace une boîte de <i>Q</i><sub>1</sub> à <i>Q</i><sub>3</sub> coupée au niveau de <i>Me</i>, et deux moustaches vers le min et le max.</p><div class="thm"><p><b>Théorème 1.</b> Au moins 25 % des données sont ≤ <i>Q</i><sub>1</sub> et au moins 75 % sont ≤ <i>Q</i><sub>3</sub>. Plus de la moitié des données sont comprises entre <i>Q</i><sub>1</sub> et <i>Q</i><sub>3</sub> (bornes comprises).</p></div><p><b>Preuve.</b> <i>x</i><sub>1</sub>, …, <i>x</i><sub><i>k</i></sub> sont ≤ <i>Q</i><sub>1</sub> et <i>k</i> ≥ <i>n</i>/4 : au moins 25 %. Même chose pour <i>Q</i><sub>3</sub> car <i>k′</i> ≥ 3<i>n</i>/4. Les valeurs de <i>x</i><sub><i>k</i></sub> à <i>x</i><sub><i>k′</i></sub> sont au nombre de <i>k′</i> − <i>k</i> + 1. Or <i>k</i> &lt; <i>n</i>/4 + 1 (<i>k</i> est le plus petit entier ≥ <i>n</i>/4) et <i>k′</i> ≥ 3<i>n</i>/4, donc <i>k′</i> − <i>k</i> + 1 &gt; 3<i>n</i>/4 − <i>n</i>/4 = <i>n</i>/2.</p><div class="thm"><p><b>Théorème 2.</b> Si <i>n</i> ≥ 4 et qu’on remplace la plus grande valeur <i>x</i><sub><i>n</i></sub> par <i>x′</i> ≥ <i>x</i><sub><i>n</i></sub>, alors <i>Me</i>, <i>Q</i><sub>1</sub> et <i>Q</i><sub>3</sub> ne changent pas, mais la moyenne augmente de (<i>x′</i> − <i>x</i><sub><i>n</i></sub>)/<i>n</i>.</p></div><p><b>Preuve.</b> <i>Me</i>, <i>Q</i><sub>1</sub>, <i>Q</i><sub>3</sub> n’utilisent que des valeurs de rang au plus ⌈3<i>n</i>/4⌉ ou <i>n</i>/2 + 1, et ces rangs sont ≤ <i>n</i> − 1 dès que <i>n</i> ≥ 4. Ces rangs ne changent pas quand on agrandit <i>x</i><sub><i>n</i></sub>. La somme augmente de <i>x′</i> − <i>x</i><sub><i>n</i></sub>, donc la moyenne de (<i>x′</i> − <i>x</i><sub><i>n</i></sub>)/<i>n</i>.</p><p><b>Remarque.</b> La médiane et l’écart interquartile résistent aux valeurs extrêmes ; la moyenne et l’étendue (max − min) non. Règle courante : une valeur est « aberrante » si elle dépasse <i>Q</i><sub>3</sub> + 1,5×(<i>Q</i><sub>3</sub> − <i>Q</i><sub>1</sub>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Prix du kilo de riz (Ar) pendant 9 jours : 2 400 ; 2 500 ; 2 500 ; 2 600 ; 2 600 ; 2 700 ; 2 800 ; 2 900 ; 3 600. Calculez min, <i>Q</i><sub>1</sub>, <i>Me</i>, <i>Q</i><sub>3</sub>, max, la moyenne et l’écart interquartile.</p><details><summary>Voir la solution</summary><p><i>n</i> = 9. <i>n</i>/4 = 2,25 ⇒ <i>k</i> = 3 ⇒ <i>Q</i><sub>1</sub> = <i>x</i><sub>3</sub> = 2 500. Médiane = <i>x</i><sub>5</sub> = 2 600. 3<i>n</i>/4 = 6,75 ⇒ <i>k′</i> = 7 ⇒ <i>Q</i><sub>3</sub> = <i>x</i><sub>7</sub> = 2 800. Min 2 400, max 3 600. Somme = 24 600, moyenne = 24 600/9 ≈ 2 733 Ar. Écart interquartile = 2 800 − 2 500 = 300 Ar.</p></details></div><div class="ex"><p>Pour les données de l’exercice 1, 3 600 est-il une valeur aberrante d’après la règle 1,5×écart interquartile ?</p><details><summary>Voir la solution</summary><p>Seuil = <i>Q</i><sub>3</sub> + 1,5×300 = 2 800 + 450 = 3 250. 3 600 &gt; 3 250 : valeur aberrante (peut-être un prix exceptionnel).</p></details></div><div class="ex"><p>Deux marchés vendent du riz. Marché A : médiane 2 600 Ar, écart interquartile 100 Ar. Marché B : médiane 2 550 Ar, écart interquartile 500 Ar. Lequel a des prix plus réguliers ? Lequel est moins cher en général ?</p><details><summary>Voir la solution</summary><p>Le marché A a des prix plus réguliers (écart interquartile faible : plus de la moitié des jours les prix sont dans une fourchette de 100 Ar). Le marché B est moins cher en général (médiane 2 550 &lt; 2 600) mais ses prix varient beaucoup.</p></details></div><div class="ex"><p>Pluie (mm) sur 8 mois : 12 ; 15 ; 9 ; 20 ; 18 ; 11 ; 14 ; 30. Calculez <i>Q</i><sub>1</sub>, <i>Me</i>, <i>Q</i><sub>3</sub> et la moyenne. Que devient-il si 30 est remplacé par 300 ?</p><details><summary>Voir la solution</summary><p>Rangées : 9, 11, 12, 14, 15, 18, 20, 30. <i>n</i> = 8 : <i>n</i>/4 = 2 ⇒ <i>Q</i><sub>1</sub> = <i>x</i><sub>2</sub> = 11. <i>Me</i> = (14 + 15)/2 = 14,5. 3<i>n</i>/4 = 6 ⇒ <i>Q</i><sub>3</sub> = <i>x</i><sub>6</sub> = 18. Moyenne = 129/8 ≈ 16,1. Avec 300 : <i>Q</i><sub>1</sub>, <i>Me</i>, <i>Q</i><sub>3</sub> inchangés (théorème 2) ; moyenne = (129 − 30 + 300)/8 = 399/8 ≈ 49,9.</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

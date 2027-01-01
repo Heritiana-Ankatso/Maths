@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions linéaires en contexte, taux de variation et tableaux · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-linear-context.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Fonctions linéaires en contexte, taux de variation et tableaux</p>
+<h1>Fonctions linéaires en contexte, taux de variation et tableaux</h1><p><span class="tag">Niveau</span>Algèbre (Algebra)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le coût est <i>y</i> = <i>mx</i> + <i>b</i>. Le tableau donne <i>y</i> pour <i>x</i> de 0 à 5. Avec « de <i>x</i> » et « à <i>x</i> », choisissez deux colonnes et lisez le taux de variation.</p><p>Prenez <i>m</i> = 2,5 et <i>b</i> = 10. Choisissez plusieurs couples de colonnes. Que remarquez-vous sur le taux ? Changez ensuite <i>m</i> et recommencez.</p><div class="lab" data-lab="ibs-linfun"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Le taux de variation entre deux colonnes dépend-il des colonnes choisies ?</li><li>Que signifie <i>b</i> dans une histoire (coût, hauteur, distance…) ? Et <i>m</i> ?</li><li>Comment reconnaître, à partir du seul tableau, que la relation est linéaire (affine) ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Si <i>y</i> = <i>mx</i> + <i>b</i>, alors pour deux valeurs <i>x</i><sub>1</sub> ≠ <i>x</i><sub>2</sub> le taux de variation (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) vaut <i>m</i>. Réciproquement, si ce quotient est le même pour tout couple de points d’un tableau, les données sont alignées. Deux points (<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) et (<i>x</i><sub>2</sub> ; <i>y</i><sub>2</sub>) avec <i>x</i><sub>1</sub> ≠ <i>x</i><sub>2</sub> déterminent une unique droite.</p></div>
+<p><b>Preuve.</b> (<i>mx</i><sub>2</sub> + <i>b</i> − <i>mx</i><sub>1</sub> − <i>b</i>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) = <i>m</i>(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) = <i>m</i>. Pour la réciproque, on fixe un point (<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) et on note <i>m</i> le quotient commun ; tout autre point vérifie <i>y</i> − <i>y</i><sub>1</sub> = <i>m</i>(<i>x</i> − <i>x</i><sub>1</sub>), équation d’une droite. ∎</p>
+<p><b>Lire un modèle.</b> <i>m</i> est « la variation de <i>y</i> pour 1 unité de <i>x</i> » (avec l’unité : dollars par kilomètre) ; <i>b</i> est la valeur en <i>x</i> = 0 (frais fixes, montant de départ). Un taux se met à l’échelle : 60 km en 2,5 h font 24 km par heure ; pour changer d’unité on multiplie par une fraction de conversion égale à 1 (par exemple 60 min/1 h).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1. (Réponse à produire)</b> Une société de taxis facture des frais fixes plus un montant constant par kilomètre. Une course de 5 km coûte 14,50 $ et une course de 12 km coûte 31,30 $. Combien coûte, en dollars, une course de 20 km ?</p><details><summary>Voir la solution</summary><p>Taux = (31,30 − 14,50)/(12 − 5) = 16,80/7 = 2,40 dollars par km. Frais fixes = 14,50 − 5(2,40) = 2,50. Coût(20) = 2,50 + 20(2,40) = <b>50,5</b> (soit 50,50 $).</p></details></div><div class="ex"><p><b>2. (Choix multiple)</b> La fonction <i>f</i>(<i>x</i>) = −3<i>x</i> + 40 modélise les litres de carburant restant dans un réservoir <i>x</i> heures après le départ. Que signifie −3 ?<br>A) Le réservoir contient 3 litres. &nbsp; B) Le carburant diminue de 3 litres par heure. &nbsp; C) Le trajet dure 3 heures. &nbsp; D) Il reste 40 litres après 3 heures.</p><details><summary>Voir la solution</summary><p>La pente est la variation de carburant par heure ; elle est négative : le carburant baisse de 3 litres chaque heure. <b>Réponse B.</b> (40 est la quantité de départ, valeur en <i>x</i> = 0.)</p></details></div><div class="ex"><p><b>3. (Choix multiple)</b> Le tableau décrit une relation linéaire : (<i>x</i> ; <i>y</i>) = (0 ; 15), (2 ; 21), (4 ; 27), (6 ; 33). Quelle équation la représente ?<br>A) <i>y</i> = 2<i>x</i> + 15 &nbsp; B) <i>y</i> = 3<i>x</i> + 15 &nbsp; C) <i>y</i> = 6<i>x</i> + 15 &nbsp; D) <i>y</i> = 15<i>x</i> + 3</p><details><summary>Voir la solution</summary><p>Taux = (21 − 15)/(2 − 0) = 3 ; la valeur en <i>x</i> = 0 est 15 : <i>y</i> = 3<i>x</i> + 15. <b>Réponse B.</b> Vérification en (6 ; 33) : 18 + 15 = 33 ✓. En <i>x</i> = 10 on aurait 45.</p></details></div><div class="ex"><p><b>4. (Réponse à produire)</b> Le forfait A coûte 20 $ par mois plus 0,05 $ par minute ; le forfait B coûte 5 $ par mois plus 0,10 $ par minute. Pour combien de minutes d’utilisation par mois les deux forfaits coûtent-ils autant ?</p><details><summary>Voir la solution</summary><p>20 + 0,05<i>m</i> = 5 + 0,10<i>m</i> ⇒ 15 = 0,05<i>m</i> ⇒ <i>m</i> = <b>300</b>. Vérification : 20 + 15 = 35 et 5 + 30 = 35 ✓.</p></details></div><div class="ex"><p><b>5. (Réponse à produire)</b> Un cycliste parcourt 24 km en 90 minutes à vitesse constante. À ce rythme, combien de kilomètres parcourt-il en 2 heures 15 minutes ?</p><details><summary>Voir la solution</summary><p>Vitesse = 24 km / 1,5 h = 16 km par heure. 2 h 15 min = 2,25 h, donc distance = 16 × 2,25 = <b>36</b> km. (Autrement : 135 min = 1,5 × 90 min et 1,5 × 24 = 36 ✓.)</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

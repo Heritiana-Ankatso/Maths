@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graphes : degrés, chemins eulériens, arbres · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/graphes-bases.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Graphes : degrés, chemins eulériens, arbres</p>
+<h1>Graphes : degrés, chemins eulériens, arbres</h1><p><span class="tag">Niveau</span>Combinatoire · graphes</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Chaque sommet affiche son degré (nombre d’arêtes qui y arrivent) ; les sommets de degré impair sont orange. Cliquez sur des arêtes pour les retirer ou les remettre. Regardez la somme des degrés et le nombre d’arêtes, puis le nombre de sommets de degré impair. Essayez de dessiner le graphe sans lever le crayon ni repasser sur une arête : quand est-ce possible ?</p><div class="lab" data-lab="add-graph"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien y a-t-il entre la somme des degrés et le nombre d’arêtes ? Le nombre de sommets impairs peut-il être 1 ou 3 ?</li><li>À quelle condition sur les degrés peut-on tracer le graphe d’un seul trait ? Et en revenant au départ ?</li><li>Dans l’« Arbre », combien y a-t-il d’arêtes par rapport aux sommets ? Que se passe-t-il si on en retire une ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Lemme des poignées de mains.</b> Dans un graphe fini, la somme des degrés vaut le double du nombre d’arêtes. En particulier le nombre de sommets de degré impair est pair.</p></div>
+<p><b>Preuve.</b> Chaque arête a deux extrémités et contribue donc 2 à la somme des degrés (double comptage des couples (sommet, arête incidente)). Si la somme est paire, il y a un nombre pair de termes impairs. ∎</p>
+<div class="thm"><p><b>Théorème (Euler).</b> Soit <i>G</i> un graphe connexe. (a) <i>G</i> possède un circuit eulérien (fermé, passant une fois par chaque arête) si et seulement si tous les degrés sont pairs. (b) <i>G</i> possède un chemin eulérien non fermé si et seulement si exactement deux sommets sont de degré impair (ce sont alors les extrémités).</p></div>
+<p><b>Preuve.</b> (a) <i>Nécessité</i> : chaque passage par un sommet utilise deux arêtes, et le départ est aussi l’arrivée : les degrés sont pairs. <i>Suffisance</i> par récurrence sur le nombre d’arêtes. Partons de <i>v</i> et suivons un chemin sans repasser par une arête, aussi longtemps que possible. Comme tous les degrés sont pairs, on ne peut être bloqué qu’en <i>v</i> : on obtient un circuit <i>C</i>. S’il ne contient pas toutes les arêtes, retirons-les : tous les degrés restent pairs ; par connexité, une arête restante touche un sommet <i>w</i> de <i>C</i>. La composante de <i>w</i> dans le graphe restant a moins d’arêtes et des degrés pairs : par récurrence elle a un circuit eulérien, que l’on insère dans <i>C</i> en <i>w</i>. (b) Si les sommets impairs sont <i>u</i> et <i>v</i>, ajoutons une arête <i>uv</i> : tous les degrés sont pairs, donc il existe un circuit eulérien ; on le coupe en retirant l’arête ajoutée. Réciproquement, un chemin de <i>u</i> à <i>v</i> ≠ <i>u</i> rend <i>u</i> et <i>v</i> impairs et les autres pairs. ∎</p>
+<div class="thm"><p><b>Arbres.</b> Un arbre (graphe connexe sans cycle) à <i>n</i> sommets a exactement <i>n</i> − 1 arêtes, et si <i>n</i> ≥ 2, au moins deux feuilles (sommets de degré 1).</p></div>
+<p><b>Preuve.</b> Prenons un plus long chemin <i>P</i> : son extrémité <i>x</i> n’a pas d’autre voisin que son prédécesseur (sinon cycle, ou chemin plus long), donc <i>x</i> est une feuille ; de même l’autre extrémité : deux feuilles. Retirer une feuille laisse un arbre à <i>n</i> − 1 sommets et une arête de moins ; par récurrence (un sommet : 0 arête), on trouve <i>n</i> − 1 arêtes. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Lors d’une fête de 15 personnes, chacune serre la main d’exactement 3 autres. Est-ce possible ?</p><details><summary>Voir la solution</summary><p>Non : la somme des degrés serait 15 × 3 = 45, impaire, alors qu’elle vaut le double du nombre de poignées de mains.</p></details></div><div class="ex"><p>Montrer que dans tout graphe à <i>n</i> ≥ 2 sommets, deux sommets ont le même degré.</p><details><summary>Voir la solution</summary><p>Les degrés sont dans {0, 1, …, <i>n</i> − 1}. Un sommet de degré 0 et un sommet de degré <i>n</i> − 1 ne peuvent coexister (le second est relié à tous, y compris au premier). Les degrés prennent donc au plus <i>n</i> − 1 valeurs distinctes pour <i>n</i> sommets : deux coïncident (principe des tiroirs). ∎</p></details></div><div class="ex"><p>Pour quelles valeurs de <i>n</i> ≥ 2 le graphe complet <i>K<sub>n</sub></i> possède-t-il un chemin eulérien (fermé ou non) ?</p><details><summary>Voir la solution</summary><p>Tous les degrés valent <i>n</i> − 1. Si <i>n</i> est impair, ils sont pairs : circuit eulérien. Si <i>n</i> est pair, il y a <i>n</i> sommets impairs ; il faut <i>n</i> = 2 (deux sommets impairs : <i>K</i><sub>2</sub> est une arête). Réponse : <i>n</i> impair, ou <i>n</i> = 2. (Ex. : <i>K</i><sub>5</sub> oui, <i>K</i><sub>4</sub> non, essayez dans la figure.)</p></details></div><div class="ex"><p>Un arbre a 10 sommets, tous de degré 1 ou 3. Combien de feuilles ?</p><details><summary>Voir la solution</summary><p>Soit <i>f</i> feuilles et <i>t</i> sommets de degré 3 : <i>f</i> + <i>t</i> = 10 et <i>f</i> + 3<i>t</i> = 2 × 9 = 18. Donc 2<i>t</i> = 8, <i>t</i> = 4 et <i>f</i> = 6.</p></details></div><div class="ex"><p>Montrer qu’un graphe connexe à <i>n</i> sommets et <i>n</i> − 1 arêtes est un arbre.</p><details><summary>Voir la solution</summary><p>Supposons qu’il contienne un cycle. Retirer une arête du cycle conserve la connexité (on contourne par le reste du cycle). Répétons jusqu’à ne plus avoir de cycle : on obtient un arbre à <i>n</i> sommets ayant strictement moins de <i>n</i> − 1 arêtes, ce qui contredit le théorème. Donc il n’y a pas de cycle. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

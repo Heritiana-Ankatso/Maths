@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations différentielles : y′ = ky et modélisation · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-differential-equations.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Équations différentielles : y′ = ky et modélisation</p>
+<h1>Équations différentielles : y′ = ky et modélisation</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Chaque petit segment indique la pente imposée par <i>y</i>′ = <i>ky</i> en ce point. La courbe bleue suit les segments à partir de <i>y</i>(0). Déplacez <i>t</i> pour voir la tangente au point orange : comparez sa pente à <i>k</i> × <i>y</i>.</p><p>Prenez <i>k</i> = 0,4, puis −0,4, puis 0. Comparez le temps de doublement ou la demi-vie à <i>k</i> (lisez le texte sous le graphique).</p><div class="lab" data-lab="ibs-ode"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment la pente en un point dépend-elle de la hauteur <i>y</i> en ce point ?</li><li>Quelle est la forme de la solution, et comment dépend-elle du signe de <i>k</i> ?</li><li>Devinez la formule du temps de doublement en fonction de <i>k</i>. Dépend-il de <i>y</i>(0) ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> L’équation différentielle d<i>y</i>/d<i>t</i> = <i>ky</i> avec <i>y</i>(0) = <i>y</i><sub>0</sub> a pour unique solution <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup>.</p></div>
+<p><b>Preuve.</b> <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup> vérifie <i>y</i>′ = <i>k</i><i>y</i><sub>0</sub>e<sup><i>kt</i></sup> = <i>ky</i> et <i>y</i>(0) = <i>y</i><sub>0</sub>. Unicité : soit <i>y</i> une solution quelconque et <i>u</i>(<i>t</i>) = <i>y</i>(<i>t</i>)e<sup>−<i>kt</i></sup>. Alors <i>u</i>′ = <i>y</i>′e<sup>−<i>kt</i></sup> − <i>ky</i>e<sup>−<i>kt</i></sup> = (<i>y</i>′ − <i>ky</i>)e<sup>−<i>kt</i></sup> = 0, donc <i>u</i> est constante, égale à <i>u</i>(0) = <i>y</i><sub>0</sub>. Ainsi <i>y</i> = <i>y</i><sub>0</sub>e<sup><i>kt</i></sup>. ∎</p>
+<p><b>Temps de doublement.</b> Pour <i>k</i> &gt; 0, <i>y</i> double quand e<sup><i>kT</i></sup> = 2, soit <i>T</i> = ln 2 / <i>k</i>, quel que soit <i>y</i><sub>0</sub>. Pour <i>k</i> &lt; 0, la demi-vie vaut ln 2 / |<i>k</i>|.</p>
+<p><b>Équations à variables séparables.</b> Si d<i>y</i>/d<i>x</i> = <i>f</i>(<i>x</i>)<i>g</i>(<i>y</i>), on écrit ∫ d<i>y</i>/<i>g</i>(<i>y</i>) = ∫ <i>f</i>(<i>x</i>) d<i>x</i>, on intègre, on ajoute une seule constante et on utilise la condition initiale. <b>Loi de refroidissement de Newton :</b> d<i>T</i>/d<i>t</i> = −<i>k</i>(<i>T</i> − <i>T</i><sub>ext</sub>) signifie que <i>T</i> − <i>T</i><sub>ext</sub> décroît exponentiellement.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une population vérifie d<i>P</i>/d<i>t</i> = 0,04<i>P</i> avec <i>P</i>(0) = 500 (<i>t</i> en années). Calculer <i>P</i>(10) à l’unité près et le temps de doublement avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p><i>P</i> = 500e<sup>0,04<i>t</i></sup>. <i>P</i>(10) = 500e<sup>0,4</sup> = 745,9… ≈ <b>746</b>. Temps de doublement = ln 2 / 0,04 = 17,33… ≈ <b>17,3 ans</b>.</p></details></div><div class="ex"><p><b>2.</b> Une substance radioactive vérifie d<i>N</i>/d<i>t</i> = −λ<i>N</i> et a une demi-vie de 20 jours. Calculer λ et le temps nécessaire pour que 90 % de la substance se désintègre (3 chiffres significatifs).</p><details><summary>Voir la solution</summary><p>½ = e<sup>−λ·20</sup> ⇒ λ = ln 2 / 20 = 0,03466… ≈ <b>0,0347</b> par jour. 90 % désintégrés signifie qu’il reste 10 % : e<sup>−λ<i>t</i></sup> = 0,1 ⇒ <i>t</i> = ln 10 / λ = 2,3026 / 0,034657 = 66,44… ≈ <b>66,4 jours</b>.</p></details></div><div class="ex"><p><b>3.</b> Résoudre d<i>y</i>/d<i>x</i> = <i>xy</i> avec <i>y</i>(0) = 2, pour <i>y</i> &gt; 0.</p><details><summary>Voir la solution</summary><p>On sépare : ∫ d<i>y</i>/<i>y</i> = ∫ <i>x</i> d<i>x</i>, donc ln <i>y</i> = <i>x</i>²/2 + <i>C</i>. Avec <i>y</i>(0) = 2, <i>C</i> = ln 2. Donc <i>y</i> = e<sup><i>x</i>²/2 + ln 2</sup> = <b>2e<sup><i>x</i>²/2</sup></b>. Vérification : <i>y</i>′ = 2<i>x</i>e<sup><i>x</i>²/2</sup> = <i>xy</i> ✓.</p></details></div><div class="ex"><p><b>4.</b> Une tasse de thé à 90 °C est laissée dans une pièce à 20 °C. Sa température <i>T</i> vérifie d<i>T</i>/d<i>t</i> = −<i>k</i>(<i>T</i> − 20). Après 5 minutes, <i>T</i> = 50. (a) Calculer <i>k</i>. (b) Trouver quand <i>T</i> = 30 (3 chiffres significatifs).</p><details><summary>Voir la solution</summary><p>Posons <i>D</i> = <i>T</i> − 20 ; alors <i>D</i>′ = −<i>kD</i>, donc <i>D</i> = 70e<sup>−<i>kt</i></sup>. (a) En <i>t</i> = 5 : 30 = 70e<sup>−5<i>k</i></sup> ⇒ <i>k</i> = ln(7/3)/5 = 0,8473/5 = 0,16946… ≈ <b>0,169</b> par minute. (b) <i>T</i> = 30 signifie <i>D</i> = 10 : 10 = 70e<sup>−<i>kt</i></sup> ⇒ <i>t</i> = ln 7 / <i>k</i> = 1,9459 / 0,16946 = 11,48… ≈ <b>11,5 minutes</b>.</p></details></div><div class="ex"><p><b>5.</b> Résoudre d<i>y</i>/d<i>x</i> = <i>y</i>² avec <i>y</i>(0) = 1 et donner le plus grand intervalle contenant 0 sur lequel la solution est définie.</p><details><summary>Voir la solution</summary><p>On sépare : ∫ <i>y</i><sup>−2</sup> d<i>y</i> = ∫ d<i>x</i> ⇒ −1/<i>y</i> = <i>x</i> + <i>C</i>. <i>y</i>(0) = 1 donne <i>C</i> = −1, donc 1/<i>y</i> = 1 − <i>x</i> et <b><i>y</i> = 1/(1 − <i>x</i>)</b>. Elle est définie (et finie) pour <b><i>x</i> &lt; 1</b> (la solution explose quand <i>x</i> → 1). Vérification : <i>y</i>′ = 1/(1 − <i>x</i>)² = <i>y</i>² ✓.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

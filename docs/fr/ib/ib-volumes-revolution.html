@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volumes de révolution et aire entre deux courbes · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-volumes-revolution.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Volumes de révolution et aire entre deux courbes</p>
+<h1>Volumes de révolution et aire entre deux courbes</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La région sous la courbe, de 0 à <i>b</i>, tourne autour de l’axe des <i>x</i>. Les rectangles représentent les disques plats qui approchent le solide : chacun a pour rayon <i>y</i> et pour épaisseur Δ<i>x</i>.</p><p>Choisissez <i>y</i> = <i>x</i>², <i>b</i> = 1,5. Faites varier <i>N</i> de 1 à 40 et observez le total des disques se rapprocher de la valeur exacte donnée dans le texte.</p><div class="lab" data-lab="ibs-volume"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel est le volume d’un disque mince de rayon <i>y</i> et d’épaisseur Δ<i>x</i> ?</li><li>Que devient le total quand <i>N</i> augmente ?</li><li>Quelle intégrale obtient-on à la limite ? Pour <i>y</i> = √<i>x</i>, devinez la formule exacte du volume en fonction de <i>b</i> et comparez avec le texte.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Si <i>f</i> est continue et <i>f</i>(<i>x</i>) ≥ 0 sur [<i>a</i> ; <i>b</i>], le solide obtenu en faisant tourner la région sous <i>y</i> = <i>f</i>(<i>x</i>) autour de l’axe des <i>x</i> a pour volume <i>V</i> = π∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>y</i>² d<i>x</i>. Si <i>f</i>(<i>x</i>) ≥ <i>g</i>(<i>x</i>) sur [<i>a</i> ; <i>b</i>], l’aire comprise entre les courbes vaut ∫<sub><i>a</i></sub><sup><i>b</i></sup> (<i>f</i>(<i>x</i>) − <i>g</i>(<i>x</i>)) d<i>x</i>.</p></div>
+<p><b>Preuve (idée).</b> On découpe [<i>a</i> ; <i>b</i>] en <i>N</i> bandes de largeur Δ<i>x</i>. La rotation de la bande en <i>x</i><sub><i>i</i></sub> donne à peu près un disque de rayon <i>f</i>(<i>x</i><sub><i>i</i></sub>), de volume π<i>f</i>(<i>x</i><sub><i>i</i></sub>)²Δ<i>x</i>. La somme Σ π<i>f</i>(<i>x</i><sub><i>i</i></sub>)²Δ<i>x</i> est une somme de Riemann de π<i>f</i>², qui converge vers π∫<i>f</i>² d<i>x</i> quand Δ<i>x</i> → 0. Pour l’aire, une bande a pour hauteur <i>f</i>(<i>x</i><sub><i>i</i></sub>) − <i>g</i>(<i>x</i><sub><i>i</i></sub>) et le même argument de limite s’applique. ∎</p>
+<p><b>En pratique.</b> (i) Les bornes s’obtiennent en résolvant <i>f</i>(<i>x</i>) = <i>g</i>(<i>x</i>). (ii) Pour une région entre <i>f</i> ≥ <i>g</i> ≥ 0 tournant autour de l’axe des <i>x</i>, on soustrait les volumes : <i>V</i> = π∫(<i>f</i>² − <i>g</i>²) d<i>x</i> (et non π∫(<i>f</i> − <i>g</i>)²). (iii) Faire d’abord un croquis.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> La région sous <i>y</i> = √<i>x</i> entre <i>x</i> = 0 et <i>x</i> = 4 tourne de 360° autour de l’axe des <i>x</i>. Calculer le volume exact.</p><details><summary>Voir la solution</summary><p><i>V</i> = π∫<sub>0</sub><sup>4</sup> (√<i>x</i>)² d<i>x</i> = π∫<sub>0</sub><sup>4</sup> <i>x</i> d<i>x</i> = π[<i>x</i>²/2]<sub>0</sub><sup>4</sup> = <b>8π</b> (≈ 25,1).</p></details></div><div class="ex"><p><b>2.</b> Calculer l’aire comprise entre <i>y</i> = <i>x</i> et <i>y</i> = <i>x</i>².</p><details><summary>Voir la solution</summary><p><i>x</i> = <i>x</i>² ⇒ <i>x</i> = 0 ou 1. Sur (0 ; 1), <i>x</i> ≥ <i>x</i>². Aire = ∫<sub>0</sub><sup>1</sup> (<i>x</i> − <i>x</i>²) d<i>x</i> = [<i>x</i>²/2 − <i>x</i>³/3]<sub>0</sub><sup>1</sup> = 1/2 − 1/3 = <b>1/6</b>.</p></details></div><div class="ex"><p><b>3.</b> La région limitée par <i>y</i> = e<sup><i>x</i></sup>, les axes et <i>x</i> = 1 tourne autour de l’axe des <i>x</i>. Calculer le volume avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p><i>V</i> = π∫<sub>0</sub><sup>1</sup> e<sup>2<i>x</i></sup> d<i>x</i> = π[e<sup>2<i>x</i></sup>/2]<sub>0</sub><sup>1</sup> = π(e² − 1)/2 = π × 3,1945 = 10,036… ≈ <b>10,0</b>.</p></details></div><div class="ex"><p><b>4.</b> Soit <i>R</i> la région comprise entre <i>y</i> = 2<i>x</i> et <i>y</i> = <i>x</i>². (a) Calculer l’aire de <i>R</i>. (b) Calculer le volume obtenu en faisant tourner <i>R</i> autour de l’axe des <i>x</i> (3 chiffres significatifs).</p><details><summary>Voir la solution</summary><p>Intersections : 2<i>x</i> = <i>x</i>² ⇒ <i>x</i> = 0, 2 ; la droite est au-dessus sur (0 ; 2).</p><p>(a) Aire = ∫<sub>0</sub><sup>2</sup> (2<i>x</i> − <i>x</i>²) d<i>x</i> = [<i>x</i>² − <i>x</i>³/3]<sub>0</sub><sup>2</sup> = 4 − 8/3 = <b>4/3</b>.</p><p>(b) <i>V</i> = π∫<sub>0</sub><sup>2</sup> (4<i>x</i>² − <i>x</i>⁴) d<i>x</i> = π[4<i>x</i>³/3 − <i>x</i>⁵/5]<sub>0</sub><sup>2</sup> = π(32/3 − 32/5) = 64π/15 = 13,40… ≈ <b>13,4</b>.</p></details></div><div class="ex"><p><b>5.</b> On fait tourner le demi-cercle <i>y</i> = √(<i>r</i>² − <i>x</i>²), −<i>r</i> ≤ <i>x</i> ≤ <i>r</i>, autour de l’axe des <i>x</i>. Démontrer que le volume de la sphère est 4π<i>r</i>³/3.</p><details><summary>Voir la solution</summary><p><i>V</i> = π∫<sub>−<i>r</i></sub><sup><i>r</i></sup> (<i>r</i>² − <i>x</i>²) d<i>x</i> = π[<i>r</i>²<i>x</i> − <i>x</i>³/3]<sub>−<i>r</i></sub><sup><i>r</i></sup> = π[(<i>r</i>³ − <i>r</i>³/3) − (−<i>r</i>³ + <i>r</i>³/3)] = π(2<i>r</i>³ − 2<i>r</i>³/3) = <b>4π<i>r</i>³/3</b>. ∎</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

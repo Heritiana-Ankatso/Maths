@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numerical series and convergence tests · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/series-numeriques.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › Numerical series and convergence tests</p>
+<h1>Numerical series and convergence tests</h1><p><span class="tag">Level</span>Analysis · series</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose a series and increase <i>N</i>: the curve plots the partial sums <i>S<sub>N</sub></i> = <i>a</i><sub>1</sub> + … + <i>a<sub>N</sub></i>. When a red dashed line appears, it is the value the series converges to. Compare Σ 1/<i>n</i>, Σ 1/<i>n</i>² and Σ 1/2<sup><i>n</i></sup>: which seem to level off? Also watch the ratio <i>a</i><sub><i>N</i>+1</sub>/<i>a<sub>N</sub></i>.</p><div class="lab" data-lab="add-series"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>If the series converges, what must the term <i>a<sub>n</sub></i> do? Is that enough?</li><li>For Σ <i>r<sup>n</sup></i>, for which <i>r</i> does it converge?</li><li>What role does the ratio <i>a</i><sub><i>n</i>+1</sub>/<i>a<sub>n</sub></i> play? Why does it not settle 1/<i>n</i> and 1/<i>n</i>²?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Necessary condition.</b> If Σ <i>a<sub>n</sub></i> converges, then <i>a<sub>n</sub></i> → 0. (The converse is false.)</p></div>
+<p><b>Proof.</b> <i>a<sub>n</sub></i> = <i>S<sub>n</sub></i> − <i>S</i><sub><i>n</i>−1</sub> → <i>S</i> − <i>S</i> = 0. ∎</p>
+<div class="thm"><p><b>Geometric series.</b> For <i>r</i> ∈ ℝ, Σ<sub><i>n</i>≥0</sub> <i>r<sup>n</sup></i> converges if and only if |<i>r</i>| &lt; 1, and then its sum is 1/(1 − <i>r</i>).</p></div>
+<p><b>Proof.</b> For <i>r</i> ≠ 1, 1 + <i>r</i> + … + <i>r<sup>n</sup></i> = (1 − <i>r</i><sup><i>n</i>+1</sup>)/(1 − <i>r</i>); this converges iff <i>r<sup>n</sup></i> converges, i.e. |<i>r</i>| &lt; 1 (<i>r</i> = 1 diverges trivially; for <i>r</i> ≤ −1 the term does not tend to 0). ∎</p>
+<div class="thm"><p><b>The harmonic series diverges.</b> Σ 1/<i>n</i> = +∞.</p></div>
+<p><b>Proof.</b> Group terms: <i>S</i><sub>2<sup><i>k</i></sup></sub> = 1 + 1/2 + (1/3 + 1/4) + … + (1/(2<sup><i>k</i>−1</sup>+1) + … + 1/2<sup><i>k</i></sup>). The block of indices 2<sup><i>j</i>−1</sup> &lt; <i>n</i> ≤ 2<sup><i>j</i></sup> has 2<sup><i>j</i>−1</sup> terms, each ≥ 1/2<sup><i>j</i></sup>, so it is worth at least 1/2. Hence <i>S</i><sub>2<sup><i>k</i></sup></sub> ≥ 1 + <i>k</i>/2 → +∞; the increasing sequence (<i>S<sub>n</sub></i>) is unbounded. ∎</p>
+<div class="thm"><p><b>Comparison.</b> If 0 ≤ <i>a<sub>n</sub></i> ≤ <i>b<sub>n</sub></i> from some index on: if Σ <i>b<sub>n</sub></i> converges, so does Σ <i>a<sub>n</sub></i>; if Σ <i>a<sub>n</sub></i> diverges, so does Σ <i>b<sub>n</sub></i>.</p></div>
+<p><b>Proof.</b> Partial sums of non-negative terms are increasing; they converge iff they are bounded above (least upper bound property). If Σ <i>b<sub>n</sub></i> converges its partial sums are bounded, hence so are those of Σ <i>a<sub>n</sub></i>. The other statement is the contrapositive. ∎</p>
+<p><b>Example: Σ 1/<i>n</i>² converges.</b> For <i>n</i> ≥ 2, 1/<i>n</i>² ≤ 1/(<i>n</i>(<i>n</i>−1)) = 1/(<i>n</i>−1) − 1/<i>n</i>, and the telescoping sum from 2 to <i>N</i> is 1 − 1/<i>N</i> &lt; 1; so <i>S<sub>N</sub></i> &lt; 2. (Its value is π²/6, which we do not prove here.)</p>
+<div class="thm"><p><b>Ratio test.</b> Let <i>a<sub>n</sub></i> &gt; 0 with <i>a</i><sub><i>n</i>+1</sub>/<i>a<sub>n</sub></i> → ℓ. If ℓ &lt; 1, Σ <i>a<sub>n</sub></i> converges; if ℓ &gt; 1, it diverges; if ℓ = 1, no conclusion (Σ 1/<i>n</i> diverges and Σ 1/<i>n</i>² converges, both with ℓ = 1).</p></div>
+<p><b>Proof.</b> If ℓ &lt; 1, pick <i>r</i> with ℓ &lt; <i>r</i> &lt; 1: from some index <i>N</i>, <i>a</i><sub><i>n</i>+1</sub> ≤ <i>r a<sub>n</sub></i>, so <i>a<sub>n</sub></i> ≤ <i>a<sub>N</sub></i> <i>r</i><sup><i>n</i>−<i>N</i></sup>; compare with the geometric series. If ℓ &gt; 1, from some index <i>a</i><sub><i>n</i>+1</sub> ≥ <i>a<sub>n</sub></i>, so <i>a<sub>n</sub></i> does not tend to 0: divergence. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Compute Σ<sub><i>n</i>≥0</sub> (2/3)<sup><i>n</i></sup> and Σ<sub><i>n</i>≥1</sub> 3/4<sup><i>n</i></sup>.</p><details><summary>Show the solution</summary><p>First: 1/(1 − 2/3) = 3. Second: first term 3/4, ratio 1/4: (3/4)/(1 − 1/4) = 1.</p></details></div><div class="ex"><p>Does Σ <i>n</i>/(2<i>n</i> + 1) converge?</p><details><summary>Show the solution</summary><p>The term tends to 1/2 ≠ 0: by the necessary condition, the series diverges.</p></details></div><div class="ex"><p>Show that Σ 1/(<i>n</i>² + 3) converges and Σ 1/√<i>n</i> diverges.</p><details><summary>Show the solution</summary><p>1/(<i>n</i>² + 3) ≤ 1/<i>n</i>², a convergent series: comparison. For <i>n</i> ≥ 1, 1/√<i>n</i> ≥ 1/<i>n</i>, the divergent harmonic series: comparison.</p></details></div><div class="ex"><p>Study Σ <i>n</i>²/2<sup><i>n</i></sup> and Σ 2<sup><i>n</i></sup>/<i>n</i>!.</p><details><summary>Show the solution</summary><p>First: <i>a</i><sub><i>n</i>+1</sub>/<i>a<sub>n</sub></i> = (<i>n</i>+1)²/(2<i>n</i>²) → 1/2 &lt; 1: converges. Second: the ratio is 2/(<i>n</i>+1) → 0 &lt; 1: converges.</p></details></div><div class="ex"><p>Show that Σ <i>n</i>!/<i>n<sup>n</sup></i> converges (recall (1 + 1/<i>n</i>)<sup><i>n</i></sup> → e).</p><details><summary>Show the solution</summary><p>The ratio is (<i>n</i>+1)!/(<i>n</i>+1)<sup><i>n</i>+1</sup> · <i>n<sup>n</sup></i>/<i>n</i>! = <i>n<sup>n</sup></i>/(<i>n</i>+1)<sup><i>n</i></sup> = 1/(1 + 1/<i>n</i>)<sup><i>n</i></sup> → 1/e &lt; 1: converges.</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

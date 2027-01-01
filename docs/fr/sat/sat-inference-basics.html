@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inférence statistique : marge d’erreur, échantillonnage et études · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-inference-basics.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Inférence statistique : marge d’erreur, échantillonnage et études</p>
+<h1>Inférence statistique : marge d’erreur, échantillonnage et études</h1><p><span class="tag">Niveau</span>Résolution de problèmes et analyse de données</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un sondage donne une proportion d’échantillon <i>p̂</i> sur <i>n</i> personnes. La barre bleue est l’intervalle « estimation ± marge d’erreur ». Faites passer <i>n</i> de 100 à 400 puis 1600 et observez la barre.</p><p>Appuyez sur « Tirer 20 échantillons au hasard » : chaque ligne est l’intervalle d’un échantillon simulé, la vraie proportion étant le <i>p̂</i> actuel. Comptez combien de lignes contiennent la droite en pointillés.</p><div class="lab" data-lab="ibs-margin"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand <i>n</i> est multiplié par 4, par quel facteur la marge est-elle multipliée ?</li><li>Pour <i>n</i> fixé, la marge est-elle plus grande pour <i>p̂</i> proche de 0,5 ou de 0,1 ?</li><li>Combien d’intervalles sur 20 devraient environ contenir la vraie proportion ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Résultat.</b> Pour un échantillon aléatoire de taille <i>n</i> et de proportion observée <i>p̂</i>, la marge d’erreur à environ 95 % de confiance vaut ≈ 1,96√(<i>p̂</i>(1 − <i>p̂</i>)/<i>n</i>), et les valeurs plausibles de la proportion dans la population forment l’intervalle <i>p̂</i> ± marge. La marge est proportionnelle à 1/√<i>n</i> : multiplier <i>n</i> par 4 la divise par 2. Elle est maximale pour <i>p̂</i> = 0,5.</p></div>
+<p><b>Pourquoi.</b> La dispersion de <i>p̂</i> sur des échantillons répétés est √(<i>p</i>(1 − <i>p</i>)/<i>n</i>) ; environ 95 % des échantillons tombent à moins de 1,96 de ces unités de <i>p</i>, donc environ 95 % des intervalles <i>p̂</i> ± 1,96 × (dispersion) contiennent <i>p</i> (la simulation le montre). Le produit <i>p</i>(1 − <i>p</i>) = ¼ − (<i>p</i> − ½)² est maximal pour <i>p</i> = ½. Remplacer <i>n</i> par 4<i>n</i> remplace √<i>n</i> par 2√<i>n</i> et divise la marge par 2. ∎</p>
+<p><b>Lire une étude.</b> (1) Un <i>échantillon aléatoire</i> d’une population permet de généraliser à <i>cette population</i> (et à elle seule) ; un échantillon de volontaires ne le permet pas. (2) L’<i>affectation aléatoire</i> des participants aux traitements permet de conclure que le traitement a causé une différence ; une étude observationnelle ne montre qu’une association. (3) Une grande marge d’erreur signifie moins de précision ; elle ne corrige pas un échantillon biaisé. (4) Une affirmation n’est « soutenue » que si elle vaut pour tout l’intervalle de valeurs plausibles.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1. (Choix multiple)</b> Dans un échantillon aléatoire de 400 électeurs, 55 % sont favorables à une proposition, avec une marge d’erreur d’environ 4,9 points de pourcentage. Quelle valeur est plausible pour le pourcentage de tous les électeurs favorables ?<br>A) 40 % &nbsp; B) 48 % &nbsp; C) 52 % &nbsp; D) 65 %</p><details><summary>Voir la solution</summary><p>L’intervalle est 55 ± 4,9, soit de 50,1 % à 59,9 %. Seule <b>C) 52 %</b> y appartient. (Vérification : 1,96√(0,55 × 0,45/400) = 0,0488 ≈ 4,9 points.)</p></details></div><div class="ex"><p><b>2. (Réponse à produire)</b> Un sondage auprès de 200 personnes a une marge d’erreur de 6 %. Combien de personnes faut-il interroger, avec la même méthode, pour réduire la marge à 3 % ?</p><details><summary>Voir la solution</summary><p>Marge ∝ 1/√<i>n</i>. Diviser la marge par 2 exige de multiplier <i>n</i> par 4 : 4 × 200 = <b>800</b>.</p></details></div><div class="ex"><p><b>3. (Réponse à produire)</b> Un échantillon aléatoire de 150 élèves d’un lycée de 1200 élèves montre que 90 sont favorables à un début de cours plus tardif. D’après cet échantillon, environ combien d’élèves du lycée y sont favorables ?</p><details><summary>Voir la solution</summary><p>Proportion de l’échantillon 90/150 = 0,6. Estimation pour le lycée : 0,6 × 1200 = <b>720</b> élèves.</p></details></div><div class="ex"><p><b>4. (Choix multiple)</b> Des chercheurs choisissent au hasard 500 adultes d’une ville et relèvent leurs heures de sommeil et leur consommation de café. Ils constatent que les gros buveurs de café dorment moins en moyenne. Quelle conclusion est la mieux soutenue ?<br>A) Le résultat peut être généralisé aux adultes de cette ville, mais il montre une association, pas une cause. &nbsp; B) Le café cause un sommeil plus court chez tous les adultes. &nbsp; C) Le café cause un sommeil plus court dans la ville. &nbsp; D) On ne peut rien conclure.</p><details><summary>Voir la solution</summary><p>La sélection aléatoire dans la ville permet de généraliser aux adultes de la ville. Mais les participants n’ont pas été affectés au hasard à la consommation de café : l’étude ne peut pas montrer une cause. <b>Réponse A.</b></p></details></div><div class="ex"><p><b>5. (Choix multiple)</b> Un sondage indique que 48 % des électeurs soutiennent un candidat, avec une marge d’erreur de 3 points de pourcentage. Quelle affirmation est la mieux soutenue ?<br>A) Une majorité de tous les électeurs soutient le candidat. &nbsp; B) Il est plausible qu’une majorité soutienne le candidat, mais le sondage ne le montre pas. &nbsp; C) Exactement 48 % de tous les électeurs soutiennent le candidat. &nbsp; D) Moins de 45 % le soutiennent.</p><details><summary>Voir la solution</summary><p>L’intervalle plausible va de 45 % à 51 % ; il contient des valeurs supérieures et inférieures à 50 %. Une majorité est donc possible mais non établie. <b>Réponse B.</b> (A et D contredisent l’intervalle ; C traite la valeur de l’échantillon comme exacte.)</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

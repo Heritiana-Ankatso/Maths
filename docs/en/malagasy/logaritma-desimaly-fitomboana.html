@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decimal logarithm and exponential equations: percentage growth · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/logaritma-desimaly-fitomboana.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/logaritma-desimaly-fitomboana.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Decimal logarithm and exponential equations: percentage growth</p>
+<h1>Decimal logarithm and exponential equations: percentage growth</h1><p><span class="tag">Level</span>Upper secondary · Grade 11</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The price of rice (or a population) grows by the same percentage every year (<i>r</i> %) — a sample assumption. Change “<i>r</i> % per year” and “target factor <i>F</i>” (2 = doubling). Watch the curve (1 + <i>r</i>/100)<sup><i>n</i></sup> and the time <i>n</i> needed to reach <i>F</i>, in the table.</p><p>Try <i>r</i> = 2 % and <i>F</i> = 2, then <i>r</i> = 4 %: what happens to <i>n</i>?</p><div class="lab" data-lab="mge-log"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>If <i>r</i> doubles, is the doubling time exactly halved?</li><li>How can we solve 1.06<sup><i>n</i></sup> = 2 when the unknown <i>n</i> is in the exponent?</li><li>What is the link between log 6, log 2 and log 3?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p><b>Definition.</b> For <i>a</i> &gt; 0, the <b>decimal logarithm</b> log <i>a</i> is the exponent <i>u</i> such that 10<sup><i>u</i></sup> = <i>a</i>. Examples: log 1 000 = 3, log 0.01 = −2, log 2 ≈ 0.3010, log 3 ≈ 0.4771. It is increasing (if <i>a</i> &lt; <i>b</i> then log <i>a</i> &lt; log <i>b</i>).</p><div class="thm"><p><b>Theorem 1.</b> For <i>a</i>, <i>b</i> &gt; 0 and real <i>n</i>: log(<i>ab</i>) = log <i>a</i> + log <i>b</i>; log(<i>a</i>/<i>b</i>) = log <i>a</i> − log <i>b</i>; log(<i>a</i><sup><i>n</i></sup>) = <i>n</i> log <i>a</i>.</p></div><p><b>Proof.</b> Let <i>u</i> = log <i>a</i> and <i>v</i> = log <i>b</i>: <i>a</i> = 10<sup><i>u</i></sup>, <i>b</i> = 10<sup><i>v</i></sup>. Then <i>ab</i> = 10<sup><i>u</i>+<i>v</i></sup>, so log(<i>ab</i>) = <i>u</i> + <i>v</i>. Likewise <i>a</i>/<i>b</i> = 10<sup><i>u</i>−<i>v</i></sup>, and <i>a</i><sup><i>n</i></sup> = (10<sup><i>u</i></sup>)<sup><i>n</i></sup> = 10<sup><i>nu</i></sup>.</p><div class="thm"><p><b>Theorem 2 (exponential equation).</b> For <i>a</i> &gt; 0, <i>a</i> ≠ 1 and <i>b</i> &gt; 0: <i>a</i><sup><i>x</i></sup> = <i>b</i> ⇔ <i>x</i> = log <i>b</i> / log <i>a</i>.</p></div><p><b>Proof.</b> If <i>a</i><sup><i>x</i></sup> = <i>b</i>, then log(<i>a</i><sup><i>x</i></sup>) = log <i>b</i>, i.e. <i>x</i> log <i>a</i> = log <i>b</i>; since <i>a</i> ≠ 1, log <i>a</i> ≠ 0 and <i>x</i> = log <i>b</i> / log <i>a</i>. Conversely 10<sup>(log <i>b</i>/log <i>a</i>)·log <i>a</i></sup> = 10<sup>log <i>b</i></sup> = <i>b</i>.</p><div class="thm"><p><b>Theorem 3 (growth).</b> If a quantity grows by <i>t</i> % per period, the factor after <i>n</i> periods is (1 + <i>t</i>/100)<sup><i>n</i></sup>. The number of periods needed to reach factor <i>F</i> is <i>n</i> = log <i>F</i> / log(1 + <i>t</i>/100).</p></div><p><b>Proof.</b> Each period multiplies by 1 + <i>t</i>/100, so by (1 + <i>t</i>/100)<sup><i>n</i></sup> after <i>n</i> periods. Solve (1 + <i>t</i>/100)<sup><i>n</i></sup> = <i>F</i> with theorem 2.</p><p><b>Example.</b> 6 % per year, doubling: <i>n</i> = log 2 / log 1.06 ≈ 0.30103/0.02531 ≈ 11.9, about 12 years.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>With log 2 ≈ 0.3010, compute log 200 and log 0.05 (hint: 5 = 10/2).</p><details><summary>Show the solution</summary><p>log 200 = log(2×10²) = log 2 + 2 ≈ 2.3010. log 0.05 = log(5/100) = log 5 − 2; log 5 = log(10/2) = 1 − log 2 ≈ 0.6990, so log 0.05 ≈ −1.3010.</p></details></div><div class="ex"><p>Solve 3<sup><i>x</i></sup> = 50.</p><details><summary>Show the solution</summary><p><i>x</i> = log 50 / log 3 = (1 + log 5)/log 3 ≈ 1.6990/0.4771 ≈ 3.56. Check: 3<sup>3.56</sup> ≈ 50.</p></details></div><div class="ex"><p>Rice costs 2 500 Ar/kg and rises 5 % a year. After how many years does it exceed 4 000 Ar? What is the price then?</p><details><summary>Show the solution</summary><p>2 500 × 1.05<sup><i>n</i></sup> ≥ 4 000 ⇔ 1.05<sup><i>n</i></sup> ≥ 1.6 ⇔ <i>n</i> ≥ log 1.6/log 1.05 ≈ 0.2041/0.02119 ≈ 9.63 (log is increasing and log 1.05 &gt; 0). So 10 years. Price: 2 500 × 1.05<sup>10</sup> ≈ 4 072 Ar. (After 9 years: ≈ 3 878 Ar &lt; 4 000.)</p></details></div><div class="ex"><p>A phone loses 10 % of its value every year. After how many years is it worth half (or less)?</p><details><summary>Show the solution</summary><p>0.9<sup><i>n</i></sup> ≤ 0.5 ⇔ <i>n</i> ≥ log 0.5/log 0.9 (the inequality flips because log 0.9 &lt; 0). log 0.5 ≈ −0.3010; log 0.9 ≈ −0.04576. <i>n</i> ≥ 6.58, so 7 years (0.9<sup>7</sup> ≈ 0.478; 0.9<sup>6</sup> ≈ 0.531).</p></details></div></section>
+<div class="notice"><p>These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nonlinear functions in context: a line and a parabola · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/sat/sat-line-parabola.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Nonlinear functions in context: a line and a parabola</p>
+<h1>Nonlinear functions in context: a line and a parabola</h1><p><span class="tag">Level</span>Advanced Math</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The blue curve is the parabola <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i>; the orange line is <i>y</i> = <i>mx</i> + <i>k</i>. Orange dots mark the intersections. Start with <i>a</i> = 1, <i>b</i> = −2, <i>c</i> = −3, <i>m</i> = 1 and change <i>k</i> from −8 to 8.</p><p>Find values of <i>k</i> giving 2, 1 and 0 intersection points and read the discriminant each time.</p><div class="lab" data-lab="ibs-linpar"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How is the number of intersection points related to the sign of the discriminant Δ of the combined equation?</li><li>What does Δ = 0 mean geometrically?</li><li>For a ball thrown upwards, what do the roots of the height equation represent?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> The line <i>y</i> = <i>mx</i> + <i>k</i> and the parabola <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> (<i>a</i> ≠ 0) meet at the points whose <i>x</i>-coordinates solve <i>ax</i>² + (<i>b</i> − <i>m</i>)<i>x</i> + (<i>c</i> − <i>k</i>) = 0. With Δ = (<i>b</i> − <i>m</i>)² − 4<i>a</i>(<i>c</i> − <i>k</i>): two intersection points if Δ &gt; 0, one (the line is tangent) if Δ = 0, none if Δ &lt; 0.</p></div>
+<p><b>Proof.</b> A point lies on both graphs iff its coordinates satisfy both equations; substituting <i>y</i> = <i>mx</i> + <i>k</i> into the parabola gives <i>mx</i> + <i>k</i> = <i>ax</i>² + <i>bx</i> + <i>c</i>, which rearranges to the stated quadratic. Each real root <i>x</i> gives exactly one point (<i>x</i>, <i>mx</i> + <i>k</i>), and a quadratic has two, one or no real roots according to the sign of its discriminant. ∎</p>
+<p><b>In context.</b> A quadratic model <i>h</i>(<i>t</i>) = −5<i>t</i>² + <i>v</i><i>t</i> + <i>h</i><sub>0</sub> has its maximum at <i>t</i> = <i>v</i>/10; the positive root of <i>h</i>(<i>t</i>) = 0 is the landing time. An exponential model <i>V</i> = <i>V</i><sub>0</sub><i>r</i><sup><i>t</i></sup> multiplies by <i>r</i> every unit of time (<i>r</i> &lt; 1 is decay: “loses 10 % per year” means <i>r</i> = 0.9).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1. (Multiple choice)</b> The graphs of <i>y</i> = <i>x</i>² − 2<i>x</i> − 3 and <i>y</i> = <i>x</i> − 3 intersect at which point?<br>A) (1, −2) &nbsp; B) (2, −1) &nbsp; C) (3, 0) &nbsp; D) (4, 1)</p><details><summary>Show the solution</summary><p><i>x</i>² − 2<i>x</i> − 3 = <i>x</i> − 3 ⇒ <i>x</i>² − 3<i>x</i> = 0 ⇒ <i>x</i> = 0 or 3. At <i>x</i> = 3, <i>y</i> = 0. <b>Answer C.</b> (The other intersection is (0, −3). The other options lie on the line but not on the parabola: at <i>x</i> = 1 the parabola gives −4.)</p></details></div><div class="ex"><p><b>2. (Student-produced response)</b> For what value of <i>k</i> does the line <i>y</i> = 2<i>x</i> + <i>k</i> intersect the parabola <i>y</i> = <i>x</i>² at exactly one point?</p><details><summary>Show the solution</summary><p><i>x</i>² = 2<i>x</i> + <i>k</i> ⇒ <i>x</i>² − 2<i>x</i> − <i>k</i> = 0. One solution means Δ = 4 + 4<i>k</i> = 0, so <i>k</i> = <b>−1</b>. Check: <i>x</i>² − 2<i>x</i> + 1 = (<i>x</i> − 1)², double root <i>x</i> = 1.</p></details></div><div class="ex"><p><b>3. (Student-produced response)</b> A ball’s height in metres is <i>h</i>(<i>t</i>) = −5<i>t</i>² + 20<i>t</i> + 25, where <i>t</i> is in seconds after launch. After how many seconds does the ball hit the ground (<i>h</i> = 0)?</p><details><summary>Show the solution</summary><p>−5(<i>t</i>² − 4<i>t</i> − 5) = −5(<i>t</i> − 5)(<i>t</i> + 1) = 0 ⇒ <i>t</i> = 5 or <i>t</i> = −1. Time cannot be negative: <b>5</b> seconds. (The maximum height is at <i>t</i> = 2: <i>h</i> = −20 + 40 + 25 = 45 m.)</p></details></div><div class="ex"><p><b>4. (Multiple choice)</b> How many points of intersection do the graphs of <i>y</i> = −<i>x</i>² + 4<i>x</i> + 1 and <i>y</i> = 2<i>x</i> + 3 have?<br>A) 0 &nbsp; B) 1 &nbsp; C) 2 &nbsp; D) Infinitely many</p><details><summary>Show the solution</summary><p>−<i>x</i>² + 4<i>x</i> + 1 = 2<i>x</i> + 3 ⇒ −<i>x</i>² + 2<i>x</i> − 2 = 0. Δ = 2² − 4(−1)(−2) = 4 − 8 = −4 &lt; 0: no real solutions. <b>Answer A.</b> (The parabola’s maximum is 5 at <i>x</i> = 2, where the line is at 7: the line stays above.)</p></details></div><div class="ex"><p><b>5. (Student-produced response)</b> The value of a machine, in dollars, is <i>V</i> = 20 000(0.9)<sup><i>t</i></sup>, where <i>t</i> is the number of years since purchase. What is the value, in dollars, after 3 years?</p><details><summary>Show the solution</summary><p>0.9³ = 0.729, so <i>V</i> = 20 000 × 0.729 = <b>14 580</b> dollars (it loses 10 % of its value each year).</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

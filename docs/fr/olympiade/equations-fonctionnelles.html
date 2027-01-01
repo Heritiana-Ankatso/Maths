@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations fonctionnelles : Cauchy et substitutions · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/equations-fonctionnelles.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Équations fonctionnelles : Cauchy et substitutions</p>
+<h1>Équations fonctionnelles : Cauchy et substitutions</h1><p><span class="tag">Niveau</span>Algèbre · équations fonctionnelles</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez une fonction <i>f</i> dans la liste, puis déplacez <i>x</i> et <i>y</i>. Le graphique marque les points d’abscisses <i>x</i>, <i>y</i> et <i>x</i> + <i>y</i>. Le texte compare <i>f</i>(<i>x</i> + <i>y</i>) et <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>). Pour quelles fonctions l’écart reste-t-il nul pour <b>tous</b> les couples essayés ? À quoi ressemblent leurs graphes ?</p><div class="lab" data-lab="add-cauchy"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle forme ont les fonctions qui vérifient <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) ?</li><li>Que vaut forcément <i>f</i>(0) ?</li><li>Pourquoi <i>f</i>(<i>x</i>) = 2<i>x</i> + 1 échoue-t-elle, alors que son graphe est une droite ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème (Cauchy).</b> Soit <i>f</i> : ℝ → ℝ telle que <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) pour tous réels <i>x</i>, <i>y</i>. Alors <i>f</i>(0) = 0, <i>f</i> est impaire et <i>f</i>(<i>q</i>) = <i>q</i> <i>f</i>(1) pour tout rationnel <i>q</i>. Si de plus <i>f</i> est monotone (ou continue), alors <i>f</i>(<i>x</i>) = <i>cx</i> pour tout réel <i>x</i>, avec <i>c</i> = <i>f</i>(1).</p></div>
+<p><b>Preuve.</b> (1) <i>x</i> = <i>y</i> = 0 donne <i>f</i>(0) = 2<i>f</i>(0), donc <i>f</i>(0) = 0. (2) <i>y</i> = −<i>x</i> donne <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>) = <i>f</i>(0) = 0. (3) Par récurrence, <i>f</i>(<i>nx</i>) = <i>n f</i>(<i>x</i>) pour <i>n</i> ∈ ℕ ; avec (2) c’est vrai pour <i>n</i> ∈ ℤ. (4) Pour <i>n</i> ≥ 1 : <i>f</i>(<i>x</i>) = <i>f</i>(<i>n</i> · <i>x</i>/<i>n</i>) = <i>n f</i>(<i>x</i>/<i>n</i>), donc <i>f</i>(<i>x</i>/<i>n</i>) = <i>f</i>(<i>x</i>)/<i>n</i>. Pour <i>q</i> = <i>m</i>/<i>n</i> : <i>f</i>(<i>m</i>/<i>n</i>) = <i>m f</i>(1/<i>n</i>) = (<i>m</i>/<i>n</i>) <i>f</i>(1).</p>
+<p>(5) Supposons <i>f</i> croissante. Alors <i>c</i> = <i>f</i>(1) ≥ <i>f</i>(0) = 0. Pour <i>x</i> réel et rationnels <i>q</i><sub>1</sub> &lt; <i>x</i> &lt; <i>q</i><sub>2</sub> : <i>cq</i><sub>1</sub> = <i>f</i>(<i>q</i><sub>1</sub>) ≤ <i>f</i>(<i>x</i>) ≤ <i>f</i>(<i>q</i><sub>2</sub>) = <i>cq</i><sub>2</sub>. En faisant tendre <i>q</i><sub>1</sub>, <i>q</i><sub>2</sub> vers <i>x</i> : <i>f</i>(<i>x</i>) = <i>cx</i>. Si <i>f</i> est décroissante, on applique ce qui précède à −<i>f</i>. Si <i>f</i> est continue, on passe à la limite sur une suite de rationnels tendant vers <i>x</i>. ∎</p>
+<p><b>Méthode des substitutions.</b> Remplacer les variables par des valeurs particulières (0, 1, <i>x</i>, 1 − <i>x</i>, <i>f</i>(<i>y</i>)…) pour obtenir des propriétés (injectivité, surjectivité, parité) ou un système d’équations en <i>f</i>(<i>x</i>). Toujours <b>vérifier</b> à la fin que la fonction trouvée convient.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Trouver toutes les fonctions continues <i>f</i> : ℝ → ℝ telles que <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) + 2<i>xy</i>.</p><details><summary>Voir la solution</summary><p>Posons <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>x</i>². Alors <i>g</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) + 2<i>xy</i> − <i>x</i>² − 2<i>xy</i> − <i>y</i>² = <i>g</i>(<i>x</i>) + <i>g</i>(<i>y</i>). <i>g</i> est continue, donc <i>g</i>(<i>x</i>) = <i>cx</i> et <i>f</i>(<i>x</i>) = <i>x</i>² + <i>cx</i>. Vérification : (<i>x</i>+<i>y</i>)² + <i>c</i>(<i>x</i>+<i>y</i>) = <i>x</i>² + <i>cx</i> + <i>y</i>² + <i>cy</i> + 2<i>xy</i>. ✓</p></details></div><div class="ex"><p>Trouver toutes les fonctions <i>f</i> : ℝ → ℝ telles que 2<i>f</i>(<i>x</i>) + <i>f</i>(1 − <i>x</i>) = <i>x</i>².</p><details><summary>Voir la solution</summary><p>Remplaçons <i>x</i> par 1 − <i>x</i> : 2<i>f</i>(1 − <i>x</i>) + <i>f</i>(<i>x</i>) = (1 − <i>x</i>)². De la première, <i>f</i>(1 − <i>x</i>) = <i>x</i>² − 2<i>f</i>(<i>x</i>) ; on reporte : 2<i>x</i>² − 4<i>f</i>(<i>x</i>) + <i>f</i>(<i>x</i>) = (1 − <i>x</i>)², donc 3<i>f</i>(<i>x</i>) = 2<i>x</i>² − 1 + 2<i>x</i> − <i>x</i>² = <i>x</i>² + 2<i>x</i> − 1. Ainsi <i>f</i>(<i>x</i>) = (<i>x</i>² + 2<i>x</i> − 1)/3. Vérification : 2<i>f</i>(<i>x</i>) + <i>f</i>(1 − <i>x</i>) = [2<i>x</i>² + 4<i>x</i> − 2 + (1 − 2<i>x</i> + <i>x</i>²) + 2 − 2<i>x</i> − 1]/3 = 3<i>x</i>²/3 = <i>x</i>². ✓</p></details></div><div class="ex"><p>Trouver toutes les fonctions continues <i>f</i> telles que <i>f</i>(<i>x</i> + <i>f</i>(<i>y</i>)) = <i>f</i>(<i>x</i>) + <i>y</i> pour tous réels <i>x</i>, <i>y</i>.</p><details><summary>Voir la solution</summary><p><i>x</i> = 0 : <i>f</i>(<i>f</i>(<i>y</i>)) = <i>f</i>(0) + <i>y</i>, donc <i>f</i> est injective. <i>y</i> = 0 : <i>f</i>(<i>x</i> + <i>f</i>(0)) = <i>f</i>(<i>x</i>), d’où <i>x</i> + <i>f</i>(0) = <i>x</i>, soit <i>f</i>(0) = 0 et <i>f</i>(<i>f</i>(<i>y</i>)) = <i>y</i>. Avec <i>x</i> = <i>f</i>(<i>z</i>) : <i>f</i>(<i>f</i>(<i>z</i>) + <i>f</i>(<i>y</i>)) = <i>z</i> + <i>y</i> ; on applique <i>f</i> : <i>f</i>(<i>z</i>) + <i>f</i>(<i>y</i>) = <i>f</i>(<i>z</i> + <i>y</i>). Par Cauchy (continuité) <i>f</i>(<i>x</i>) = <i>cx</i>, et <i>f</i>(<i>f</i>(<i>y</i>)) = <i>c</i>²<i>y</i> = <i>y</i> donne <i>c</i> = ±1. Vérification : <i>f</i>(<i>x</i>) = <i>x</i> et <i>f</i>(<i>x</i>) = −<i>x</i> conviennent : −(<i>x</i> − <i>y</i>) = −<i>x</i> + <i>y</i>. ✓ Solutions : <i>f</i>(<i>x</i>) = <i>x</i> et <i>f</i>(<i>x</i>) = −<i>x</i>.</p></details></div><div class="ex"><p>Trouver toutes les fonctions <i>f</i> : ℝ → ℝ telles que <i>f</i>(<i>x</i> + <i>y</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(<i>y</i>) et <i>f</i>(<i>xy</i>) = <i>f</i>(<i>x</i>)<i>f</i>(<i>y</i>).</p><details><summary>Voir la solution</summary><p>Pour <i>x</i> ≥ 0, <i>f</i>(<i>x</i>) = <i>f</i>(√<i>x</i> · √<i>x</i>) = <i>f</i>(√<i>x</i>)² ≥ 0. Si <i>y</i> ≥ <i>x</i>, alors <i>f</i>(<i>y</i>) − <i>f</i>(<i>x</i>) = <i>f</i>(<i>y</i> − <i>x</i>) ≥ 0 : <i>f</i> est croissante. Par Cauchy, <i>f</i>(<i>x</i>) = <i>cx</i>. Alors <i>f</i>(1) = <i>f</i>(1)² donne <i>c</i> = <i>c</i>², soit <i>c</i> ∈ {0, 1}. Solutions : <i>f</i> = 0 et <i>f</i> = id (elles conviennent : <i>cxy</i> = <i>c</i>²<i>xy</i>).</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

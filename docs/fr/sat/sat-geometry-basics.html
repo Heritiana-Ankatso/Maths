@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Géométrie de base : aire, volume, angles et triangles semblables · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-geometry-basics.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Géométrie de base : aire, volume, angles et triangles semblables</p>
+<h1>Géométrie de base : aire, volume, angles et triangles semblables</h1><p><span class="tag">Niveau</span>Géométrie (Geometry)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le petit triangle rectangle et le triangle agrandi (en pointillés) ont la même forme. Changez le facteur d’échelle <i>k</i>, la base et la hauteur, et comparez les aires dans le texte.</p><p>Prenez <i>k</i> = 2, puis 3. Par quel nombre l’aire est-elle multipliée ? Et le volume d’un prisme semblable ?</p><div class="lab" data-lab="ibs-geom"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Si toutes les longueurs sont multipliées par <i>k</i>, par quel facteur l’aire est-elle multipliée ? Le volume ?</li><li>Les angles correspondants de triangles semblables sont-ils égaux ?</li><li>Peut-on trouver un côté manquant avec des rapports de côtés correspondants ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Si deux figures sont semblables de rapport <i>k</i>, les longueurs correspondantes sont dans le rapport <i>k</i>, les angles correspondants sont égaux, les aires sont dans le rapport <i>k</i>² et les volumes de solides semblables dans le rapport <i>k</i>³. La somme des angles d’un triangle vaut 180°. Dans un triangle rectangle de côtés <i>a</i>, <i>b</i> et d’hypoténuse <i>c</i> : <i>a</i>² + <i>b</i>² = <i>c</i>².</p></div>
+<p><b>Preuve (aires).</b> Un triangle de base <i>w</i> et de hauteur <i>h</i> a pour aire <i>wh</i>/2. Le triangle semblable a pour base <i>kw</i> et pour hauteur <i>kh</i>, donc pour aire <i>kw</i> · <i>kh</i>/2 = <i>k</i>² · <i>wh</i>/2. Pour un prisme ou un cylindre, volume = (aire de la base) × profondeur : l’aire de la base est multipliée par <i>k</i>² et la profondeur par <i>k</i>, soit <i>k</i>³. ∎ (Angles : une similitude conserve la forme, et le critère AA dit que deux triangles ayant deux angles égaux sont semblables.)</p>
+<p><b>Formules utiles</b> (beaucoup figurent sur l’aide-mémoire du SAT, mais il faut savoir les utiliser) : rectangle <i>lw</i> ; triangle ½<i>bh</i> ; disque π<i>r</i>² et circonférence 2π<i>r</i> ; pavé <i>lwh</i> ; cylindre π<i>r</i>²<i>h</i>. Pour des triangles semblables, on utilise des proportions : le quotient de côtés correspondants est constant.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1. (Réponse à produire)</b> Deux angles d’un triangle mesurent 40° et 65°. Quelle est la mesure, en degrés, du troisième angle ?</p><details><summary>Voir la solution</summary><p>180 − 40 − 65 = <b>75</b>.</p></details></div><div class="ex"><p><b>2. (Choix multiple)</b> Le triangle <i>ABC</i> est semblable au triangle <i>DEF</i>, avec <i>A</i> ↔ <i>D</i>, <i>B</i> ↔ <i>E</i>, <i>C</i> ↔ <i>F</i>. <i>AB</i> = 6, <i>DE</i> = 9 et <i>BC</i> = 8. Que vaut <i>EF</i> ?<br>A) 10 &nbsp; B) 12 &nbsp; C) 13,5 &nbsp; D) 18</p><details><summary>Voir la solution</summary><p>Le rapport de <i>ABC</i> à <i>DEF</i> est 9/6 = 1,5. <i>EF</i> = 1,5 × <i>BC</i> = 1,5 × 8 = 12. <b>Réponse B.</b></p></details></div><div class="ex"><p><b>3. (Réponse à produire)</b> Un cylindre droit a pour rayon 3 et pour hauteur 10. On double le rayon et on garde la même hauteur. Par quel facteur le volume est-il multiplié ?</p><details><summary>Voir la solution</summary><p><i>V</i> = π<i>r</i>²<i>h</i>. Avant : π · 9 · 10 = 90π. Après : π · 36 · 10 = 360π. Le facteur est 360π/90π = <b>4</b> (le volume dépend de <i>r</i>², donc doubler <i>r</i> le multiplie par 2² = 4).</p></details></div><div class="ex"><p><b>4. (Réponse à produire)</b> Un rectangle a un périmètre de 36 et une longueur double de sa largeur. Quelle est son aire ?</p><details><summary>Voir la solution</summary><p>Largeur <i>w</i>, longueur 2<i>w</i> : 2(<i>w</i> + 2<i>w</i>) = 6<i>w</i> = 36, donc <i>w</i> = 6 et la longueur est 12. Aire = 6 × 12 = <b>72</b>.</p></details></div><div class="ex"><p><b>5. (Choix multiple)</b> Au même instant, un poteau vertical de 2 m projette une ombre de 3 m et un arbre projette une ombre de 12 m. Quelle est la hauteur de l’arbre ?<br>A) 6 m &nbsp; B) 8 m &nbsp; C) 9 m &nbsp; D) 18 m</p><details><summary>Voir la solution</summary><p>Les rayons du soleil font des angles égaux avec le sol : les deux triangles rectangles sont semblables, donc hauteur/ombre est constant. 2/3 = <i>h</i>/12 ⇒ <i>h</i> = 24/3 = 8. <b>Réponse B.</b></p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

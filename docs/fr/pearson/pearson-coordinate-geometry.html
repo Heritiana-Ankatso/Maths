@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Géométrie analytique : pente, milieu et droites perpendiculaires · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-coordinate-geometry.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Géométrie analytique : pente, milieu et droites perpendiculaires</p>
+<h1>Géométrie analytique : pente, milieu et droites perpendiculaires</h1><p><span class="tag">Niveau</span>International GCSE / A level · Géométrie analytique</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Déplacez les coordonnées de A et B. Lisez la pente de (AB), le milieu M, la longueur et l’équation de la médiatrice (pointillés verts). Rendez (AB) horizontale, puis verticale, et observez ce que deviennent les pentes.</p><div class="lab" data-lab="prb-coord"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien y a-t-il entre la pente de (AB) et celle de sa médiatrice ?</li><li>Où la médiatrice coupe-t-elle (AB) ?</li><li>Comment la longueur AB dépend-elle des différences de coordonnées ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Formules.</b> Pour A(<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) et B(<i>x</i><sub>2</sub> ; <i>y</i><sub>2</sub>) : pente <i>m</i> = (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) ; milieu ((<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)/2 ; (<i>y</i><sub>1</sub> + <i>y</i><sub>2</sub>)/2) ; longueur AB = √((<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)² + (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)²). Droite passant par (<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) de pente <i>m</i> : <i>y</i> − <i>y</i><sub>1</sub> = <i>m</i>(<i>x</i> − <i>x</i><sub>1</sub>). Des droites parallèles ont la même pente ; des droites perpendiculaires vérifient <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1.</p></div>
+<p><b>Preuve de <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1.</b> Une droite de direction (1 ; <i>m</i>) tournée de 90° a pour direction (−<i>m</i> ; 1), de pente 1/(−<i>m</i>) = −1/<i>m</i>. Le produit est <i>m</i> × (−1/<i>m</i>) = −1. (Vérification : le produit scalaire (1)(−<i>m</i>) + (<i>m</i>)(1) = 0.) ∎</p>
+<p><b>Médiatrice de [AB].</b> C’est l’ensemble des points équidistants de A et B : (<i>x</i> − <i>x</i><sub>1</sub>)² + (<i>y</i> − <i>y</i><sub>1</sub>)² = (<i>x</i> − <i>x</i><sub>2</sub>)² + (<i>y</i> − <i>y</i><sub>2</sub>)². En développant et en simplifiant, on obtient une droite, qui passe par le milieu et a pour pente −1/<i>m</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> A(−2 ; 1) et B(4 ; 9). Trouver la pente de (AB), son milieu et sa longueur.</p><details><summary>Voir la solution</summary><p>Pente = (9 − 1)/(4 − (−2)) = 8/6 = <b>4/3</b>. Milieu = (1 ; 5). Longueur = √(6² + 8²) = √100 = <b>10</b>.</p></details></div><div class="ex"><p><b>2.</b> Trouver l’équation de la droite passant par (3 ; −1) et parallèle à 2<i>x</i> + 3<i>y</i> = 6.</p><details><summary>Voir la solution</summary><p>2<i>x</i> + 3<i>y</i> = 6 ⇒ <i>y</i> = −(2/3)<i>x</i> + 2, de pente −2/3. Alors <i>y</i> + 1 = −(2/3)(<i>x</i> − 3), donc 3<i>y</i> + 3 = −2<i>x</i> + 6, soit <b>2<i>x</i> + 3<i>y</i> = 3</b>. Vérification en (3 ; −1) : 6 − 3 = 3 ✓.</p></details></div><div class="ex"><p><b>3.</b> A(1 ; 2), B(5 ; 8). Trouver l’équation de la médiatrice de [AB].</p><details><summary>Voir la solution</summary><p>Milieu M(3 ; 5). Pente de (AB) = 6/4 = 3/2, donc la pente perpendiculaire est −2/3. <i>y</i> − 5 = −(2/3)(<i>x</i> − 3) ⇒ 3<i>y</i> − 15 = −2<i>x</i> + 6 ⇒ <b>2<i>x</i> + 3<i>y</i> = 21</b>.</p></details></div><div class="ex"><p><b>4.</b> A(0 ; 0), B(4 ; 2), C(−1 ; 2). Montrer que l’angle BAC est droit et trouver l’aire du triangle ABC.</p><details><summary>Voir la solution</summary><p>Pente de (AB) = 2/4 = 1/2 ; pente de (AC) = 2/(−1) = −2. Produit = −1, donc (AB) ⊥ (AC) ✓. AB = √20, AC = √5. Aire = ½ × √20 × √5 = ½ × √100 = <b>5</b>.</p></details></div><div class="ex"><p><b>5.</b> Trouver le point P de l’axe des <i>y</i> équidistant de A(2 ; 3) et B(6 ; −1).</p><details><summary>Voir la solution</summary><p>P = (0 ; <i>t</i>). PA² = 4 + (<i>t</i> − 3)², PB² = 36 + (<i>t</i> + 1)². Égalité : 4 + <i>t</i>² − 6<i>t</i> + 9 = 36 + <i>t</i>² + 2<i>t</i> + 1, donc 13 − 6<i>t</i> = 37 + 2<i>t</i>, <i>t</i> = −3. <b>P(0 ; −3)</b>. Vérification : PA² = 4 + 36 = 40 et PB² = 36 + 4 = 40 ✓.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espaces vectoriels, bases et dimension · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/espaces-vectoriels-bases.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Espaces vectoriels, bases et dimension</p>
+<h1>Espaces vectoriels, bases et dimension</h1><p><span class="tag">Niveau</span>Algèbre linéaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les points gris sont toutes les combinaisons entières α<i>u</i> + β<i>v</i> des vecteurs bleu <i>u</i> et orange <i>v</i>. Le vecteur vert <i>w</i> est à écrire comme combinaison de <i>u</i> et <i>v</i>. Déplacez les curseurs : le texte donne les coordonnées de <i>w</i> dans (<i>u</i>, <i>v</i>). Rendez <i>u</i> et <i>v</i> colinéaires (par exemple <i>u</i> = (2, 1) et <i>v</i> = (−2, −1)). Que devient le réseau de points ? Que dit le texte ?</p><div class="lab" data-lab="add-basis"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>À quelle condition sur <i>u</i> et <i>v</i> tout vecteur <i>w</i> du plan s’écrit-il comme combinaison de <i>u</i> et <i>v</i> ? Est-ce alors de façon unique ?</li><li>Que vaut la quantité det(<i>u</i>, <i>v</i>) = <i>u</i><sub>1</sub><i>v</i><sub>2</sub> − <i>u</i><sub>2</sub><i>v</i><sub>1</sub> dans ce cas ?</li><li>Combien de vecteurs faut-il au moins pour engendrer le plan ? Combien au plus peut-on en prendre qui soient indépendants ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définitions.</b> Un <i>espace vectoriel</i> (réel) est un ensemble <i>E</i> muni d’une addition et d’une multiplication par les réels, vérifiant les règles usuelles (ℝ², ℝ³, les polynômes, les fonctions…). Un <i>sous-espace</i> est une partie non vide stable par addition et par multiplication par un réel. Une famille (<i>v</i><sub>1</sub>,…,<i>v<sub>k</sub></i>) est <i>libre</i> si λ<sub>1</sub><i>v</i><sub>1</sub> + … + λ<sub><i>k</i></sub><i>v<sub>k</sub></i> = 0 n’a que la solution nulle ; elle est <i>génératrice</i> si tout vecteur est combinaison linéaire ; une <i>base</i> est une famille libre et génératrice.</p>
+<div class="thm"><p><b>Théorème 1 (ℝ²).</b> Deux vecteurs <i>u</i>, <i>v</i> de ℝ² forment une base si et seulement si det(<i>u</i>, <i>v</i>) ≠ 0. Dans ce cas tout <i>w</i> s’écrit de façon unique <i>w</i> = α<i>u</i> + β<i>v</i>, avec α = (<i>w</i><sub>1</sub><i>v</i><sub>2</sub> − <i>w</i><sub>2</sub><i>v</i><sub>1</sub>)/det, β = (<i>u</i><sub>1</sub><i>w</i><sub>2</sub> − <i>u</i><sub>2</sub><i>w</i><sub>1</sub>)/det.</p></div>
+<p><b>Preuve.</b> Si det ≠ 0, le système α<i>u</i><sub>1</sub> + β<i>v</i><sub>1</sub> = <i>w</i><sub>1</sub>, α<i>u</i><sub>2</sub> + β<i>v</i><sub>2</sub> = <i>w</i><sub>2</sub> a une unique solution, donnée par les formules de Cramer ci-dessus (vérifiables en reportant). Existence pour tout <i>w</i> : famille génératrice ; unicité pour <i>w</i> = 0 : famille libre. Si det = 0, alors <i>v</i><sub>2</sub><i>u</i> − <i>u</i><sub>2</sub><i>v</i> = (0, 0) et <i>v</i><sub>1</sub><i>u</i> − <i>u</i><sub>1</sub><i>v</i> = (0, 0) : si l’un des nombres <i>v</i><sub>2</sub>, <i>u</i><sub>2</sub>, <i>v</i><sub>1</sub>, <i>u</i><sub>1</sub> est non nul, c’est une relation non triviale ; sinon <i>u</i> = <i>v</i> = 0 et 1·<i>u</i> + 0·<i>v</i> = 0. Dans tous les cas la famille est liée. ∎</p>
+<div class="thm"><p><b>Théorème 2.</b> Trois vecteurs de ℝ² sont toujours liés. Donc toute base de ℝ² a exactement 2 éléments : la <i>dimension</i> de ℝ² est 2.</p></div>
+<p><b>Preuve.</b> Soient <i>u</i>, <i>v</i>, <i>w</i>. Si (<i>u</i>, <i>v</i>) est liée, la famille est liée. Sinon (<i>u</i>, <i>v</i>) est une base par le théorème 1 : <i>w</i> = α<i>u</i> + β<i>v</i>, i.e. α<i>u</i> + β<i>v</i> − <i>w</i> = 0 est une relation non triviale. Une base libre à 1 élément n’engendre pas ℝ² (une droite) et à 3 éléments n’est pas libre : toute base a 2 éléments. ∎</p>
+<p><b>Dans ℝ³.</b> Même énoncé : la dimension est 3 ; (<i>e</i><sub>1</sub>, <i>e</i><sub>2</sub>, <i>e</i><sub>3</sub>) est la base canonique, et (1,0,0), (1,1,0), (1,1,1) est aussi une base (voir exercice). De façon générale, si <i>E</i> est engendré par <i>m</i> vecteurs, toute famille libre a au plus <i>m</i> éléments (lemme d’échange de Steinitz, admis ici) : toutes les bases d’un espace de dimension finie ont même cardinal.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>La famille ((1, 2), (3, 4)) est-elle une base de ℝ² ? Coordonnées de (5, 6) ?</p><details><summary>Voir la solution</summary><p>det = 1·4 − 2·3 = −2 ≠ 0 : base. On résout α + 3β = 5, 2α + 4β = 6 : α = 5 − 3β, 10 − 6β + 4β = 6, β = 2, α = −1. Vérification : −(1, 2) + 2(3, 4) = (5, 6). ✓</p></details></div><div class="ex"><p>Montrer que <i>F</i> = {(<i>x</i>, <i>y</i>, <i>z</i>) : <i>x</i> + <i>y</i> + <i>z</i> = 0} est un sous-espace de ℝ³, en donner une base et la dimension.</p><details><summary>Voir la solution</summary><p>0 ∈ <i>F</i> ; si <i>x</i> + <i>y</i> + <i>z</i> = 0 et <i>x</i>′ + <i>y</i>′ + <i>z</i>′ = 0, la somme et les multiples vérifient la même équation : sous-espace. Posons <i>a</i> = (1, −1, 0), <i>b</i> = (0, 1, −1). Génératrice : (<i>x</i>, <i>y</i>, <i>z</i>) avec <i>z</i> = −<i>x</i> − <i>y</i> vaut <i>x a</i> + (<i>x</i> + <i>y</i>) <i>b</i> = (<i>x</i>, −<i>x</i> + <i>x</i> + <i>y</i>, −<i>x</i> − <i>y</i>). Libre : α<i>a</i> + β<i>b</i> = (α, −α + β, −β) = 0 ⇒ α = β = 0. Dimension 2.</p></details></div><div class="ex"><p>Dans ℝ³, montrer que (1, 0, 0), (1, 1, 0), (1, 1, 1) est une base.</p><details><summary>Voir la solution</summary><p>Libre : α(1,0,0) + β(1,1,0) + γ(1,1,1) = (α + β + γ, β + γ, γ) = 0 ⇒ γ = 0, puis β = 0, puis α = 0. Génératrice : pour (<i>x</i>, <i>y</i>, <i>z</i>), on prend γ = <i>z</i>, β = <i>y</i> − <i>z</i>, α = <i>x</i> − <i>y</i>. Trois vecteurs libres dans un espace de dimension 3 : base.</p></details></div><div class="ex"><p>L’ensemble {(<i>x</i>, <i>y</i>) ∈ ℝ² : <i>xy</i> = 0} est-il un sous-espace ?</p><details><summary>Voir la solution</summary><p>Non : (1, 0) et (0, 1) y sont, mais leur somme (1, 1) n’y est pas (1 × 1 ≠ 0).</p></details></div><div class="ex"><p>Trouver une relation de dépendance entre (1, 2), (3, 4), (5, 6).</p><details><summary>Voir la solution</summary><p>On cherche λ<sub>1</sub>, λ<sub>2</sub>, λ<sub>3</sub> : par exemple (1, 2) − 2(3, 4) + (5, 6) = (1 − 6 + 5, 2 − 8 + 6) = (0, 0). ✓ (Conforme au théorème 2.)</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

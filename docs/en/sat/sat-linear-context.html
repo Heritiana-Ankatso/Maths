@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linear functions in context, rates and tables · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/sat/sat-linear-context.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Linear functions in context, rates and tables</p>
+<h1>Linear functions in context, rates and tables</h1><p><span class="tag">Level</span>Algebra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The cost is <i>y</i> = <i>mx</i> + <i>b</i>. The table lists <i>y</i> for <i>x</i> = 0 to 5. Use “from <i>x</i>” and “to <i>x</i>” to choose two columns and read the rate of change.</p><p>Set <i>m</i> = 2.5 and <i>b</i> = 10. Choose several different pairs of columns. What do you notice about the rate? Then change <i>m</i> and check again.</p><div class="lab" data-lab="ibs-linfun"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Does the rate of change between two columns depend on which columns you pick?</li><li>What is the meaning of <i>b</i> in a story (cost, height, distance…)? What is the meaning of <i>m</i>?</li><li>How can you tell from a table alone that the relationship is linear?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> If <i>y</i> = <i>mx</i> + <i>b</i>, then for any two values <i>x</i><sub>1</sub> ≠ <i>x</i><sub>2</sub> the rate of change (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) equals <i>m</i>. Conversely, if this ratio is the same for every pair of points of a table, the data lie on one line. Two points (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>), (<i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>) with <i>x</i><sub>1</sub> ≠ <i>x</i><sub>2</sub> determine exactly one line.</p></div>
+<p><b>Proof.</b> (<i>mx</i><sub>2</sub> + <i>b</i> − <i>mx</i><sub>1</sub> − <i>b</i>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) = <i>m</i>(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) = <i>m</i>. For the converse, fix a point (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>) and call the common ratio <i>m</i>; any other point satisfies (<i>y</i> − <i>y</i><sub>1</sub>) = <i>m</i>(<i>x</i> − <i>x</i><sub>1</sub>), which is a line. ∎</p>
+<p><b>Reading a model.</b> <i>m</i> is “change in <i>y</i> per 1 unit of <i>x</i>” (include units: dollars per kilometre); <i>b</i> is the value when <i>x</i> = 0 (fixed fee, starting amount). Rates can be scaled: 60 km in 2.5 h is 24 km per hour; to change units multiply by a conversion fraction equal to 1 (for example 60 min/1 h).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1. (Student-produced response)</b> A taxi company charges a fixed fee plus a constant amount per kilometre. A 5 km trip costs $14.50 and a 12 km trip costs $31.30. How much, in dollars, does a 20 km trip cost?</p><details><summary>Show the solution</summary><p>Rate = (31.30 − 14.50)/(12 − 5) = 16.80/7 = 2.40 dollars per km. Fixed fee = 14.50 − 5(2.40) = 2.50. Cost(20) = 2.50 + 20(2.40) = <b>50.5</b> (that is, $50.50).</p></details></div><div class="ex"><p><b>2. (Multiple choice)</b> The function <i>f</i>(<i>x</i>) = −3<i>x</i> + 40 models the litres of fuel left in a tank <i>x</i> hours after a trip begins. What does −3 mean?<br>A) The tank holds 3 litres. &nbsp; B) The fuel decreases by 3 litres each hour. &nbsp; C) The trip lasts 3 hours. &nbsp; D) There are 40 litres after 3 hours.</p><details><summary>Show the solution</summary><p>The slope is the change in fuel per hour, and it is negative: the amount of fuel falls by 3 litres each hour. <b>Answer B.</b> (40 is the starting amount, the value at <i>x</i> = 0.)</p></details></div><div class="ex"><p><b>3. (Multiple choice)</b> The table shows a linear relationship: (<i>x</i>, <i>y</i>) = (0, 15), (2, 21), (4, 27), (6, 33). Which equation represents it?<br>A) <i>y</i> = 2<i>x</i> + 15 &nbsp; B) <i>y</i> = 3<i>x</i> + 15 &nbsp; C) <i>y</i> = 6<i>x</i> + 15 &nbsp; D) <i>y</i> = 15<i>x</i> + 3</p><details><summary>Show the solution</summary><p>Rate = (21 − 15)/(2 − 0) = 3; the value at <i>x</i> = 0 is 15: <i>y</i> = 3<i>x</i> + 15. <b>Answer B.</b> Check (6, 33): 18 + 15 = 33 ✓. The value at <i>x</i> = 10 would be 45.</p></details></div><div class="ex"><p><b>4. (Student-produced response)</b> Plan A costs $20 per month plus $0.05 per minute; Plan B costs $5 per month plus $0.10 per minute. For how many minutes of use in a month do the two plans cost the same?</p><details><summary>Show the solution</summary><p>20 + 0.05<i>m</i> = 5 + 0.10<i>m</i> ⇒ 15 = 0.05<i>m</i> ⇒ <i>m</i> = <b>300</b>. Check: 20 + 15 = 35 and 5 + 30 = 35 ✓.</p></details></div><div class="ex"><p><b>5. (Student-produced response)</b> A cyclist rides 24 km in 90 minutes at a constant speed. At this rate, how many kilometres does the cyclist ride in 2 hours 15 minutes?</p><details><summary>Show the solution</summary><p>Speed = 24 km / 1.5 h = 16 km per hour. 2 h 15 min = 2.25 h, so distance = 16 × 2.25 = <b>36</b> km. (Alternatively, 135 min = 1.5 × 90 min, and 1.5 × 24 = 36 ✓.)</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>

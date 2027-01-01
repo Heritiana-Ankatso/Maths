@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arc length, sector area, volume and surface area · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/pearson/pearson-arc-sector-solids.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Pearson Edexcel</a> › Arc length, sector area, volume and surface area</p>
+<h1>Arc length, sector area, volume and surface area</h1><p><span class="tag">Level</span>International GCSE · Mensuration</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose a shape and move <i>r</i>, <i>h</i> and θ. For the sector, read arc length and area; for the solids read the volume and surface area. Double <i>r</i> and see what happens to the area and to the volume.</p><div class="lab" data-lab="prb-solids"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What fraction of the full circle is a sector of angle θ? How does that give its arc length and area?</li><li>If you double every length of a solid, by what factor do the surface area and the volume change?</li><li>Can you link the volume of the cone to that of the cylinder with the same <i>r</i> and <i>h</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Sector of angle θ° and radius <i>r</i>.</b> arc = (θ/360) × 2π<i>r</i>; area = (θ/360) × π<i>r</i>². <b>Solids.</b> Cylinder: <i>V</i> = π<i>r</i>²<i>h</i>, curved area 2π<i>rh</i>. Cone: <i>V</i> = ⅓π<i>r</i>²<i>h</i>, curved area π<i>rl</i> with slant height <i>l</i> = √(<i>r</i>² + <i>h</i>²). Sphere: <i>V</i> = (4/3)π<i>r</i>³, surface area 4π<i>r</i>². Total surface area includes the flat faces.</p></div>
+<p><b>Derivation (sector and cone).</b> A sector of angle θ is the fraction θ/360 of a full circle, so its arc and area are that fraction of 2π<i>r</i> and π<i>r</i>². A cone’s curved surface unrolls into a sector of radius <i>l</i> whose arc is the base circumference 2π<i>r</i>; its fraction of the full circle of radius <i>l</i> is 2π<i>r</i>/(2π<i>l</i>) = <i>r</i>/<i>l</i>, so its area is (<i>r</i>/<i>l</i>) × π<i>l</i>² = π<i>rl</i>. ∎ A cylinder’s curved surface unrolls into a rectangle 2π<i>r</i> by <i>h</i>. The cone volume ⅓π<i>r</i>²<i>h</i> is one third of the cylinder’s, a result whose proof needs integration (A level): ∫<sub>0</sub><sup><i>h</i></sup> π(<i>rx</i>/<i>h</i>)² d<i>x</i> = π<i>r</i>²<i>h</i>/3.</p>
+<p><b>Scaling.</b> A length scale factor <i>k</i> gives area scale factor <i>k</i>² and volume scale factor <i>k</i>³. Leave answers in terms of π if asked for an exact value.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A sector has radius 9 cm and angle 80°. Find its arc length and its area, in terms of π and to 3 s.f.</p><details><summary>Show the solution</summary><p>Fraction 80/360 = 2/9. Arc = 2/9 × 2π × 9 = <b>4π ≈ 12.6 cm</b>. Area = 2/9 × π × 81 = <b>18π ≈ 56.5 cm²</b>.</p></details></div><div class="ex"><p><b>2.</b> A cone has base radius 6 cm and height 8 cm. Find its slant height, its volume and its total surface area.</p><details><summary>Show the solution</summary><p><i>l</i> = √(36 + 64) = <b>10 cm</b>. <i>V</i> = ⅓π × 36 × 8 = <b>96π ≈ 302 cm³</b>. Curved area = π × 6 × 10 = 60π; base = 36π. Total = <b>96π ≈ 302 cm²</b>.</p></details></div><div class="ex"><p><b>3.</b> A solid metal sphere of radius 3 cm is melted and recast as a solid cylinder of radius 2 cm. Find the height of the cylinder.</p><details><summary>Show the solution</summary><p>Volumes are equal: (4/3)π × 27 = 36π = π × 2² × <i>h</i> = 4π<i>h</i>. So <i>h</i> = <b>9 cm</b>.</p></details></div><div class="ex"><p><b>4.</b> A solid is a cylinder of radius 5 cm and height 12 cm with a hemisphere of radius 5 cm on top. Find its exact volume and total surface area.</p><details><summary>Show the solution</summary><p>Volume = π × 25 × 12 + ½ × (4/3)π × 125 = 300π + 250π/3 = <b>1150π/3 cm³</b> (≈ 1204 cm³). Surface: curved cylinder 2π × 5 × 12 = 120π; base circle 25π; curved hemisphere 2π × 25 = 50π. Total = <b>195π cm²</b> (≈ 613 cm²). The circle where they join is inside, so it is not counted.</p></details></div><div class="ex"><p><b>5.</b> A sector of radius 12 cm and angle 150° is bent to make the curved surface of a cone. Find the base radius and the height of the cone.</p><details><summary>Show the solution</summary><p>Arc = 150/360 × 2π × 12 = 10π, which becomes the base circumference: 2π<i>r</i> = 10π, so <i>r</i> = <b>5 cm</b>. The slant height is the sector radius, <i>l</i> = 12. Height = √(144 − 25) = √119 ≈ <b>10.9 cm</b>.</p></details></div></section>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced-d.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais-d.js" defer></script>
+<script src="../../assets/labs/francais-e.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/ib-sat-b.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy-e.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+<script src="../../assets/labs/pearson-b.js" defer></script>
+</body>
+</html>
