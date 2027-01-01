@@ -239,7 +239,7 @@ P(X=0)+P(X=1) &=0{,}7^{8}+8(0{,}3)(0{,}7)^{7} \\\\
 &=0{,}255298 \\\\
 &\\approx \\boldsymbol{0{,}255}
 \\,.
-\\end{aligned}$$<p>(c) $E(X)=8\\times 0{,}3=\\boldsymbol{2,4}$ ; Var$(X)=8\\times 0{,}3\\times 0{,}7=\\boldsymbol{1,68}$.</p>` },
+\\end{aligned}$$<p>(c) $E(X)=8\\times 0{,}3=\\boldsymbol{2{,}4}$ ; Var$(X)=8\\times 0{,}3\\times 0{,}7=\\boldsymbol{1{,}68}$.</p>` },
   { q: `<p><b>2.</b> Une pièce équilibrée est lancée 10 fois. Trouver la probabilité d’obtenir au moins 8 fois pile.</p>`,
     a: `<p>$X$ ~ $B(10,\\tfrac12)$.</p>$$\\begin{aligned}
 P(X\\ge 8) &=\\dfrac{C(10,8)+C(10,9)+C(10,10)}{2^{10}} \\\\
@@ -434,7 +434,7 @@ $$\\lvert \\mathbf{a}-\\mathbf{b}\\rvert ^{2}=\\lvert \\mathbf{a}\\rvert ^{2}+\\
   { q: `<p><b>2.</b> Soit $\\mathbf{u}=(k,3)$ et $\\mathbf{v}=(6,-2)$. Trouver la valeur de $k$ pour laquelle (a) $\\mathbf{u}$ et $\\mathbf{v}$ sont perpendiculaires ; (b) $\\mathbf{u}$ et $\\mathbf{v}$ sont parallèles.</p>`,
     a: `<p>(a) $\\mathbf{u}\\cdot\\mathbf{v}=6k-6=0$, donc <b>$k=1$</b>.</p><p>(b) Parallèles signifie $(k,3)=t(6,-2)$ pour un certain $t$. La seconde composante donne $3=-2t$, donc $t=-\\dfrac{3}{2}$ et $k=6t=\\boldsymbol{-9}$. Vérification : $(-9,3)=-1{,}5(6,-2)$ ✓.</p>` },
   { q: `<p><b>3.</b> Les points sont $A(1,2)$, $B(4,6)$ et $C(8,3)$.<br>(a) Trouver les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BC}$.<br>(b) <b>Montrer que (Show that)</b> le triangle $ABC$ est rectangle et isocèle, et trouver son aire.<br>(c) En déduire (Hence) les coordonnées de $D$ tel que $ABCD$ soit un carré.</p>`,
-    a: `<p>(a) $\\overrightarrow{AB}=(3,4)$ et $\\overrightarrow{BC}=(4,-3)$.</p><p>(b) $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=12-12=0$, donc l’angle en $B$ est de $90^\\circ$. $\\lvert \\overrightarrow{AB}\\rvert =\\sqrt{9+16}=5$ et $\\lvert \\overrightarrow{BC}\\rvert =\\sqrt{16+9}=5$, donc $AB=BC$ ∎. Aire $=\\tfrac12\\times 5\\times 5=\\boldsymbol{12,5}$.</p><p>(c) Dans le carré, $\\overrightarrow{AD}=\\overrightarrow{BC}$, donc</p>$$\\begin{aligned}
+    a: `<p>(a) $\\overrightarrow{AB}=(3,4)$ et $\\overrightarrow{BC}=(4,-3)$.</p><p>(b) $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=12-12=0$, donc l’angle en $B$ est de $90^\\circ$. $\\lvert \\overrightarrow{AB}\\rvert =\\sqrt{9+16}=5$ et $\\lvert \\overrightarrow{BC}\\rvert =\\sqrt{16+9}=5$, donc $AB=BC$ ∎. Aire $=\\tfrac12\\times 5\\times 5=\\boldsymbol{12{,}5}$.</p><p>(c) Dans le carré, $\\overrightarrow{AD}=\\overrightarrow{BC}$, donc</p>$$\\begin{aligned}
 D &=A+\\overrightarrow{BC} \\\\
 &=(1+4,2-3) \\\\
 &=\\boldsymbol{(5,-1)}
@@ -654,7 +654,7 @@ P(\\lvert Z\\rvert <1) &=\\Phi(1)-\\Phi(-1) \\\\
 <p><b>Calculatrice.</b> Utilisez « normal cdf » (NormalFRép) avec la borne inférieure, la borne supérieure, $\\mu$ et $\\sigma$ (l’écart type, pas la variance). Pour les problèmes inverses, utilisez « inverse normal » (FracNormale). Valeurs utiles : $\\Phi(1)=0{,}8413$, $\\Phi(1{,}5)=0{,}9332$, $\\Phi(1{,}645)=0{,}95$, $\\Phi(2)=0{,}9772$.</p>`,
   practice: [
   { q: `<p><b>1.</b> $X$ ~ $N(50,10^{2})$. Trouver (Find) (a) $P(X<65)$ ; (b) $P(40<X<65)$.</p>`,
-    a: `<p>(a) $z=\\dfrac{65-50}{10}=1{,}5$, donc P $=\\Phi(1{,}5)=\\boldsymbol{0,9332}$.</p><p>(b) $z$ de $\\dfrac{40-50}{10}=-1$ à 1,5 :</p>$$\\begin{aligned}
+    a: `<p>(a) $z=\\dfrac{65-50}{10}=1{,}5$, donc P $=\\Phi(1{,}5)=\\boldsymbol{0{,}9332}$.</p><p>(b) $z$ de $\\dfrac{40-50}{10}=-1$ à 1,5 :</p>$$\\begin{aligned}
 \\Phi(1{,}5)-\\Phi(-1) &=0{,}9332-(1-0{,}8413) \\\\
 &=0{,}9332-0{,}1587 \\\\
 &= \\boldsymbol{0{,}7745}
@@ -664,7 +664,7 @@ P(\\lvert Z\\rvert <1) &=\\Phi(1)-\\Phi(-1) \\\\
     a: `<p>$z=\\dfrac{182-170}{8}=1{,}5$.</p>$$\\begin{aligned}
 P(X>182) &=1-\\Phi(1{,}5) \\\\
 &=1-0{,}9332 \\\\
-&=\\boldsymbol{0,0668}
+&=\\boldsymbol{0{,}0668}
 \\,.
 \\end{aligned}$$` },
   { q: `<p><b>3.</b> La masse d’un paquet de riz suit $N(250,4^{2})$ g. Les 5 % de paquets les plus légers sont rejetés. Trouver la masse en dessous de laquelle un paquet est rejeté.</p>`,
@@ -759,7 +759,7 @@ f'(x) &=6x^{2}-18x+12 \\\\
     a: `<p>(a) $r$ est l’axe médian : $\\dfrac{4+(-2)}{2}=\\boldsymbol{1}$. $p$ est l’amplitude : $\\dfrac{4-(-2)}{2}=\\boldsymbol{3}$. Période $\\dfrac{360}{q}=72$ donne <b>$q=5$</b>.</p><p>(b)</p>$$\\begin{aligned}
 y &=3\\cos 60^\\circ+1 \\\\
 &=3(0{,}5)+1 \\\\
-&=\\boldsymbol{2,5}
+&=\\boldsymbol{2{,}5}
 \\,.
 \\end{aligned}$$` }
   ]

@@ -94,7 +94,7 @@ f &=190-3(35) \\\\
   { q: `<p><b>5.</b> A culture starts with 500 cells and doubles every 20 minutes. How many cells are there after 2 hours?</p>`,
     a: `<p>2 hours $=120$ minutes $=6$ blocks of 20 minutes, so 6 doublings:</p>$$\\begin{aligned}
 500\\times 2^{6} &=500\\times 64 \\\\
-&=\\boldsymbol{32,000}
+&=\\boldsymbol{32{,}000}
 \\,.
 \\end{aligned}$$` }
   ]

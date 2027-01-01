@@ -110,7 +110,7 @@ fr: {
  &=\\dfrac{31{,}30-14{,}50}{12-5} \\\\
 &=\\dfrac{16{,}80}{7} \\\\
 &=2{,}40
-\\end{aligned}$$<p>dollars par km. Frais fixes $=14{,}50-5(2{,}40)=2{,}50$. Coût(20) $=2{,}50+20(2{,}40)=\\boldsymbol{50,5}$ (soit 50,50 &#36;).</p>` },
+\\end{aligned}$$<p>dollars par km. Frais fixes $=14{,}50-5(2{,}40)=2{,}50$. Coût(20) $=2{,}50+20(2{,}40)=\\boldsymbol{50{,}5}$ (soit 50,50 &#36;).</p>` },
   { q: `<p><b>2. (Choix multiple)</b> La fonction $f(x)=-3x+40$ modélise les litres de carburant restant dans un réservoir $x$ heures après le départ. Que signifie $-3$ ?<br>A) Le réservoir contient 3 litres. &nbsp; B) Le carburant diminue de 3 litres par heure. &nbsp; C) Le trajet dure 3 heures. &nbsp; D) Il reste 40 litres après 3 heures.</p>`,
     a: `<p>La pente est la variation de carburant par heure ; elle est négative : le carburant baisse de 3 litres chaque heure. <b>Réponse B.</b> (40 est la quantité de départ, valeur en $x=0$.)</p>` },
   { q: `<p><b>3. (Choix multiple)</b> Le tableau décrit une relation linéaire : $(x;y)=(0;15)$, (2 ; 21), (4 ; 27), (6 ; 33). Quelle équation la représente ?<br>A) $y=2x+15$ &nbsp; B) $y=3x+15$ &nbsp; C) $y=6x+15$ &nbsp; D) $y=15x+3$</p>`,

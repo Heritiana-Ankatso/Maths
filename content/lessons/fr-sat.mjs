@@ -97,7 +97,7 @@ f &=190-3(35) \\\\
   { q: `<p><b>1.</b> Une droite de régression de la note $y$ selon les heures $x$ est $y=4{,}2x+35$. (a) Interprétez le nombre 4,2. (b) Quelle note le modèle prévoit-il pour 8 heures ?</p>`,
     a: `<p>(a) Pour chaque heure de révision supplémentaire, le modèle prévoit une note <b>supérieure de 4,2 points</b>. (b)</p>$$\\begin{aligned}
 4{,}2(8)+35 &=33{,}6+35 \\\\
-&=\\boldsymbol{68,6}
+&=\\boldsymbol{68{,}6}
 \\,.
 \\end{aligned}$$` },
   { q: `<p><b>2.</b> Pour le modèle $y=4{,}2x+35$, un élève qui a révisé 7 heures a obtenu 64. Quel est le résidu de cet élève ?</p>`,
