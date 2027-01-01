@@ -22,21 +22,21 @@ const base = [
 { id: 'somme-impairs', track: 'olympiade', lab: 'oddsquare',
   fr: {
   title: 'Preuves sans mots : $1+3+5+\\dots=n^2$', level: 'Arithmétique',
-  observe: '<p>Faites varier $n$. Chaque couche en L (alternativement bleue et orange) ajoute un nombre impair de carreaux.</p>',
+  observe: '<p>Faites varier $n$. Chaque couche en $L$ (alternativement bleue et orange) ajoute un nombre impair de carreaux.</p>',
   conjecture: '<ul><li>Combien de carreaux contient la $k$-ième couche ?</li><li>Quelle formule pour la somme des $n$ premiers impairs ?</li></ul>',
-  formalise: '<div class="thm"><p><b>Énoncé.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Preuve.</b> La $k$-ième couche est un L formé de $k$ carreaux en ligne et de $k-1$ en colonne : $2k-1$ carreaux. Empiler les $n$ premières couches reconstruit un carré $n\\times n$.</p><p><b>À explorer.</b> Calculez $1^3+2^3+\\dots+n^3$ pour $n=1,2,3,4$. Que remarquez-vous ?</p>'
+  formalise: '<div class="thm"><p><b>Énoncé.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Preuve.</b> La $k$-ième couche est un $L$ formé de $k$ carreaux en ligne et de $k-1$ en colonne : $2k-1$ carreaux. Empiler les $n$ premières couches reconstruit un carré $n\\times n$.</p><p><b>À explorer.</b> Calculez $1^3+2^3+\\dots+n^3$ pour $n=1,2,3,4$. Que remarquez-vous ?</p>'
   },
   mg: {
   title: 'Porofo tsy misy teny : $1+3+5+\\dots=n^2$', level: 'Aritmetika',
-  observe: '<p>Ovay ny $n$. Ny sosona tsirairay miendrika L (manga sy volomboasary mifandimby) dia manampy isa impair.</p>',
+  observe: '<p>Ovay ny $n$. Ny sosona tsirairay miendrika $L$ (manga sy volomboasary mifandimby) dia manampy isa impair.</p>',
   conjecture: '<ul><li>Firy ny efamira ao amin’ny sosona faha-$k$ ?</li><li>Inona ny formula ho an’ny fitambaran’ny $n$ voalohany ?</li></ul>',
-  formalise: '<div class="thm"><p><b>Fanambarana.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Porofo.</b> Ny sosona faha-$k$ dia L misy efamira $k$ mitsivalana sy $k-1$ mitsangana : $2k-1$. Rehefa atambatra ny sosona $n$ voalohany dia tonga efamira $n\\times n$.</p>'
+  formalise: '<div class="thm"><p><b>Fanambarana.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Porofo.</b> Ny sosona faha-$k$ dia $L$ misy efamira $k$ mitsivalana sy $k-1$ mitsangana : $2k-1$. Rehefa atambatra ny sosona $n$ voalohany dia tonga efamira $n\\times n$.</p>'
   },
   en: {
   title: 'Proofs without words: $1+3+5+\\dots=n^2$', level: 'Number theory',
-  observe: '<p>Vary $n$. Each L-shaped layer (alternately blue and orange) adds an odd number of cells.</p>',
+  observe: '<p>Vary $n$. Each $L$-shaped layer (alternately blue and orange) adds an odd number of cells.</p>',
   conjecture: '<ul><li>How many cells does the $k$-th layer contain?</li><li>What formula gives the sum of the first $n$ odd numbers?</li></ul>',
-  formalise: '<div class="thm"><p><b>Claim.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Proof.</b> The $k$-th layer is an L of $k$ cells in a row and $k-1$ in a column: $2k-1$ cells. Stacking the first $n$ layers rebuilds an $n\\times n$ square.</p><p><b>To explore.</b> Compute $1^3+2^3+\\dots+n^3$ for $n=1,2,3,4$. What do you notice?</p>'
+  formalise: '<div class="thm"><p><b>Claim.</b></p>$$1+3+5+\\dots+(2n-1)=n^2.$$</div><p><b>Proof.</b> The $k$-th layer is an $L$ of $k$ cells in a row and $k-1$ in a column: $2k-1$ cells. Stacking the first $n$ layers rebuilds an $n\\times n$ square.</p><p><b>To explore.</b> Compute $1^3+2^3+\\dots+n^3$ for $n=1,2,3,4$. What do you notice?</p>'
   } }
 ];
 
