@@ -10,9 +10,18 @@ fs.rmSync(OUT, { recursive: true, force: true });
 /* ---- maths typesetting: $…$ inline, $$…$$ display, rendered at build time with KaTeX ---- */
 const decode = (t) => t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#36;/g, '\\$').replace(/&nbsp;/g, '\u00a0');
 let currentPage = '';
+/* aligned rows lacking an "&" make KaTeX right-align that row: give every row one */
+function fixAligned(t) {
+  return t.replace(/\\begin\{aligned\}([\s\S]*?)\\end\{aligned\}/g, (_, body) => {
+    const rows = body.split(/\\\\/);
+    const has = rows.some((r) => r.includes('&'));
+    if (!has) return `\\begin{aligned}${body}\\end{aligned}`;
+    return `\\begin{aligned}${rows.map((r) => (r.trim() && !r.includes('&') ? '&' + r.trimStart() : r)).join('\\\\')}\\end{aligned}`;
+  });
+}
 function renderTex(src, display) {
   try {
-    return katex.renderToString(decode(src), { displayMode: display, throwOnError: true, output: 'htmlAndMathml', strict: 'ignore', trust: false });
+    return katex.renderToString(fixAligned(decode(src)), { displayMode: display, throwOnError: true, output: 'htmlAndMathml', strict: 'ignore', trust: false });
   } catch (e) {
     console.error(`KaTeX error in ${currentPage}: ${e.message.split('\n')[0]} :: ${src.slice(0, 80)}`);
     process.exitCode = 1;
@@ -25,7 +34,11 @@ function typeset(h) {
   /* symbols typed as plain characters in prose (outside $…$) are typeset too: the text font lacks many of them */
   h = h.split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/).map((part, i) => (i % 2 ? part : part.replace(/(<[^>]*>)|([^<]+)/g, (m, tag, txt) => (tag ? tag : txt.replace(SYMRE, (c) => `$${SYM[c]}$`))))).join('');
   return h.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => `<div class="mathline">${renderTex(m, true)}</div>`)
-          .replace(/\$([^$\n]+?)\$/g, (_, m) => renderTex(m, false));
+          .replace(/\$([^$\n]+?)\$([.,;:?!)\u00bb]*)/g, (_, m, pu) => {
+            const r = renderTex(m, false);
+            /* short formulas stay in one piece and keep their trailing punctuation */
+            return m.length <= 22 ? `<span class="nb">${r}${pu}</span>` : (pu ? `${r}\u2060${pu}` : r);
+          });
 }
 const plainTitle = (t) => t.replace(/\$([^$]+)\$/g, (_, m) => m.replace(/\\dots|\\ldots/g, '…').replace(/\\times/g, '×').replace(/\\cdot/g, '·').replace(/\\le(q)?\b/g, '≤').replace(/\\ge(q)?\b/g, '≥').replace(/\\ne(q)?\b/g, '≠').replace(/\\pi/g, 'π').replace(/\\sqrt\{([^}]*)\}/g, '√$1').replace(/\\(?:d?frac)\{([^}]*)\}\{([^}]*)\}/g, '$1/$2').replace(/\^2/g, '²').replace(/\^3/g, '³').replace(/\^\{([^}]*)\}/g, '^$1').replace(/_\{([^}]*)\}/g, '_$1').replace(/\\[a-zA-Z]+\s?/g, '').replace(/[{}]/g, ''));
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -108,6 +121,7 @@ ${body}
 </div></main>
 <footer><div class="wrap"><p>${u.promise}</p><p>${u.footer}</p></div></footer>
 ${[...SCRIPTS, ...scripts].map((f) => `<script src="${rel(file, f)}" defer></script>`).join('\n')}
+<script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("${rel(file, 'sw.js')}").catch(function(){})})</script>
 </body>
 </html>
 `;
@@ -227,6 +241,8 @@ for (const t of TRACKS) for (const l of LANGS) {
   }
   write(file, layout({ lang: l, file, key: `track:${t.id}`, title: t.title[l], body, scripts, crumbNav: 'narrow' }));
 }
+const XT = { fr: ['Exemple résolu', 'Erreurs fréquentes', 'À retenir'], mg: ['Ohatra vahaina', 'Fahadisoana mahazatra', 'Tadidio'], en: ['Worked example', 'Common mistakes', 'Key points'] };
+const extras = (c, l) => [['example', 0], ['mistakes', 1], ['recap', 2]].filter(([k]) => c[k]).map(([k, i]) => `<aside class="extra extra-${k}"><h3>${XT[l][i]}</h3>${c[k]}</aside>`).join('');
 for (const ls of LESSONS) for (const l of LANGS) {
   if (!ls[l]) continue;
   const u = UI[l], c = ls[l], t = TRACKS.find((x) => x.id === ls.track), file = `${l}/${ls.track}/${ls.id}.html`;
@@ -241,8 +257,8 @@ for (const ls of LESSONS) for (const l of LANGS) {
 ${stepnav}
 ${sec('observe', 1, c.observe + labDiv(ls.lab))}
 ${sec('conjecture', 2, c.conjecture)}
-${sec('formalise', 3, c.formalise)}
-${c.practice ? `<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>${u.practice}</h2><ol class="exlist">${c.practice.map((q) => `<li class="ex">${q.q}<details><summary>${u.solution}</summary>${q.a}</details></li>`).join('')}</ol></section>` : ''}
+${sec('formalise', 3, c.formalise + extras(c, l))}
+${c.practice ? `<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>${u.practice}</h2><ol class="exlist">${c.practice.map((q) => `<li class="ex">${q.q.replace(/^(\s*<p>)\s*(?:<b>\s*)?(?:Q\s*)?\d+\s*[.)]\s*(?:<\/b>)?\s*/, '$1')}<details><summary>${u.solution}</summary>${q.a}</details></li>`).join('')}</ol></section>` : ''}
 ${pn}
 ${notes(l, ls.track)}
 <p><a class="backlink" href="${rel(file, `${l}/${ls.track}/index.html`)}">← ${u.backTrack}</a></p>`;
@@ -267,4 +283,14 @@ fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(src, 'fonts'))) if (f.endsWith('.woff2')) fs.copyFileSync(path.join(src, 'fonts', f), path.join(kd, 'fonts', f));
 }
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+fs.writeFileSync(path.join(OUT, 'sw.js'), `/* offline copy of every page and asset already visited; network first so updates arrive */
+const C = 'isa-v${Date.now().toString(36)}';
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then((r) => { if (r.ok) { const c = r.clone(); caches.open(C).then((h) => h.put(e.request, c)); } return r; }).catch(() => caches.match(e.request)));
+});
+`);
+
 console.log('pages:', fs.readdirSync(OUT, { recursive: true }).filter((f) => f.endsWith('.html')).length);

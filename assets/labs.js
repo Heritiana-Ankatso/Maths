@@ -99,7 +99,24 @@
     return svg;
   }
   function readout(root) {
-    return html('p', { 'class': 'readout', role: 'status', 'aria-live': 'polite' }, root);
+    var el = html('p', { 'class': 'readout', role: 'status', 'aria-live': 'polite' }, root);
+    /* labs assign a one-line string with " · " between quantities and " → " before conclusions:
+       show each quantity unbroken, wrapped as a flowing list, ratios as stacked fractions */
+    Object.defineProperty(el, 'textContent', { configurable: true, get: function () { return el.innerText; }, set: function (s) {
+      while (el.firstChild) el.removeChild(el.firstChild);
+      String(s).split(/\s→\s/).forEach(function (blk, bi) {
+        if (bi) { var br = document.createElement('span'); br.className = 'ro-br'; el.appendChild(br); }
+        blk.split(/\s·\s/).forEach(function (seg) {
+          var sp = document.createElement('span'); sp.className = seg.length > 26 ? 'ro long' : 'ro';
+          var m = /^([A-Za-z\u0391-\u03c9']{1,3})\/([A-Za-z\u0391-\u03c9']{1,3})\s*=\s*(.+)$/.exec(seg);
+          if (m) {
+            sp.innerHTML = '<span class="frac"><span>' + m[1] + '</span><span>' + m[2] + '</span></span>&nbsp;=&nbsp;' + m[3];
+          } else { sp.appendChild(document.createTextNode(seg)); }
+          el.appendChild(sp);
+        });
+      });
+    } });
+    return el;
   }
   function toSvg(svg, e) {
     var pt = svg.createSVGPoint();

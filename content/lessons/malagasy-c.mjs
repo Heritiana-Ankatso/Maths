@@ -215,7 +215,7 @@ export default [
   practice: [
     ex('<p>You save 20 000 Ar at the start, then 5 000 Ar more each month. Express $u_{n}$, compute $u_{12}$ and the first month when savings reach at least 100 000 Ar.</p>', '<p>Arithmetic, $u_{0} = 20\\,000, r = 5\\,000$: $u_{n} = 20\\,000 + 5\\,000n$. $u_{12} = 80\\,000$ Ar.</p>$$\\begin{aligned} & 20\\,000 + 5\\,000n \\ge 100\\,000 \\\\ & \\Leftrightarrow n \\ge 16 \\end{aligned}$$<p>: in the 16th month $(u_{16} = 100\\,000)$.</p>'),
     ex('<p>A town of 50 000 inhabitants grows by 3 % a year. Population after 10 years? Minimal number of years to double?</p>', '<p>Geometric, $u_{0} = 50\\,000, q = 1.03$: $u_{n} = 50\\,000 \\times 1.03^{n}$. $u_{10} \\approx 67\\,196$ inhabitants. $1.03^{23} \\approx 1.974 < 2$ and $1.03^{24} \\approx 2.033 \\ge 2$: 24 years.</p>'),
-    ex('<p>Compute $1 + 2 + 3 + \\cdots + 100$ and $1 + 2 + 4 + 8 + \\cdots + 2^{9}$.</p>', '<p>Arithmetic: $100\\times \\dfrac{101}{2} = 5,050$. Geometric ($u_{0} = 1, q = 2, 10$ terms): $\\dfrac{1 - 2^{10}}{1 - 2} = 1,023$.</p>'),
+    ex('<p>Compute $1 + 2 + 3 + \\cdots + 100$ and $1 + 2 + 4 + 8 + \\cdots + 2^{9}$.</p>', '<p>Arithmetic: $100\\times \\dfrac{101}{2} = 5{,}050$. Geometric ($u_{0} = 1, q = 2, 10$ terms): $\\dfrac{1 - 2^{10}}{1 - 2} = 1,023$.</p>'),
     ex('<p>A forest of 1 000 hectares loses 2 % of its area each year $(q = 0.98)$. Area after 10 years? After how many years has it lost more than half?</p>', '<p>$u_{n} = 1\\,000 \\times 0.98^{n}$. $u_{10} \\approx 817$ ha (loss $\\approx 183$ ha). $0.98^{34} \\approx 0.503 > 0.5$ and $0.98^{35} \\approx 0.493 < 0.5$: after 35 years.</p>')
   ]} },
 

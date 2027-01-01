@@ -298,3 +298,46 @@ th,td{overflow-wrap:normal}
 .ctl output{min-width:0;flex:0 0 auto}
 .ctl label{flex:0 1 auto;min-width:0;max-width:100%;white-space:normal}
 @media (max-width:40rem){.ctl label{flex:0 1 auto}}
+
+/* readouts: one quantity per chip, never split mid-expression */
+.readout{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;align-items:center}
+.readout .ro{white-space:nowrap}
+.readout .ro-br{flex-basis:100%;height:0}
+.readout .frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;font-size:.9em}
+.readout .frac>span:first-child{border-bottom:2px solid currentColor;padding:0 .15rem}
+/* label + value on one row, slider below */
+.ctl{display:grid;grid-template-columns:1fr auto;gap:.2rem .6rem;align-items:center}
+.ctl input[type=range]{grid-column:1/-1;width:100%}
+/* tall inline formulas: more line room, bind trailing punctuation */
+p .katex,li .katex{line-height:1.2}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:.2rem 0}
+.ctl label{grid-row:1;grid-column:1}
+.ctl output{grid-row:1;grid-column:2;text-align:right}
+.ctl input[type=range]{grid-row:2}
+/* mobile menu panel: anchor to the header, not to the hamburger */
+header.site .wrap{position:relative}
+details.menu{position:static}
+details.menu .panel{right:.75rem;left:.75rem;top:3.4rem;min-width:0}
+@media (min-width:30rem){details.menu .panel{left:auto;min-width:15rem}}
+.nb{white-space:nowrap}
+.nb.nbl{white-space:normal}
+.nb.nbl .katex{white-space:normal}
+p:has(.mfrac),li:has(.mfrac),td:has(.mfrac){line-height:2}
+.ctl{gap:0 .6rem}
+.ctl input[type=range]{margin:.2rem 0 .5rem}
+/* wide displays scroll inside themselves, with a soft edge showing there is more */
+.katex-display,.mathline{background:linear-gradient(90deg,var(--card) 30%,transparent),linear-gradient(90deg,transparent,var(--card) 70%) 100% 0,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.18),transparent),radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.18),transparent) 100% 0;background-repeat:no-repeat;background-size:2.5rem 100%,2.5rem 100%,.7rem 100%,.7rem 100%;background-attachment:local,local,scroll,scroll;-webkit-overflow-scrolling:touch}
+@media (max-width:30rem){details{padding-left:.6rem;padding-right:.6rem}.ex{padding-left:.7rem;padding-right:.7rem}}
+@media (max-width:47.99rem){.hero .art{display:none}}
+details[open]>summary{margin-bottom:.2rem}
+details>summary+*{margin-top:0}
+details p:first-of-type{margin-top:.3rem}
+/* deepening blocks */
+.extra{margin:1.1rem 0;padding:.3rem 1rem .6rem;border-radius:1rem;border:1px solid var(--line);border-left-width:.35rem;background:var(--card)}
+.extra h3{margin:.7rem 0 .2rem;font-size:1.05rem}
+.extra-example{border-left-color:var(--s2,#0c6b5e)}
+.extra-mistakes{border-left-color:var(--accent2,#b5451b)}
+.extra-recap{border-left-color:var(--s4,#6b3fa0);background:var(--soft)}
+.extra ul,.extra ol{padding-left:1.3rem}
+.readout .ro.long{white-space:normal;flex-basis:100%}
+p:has(.delimsizing),li:has(.delimsizing){line-height:2.5}
