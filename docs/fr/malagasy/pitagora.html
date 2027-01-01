@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le théorème de Pythagore · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/pitagora.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Le théorème de Pythagore</p>
+<h1>Le théorème de Pythagore</h1><p><span class="tag">Niveau</span>Fondamentaux</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Déplacez <i>a</i> et <i>b</i>, les côtés de l’angle droit, et lisez les aires des trois carrés sous la figure.</p><div class="lab" data-lab="pythag"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comparez l’aire du grand carré à la somme des deux autres.</li><li>Est-ce toujours vrai ? Testez <i>a</i> = <i>b</i> et de très petits côtés.</li><li>Formulez votre conjecture en une phrase.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans un triangle rectangle de côtés <i>a</i> et <i>b</i> autour de l’angle droit et d’hypoténuse <i>c</i> : <i>a</i>² + <i>b</i>² = <i>c</i>².</p></div><p><b>Preuve.</b> Considérons un grand carré de côté <i>a</i> + <i>b</i>, d’aire (<i>a</i> + <i>b</i>)². On le découpe de deux façons. Première : quatre triangles égaux (aire <i>ab</i>/2 chacun) et un carré de côté <i>c</i>. Seconde : quatre triangles égaux et deux carrés de côtés <i>a</i> et <i>b</i>. Les aires sont égales : 4·(<i>ab</i>/2) + <i>c</i>² = 4·(<i>ab</i>/2) + <i>a</i>² + <i>b</i>². Donc <i>c</i>² = <i>a</i>² + <i>b</i>².</p><div class="thm"><p><b>Réciproque.</b> Si dans un triangle <i>a</i>² + <i>b</i>² = <i>c</i>² (<i>c</i> étant le plus grand côté), alors il est rectangle, et l’angle droit est opposé à <i>c</i>.</p></div><p><b>Preuve.</b> Construisons un triangle rectangle de côtés <i>a</i> et <i>b</i> autour de l’angle droit. Son hypoténuse <i>c′</i> vérifie <i>c′</i>² = <i>a</i>² + <i>b</i>² = <i>c</i>², donc <i>c′</i> = <i>c</i>. Les deux triangles ont les mêmes trois côtés : ils sont égaux, donc le premier a aussi un angle droit.</p><p><b>Applications.</b> Une échelle de 5 m posée à 3 m d’un mur atteint √(5² − 3²) = 4 m de hauteur. Une corde à nœuds de longueurs 3, 4 et 5 donne un angle droit (3² + 4² = 5²) : méthode utilisée pour tracer les angles droits d’une maison.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Les côtés de l’angle droit mesurent 6 m et 8 m. Calculez l’hypoténuse.</p><details><summary>Voir la solution</summary><p><i>c</i>² = 36 + 64 = 100, donc <i>c</i> = 10 m.</p></details></div><div class="ex"><p>Une échelle de 13 m est posée à 5 m d’un mur. Quelle hauteur atteint-elle ?</p><details><summary>Voir la solution</summary><p><i>h</i>² = 169 − 25 = 144, donc <i>h</i> = 12 m.</p></details></div><div class="ex"><p>Un triangle de côtés 7, 24, 25 est-il rectangle ? Et 5, 6, 8 ?</p><details><summary>Voir la solution</summary><p>7² + 24² = 625 = 25² : oui. 5² + 6² = 61 ≠ 64 = 8² : non.</p></details></div><div class="ex"><p>Un champ rectangulaire mesure 80 m sur 60 m. Quelle est sa diagonale ? Combien de mètres économise-t-on en le traversant en diagonale plutôt qu’en suivant deux côtés ?</p><details><summary>Voir la solution</summary><p>Diagonale : √(6 400 + 3 600) = 100 m. Par les côtés : 140 m. On économise 40 m.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

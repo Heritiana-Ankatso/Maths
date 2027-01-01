@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continuité et théorème des valeurs intermédiaires · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/continuite-tvi.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Continuité et théorème des valeurs intermédiaires</p>
+<h1>Continuité et théorème des valeurs intermédiaires</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le point <i>a</i> et la tolérance ε (bande orange horizontale autour de <i>f</i>(<i>a</i>)) sont réglables. Le programme trouve le plus grand δ tel que, pour tout <i>x</i> dans la bande verticale verte |<i>x</i> − <i>a</i>| &lt; δ, la courbe reste dans la bande orange. Essayez <i>x</i>² en plusieurs points <i>a</i> : comment δ varie-t-il avec <i>a</i> et ε ? Puis choisissez la fonction « marche » et placez <i>a</i> = 1.</p><div class="lab" data-lab="adv-delta"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand ε diminue, δ diminue-t-il ? À peu près proportionnellement ?</li><li>Pour la marche en <i>a</i> = 1, existe-t-il un δ qui marche pour ε &lt; 1 ?</li><li>Si une fonction continue passe de négative à positive, peut-elle « sauter » la valeur 0 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> <i>f</i> est continue en <i>a</i> si ∀ε &gt; 0, ∃δ &gt; 0, ∀<i>x</i>, |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε.</p></div>
+<p><b>Exemple.</b> <i>f</i>(<i>x</i>) = <i>x</i>² est continue en <i>a</i>. On a |<i>x</i>² − <i>a</i>²| = |<i>x</i> − <i>a</i>||<i>x</i> + <i>a</i>|. Si |<i>x</i> − <i>a</i>| &lt; 1 alors |<i>x</i> + <i>a</i>| ≤ |<i>x</i> − <i>a</i>| + 2|<i>a</i>| &lt; 2|<i>a</i>| + 1. Avec δ = min(1, ε/(2|<i>a</i>| + 1)), |<i>x</i> − <i>a</i>| &lt; δ donne |<i>x</i>² − <i>a</i>²| &lt; ε. On voit sur la figure que δ dépend de <i>a</i> : plus la pente est forte, plus δ est petit.</p>
+<p><b>Contre-exemple.</b> La marche <i>f</i>(<i>x</i>) = 0 pour <i>x</i> &lt; 1, 1 pour <i>x</i> ≥ 1 n’est pas continue en 1 : pour ε = ½ et tout δ &gt; 0, le point <i>x</i> = 1 − δ/2 vérifie |<i>x</i> − 1| &lt; δ mais |<i>f</i>(<i>x</i>) − <i>f</i>(1)| = 1 ≥ ε.</p>
+<div class="thm"><p><b>Théorème des valeurs intermédiaires.</b> Soit <i>f</i> continue sur [<i>a</i>, <i>b</i>] avec <i>f</i>(<i>a</i>) &lt; 0 &lt; <i>f</i>(<i>b</i>). Alors il existe <i>c</i> ∈ (<i>a</i>, <i>b</i>) tel que <i>f</i>(<i>c</i>) = 0.</p></div>
+<p><b>Preuve.</b> Soit <i>S</i> = {<i>x</i> ∈ [<i>a</i>, <i>b</i>] : <i>f</i>(<i>x</i>) &lt; 0}. <i>S</i> contient <i>a</i> et est majoré par <i>b</i>, donc possède une borne supérieure <i>c</i> ∈ [<i>a</i>, <i>b</i>] (propriété de la borne supérieure de ℝ).</p>
+<p><i>Cas <i>f</i>(<i>c</i>) &lt; 0.</i> Alors <i>c</i> ≠ <i>b</i> (car <i>f</i>(<i>b</i>) &gt; 0). Par continuité en <i>c</i> avec ε = −<i>f</i>(<i>c</i>) &gt; 0, il existe δ &gt; 0 tel que <i>f</i>(<i>x</i>) &lt; 0 pour |<i>x</i> − <i>c</i>| &lt; δ. Le point <i>x</i> = min(<i>b</i>, <i>c</i> + δ/2) &gt; <i>c</i> est dans <i>S</i>, ce qui contredit <i>c</i> = sup <i>S</i>.</p>
+<p><i>Cas <i>f</i>(<i>c</i>) &gt; 0.</i> Alors <i>c</i> ≠ <i>a</i>. Par continuité avec ε = <i>f</i>(<i>c</i>), il existe δ &gt; 0 tel que <i>f</i>(<i>x</i>) &gt; 0 pour |<i>x</i> − <i>c</i>| &lt; δ. Mais <i>c</i> = sup <i>S</i> fournit <i>s</i> ∈ <i>S</i> avec <i>c</i> − δ &lt; <i>s</i> ≤ <i>c</i>, d’où <i>f</i>(<i>s</i>) &lt; 0 et <i>f</i>(<i>s</i>) &gt; 0 : absurde.</p>
+<p>Il reste <i>f</i>(<i>c</i>) = 0, et <i>c</i> ≠ <i>a</i>, <i>b</i> puisque <i>f</i>(<i>a</i>) ≠ 0 ≠ <i>f</i>(<i>b</i>). ∎ (Le cas <i>f</i>(<i>a</i>) &gt; 0 &gt; <i>f</i>(<i>b</i>) se traite avec −<i>f</i>.)</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Pour <i>f</i>(<i>x</i>) = 3<i>x</i> + 1, trouver δ en fonction de ε qui prouve la continuité en tout point.</p><details><summary>Voir la solution</summary><p>|<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| = 3|<i>x</i> − <i>a</i>|. Avec δ = ε/3 : |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε. (Ici δ ne dépend pas de <i>a</i>.)</p></details></div><div class="ex"><p>Pour <i>f</i>(<i>x</i>) = <i>x</i>² en <i>a</i> = 2 et ε = 0,1, donner un δ qui convient.</p><details><summary>Voir la solution</summary><p>δ = min(1, 0,1/(2·2 + 1)) = min(1, 0,02) = 0,02. Vérification : pour |<i>x</i> − 2| &lt; 0,02, |<i>x</i>² − 4| = |<i>x</i> − 2||<i>x</i> + 2| &lt; 0,02 × 4,02 = 0,0804 &lt; 0,1. (Le plus grand δ possible est √4,1 − 2 ≈ 0,0248, et le lecteur peut le retrouver sur la figure.)</p></details></div><div class="ex"><p>Montrer que <i>f</i>(<i>x</i>) = 1 si <i>x</i> ≥ 0, 0 si <i>x</i> &lt; 0, n’est pas continue en 0.</p><details><summary>Voir la solution</summary><p>Prenons ε = ½. Pour tout δ &gt; 0, le point <i>x</i> = −δ/2 vérifie |<i>x</i> − 0| &lt; δ et |<i>f</i>(<i>x</i>) − <i>f</i>(0)| = |0 − 1| = 1 ≥ ½. Aucun δ ne convient pour cet ε. ∎</p></details></div><div class="ex"><p>Montrer que l’équation cos <i>x</i> = <i>x</i> a une solution dans (0, 1).</p><details><summary>Voir la solution</summary><p><i>g</i>(<i>x</i>) = cos <i>x</i> − <i>x</i> est continue. <i>g</i>(0) = 1 &gt; 0 et <i>g</i>(1) = cos 1 − 1 &lt; 0 car cos 1 &lt; 1. Par le théorème des valeurs intermédiaires (appliqué à −<i>g</i>), il existe <i>c</i> ∈ (0, 1) avec <i>g</i>(<i>c</i>) = 0. ∎</p></details></div><div class="ex"><p>Soit <i>f</i> : [0, 1] → [0, 1] continue. Montrer qu’il existe <i>c</i> tel que <i>f</i>(<i>c</i>) = <i>c</i> (point fixe).</p><details><summary>Voir la solution</summary><p>Soit <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>x</i>, continue. <i>g</i>(0) = <i>f</i>(0) ≥ 0 et <i>g</i>(1) = <i>f</i>(1) − 1 ≤ 0. Si <i>g</i>(0) = 0 ou <i>g</i>(1) = 0, <i>c</i> = 0 ou 1 convient. Sinon <i>g</i>(0) &gt; 0 &gt; <i>g</i>(1) et le TVI (avec −<i>g</i>) donne <i>c</i> ∈ (0, 1) avec <i>g</i>(<i>c</i>) = 0. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

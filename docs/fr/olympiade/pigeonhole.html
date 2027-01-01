@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le principe des tiroirs · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/pigeonhole.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Le principe des tiroirs</p>
+<h1>Le principe des tiroirs</h1><p><span class="tag">Niveau</span>Combinatoire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le carré est partagé en <i>k</i> × <i>k</i> cases. Avec <i>k</i> = 2, cliquez pour placer des points : 1, 2, 3, 4… Combien de points faut-il au minimum pour qu’une case en contienne deux à coup sûr ? Le bouton « Mettre <i>k</i>² + 1 points » place des points au hasard : regardez la case la plus remplie et la plus petite distance entre deux points. Recommencez pour <i>k</i> = 3, 4.</p><div class="lab" data-lab="adv-pigeon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Avec <i>p</i> points et <i>k</i>² cases, que peut-on affirmer sur la case la plus remplie ?</li><li>Deux points d’une même case sont au plus à quelle distance l’un de l’autre ? En déduire une garantie sur la plus petite distance.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Principe des tiroirs.</b> Si l’on range <i>m</i> objets dans <i>n</i> tiroirs, un tiroir contient au moins ⌈<i>m</i>/<i>n</i>⌉ objets. En particulier, si <i>m</i> &gt; <i>n</i>, un tiroir en contient au moins deux.</p></div>
+<p><b>Preuve.</b> Si chaque tiroir contenait strictement moins de ⌈<i>m</i>/<i>n</i>⌉ objets, donc au plus ⌈<i>m</i>/<i>n</i>⌉ − 1 &lt; <i>m</i>/<i>n</i>, il y aurait au total moins de <i>n</i> · <i>m</i>/<i>n</i> = <i>m</i> objets : contradiction. ∎</p>
+<div class="thm"><p><b>Application 1.</b> Parmi 5 points d’un carré de côté 1, il y en a deux à distance ≤ √2/2.</p></div>
+<p><b>Preuve.</b> Découpons le carré en 4 carrés de côté ½ (les tiroirs). Deux des 5 points sont dans un même petit carré (fermé), dont le diamètre est √(½² + ½²) = √2/2. ∎ (Avec <i>k</i>² + 1 points : distance ≤ √2/<i>k</i>, ce que la figure affiche.)</p>
+<div class="thm"><p><b>Application 2.</b> Parmi <i>n</i> entiers <i>a</i><sub>1</sub>, …, <i>a</i><sub><i>n</i></sub>, il existe des termes consécutifs <i>a</i><sub><i>i</i>+1</sub> + … + <i>a</i><sub><i>j</i></sub> dont la somme est divisible par <i>n</i>.</p></div>
+<p><b>Preuve.</b> Posons <i>S</i><sub>0</sub> = 0 et <i>S</i><sub><i>k</i></sub> = <i>a</i><sub>1</sub> + … + <i>a</i><sub><i>k</i></sub>. Les <i>n</i> + 1 nombres <i>S</i><sub>0</sub>, …, <i>S</i><sub><i>n</i></sub> ont <i>n</i> restes possibles modulo <i>n</i> : deux d’entre eux, <i>S</i><sub><i>i</i></sub> et <i>S</i><sub><i>j</i></sub> avec <i>i</i> &lt; <i>j</i>, ont le même reste. Alors <i>S</i><sub><i>j</i></sub> − <i>S</i><sub><i>i</i></sub> = <i>a</i><sub><i>i</i>+1</sub> + … + <i>a</i><sub><i>j</i></sub> est divisible par <i>n</i>. ∎</p>
+<p><b>Méthode.</b> Toute la difficulté est de <i>choisir les tiroirs</i> : ici des petits carrés, là des restes.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>On choisit 6 nombres distincts dans {1, 2, …, 10}. Montrer que deux d’entre eux ont pour somme 11.</p><details><summary>Voir la solution</summary><p>Tiroirs : {1,10}, {2,9}, {3,8}, {4,7}, {5,6}. Il y en a 5 et 6 nombres choisis : deux nombres sont dans le même tiroir, et comme ils sont distincts, ce sont les deux éléments du tiroir, de somme 11. ∎</p></details></div><div class="ex"><p>Montrer que parmi 7 entiers quelconques, il en existe deux dont la somme ou la différence est divisible par 10.</p><details><summary>Voir la solution</summary><p>Tiroirs : les restes modulo 10 regroupés en {0}, {1,9}, {2,8}, {3,7}, {4,6}, {5} : 6 tiroirs pour 7 entiers. Deux entiers ont leurs restes dans le même tiroir. Si les restes sont égaux, la différence est divisible par 10 ; s’ils valent <i>r</i> et 10 − <i>r</i>, la somme l’est. ∎</p></details></div><div class="ex"><p>Montrer que parmi 5 points à coordonnées entières du plan, il en existe deux dont le milieu a aussi des coordonnées entières.</p><details><summary>Voir la solution</summary><p>Tiroirs : la parité du couple (<i>x</i>, <i>y</i>), soit 4 classes (pair,pair), (pair,impair), (impair,pair), (impair,impair). Avec 5 points, deux ont la même classe : leurs abscisses ont même parité, leurs ordonnées aussi, donc <i>x</i> + <i>x′</i> et <i>y</i> + <i>y′</i> sont pairs et le milieu ((<i>x</i> + <i>x′</i>)/2, (<i>y</i> + <i>y′</i>)/2) est entier. ∎</p></details></div><div class="ex"><p>On choisit <i>n</i> + 1 entiers distincts dans {1, 2, …, 2<i>n</i>}. Montrer que l’un divise un autre.</p><details><summary>Voir la solution</summary><p>Tout entier s’écrit de façon unique 2<sup><i>k</i></sup>·<i>m</i> avec <i>m</i> impair. Les valeurs possibles de <i>m</i> sont les <i>n</i> impairs 1, 3, …, 2<i>n</i> − 1 : ce sont les tiroirs. Deux des <i>n</i> + 1 nombres ont le même <i>m</i> : 2<sup><i>k</i></sup>·<i>m</i> et 2<sup><i>l</i></sup>·<i>m</i> avec <i>k</i> &lt; <i>l</i> (ils sont distincts). Le premier divise le second. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

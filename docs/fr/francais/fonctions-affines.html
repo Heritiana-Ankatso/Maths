@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions affines et droites · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Fonctions affines et droites</p>
+<h1>Fonctions affines et droites</h1><p><span class="tag">Niveau</span>Troisième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La droite est la courbe de <i>f</i>(<i>x</i>) = <i>mx</i> + <i>p</i>. Le point orange est le point d’abscisse 0 ; le point vert est celui d’abscisse Δ<i>x</i>. Le triangle construit entre eux montre de combien <i>f</i> change quand <i>x</i> augmente de Δ<i>x</i>.</p><p>Faites varier <i>m</i>, <i>p</i> puis Δ<i>x</i> et lisez le rapport affiché.</p><div class="lab" data-lab="fr-affine"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que représente <i>p</i> sur le graphique ? Et <i>m</i> ?</li><li>Le rapport (accroissement de <i>f</i>) ÷ (accroissement de <i>x</i>) change-t-il quand vous modifiez Δ<i>x</i> ? Avec quel nombre coïncide-t-il ?</li><li>Quel est le sens de variation de <i>f</i> selon le signe de <i>m</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Soit <i>f</i>(<i>x</i>) = <i>mx</i> + <i>p</i>. Pour tous nombres <i>x</i>₁ ≠ <i>x</i>₂, <i>f</i>(<i>x</i>₂) − <i>f</i>(<i>x</i>₁) = <i>m</i>(<i>x</i>₂ − <i>x</i>₁), donc <i>m</i> = (<i>f</i>(<i>x</i>₂) − <i>f</i>(<i>x</i>₁))/(<i>x</i>₂ − <i>x</i>₁). La représentation est une droite de pente <i>m</i> qui coupe l’axe des ordonnées en <i>p</i>. Si <i>m</i> &gt; 0, <i>f</i> est croissante ; si <i>m</i> &lt; 0, elle est décroissante ; si <i>m</i> = 0, elle est constante.</p></div>
+<p><b>Preuve.</b> <i>f</i>(<i>x</i>₂) − <i>f</i>(<i>x</i>₁) = (<i>mx</i>₂ + <i>p</i>) − (<i>mx</i>₁ + <i>p</i>) = <i>m</i>(<i>x</i>₂ − <i>x</i>₁). Le rapport ne dépend donc pas des points choisis : tous les « triangles de pente » sont semblables, ce qui signifie que les points sont alignés. En <i>x</i> = 0, <i>f</i>(0) = <i>p</i>. Si <i>x</i>₂ &gt; <i>x</i>₁, le signe de <i>f</i>(<i>x</i>₂) − <i>f</i>(<i>x</i>₁) = <i>m</i>(<i>x</i>₂ − <i>x</i>₁) est celui de <i>m</i>, d’où le sens de variation. ∎</p>
+<p><b>Méthode.</b> Pour trouver la fonction affine passant par <i>A</i>(<i>x</i><sub>A</sub> ; <i>y</i><sub>A</sub>) et <i>B</i>(<i>x</i><sub>B</sub> ; <i>y</i><sub>B</sub>) avec <i>x</i><sub>A</sub> ≠ <i>x</i><sub>B</sub> : <i>m</i> = (<i>y</i><sub>B</sub> − <i>y</i><sub>A</sub>)/(<i>x</i><sub>B</sub> − <i>x</i><sub>A</sub>), puis <i>p</i> = <i>y</i><sub>A</sub> − <i>m x</i><sub>A</sub>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Soit <i>f</i>(<i>x</i>) = −2<i>x</i> + 5. Calculer <i>f</i>(3) et l’antécédent de 9.</p><details><summary>Voir la solution</summary><p><i>f</i>(3) = −6 + 5 = <b>−1</b>. Antécédent de 9 : −2<i>x</i> + 5 = 9 ⇔ −2<i>x</i> = 4 ⇔ <i>x</i> = <b>−2</b> (on vérifie <i>f</i>(−2) = 4 + 5 = 9).</p></details></div><div class="ex"><p>Déterminer la fonction affine dont la droite passe par <i>A</i>(1 ; 3) et <i>B</i>(4 ; 9).</p><details><summary>Voir la solution</summary><p><i>m</i> = (9 − 3)/(4 − 1) = 2 ; <i>p</i> = 3 − 2×1 = 1. Donc <b><i>f</i>(<i>x</i>) = 2<i>x</i> + 1</b>. Contrôle : <i>f</i>(4) = 9 ✓.</p></details></div><div class="ex"><p>Une bougie de 24 cm brûle de 2 cm par heure. Exprimer sa hauteur <i>h</i>(<i>t</i>) en fonction du temps <i>t</i> (en heures). Au bout de combien de temps est-elle consumée ? Quelle est sa hauteur après 5 h ?</p><details><summary>Voir la solution</summary><p><i>h</i>(<i>t</i>) = 24 − 2<i>t</i> (<i>m</i> = −2 : fonction décroissante). <i>h</i>(5) = <b>14 cm</b>. <i>h</i>(<i>t</i>) = 0 ⇔ <i>t</i> = <b>12 h</b>.</p></details></div><div class="ex"><p>Déterminer par le calcul le point d’intersection des droites <i>y</i> = 2<i>x</i> + 1 et <i>y</i> = −<i>x</i> + 7.</p><details><summary>Voir la solution</summary><p>2<i>x</i> + 1 = −<i>x</i> + 7 ⇔ 3<i>x</i> = 6 ⇔ <i>x</i> = 2, puis <i>y</i> = 2×2 + 1 = 5. Le point est <b>(2 ; 5)</b> ; on vérifie −2 + 7 = 5 ✓.</p></details></div><div class="ex"><p>Les points <i>A</i>(1 ; 2), <i>B</i>(3 ; 8) et <i>C</i>(6 ; 17) sont-ils alignés ?</p><details><summary>Voir la solution</summary><p>Pente de (<i>AB</i>) : (8 − 2)/(3 − 1) = 3. Pente de (<i>AC</i>) : (17 − 2)/(6 − 1) = 3. Les pentes sont égales : <b>les points sont alignés</b> (ils sont sur <i>y</i> = 3<i>x</i> − 1).</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

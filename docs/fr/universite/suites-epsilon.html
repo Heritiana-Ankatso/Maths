@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suites et limites : la bande ε · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/suites-epsilon.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Suites et limites : la bande ε</p>
+<h1>Suites et limites : la bande ε</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez la suite 1/<i>n</i>. La bande verte est l’ensemble des valeurs à distance &lt; ε de ℓ. Réduisez ε : à partir de quel rang <i>N</i> tous les termes restent-ils dans la bande ? Recommencez avec les autres suites. Enfin essayez (−1)<sup><i>n</i></sup> : que se passe-t-il pour ε petit ?</p><div class="lab" data-lab="adv-epsilon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour 1/<i>n</i>, que vaut <i>N</i> en fonction de ε ?</li><li>Le rang <i>N</i> doit-il dépendre de ε ? Dans quel sens ?</li><li>Pour (−1)<sup><i>n</i></sup>, existe-t-il un ℓ et un ε pour lesquels la bande finit par contenir tous les termes ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> (<i>u</i><sub><i>n</i></sub>) converge vers ℓ si : ∀ε &gt; 0, ∃<i>N</i>, ∀<i>n</i> ≥ <i>N</i>, |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε.</p></div>
+<div class="thm"><p><b>Théorème 1.</b> 1/<i>n</i> → 0 et (2<i>n</i> + 1)/(<i>n</i> + 1) → 2.</p></div>
+<p><b>Preuve.</b> Soit ε &gt; 0. Par la propriété d’Archimède il existe un entier <i>N</i> &gt; 1/ε. Pour <i>n</i> ≥ <i>N</i> : |1/<i>n</i> − 0| = 1/<i>n</i> ≤ 1/<i>N</i> &lt; ε. Pour la seconde suite, (2<i>n</i> + 1)/(<i>n</i> + 1) − 2 = −1/(<i>n</i> + 1), de valeur absolue 1/(<i>n</i> + 1) &lt; 1/<i>n</i> &lt; ε pour <i>n</i> ≥ <i>N</i>. ∎</p>
+<div class="thm"><p><b>Théorème 2 (unicité).</b> Une suite converge vers au plus une limite.</p></div>
+<p><b>Preuve.</b> Supposons <i>u</i><sub><i>n</i></sub> → ℓ et <i>u</i><sub><i>n</i></sub> → ℓ′ avec ℓ ≠ ℓ′. Posons ε = |ℓ − ℓ′|/2 &gt; 0. Il existe <i>N</i><sub>1</sub>, <i>N</i><sub>2</sub> tels que |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε pour <i>n</i> ≥ <i>N</i><sub>1</sub> et |<i>u</i><sub><i>n</i></sub> − ℓ′| &lt; ε pour <i>n</i> ≥ <i>N</i><sub>2</sub>. Pour <i>n</i> = max(<i>N</i><sub>1</sub>, <i>N</i><sub>2</sub>), |ℓ − ℓ′| ≤ |ℓ − <i>u</i><sub><i>n</i></sub>| + |<i>u</i><sub><i>n</i></sub> − ℓ′| &lt; 2ε = |ℓ − ℓ′| : absurde. ∎</p>
+<div class="thm"><p><b>Théorème 3.</b> La suite ((−1)<sup><i>n</i></sup>) ne converge pas.</p></div>
+<p><b>Preuve.</b> Si elle convergeait vers ℓ, prenons ε = 1 : il existe <i>N</i> avec |(−1)<sup><i>n</i></sup> − ℓ| &lt; 1 pour tout <i>n</i> ≥ <i>N</i>. Pour deux indices consécutifs <i>n</i>, <i>n</i> + 1 ≥ <i>N</i> : 2 = |(−1)<sup><i>n</i></sup> − (−1)<sup><i>n</i>+1</sup>| ≤ |(−1)<sup><i>n</i></sup> − ℓ| + |ℓ − (−1)<sup><i>n</i>+1</sup>| &lt; 2 : absurde. ∎</p>
+<p><b>Lien avec la figure.</b> Un rang <i>N</i> « qui marche » pour un ε donné est ce que la ligne pointillée verticale indique. L’ordre des quantificateurs compte : <i>N</i> est choisi <i>après</i> ε et dépend de lui.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Démontrer que (3<i>n</i> + 1)/<i>n</i> → 3.</p><details><summary>Voir la solution</summary><p>(3<i>n</i> + 1)/<i>n</i> − 3 = 1/<i>n</i>. Étant donné ε &gt; 0, prenons un entier <i>N</i> &gt; 1/ε ; pour <i>n</i> ≥ <i>N</i>, 1/<i>n</i> ≤ 1/<i>N</i> &lt; ε. ∎</p></details></div><div class="ex"><p>Démontrer que (<i>n</i> + 2)/(2<i>n</i> + 1) → 1/2 et donner un <i>N</i> pour ε = 0,01.</p><details><summary>Voir la solution</summary><p>(<i>n</i> + 2)/(2<i>n</i> + 1) − 1/2 = (2<i>n</i> + 4 − 2<i>n</i> − 1)/(2(2<i>n</i> + 1)) = 3/(2(2<i>n</i> + 1)), qui est &lt; 3/(4<i>n</i>) car 2(2<i>n</i> + 1) &gt; 4<i>n</i>. Il suffit donc que 3/(4<i>n</i>) &lt; ε, c’est-à-dire <i>n</i> &gt; 3/(4ε). Pour ε = 0,01 : <i>n</i> &gt; 75, donc <i>N</i> = 76 convient. ∎</p></details></div><div class="ex"><p>Si <i>u</i><sub><i>n</i></sub> → ℓ et <i>v</i><sub><i>n</i></sub> → <i>m</i>, montrer que <i>u</i><sub><i>n</i></sub> + <i>v</i><sub><i>n</i></sub> → ℓ + <i>m</i>.</p><details><summary>Voir la solution</summary><p>Soit ε &gt; 0. Il existe <i>N</i><sub>1</sub> tel que |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε/2 pour <i>n</i> ≥ <i>N</i><sub>1</sub>, et <i>N</i><sub>2</sub> tel que |<i>v</i><sub><i>n</i></sub> − <i>m</i>| &lt; ε/2 pour <i>n</i> ≥ <i>N</i><sub>2</sub>. Pour <i>n</i> ≥ max(<i>N</i><sub>1</sub>, <i>N</i><sub>2</sub>), |(<i>u</i><sub><i>n</i></sub> + <i>v</i><sub><i>n</i></sub>) − (ℓ + <i>m</i>)| ≤ |<i>u</i><sub><i>n</i></sub> − ℓ| + |<i>v</i><sub><i>n</i></sub> − <i>m</i>| &lt; ε. ∎</p></details></div><div class="ex"><p><b>Théorème des gendarmes.</b> Si <i>a</i><sub><i>n</i></sub> ≤ <i>b</i><sub><i>n</i></sub> ≤ <i>c</i><sub><i>n</i></sub> et <i>a</i><sub><i>n</i></sub> → ℓ, <i>c</i><sub><i>n</i></sub> → ℓ, montrer que <i>b</i><sub><i>n</i></sub> → ℓ. En déduire cos(<i>n</i>)/(<i>n</i>² + 1) → 0.</p><details><summary>Voir la solution</summary><p>Soit ε &gt; 0. À partir d’un rang <i>N</i> : ℓ − ε &lt; <i>a</i><sub><i>n</i></sub> et <i>c</i><sub><i>n</i></sub> &lt; ℓ + ε. Alors ℓ − ε &lt; <i>a</i><sub><i>n</i></sub> ≤ <i>b</i><sub><i>n</i></sub> ≤ <i>c</i><sub><i>n</i></sub> &lt; ℓ + ε, soit |<i>b</i><sub><i>n</i></sub> − ℓ| &lt; ε. ∎ Application : −1/(<i>n</i>² + 1) ≤ cos(<i>n</i>)/(<i>n</i>² + 1) ≤ 1/(<i>n</i>² + 1), et 1/(<i>n</i>² + 1) ≤ 1/<i>n</i> → 0 ; les deux bornes tendent vers 0, donc la suite aussi.</p></details></div><div class="ex"><p>Montrer que si <i>u</i><sub><i>n</i></sub> → ℓ alors |<i>u</i><sub><i>n</i></sub>| → |ℓ|. La réciproque est-elle vraie ?</p><details><summary>Voir la solution</summary><p>Par l’inégalité triangulaire inversée, ||<i>u</i><sub><i>n</i></sub>| − |ℓ|| ≤ |<i>u</i><sub><i>n</i></sub> − ℓ|, qui est &lt; ε pour <i>n</i> ≥ <i>N</i>. La réciproque est fausse : <i>u</i><sub><i>n</i></sub> = (−1)<sup><i>n</i></sup> a |<i>u</i><sub><i>n</i></sub>| = 1 → 1 mais ne converge pas (théorème 3).</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

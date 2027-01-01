@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The derivative with ε and δ · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/limite-derivee.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/universite/limite-derivee.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › The derivative with ε and δ</p>
+<h1>The derivative with ε and δ</h1><p><span class="tag">Level</span>Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Same experiment as the secant: shrink <i>h</i> and watch the slope approach the tangent slope. How small must <i>h</i> be for the gap to drop below 0.01? Below 0.001?</p><div class="lab" data-lab="tangent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For <i>f</i>(x) = x², is the gap between the secant slope and the tangent slope proportional to <i>h</i>?</li><li>Can we always choose <i>h</i> small enough to make that gap as small as we like?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> lim<sub><i>h</i>→0</sub> <i>g</i>(<i>h</i>) = <i>L</i> means: for every ε &gt; 0 there is δ &gt; 0 such that for all <i>h</i> with 0 &lt; |<i>h</i>| &lt; δ, |<i>g</i>(<i>h</i>) − <i>L</i>| &lt; ε.</p></div><p><b>Example.</b> For <i>f</i>(x) = x² at <i>a</i>, <i>g</i>(<i>h</i>) = ((<i>a</i> + <i>h</i>)² − <i>a</i>²)/<i>h</i> = 2<i>a</i> + <i>h</i>, so |<i>g</i>(<i>h</i>) − 2<i>a</i>| = |<i>h</i>|. Given ε &gt; 0 take δ = ε: if 0 &lt; |<i>h</i>| &lt; ε then |<i>g</i>(<i>h</i>) − 2<i>a</i>| &lt; ε. Hence <i>f′</i>(<i>a</i>) = 2<i>a</i>, and we have proved we can always win the “ε game”.</p><div class="thm"><p><b>Definition.</b> <i>f</i> is differentiable at <i>a</i> if <i>g</i>(<i>h</i>) = (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i> has a limit <i>f′</i>(<i>a</i>) as <i>h</i> → 0.</p></div>
+<div class="thm"><p><b>Theorem.</b> If <i>f</i> is differentiable at <i>a</i> then it is continuous at <i>a</i>.</p></div>
+<p><b>Proof.</b> For <i>h</i> ≠ 0, <i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>) = <i>h</i> · <i>g</i>(<i>h</i>). As <i>h</i> → 0, <i>g</i>(<i>h</i>) → <i>f′</i>(<i>a</i>) and <i>h</i> → 0, so the product tends to 0 · <i>f′</i>(<i>a</i>) = 0 (the limit of a product is the product of the limits). Hence <i>f</i>(<i>a</i> + <i>h</i>) → <i>f</i>(<i>a</i>). ∎ The converse is false: see exercise 3.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Prove with ε and δ that lim<sub><i>h</i>→0</sub> (3<i>h</i> + 2) = 2.</p><details><summary>Show the solution</summary><p>|(3<i>h</i> + 2) − 2| = 3|<i>h</i>|. Given ε &gt; 0 let δ = ε/3. If 0 &lt; |<i>h</i>| &lt; δ then 3|<i>h</i>| &lt; ε. ∎</p></details></div><div class="ex"><p>Show that (<i>x</i>³)′ = 3<i>x</i>² at a point <i>a</i>, finding δ in terms of ε.</p><details><summary>Show the solution</summary><p>(<i>a</i> + <i>h</i>)³ − <i>a</i>³ = <i>h</i>(3<i>a</i>² + 3<i>ah</i> + <i>h</i>²), so <i>g</i>(<i>h</i>) − 3<i>a</i>² = 3<i>ah</i> + <i>h</i>² = <i>h</i>(3<i>a</i> + <i>h</i>). If |<i>h</i>| ≤ 1 then |<i>h</i>(3<i>a</i> + <i>h</i>)| ≤ |<i>h</i>|(3|<i>a</i>| + 1). Let δ = min(1, ε/(3|<i>a</i>| + 1)): for 0 &lt; |<i>h</i>| &lt; δ the gap is &lt; ε. ∎</p></details></div><div class="ex"><p>Show that <i>f</i>(<i>x</i>) = |<i>x</i>| is not differentiable at 0 although it is continuous there.</p><details><summary>Show the solution</summary><p>Continuous: | |<i>x</i>| − 0 | = |<i>x</i>|, take δ = ε. For the derivative, <i>g</i>(<i>h</i>) = |<i>h</i>|/<i>h</i> equals 1 for <i>h</i> &gt; 0 and −1 for <i>h</i> &lt; 0. If <i>g</i> had a limit <i>L</i>, take ε = 1: there is δ with |<i>g</i>(<i>h</i>) − <i>L</i>| &lt; 1 for 0 &lt; |<i>h</i>| &lt; δ. With <i>h</i> = ±δ/2: |1 − <i>L</i>| &lt; 1 and |−1 − <i>L</i>| &lt; 1. Then 2 = |(1 − <i>L</i>) + (1 + <i>L</i>)| ≤ |1 − <i>L</i>| + |1 + <i>L</i>| &lt; 2, absurd. ∎</p></details></div><div class="ex"><p>Prove the product rule: if <i>f</i> and <i>g</i> are differentiable at <i>a</i>, (<i>fg</i>)′(<i>a</i>) = <i>f′</i>(<i>a</i>)<i>g</i>(<i>a</i>) + <i>f</i>(<i>a</i>)<i>g′</i>(<i>a</i>).</p><details><summary>Show the solution</summary><p>(<i>fg</i>)(<i>a</i> + <i>h</i>) − (<i>fg</i>)(<i>a</i>) = <i>f</i>(<i>a</i> + <i>h</i>)[<i>g</i>(<i>a</i> + <i>h</i>) − <i>g</i>(<i>a</i>)] + <i>g</i>(<i>a</i>)[<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>)]. Divide by <i>h</i> and let <i>h</i> → 0: <i>f</i>(<i>a</i> + <i>h</i>) → <i>f</i>(<i>a</i>) (continuity, theorem above) and the two quotients tend to <i>g′</i>(<i>a</i>) and <i>f′</i>(<i>a</i>). Hence the result. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

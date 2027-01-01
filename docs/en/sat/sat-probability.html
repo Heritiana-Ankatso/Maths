@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probability with two dice · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Probability with two dice</p>
+<h1>Probability with two dice</h1><p><span class="tag">Level</span>Problem-Solving and Data Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Roll two dice many times. The bars show how often each sum appears; the dots show the theoretical probability.</p><div class="lab" data-lab="dice"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Which sum is most common? Why?</li><li>Do the bars match the dots better after 10 rolls or after 1,000?</li><li>Guess the probability of rolling a 7.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p>With fair dice there are 36 equally likely outcomes. P(event) = (favourable outcomes) / 36. For sum <i>s</i> the number of favourable outcomes is 6 − |<i>s</i> − 7|. The complement rule: P(not <i>A</i>) = 1 − P(<i>A</i>). Conditional probability: P(<i>A</i> | <i>B</i>) = P(<i>A</i> and <i>B</i>)/P(<i>B</i>), which with equally likely outcomes is (outcomes in both)/(outcomes in <i>B</i>).</p></div>
+<p><b>Proof of the count.</b> Fix the sum <i>s</i>. The first die shows <i>i</i> and the second must show <i>s</i> − <i>i</i>, which has to be between 1 and 6. So <i>i</i> runs from max(1, <i>s</i> − 6) to min(6, <i>s</i> − 1). For <i>s</i> ≤ 7 that is <i>s</i> − 1 = 6 − (7 − <i>s</i>) values; for <i>s</i> ≥ 7 it is 13 − <i>s</i> = 6 − (<i>s</i> − 7) values. Both equal 6 − |<i>s</i> − 7|. The count is greatest (6) at <i>s</i> = 7, so P(7) = 6/36 = 1/6. ∎</p>
+<p><b>Test tips.</b> For “at least one”, use the complement. For two-way tables, restrict to the given row or column before dividing. Independent events: P(<i>A</i> and <i>B</i>) = P(<i>A</i>)P(<i>B</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A fair die is rolled twice. What is the probability that the sum is at least 10?</p><details><summary>Show the solution</summary><p>Sum 10: 3 ways, 11: 2 ways, 12: 1 way. Total 6 of 36 = <b>1/6</b>.</p></details></div><div class="ex"><p><b>2.</b> Two fair dice are rolled. What is the probability that at least one die shows a 6?</p><details><summary>Show the solution</summary><p>Complement: neither die is a 6, 5 × 5 = 25 outcomes. So P = 1 − 25/36 = <b>11/36</b>.</p></details></div><div class="ex"><p><b>3.</b> Two fair dice are rolled and the sum is 8. Given this, what is the probability that at least one die shows a 3?</p><details><summary>Show the solution</summary><p>Sum 8: (2,6), (3,5), (4,4), (5,3), (6,2): 5 outcomes. Those with a 3: (3,5) and (5,3): 2. Probability <b>2/5</b>.</p></details></div><div class="ex"><p><b>4.</b> Of 80 students who play a sport, 30 are in Grade 11. Of 120 students who do not play a sport, 45 are in Grade 11. A Grade 11 student is chosen at random. What is the probability that the student plays a sport?</p><details><summary>Show the solution</summary><p>Grade 11 students: 30 + 45 = 75. Of these, 30 play a sport: 30/75 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>5.</b> In a game you roll one fair die. You win $6 if it shows 6, win $2 if it shows 5, and otherwise lose $1. What is the expected gain per roll?</p><details><summary>Show the solution</summary><p>E = (1/6)(6) + (1/6)(2) + (4/6)(−1) = (6 + 2 − 4)/6 = 4/6 = <b>$2/3</b> ≈ $0.67 per roll.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le logarithme népérien · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Le logarithme népérien</p>
+<h1>Le logarithme népérien</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe bleue est celle de exp, la courbe orange celle de ln. Déplacez le curseur <i>x</i> : le point <i>P</i> (orange) est sur la courbe de exp, le point <i>Q</i> (vert) a les coordonnées échangées. Repérez la droite en pointillés <i>y</i> = <i>x</i>.</p><div class="lab" data-lab="fr-log"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle transformation du plan fait passer de <i>P</i> à <i>Q</i> ? Sur quelle courbe se trouve <i>Q</i> ?</li><li>Que valent ln(1) et ln(e) ? Pourquoi la courbe de ln n’existe-t-elle que pour <i>x</i> &gt; 0 ?</li><li>Comment ln transforme-t-il une multiplication ? Testez avec 2, 3 et 6.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> exp est continue et strictement croissante sur ℝ, à valeurs dans ]0 ; +∞[ (admis). Donc pour tout <i>x</i> &gt; 0, l’équation e<sup><i>y</i></sup> = <i>x</i> a une unique solution, notée ln <i>x</i>. Ainsi e<sup>ln <i>x</i></sup> = <i>x</i> pour <i>x</i> &gt; 0 et ln(e<sup><i>y</i></sup>) = <i>y</i> pour tout réel <i>y</i>. La courbe de ln est la symétrique de celle de exp par rapport à la droite <i>y</i> = <i>x</i>.</p></div>
+<div class="thm"><p><b>Théorème.</b> Pour <i>a</i>, <i>b</i> &gt; 0 et <i>n</i> entier : (1) ln 1 = 0, ln e = 1 ; (2) ln(<i>ab</i>) = ln <i>a</i> + ln <i>b</i> ; (3) ln(1/<i>a</i>) = −ln <i>a</i> et ln(<i>a</i>/<i>b</i>) = ln <i>a</i> − ln <i>b</i> ; (4) ln(<i>a</i><sup><i>n</i></sup>) = <i>n</i> ln <i>a</i> ; (5) ln est strictement croissante sur ]0 ; +∞[ et dérivable, avec ln′(<i>x</i>) = 1/<i>x</i>.</p></div>
+<p><b>Preuve.</b> (1) e⁰ = 1 et e¹ = e. (2) e<sup>ln <i>a</i> + ln <i>b</i></sup> = e<sup>ln <i>a</i></sup>·e<sup>ln <i>b</i></sup> = <i>ab</i>, donc ln <i>a</i> + ln <i>b</i> est le nombre dont l’exponentielle est <i>ab</i> : c’est ln(<i>ab</i>). (3) ln(<i>a</i>) + ln(1/<i>a</i>) = ln 1 = 0 ; puis <i>a</i>/<i>b</i> = <i>a</i> × 1/<i>b</i>. (4) e<sup><i>n</i> ln <i>a</i></sup> = (e<sup>ln <i>a</i></sup>)<sup><i>n</i></sup> = <i>a</i><sup><i>n</i></sup>. (5) ln est la réciproque de la fonction croissante exp : elle est croissante. On admet qu’elle est dérivable ; en dérivant ln(e<sup><i>x</i></sup>) = <i>x</i> : ln′(e<sup><i>x</i></sup>) × e<sup><i>x</i></sup> = 1, soit, pour <i>t</i> = e<sup><i>x</i></sup> &gt; 0, ln′(<i>t</i>) = 1/<i>t</i>. ∎</p>
+<p><b>Usage.</b> Le logarithme ramène les produits à des sommes et permet de résoudre des équations où l’inconnue est en exposant : <i>a</i><sup><i>n</i></sup> ≥ <i>c</i> ⇔ <i>n</i> ln <i>a</i> ≥ ln <i>c</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Simplifier ln 8 − 3 ln 2 et ln(e⁵).</p><details><summary>Voir la solution</summary><p>ln 8 = ln 2³ = 3 ln 2, donc ln 8 − 3 ln 2 = <b>0</b>. ln(e⁵) = <b>5</b>.</p></details></div><div class="ex"><p>Résoudre e<sup><i>x</i></sup> = 7 puis 2e<sup><i>x</i></sup> − 3 = 5.</p><details><summary>Voir la solution</summary><p>e<sup><i>x</i></sup> = 7 ⇔ <i>x</i> = <b>ln 7</b> ≈ 1,946. 2e<sup><i>x</i></sup> = 8 ⇔ e<sup><i>x</i></sup> = 4 ⇔ <i>x</i> = <b>ln 4 = 2 ln 2</b> ≈ 1,386.</p></details></div><div class="ex"><p>Résoudre ln(<i>x</i> − 1) + ln(<i>x</i> + 1) = ln 15.</p><details><summary>Voir la solution</summary><p>Domaine : <i>x</i> &gt; 1. L’équation devient ln((<i>x</i> − 1)(<i>x</i> + 1)) = ln 15, donc <i>x</i>² − 1 = 15 (ln injective), <i>x</i>² = 16, <i>x</i> = 4 ou −4. Seule <b><i>x</i> = 4</b> est dans le domaine (ln 3 + ln 5 = ln 15 ✓).</p></details></div><div class="ex"><p>Un capital placé à 5 % par an est multiplié par 1,05<sup><i>n</i></sup> au bout de <i>n</i> années. À partir de combien d’années a-t-il doublé ?</p><details><summary>Voir la solution</summary><p>1,05<sup><i>n</i></sup> ≥ 2 ⇔ <i>n</i> ln 1,05 ≥ ln 2 ⇔ <i>n</i> ≥ ln 2/ln 1,05 ≈ 0,6931/0,04879 ≈ 14,21 (on divise par ln 1,05 &gt; 0). Le plus petit entier convenable est <b>15 ans</b>.</p></details></div><div class="ex"><p>Dériver <i>f</i>(<i>x</i>) = <i>x</i> ln <i>x</i> − <i>x</i> sur ]0 ; +∞[.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 1·ln <i>x</i> + <i>x</i>·(1/<i>x</i>) − 1 = ln <i>x</i> + 1 − 1 = <b>ln <i>x</i></b>. Ainsi <i>f</i> décroît sur ]0 ; 1] et croît sur [1 ; +∞[, minimum <i>f</i>(1) = −1.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

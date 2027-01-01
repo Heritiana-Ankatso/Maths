@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La dérivée avec ε et δ · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/universite/limite-derivee.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/limite-derivee.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › La dérivée avec ε et δ</p>
+<h1>La dérivée avec ε et δ</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Même expérience que la sécante : réduisez <i>h</i> et regardez la pente se rapprocher de la pente de la tangente. Combien faut-il réduire <i>h</i> pour que l’écart soit inférieur à 0,01 ? à 0,001 ?</p><div class="lab" data-lab="tangent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour <i>f</i>(x) = x², l’écart entre la pente de la sécante et la pente de la tangente est-il proportionnel à <i>h</i> ?</li><li>Peut-on toujours choisir <i>h</i> assez petit pour rendre cet écart aussi petit que l’on veut ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> lim<sub><i>h</i>→0</sub> <i>g</i>(<i>h</i>) = <i>L</i> signifie : pour tout ε &gt; 0 il existe δ &gt; 0 tel que pour tout <i>h</i> avec 0 &lt; |<i>h</i>| &lt; δ, |<i>g</i>(<i>h</i>) − <i>L</i>| &lt; ε.</p></div><p><b>Exemple.</b> Pour <i>f</i>(x) = x² en <i>a</i>, <i>g</i>(<i>h</i>) = ((<i>a</i> + <i>h</i>)² − <i>a</i>²)/<i>h</i> = 2<i>a</i> + <i>h</i>. Alors |<i>g</i>(<i>h</i>) − 2<i>a</i>| = |<i>h</i>|. Étant donné ε &gt; 0, on prend δ = ε : si 0 &lt; |<i>h</i>| &lt; ε alors |<i>g</i>(<i>h</i>) − 2<i>a</i>| &lt; ε. Donc <i>f′</i>(<i>a</i>) = 2<i>a</i>, avec la preuve qu’on peut toujours gagner « le jeu de l’ε ».</p><div class="thm"><p><b>Définition.</b> <i>f</i> est dérivable en <i>a</i> si <i>g</i>(<i>h</i>) = (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i> a une limite <i>f′</i>(<i>a</i>) quand <i>h</i> → 0.</p></div>
+<div class="thm"><p><b>Théorème.</b> Si <i>f</i> est dérivable en <i>a</i>, elle est continue en <i>a</i>.</p></div>
+<p><b>Preuve.</b> Pour <i>h</i> ≠ 0, <i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>) = <i>h</i> · <i>g</i>(<i>h</i>). Quand <i>h</i> → 0, <i>g</i>(<i>h</i>) → <i>f′</i>(<i>a</i>) et <i>h</i> → 0, donc le produit tend vers 0 · <i>f′</i>(<i>a</i>) = 0 (la limite d’un produit est le produit des limites). Ainsi <i>f</i>(<i>a</i> + <i>h</i>) → <i>f</i>(<i>a</i>). ∎ La réciproque est fausse : voir l’exercice 3.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Démontrer avec ε et δ que lim<sub><i>h</i>→0</sub> (3<i>h</i> + 2) = 2.</p><details><summary>Voir la solution</summary><p>|(3<i>h</i> + 2) − 2| = 3|<i>h</i>|. Soit ε &gt; 0 ; posons δ = ε/3. Si 0 &lt; |<i>h</i>| &lt; δ alors 3|<i>h</i>| &lt; ε. ∎</p></details></div><div class="ex"><p>Montrer que (<i>x</i>³)′ = 3<i>x</i>² en un point <i>a</i>, en trouvant δ en fonction de ε.</p><details><summary>Voir la solution</summary><p>(<i>a</i> + <i>h</i>)³ − <i>a</i>³ = <i>h</i>(3<i>a</i>² + 3<i>ah</i> + <i>h</i>²), donc <i>g</i>(<i>h</i>) − 3<i>a</i>² = 3<i>ah</i> + <i>h</i>² = <i>h</i>(3<i>a</i> + <i>h</i>). Si |<i>h</i>| ≤ 1 alors |<i>h</i>(3<i>a</i> + <i>h</i>)| ≤ |<i>h</i>|(3|<i>a</i>| + 1). Posons δ = min(1, ε/(3|<i>a</i>| + 1)) : pour 0 &lt; |<i>h</i>| &lt; δ, l’écart est &lt; ε. ∎</p></details></div><div class="ex"><p>Montrer que <i>f</i>(<i>x</i>) = |<i>x</i>| n’est pas dérivable en 0, bien qu’elle y soit continue.</p><details><summary>Voir la solution</summary><p>Continue : | |<i>x</i>| − 0 | = |<i>x</i>|, prendre δ = ε. Pour la dérivée, <i>g</i>(<i>h</i>) = |<i>h</i>|/<i>h</i> vaut 1 pour <i>h</i> &gt; 0 et −1 pour <i>h</i> &lt; 0. Si <i>g</i> avait une limite <i>L</i>, prenons ε = 1 : il existe δ tel que |<i>g</i>(<i>h</i>) − <i>L</i>| &lt; 1 pour 0 &lt; |<i>h</i>| &lt; δ. Avec <i>h</i> = ±δ/2 : |1 − <i>L</i>| &lt; 1 et |−1 − <i>L</i>| &lt; 1. Alors 2 = |(1 − <i>L</i>) + (1 + <i>L</i>)| ≤ |1 − <i>L</i>| + |1 + <i>L</i>| &lt; 2, absurde. ∎</p></details></div><div class="ex"><p>Démontrer la règle du produit : si <i>f</i> et <i>g</i> sont dérivables en <i>a</i>, (<i>fg</i>)′(<i>a</i>) = <i>f′</i>(<i>a</i>)<i>g</i>(<i>a</i>) + <i>f</i>(<i>a</i>)<i>g′</i>(<i>a</i>).</p><details><summary>Voir la solution</summary><p>(<i>fg</i>)(<i>a</i> + <i>h</i>) − (<i>fg</i>)(<i>a</i>) = <i>f</i>(<i>a</i> + <i>h</i>)[<i>g</i>(<i>a</i> + <i>h</i>) − <i>g</i>(<i>a</i>)] + <i>g</i>(<i>a</i>)[<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>)]. Divisons par <i>h</i> et faisons tendre <i>h</i> vers 0 : <i>f</i>(<i>a</i> + <i>h</i>) → <i>f</i>(<i>a</i>) (continuité, théorème ci-dessus), et les deux quotients tendent vers <i>g′</i>(<i>a</i>) et <i>f′</i>(<i>a</i>). D’où le résultat. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

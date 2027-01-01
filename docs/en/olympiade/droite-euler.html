@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Euler line · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/droite-euler.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › The Euler line</p>
+<h1>The Euler line</h1><p><span class="tag">Level</span>Geometry · vectors</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Drag the vertices A, B, C. Three points are constructed: G (centroid, where the medians meet), O (circumcentre, with the dashed circumcircle) and H (orthocentre, where the altitudes meet). Deform the triangle in every way: make it isosceles, right-angled, nearly flat. Read the ratio HG / GO.</p><div class="lab" data-lab="adv-euler"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Do O, G, H always seem to be collinear?</li><li>What is the ratio HG / GO? Does it change when the triangle is deformed?</li><li>Where are they in a right triangle? in an equilateral triangle?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Euler’s theorem.</b> In a non-degenerate triangle, O, G, H are collinear and <span style="white-space:nowrap">⃗OH = 3 ⃗OG</span>, i.e. HG = 2 GO (G lies between O and H).</p></div>
+<p><b>Proof.</b> Take O as origin and write <b>a</b>, <b>b</b>, <b>c</b> for the vectors ⃗OA, ⃗OB, ⃗OC, with |<b>a</b>| = |<b>b</b>| = |<b>c</b>| = <i>R</i>. Put <b>h</b> = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(1) The point M with position vector <b>h</b> lies on the altitude from A.</i> We have <b>h</b> − <b>a</b> = <b>b</b> + <b>c</b> and (<b>b</b> + <b>c</b>)·(<b>b</b> − <b>c</b>) = |<b>b</b>|² − |<b>c</b>|² = 0. So ⃗AM is zero or orthogonal to ⃗CB: M lies on the line through A perpendicular to (BC). By symmetry of roles, M lies on all three altitudes. Two altitudes are not parallel, so they meet in a single point: M = H, hence ⃗OH = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(2)</i> The centroid satisfies ⃗OG = (<b>a</b> + <b>b</b> + <b>c</b>)/3 = ⃗OH/3. So ⃗OH = 3⃗OG: O, G, H are collinear, G is one third of the way from O to H, hence HG = 2GO. ∎</p>
+<p><b>Consequences.</b> ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀ where M₀ is the midpoint of [BC]: <i>AH = 2 OM₀</i> and (AH) ∥ (OM₀). In an equilateral triangle G = O = H. In a triangle right-angled at A, <b>b</b> = −<b>c</b> so H = A.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>The circumcircle of ABC has centre O = (0,0) and radius 5, with A = (5,0), B = (0,5), C = (−3,−4). Compute H and G and check the altitudes.</p><details><summary>Show the solution</summary><p>H = A + B + C = (2, 1); G = (2/3, 1/3). Check: ⃗AH = (−3, 1), ⃗BC = (−3, −9), dot product 9 − 9 = 0 ✓; ⃗BH = (2, −4), ⃗AC = (−8, −4), dot product −16 + 16 = 0 ✓. And ⃗OH = 3⃗OG ✓.</p></details></div><div class="ex"><p>In the right triangle with A = (0,0), B = (3,0), C = (0,4), find O, G, H and check HG = 2GO.</p><details><summary>Show the solution</summary><p>O is the midpoint of the hypotenuse: O = (3/2, 2); G = (1, 4/3); H = A = (0,0) (the right-angle vertex). HG² = 1 + 16/9 = 25/9 so HG = 5/3. GO² = (1/2)² + (2/3)² = 1/4 + 4/9 = 25/36 so GO = 5/6. Thus HG = 2GO ✓.</p></details></div><div class="ex"><p>Show that in an isosceles triangle (AB = AC) the Euler line is the axis of symmetry.</p><details><summary>Show the solution</summary><p>The reflection in the perpendicular bisector of [BC] (which contains A) swaps B and C and maps the triangle to itself: it fixes G, O and H, which therefore lie on its axis. If O ≠ H, the line (OH), the Euler line, is that axis. (If O = H the triangle is equilateral and the line is undefined.)</p></details></div><div class="ex"><p>Show that AH = 2·OM₀, where M₀ is the midpoint of [BC], and that if ∠A = 60° then AH = R (the circumradius).</p><details><summary>Show the solution</summary><p>From the proof, ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀, so AH = 2·OM₀. In the isosceles triangle OBC (OB = OC = R), ∠BOC = 2∠A = 120° (central angle) and OM₀ is both median and bisector: ∠BOM₀ = 60°, so OM₀ = R cos 60° = R/2. Hence AH = 2 · R/2 = R. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

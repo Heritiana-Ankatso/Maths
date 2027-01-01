@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The integral: Riemann sums · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/somme-riemann.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › The integral: Riemann sums</p>
+<h1>The integral: Riemann sums</h1><p><span class="tag">Level</span>Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose <i>x</i>² on [0, 2] and the “left” height. Increase the number of rectangles <i>n</i> from 1 to 100 and read the gap to the exact integral. Compare left, right and midpoint heights. Try the other functions.</p><div class="lab" data-lab="adv-riemann"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What does the sum tend to as <i>n</i> grows? How fast does the gap shrink?</li><li>For an increasing function, is the “left” sum above or below the area? And the “right” sum?</li><li>Which rule (left, right, midpoint) converges fastest?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Riemann sums.</b> For <i>f</i> on [<i>a</i>, <i>b</i>] let Δ = (<i>b</i> − <i>a</i>)/<i>n</i> and <i>x</i><sub><i>i</i></sub> = <i>a</i> + <i>i</i>Δ. The left sum is <i>G</i><sub><i>n</i></sub> = Δ Σ<sub><i>i</i>=0</sub><sup><i>n</i>−1</sup> <i>f</i>(<i>x</i><sub><i>i</i></sub>), the right sum <i>D</i><sub><i>n</i></sub> = Δ Σ<sub><i>i</i>=1</sub><sup><i>n</i></sup> <i>f</i>(<i>x</i><sub><i>i</i></sub>). For continuous functions the integral ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i> is the common limit of these sums.</p></div>
+<div class="thm"><p><b>Proposition (bracketing).</b> If <i>f</i> is increasing, <i>G</i><sub><i>n</i></sub> ≤ ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i> ≤ <i>D</i><sub><i>n</i></sub> and <i>D</i><sub><i>n</i></sub> − <i>G</i><sub><i>n</i></sub> = (<i>b</i> − <i>a</i>)(<i>f</i>(<i>b</i>) − <i>f</i>(<i>a</i>))/<i>n</i>.</p></div>
+<p><b>Proof.</b> On [<i>x</i><sub><i>i</i></sub>, <i>x</i><sub><i>i</i>+1</sub>], <i>f</i>(<i>x</i><sub><i>i</i></sub>) ≤ <i>f</i>(<i>x</i>) ≤ <i>f</i>(<i>x</i><sub><i>i</i>+1</sub>); integrate over the interval and add up. For the gap, <i>D</i><sub><i>n</i></sub> − <i>G</i><sub><i>n</i></sub> = Δ(<i>f</i>(<i>x</i><sub><i>n</i></sub>) − <i>f</i>(<i>x</i><sub>0</sub>)) since the other terms telescope. ∎</p>
+<div class="thm"><p><b>Example.</b> ∫<sub>0</sub><sup><i>b</i></sup> <i>x</i>² d<i>x</i> = <i>b</i>³/3.</p></div>
+<p><b>Proof.</b> <i>G</i><sub><i>n</i></sub> = (<i>b</i>/<i>n</i>) Σ<sub><i>i</i>=0</sub><sup><i>n</i>−1</sup> (<i>ib</i>/<i>n</i>)² = (<i>b</i>³/<i>n</i>³) · (<i>n</i> − 1)<i>n</i>(2<i>n</i> − 1)/6 = (<i>b</i>³/6)(1 − 1/<i>n</i>)(2 − 1/<i>n</i>) → <i>b</i>³/3, using 1² + … + <i>m</i>² = <i>m</i>(<i>m</i> + 1)(2<i>m</i> + 1)/6 with <i>m</i> = <i>n</i> − 1. Since <i>D</i><sub><i>n</i></sub> − <i>G</i><sub><i>n</i></sub> = <i>b</i>³/<i>n</i> → 0, <i>D</i><sub><i>n</i></sub> also tends to <i>b</i>³/3, and bracketing gives the integral. ∎ (For <i>b</i> = 2: 8/3, the value shown by the figure.)</p>
+<div class="thm"><p><b>Fundamental theorem.</b> If <i>f</i> is continuous on an interval, <i>F</i>(<i>x</i>) = ∫<sub><i>a</i></sub><sup><i>x</i></sup> <i>f</i> is differentiable and <i>F′</i> = <i>f</i>.</p></div>
+<p><b>Proof</b> (admitting the existence of the integral and its usual properties: additivity, monotonicity). For <i>h</i> &gt; 0, <i>F</i>(<i>x</i> + <i>h</i>) − <i>F</i>(<i>x</i>) = ∫<sub><i>x</i></sub><sup><i>x</i>+<i>h</i></sup> <i>f</i>. By continuity, given ε &gt; 0 there is δ with |<i>t</i> − <i>x</i>| &lt; δ ⇒ <i>f</i>(<i>x</i>) − ε &lt; <i>f</i>(<i>t</i>) &lt; <i>f</i>(<i>x</i>) + ε. For 0 &lt; <i>h</i> &lt; δ, integrating over [<i>x</i>, <i>x</i> + <i>h</i>]: <i>h</i>(<i>f</i>(<i>x</i>) − ε) ≤ <i>F</i>(<i>x</i> + <i>h</i>) − <i>F</i>(<i>x</i>) ≤ <i>h</i>(<i>f</i>(<i>x</i>) + ε), so the quotient is within ε of <i>f</i>(<i>x</i>). The case <i>h</i> &lt; 0 is identical. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>For <i>f</i>(<i>x</i>) = <i>x</i> on [0, 1] with <i>n</i> = 4 compute the left, right and midpoint sums. Compare with the integral.</p><details><summary>Show the solution</summary><p>Δ = 0.25. Left: 0.25(0 + 0.25 + 0.5 + 0.75) = 0.375. Right: 0.25(0.25 + 0.5 + 0.75 + 1) = 0.625. Midpoint: 0.25(0.125 + 0.375 + 0.625 + 0.875) = 0.5. The integral is 1/2: the midpoint sum is exact here, the left sum underestimates and the right sum overestimates by 0.125 each.</p></details></div><div class="ex"><p>Show that the right sum of <i>f</i>(<i>x</i>) = <i>x</i> on [0, 1] is (<i>n</i> + 1)/(2<i>n</i>) and deduce ∫<sub>0</sub><sup>1</sup> <i>x</i> d<i>x</i>.</p><details><summary>Show the solution</summary><p><i>D</i><sub><i>n</i></sub> = (1/<i>n</i>) Σ<sub><i>i</i>=1</sub><sup><i>n</i></sup> <i>i</i>/<i>n</i> = (1/<i>n</i>²)(<i>n</i>(<i>n</i> + 1)/2) = (<i>n</i> + 1)/(2<i>n</i>) = 1/2 + 1/(2<i>n</i>) → 1/2. ∎</p></details></div><div class="ex"><p>Compute ∫<sub>0</sub><sup>1</sup> <i>x</i>³ d<i>x</i> with right sums, given 1³ + … + <i>n</i>³ = (<i>n</i>(<i>n</i> + 1)/2)².</p><details><summary>Show the solution</summary><p><i>D</i><sub><i>n</i></sub> = (1/<i>n</i>) Σ (<i>i</i>/<i>n</i>)³ = (1/<i>n</i>⁴)(<i>n</i>(<i>n</i> + 1)/2)² = (<i>n</i> + 1)²/(4<i>n</i>²) = (1/4)(1 + 1/<i>n</i>)² → 1/4. Since <i>x</i>³ is increasing and <i>D</i><sub><i>n</i></sub> − <i>G</i><sub><i>n</i></sub> = 1/<i>n</i> → 0, the integral is 1/4.</p></details></div><div class="ex"><p>For <i>f</i>(<i>x</i>) = <i>x</i>² on [0, 2], how many rectangles guarantee that <i>G</i><sub><i>n</i></sub> and <i>D</i><sub><i>n</i></sub> are within 0.01 of the integral?</p><details><summary>Show the solution</summary><p><i>D</i><sub><i>n</i></sub> − <i>G</i><sub><i>n</i></sub> = (2 − 0)(4 − 0)/<i>n</i> = 8/<i>n</i>. Since the integral lies between <i>G</i><sub><i>n</i></sub> and <i>D</i><sub><i>n</i></sub>, each has error ≤ 8/<i>n</i>. We want 8/<i>n</i> &lt; 0.01, i.e. <i>n</i> &gt; 800: <i>n</i> = 801 suffices.</p></details></div><div class="ex"><p>Using the fundamental theorem, find the derivative of <i>F</i>(<i>x</i>) = ∫<sub>0</sub><sup><i>x</i></sup> <i>t</i>² d<i>t</i> and check against the example.</p><details><summary>Show the solution</summary><p><i>F′</i>(<i>x</i>) = <i>x</i>². By the example <i>F</i>(<i>x</i>) = <i>x</i>³/3, whose derivative is indeed <i>x</i>².</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

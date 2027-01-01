@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invariants : le damier et les dominos · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/damier-domino.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Invariants : le damier et les dominos</p>
+<h1>Invariants : le damier et les dominos</h1><p><span class="tag">Niveau</span>Combinatoire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un domino couvre exactement deux cases voisines. Dans la figure, cliquez sur « Retirer deux coins opposés » : le programme cherche un pavage par dominos et ne le trouve pas. Puis cliquez sur « Retirer deux cases de couleurs différentes » : un pavage apparaît. Essayez d’autres cases : retirez-en une seule, deux de même couleur, deux de couleurs différentes, quatre…</p><div class="lab" data-lab="adv-chessboard"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Regardez le décompte « cases foncées / cases claires ». Que se passe-t-il chaque fois que le pavage est impossible ?</li><li>Quand le décompte est égal, le pavage existe-t-il toujours ? Testez plusieurs paires de cases de couleurs différentes.</li><li>Pourquoi le décompte est-il une condition nécessaire ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1.</b> On ne peut pas paver par des dominos 1 × 2 un damier 8 × 8 privé de deux coins opposés.</p></div>
+<p><b>Preuve.</b> Colorions les cases comme un échiquier : la case (<i>i</i>, <i>j</i>) est claire si <i>i</i> + <i>j</i> est pair et foncée sinon. Deux cases voisines diffèrent d’une unité dans <i>i</i> ou <i>j</i>, donc sont de couleurs différentes : <b>chaque domino couvre une case claire et une case foncée</b>. Les coins opposés (1, 1) et (8, 8) ont <i>i</i> + <i>j</i> = 2 et 16, tous deux pairs : ils sont de même couleur (claire). Il reste 30 cases claires et 32 cases foncées. Un pavage par <i>k</i> dominos couvrirait <i>k</i> cases de chaque couleur, donc 30 = 32 : contradiction. ∎</p>
+<p>C’est un <b>invariant</b> : une quantité (ici « claires − foncées ») que chaque domino laisse inchangée ; si elle n’est pas nulle au départ, le pavage est impossible.</p>
+<div class="thm"><p><b>Théorème 2.</b> Si l’on retire d’un damier 8 × 8 une case claire et une case foncée (n’importe lesquelles), le reste peut être pavé par des dominos.</p></div>
+<p><b>Preuve.</b> Parcourons le damier par un cycle fermé passant une seule fois par chaque case, deux cases consécutives étant voisines : on suit la ligne 1 de (1,1) à (1,8), puis on serpente dans les colonnes 2 à 8 (ligne 2 de la colonne 8 à la 2, ligne 3 de la 2 à la 8, …, ligne 8 de la colonne 8 à la 2), puis on remonte la colonne 1 de (8,1) à (2,1), et l’on retourne en (1,1). Ce cycle contient 64 cases et ses couleurs alternent. Retirons deux cases de couleurs différentes : elles sont aux positions <i>p</i> &lt; <i>q</i> du cycle avec <i>q</i> − <i>p</i> impair. Le cycle se coupe en deux chemins de <i>q</i> − <i>p</i> − 1 et 63 − (<i>q</i> − <i>p</i>) cases, deux nombres pairs (éventuellement nuls). Chaque chemin se pave en regroupant ses cases deux par deux dans l’ordre. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Un damier 5 × 5 peut-il être pavé par des dominos ? Et un damier 6 × 6 privé de deux coins opposés ?</p><details><summary>Voir la solution</summary><p>5 × 5 a 25 cases, un nombre impair, alors qu’un pavage en couvre un nombre pair : impossible. Pour 6 × 6, les coins (1,1) et (6,6) ont <i>i</i> + <i>j</i> = 2 et 12, même parité : on retire deux cases de même couleur, il reste 16 cases d’une couleur et 18 de l’autre : impossible par le même argument que le théorème 1.</p></details></div><div class="ex"><p>Montrer que pour tout <i>n</i> ≥ 1, un damier 2<i>n</i> × 2<i>n</i> privé de deux coins opposés ne peut pas être pavé par des dominos.</p><details><summary>Voir la solution</summary><p>Les coins (1,1) et (2<i>n</i>, 2<i>n</i>) ont <i>i</i> + <i>j</i> = 2 et 4<i>n</i>, tous deux pairs : même couleur. Le damier comporte 2<i>n</i>² cases de chaque couleur ; après retrait il y en a 2<i>n</i>² − 2 d’une couleur et 2<i>n</i>² de l’autre, or un pavage exige l’égalité. ∎</p></details></div><div class="ex"><p>Un carré 10 × 10 peut-il être pavé par 25 briques 1 × 4 (placées horizontalement ou verticalement) ?</p><details><summary>Voir la solution</summary><p>Non. Colorions la case (<i>i</i>, <i>j</i>) avec la couleur (<i>i</i> + <i>j</i>) mod 4 (quatre couleurs). Une brique 1 × 4 couvre quatre cases consécutives d’une ligne ou d’une colonne, donc une case de chacune des quatre couleurs. Un pavage utiliserait donc 25 cases de chaque couleur. Or un dénombrement donne 25, 24, 25, 26 cases pour les couleurs 0, 1, 2, 3 (chaque ligne de 10 cases contient les couleurs dans des proportions 3,3,2,2 qui se décalent de ligne en ligne ; le total s’obtient en sommant les dix lignes). Les effectifs ne sont pas égaux : impossible.</p></details></div><div class="ex"><p>On pave un damier 6 × 6 par 18 dominos. Montrer qu’il existe une « faille » : une des 10 lignes intérieures du quadrillage (5 horizontales, 5 verticales) qui ne coupe aucun domino.</p><details><summary>Voir la solution</summary><p>Supposons qu’aucune ligne intérieure ne soit libre. Considérons une ligne horizontale séparant <i>k</i> rangées du haut (6<i>k</i> cases) du reste. Les dominos entièrement au-dessus couvrent un nombre pair de cases ; les autres cases du haut sont couvertes par des dominos qui traversent la ligne, chacun couvrant une case du haut. Comme 6<i>k</i> est pair, le nombre de dominos traversant la ligne est pair, donc ≥ 2 (il est ≥ 1 par hypothèse). Il en va de même pour les 5 lignes verticales. Au total il y a au moins 10 × 2 = 20 traversées. Or chaque domino traverse exactement une ligne intérieure, et il n’y a que 18 dominos : 20 ≤ 18, absurde. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le théorème de Thalès · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/talesa.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Le théorème de Thalès</p>
+<h1>Le théorème de Thalès</h1><p><span class="tag">Niveau</span>Intermédiaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Dans le triangle ABC, M est sur [AB] et N sur [AC]. Déplacez-les avec les curseurs.</p><p>La droite (MN) est parallèle à (BC) quand les positions de M et N sont égales. Lisez les trois rapports sous la figure.</p><div class="lab" data-lab="mg-thales"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand (MN) est parallèle à (BC), qu’y a-t-il d’égal ?</li><li>Quand elle ne l’est pas, les trois rapports sont-ils encore égaux ?</li><li>Si AM/AB = AN/AC, les droites (MN) et (BC) sont-elles toujours parallèles ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans le triangle ABC, M est sur [AB] et N sur [AC]. Si (MN) ∥ (BC), alors AM/AB = AN/AC = MN/BC.</p></div><p><b>Preuve.</b> Les triangles MNB et MNC ont la même base [MN] et la même hauteur (car (MN) ∥ (BC)) : leurs aires sont égales. Donc aire(ABN) = aire(AMN) + aire(MNB) = aire(AMN) + aire(MNC) = aire(ACM).</p><p>Les triangles AMN et ABN ont la même hauteur issue de N, donc aire(AMN)/aire(ABN) = AM/AB. De même aire(AMN)/aire(ACM) = AN/AC. Comme aire(ABN) = aire(ACM), on obtient AM/AB = AN/AC.</p><p>Pour le troisième rapport, menons par N la parallèle à (AB) ; elle coupe [BC] en P. MNPB est un parallélogramme, donc MN = BP. Le résultat précédent, appliqué au triangle CAB et à la parallèle (NP) à (AB), donne CP/CB = CN/CA. Alors BP/BC = 1 − CP/CB = 1 − CN/CA = AN/AC. Donc MN/BC = AN/AC.</p><div class="thm"><p><b>Réciproque.</b> Si AM/AB = AN/AC (M sur [AB], N sur [AC]), alors (MN) ∥ (BC).</p></div><p><b>Remarque.</b> C’est la méthode pour montrer que deux droites sont parallèles. Si les rapports diffèrent, elles ne le sont pas.</p><p><b>Exemple.</b> Un bâton de 1,5 m projette une ombre de 2 m ; au même moment, un arbre projette une ombre de 12 m. Le bâton et l’arbre sont verticaux, donc parallèles : 1,5/<i>H</i> = 2/12, d’où <i>H</i> = 1,5 × 12/2 = 9 m.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>AM = 3, AB = 8, AC = 12 et (MN) ∥ (BC). Trouvez AN. Si BC = 10, trouvez MN.</p><details><summary>Voir la solution</summary><p>AN = 12 × 3/8 = 4,5. MN = 10 × 3/8 = 3,75.</p></details></div><div class="ex"><p>AM = 2, AB = 6, AN = 3, AC = 9. (MN) et (BC) sont-elles parallèles ?</p><details><summary>Voir la solution</summary><p>2/6 = 1/3 et 3/9 = 1/3 : égaux, donc parallèles d’après la réciproque.</p></details></div><div class="ex"><p>AM = 2, AB = 5, AN = 3, AC = 6. (MN) et (BC) sont-elles parallèles ?</p><details><summary>Voir la solution</summary><p>2/5 = 0,4 ≠ 0,5 = 3/6 : elles ne sont pas parallèles.</p></details></div><div class="ex"><p>Un bâton vertical de 2 m a une ombre de 3 m. Au même moment, l’ombre d’un immeuble est de 27 m. Quelle est sa hauteur ?</p><details><summary>Voir la solution</summary><p>2/<i>H</i> = 3/27 ⇒ <i>H</i> = 2 × 27/3 = 18 m.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

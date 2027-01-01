@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inégalité arithmético-géométrique · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/inegalite-am-gm.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Inégalité arithmético-géométrique</p>
+<h1>Inégalité arithmético-géométrique</h1><p><span class="tag">Niveau</span>Algèbre · inégalités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le segment horizontal est coupé en deux morceaux de longueurs <i>a</i> (bleu) et <i>b</i> (orange) ; le demi-cercle a pour diamètre <i>a</i> + <i>b</i>. Le segment vert est perpendiculaire au diamètre à la jonction des deux morceaux, jusqu’au demi-cercle ; le pointillé rouge est un rayon. Faites varier <i>a</i> et <i>b</i>. Comparez les longueurs vertes et rouges. Quand sont-elles égales ?</p><div class="lab" data-lab="adv-amgm"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Lequel est le plus grand : le segment vert (√(<i>ab</i>)) ou le rayon (<i>a</i> + <i>b</i>)/2 ?</li><li>Dans quel cas sont-ils égaux ?</li><li>Que devient l’écart quand <i>a</i> et <i>b</i> sont très différents ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème (IAG, deux variables).</b> Pour <i>a</i>, <i>b</i> ≥ 0 : (<i>a</i> + <i>b</i>)/2 ≥ √(<i>ab</i>), avec égalité si et seulement si <i>a</i> = <i>b</i>.</p></div>
+<p><b>Preuve algébrique.</b> (√<i>a</i> − √<i>b</i>)² ≥ 0, soit <i>a</i> − 2√(<i>ab</i>) + <i>b</i> ≥ 0. L’égalité a lieu si et seulement si √<i>a</i> = √<i>b</i>. ∎</p>
+<p><b>Preuve géométrique.</b> Dans un demi-cercle de diamètre [<i>AB</i>] avec <i>AB</i> = <i>a</i> + <i>b</i>, soit <i>D</i> ∈ [<i>AB</i>] avec <i>AD</i> = <i>a</i>, <i>DB</i> = <i>b</i>, et <i>C</i> le point du demi-cercle sur la perpendiculaire en <i>D</i>. Le triangle <i>ACB</i> est rectangle en <i>C</i> (Thalès) et <i>CD</i> est sa hauteur : <i>CD</i>² = <i>AD</i> · <i>DB</i> = <i>ab</i>. Comme <i>CD</i> est au plus égale au rayon (<i>a</i> + <i>b</i>)/2, on retrouve l’inégalité. ∎</p>
+<div class="thm"><p><b>Théorème (trois variables).</b> Pour <i>a</i>, <i>b</i>, <i>c</i> ≥ 0 : (<i>a</i> + <i>b</i> + <i>c</i>)/3 ≥ ∛(<i>abc</i>), avec égalité ssi <i>a</i> = <i>b</i> = <i>c</i>.</p></div>
+<p><b>Preuve.</b> Pour <i>x</i>, <i>y</i>, <i>z</i> ≥ 0 on a l’identité <i>x</i>³ + <i>y</i>³ + <i>z</i>³ − 3<i>xyz</i> = (<i>x</i> + <i>y</i> + <i>z</i>)(<i>x</i>² + <i>y</i>² + <i>z</i>² − <i>xy</i> − <i>yz</i> − <i>zx</i>) = ½(<i>x</i> + <i>y</i> + <i>z</i>)[(<i>x</i> − <i>y</i>)² + (<i>y</i> − <i>z</i>)² + (<i>z</i> − <i>x</i>)²] ≥ 0. Avec <i>x</i> = ∛<i>a</i>, <i>y</i> = ∛<i>b</i>, <i>z</i> = ∛<i>c</i> : <i>a</i> + <i>b</i> + <i>c</i> ≥ 3∛(<i>abc</i>). L’égalité exige <i>x</i> = <i>y</i> = <i>z</i> (ou <i>x</i> + <i>y</i> + <i>z</i> = 0, c’est-à-dire tous nuls). ∎</p>
+<p><b>Conséquence utile.</b> À somme fixée, le produit est maximal quand les termes sont égaux ; à produit fixé, la somme est minimale quand ils sont égaux.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Montrer que pour <i>a</i> &gt; 0, <i>a</i> + 1/<i>a</i> ≥ 2. Quand y a-t-il égalité ?</p><details><summary>Voir la solution</summary><p>IAG pour <i>a</i> et 1/<i>a</i> : (<i>a</i> + 1/<i>a</i>)/2 ≥ √(<i>a</i> · 1/<i>a</i>) = 1. Égalité ssi <i>a</i> = 1/<i>a</i>, soit <i>a</i> = 1.</p></details></div><div class="ex"><p>Parmi les rectangles de périmètre 20, lequel a la plus grande aire ?</p><details><summary>Voir la solution</summary><p>Côtés <i>a</i>, <i>b</i> avec <i>a</i> + <i>b</i> = 10. Aire <i>ab</i> ≤ ((<i>a</i> + <i>b</i>)/2)² = 25 (IAG élevée au carré), avec égalité ssi <i>a</i> = <i>b</i> = 5 : le carré de côté 5, d’aire 25.</p></details></div><div class="ex"><p>Montrer que pour <i>a</i>, <i>b</i>, <i>c</i> &gt; 0, (<i>a</i> + <i>b</i> + <i>c</i>)(1/<i>a</i> + 1/<i>b</i> + 1/<i>c</i>) ≥ 9.</p><details><summary>Voir la solution</summary><p>IAG à trois variables : <i>a</i> + <i>b</i> + <i>c</i> ≥ 3∛(<i>abc</i>) et 1/<i>a</i> + 1/<i>b</i> + 1/<i>c</i> ≥ 3/∛(<i>abc</i>). Tout est positif, on multiplie : le produit est ≥ 9. ∎</p></details></div><div class="ex"><p>Pour <i>a</i>, <i>b</i>, <i>c</i> &gt; 0, montrer que <i>a</i>/<i>b</i> + <i>b</i>/<i>c</i> + <i>c</i>/<i>a</i> ≥ 3 et que <i>a</i>² + <i>b</i>² + <i>c</i>² ≥ <i>ab</i> + <i>bc</i> + <i>ca</i>.</p><details><summary>Voir la solution</summary><p>Les trois fractions ont pour produit (<i>a</i>/<i>b</i>)(<i>b</i>/<i>c</i>)(<i>c</i>/<i>a</i>) = 1 ; IAG : leur somme est ≥ 3∛1 = 3. Pour la seconde : ½[(<i>a</i> − <i>b</i>)² + (<i>b</i> − <i>c</i>)² + (<i>c</i> − <i>a</i>)²] = <i>a</i>² + <i>b</i>² + <i>c</i>² − <i>ab</i> − <i>bc</i> − <i>ca</i> ≥ 0. ∎</p></details></div><div class="ex"><p>Trouver le minimum de <i>x</i>² + 16/<i>x</i> pour <i>x</i> &gt; 0.</p><details><summary>Voir la solution</summary><p>Coupons 16/<i>x</i> en deux parts égales : <i>x</i>² + 8/<i>x</i> + 8/<i>x</i> ≥ 3∛(<i>x</i>² · 8/<i>x</i> · 8/<i>x</i>) = 3∛64 = 12, car le produit des trois termes est constant (64). Égalité quand <i>x</i>² = 8/<i>x</i>, soit <i>x</i>³ = 8, <i>x</i> = 2 : 4 + 8 = 12 ✓. Le minimum est 12, atteint en <i>x</i> = 2.</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

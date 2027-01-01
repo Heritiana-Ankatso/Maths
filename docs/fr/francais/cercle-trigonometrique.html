@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercle trigonométrique : cosinus et sinus · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Cercle trigonométrique : cosinus et sinus</p>
+<h1>Cercle trigonométrique : cosinus et sinus</h1><p><span class="tag">Niveau</span>Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le point <i>M</i> parcourt le cercle de rayon 1. Faites-le tourner avec le curseur ou en le déplaçant. Le trait orange est l’abscisse de <i>M</i>, le trait vert son ordonnée. Lisez l’angle en degrés et en radians, ainsi que <i>cos</i> et <i>sin</i>.</p><div class="lab" data-lab="fr-cercle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que valent cos et sin pour 0°, 90°, 180°, 270° ? Et pour 30° ?</li><li>Que vaut toujours cos² + sin² ? Pourquoi ?</li><li>Comparez les valeurs pour 30° et 150°, puis pour 30° et 210°, puis pour 30° et 330° : quelles symétries observez-vous ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Radian.</b> Un angle de 1 radian intercepte sur le cercle de rayon 1 un arc de longueur 1. Le tour complet (360°) mesure 2π rad, donc 180° = π rad et <i>x</i> degrés = <i>x</i>π/180 rad.</p></div>
+<div class="thm"><p><b>Définition.</b> Si <i>M</i> est le point du cercle trigonométrique (centre <i>O</i>, rayon 1) repéré par l’angle θ à partir de l’axe des abscisses, cos θ est l’abscisse de <i>M</i> et sin θ son ordonnée. Pour θ aigu, on retrouve les définitions du triangle rectangle (hypoténuse <i>OM</i> = 1).</p></div>
+<div class="thm"><p><b>Théorème.</b> Pour tout θ : (1) cos² θ + sin² θ = 1, −1 ≤ cos θ ≤ 1, −1 ≤ sin θ ≤ 1. (2) cos(−θ) = cos θ et sin(−θ) = −sin θ. (3) cos(π − θ) = −cos θ et sin(π − θ) = sin θ. (4) cos(π + θ) = −cos θ et sin(π + θ) = −sin θ. (5) cos(θ + 2π) = cos θ et sin(θ + 2π) = sin θ.</p></div>
+<p><b>Preuve.</b> (1) <i>M</i>(cos θ ; sin θ) est à distance 1 de <i>O</i> : par Pythagore (ou la formule de distance), cos² θ + sin² θ = 1 ; chaque carré est ≤ 1, d’où les encadrements. (2) Le point d’angle −θ est le symétrique de <i>M</i> par rapport à l’axe des abscisses : même abscisse, ordonnée opposée. (3) Le point d’angle π − θ est le symétrique de <i>M</i> par rapport à l’axe des ordonnées : abscisse opposée, même ordonnée. (4) Le point d’angle π + θ est le symétrique de <i>M</i> par rapport à <i>O</i> : les deux coordonnées changent de signe. (5) Un tour complet ramène au même point. ∎</p>
+<p><b>Valeurs à connaître</b> (d’après le triangle rectangle) :</p><table><tr><th>θ</th><th>0</th><th>π/6</th><th>π/4</th><th>π/3</th><th>π/2</th></tr><tr><th>cos θ</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td></tr><tr><th>sin θ</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td></tr></table></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Convertir 150° en radians et 2π/3 rad en degrés.</p><details><summary>Voir la solution</summary><p>150 × π/180 = 5π/6 rad. (2π/3) × 180/π = <b>120°</b>. Donc 150° = <b>5π/6</b>.</p></details></div><div class="ex"><p>Donner cos(5π/6) et sin(5π/6).</p><details><summary>Voir la solution</summary><p>5π/6 = π − π/6. Par (3) : cos(5π/6) = −cos(π/6) = <b>−√3/2</b> et sin(5π/6) = sin(π/6) = <b>1/2</b>.</p></details></div><div class="ex"><p>On sait que cos <i>x</i> = −3/5 avec <i>x</i> ∈ [π/2 ; π]. Calculer sin <i>x</i>.</p><details><summary>Voir la solution</summary><p>sin² <i>x</i> = 1 − 9/25 = 16/25. Sur [π/2 ; π], <i>M</i> est au-dessus de l’axe des abscisses, donc sin <i>x</i> ≥ 0 : sin <i>x</i> = <b>4/5</b>.</p></details></div><div class="ex"><p>Résoudre cos <i>x</i> = 1/2 dans [0 ; 2π].</p><details><summary>Voir la solution</summary><p>cos(π/3) = 1/2. Le symétrique par rapport à l’axe des abscisses donne cos(−π/3) = 1/2, soit 2π − π/3 = 5π/3. Solutions : <b>π/3 et 5π/3</b>.</p></details></div><div class="ex"><p>Simplifier cos(π − <i>x</i>) + cos(π + <i>x</i>).</p><details><summary>Voir la solution</summary><p>cos(π − <i>x</i>) = −cos <i>x</i> et cos(π + <i>x</i>) = −cos <i>x</i>. Somme : <b>−2 cos <i>x</i></b>.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

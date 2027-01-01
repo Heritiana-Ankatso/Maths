@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistika : salan’isa, median, mode · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/statistika.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Fandaharam-pianarana malagasy</a> › Statistika : salan’isa, median, mode</p>
+<h1>Statistika : salan’isa, median, mode</h1><p><span class="tag">Haavo</span>Fototra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Ny teboka dia naotin’ny mpianatra fito amin’ny 20. Ny naotiny farany dia azonao ovaina amin’ny slider. Ny tsipika maitso dia ny salan’isa ; ny tsipika orange dia ny median.</p><div class="lab" data-lab="mg-stats"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Raha atao 0 ny naotiny farany, inona no miova : ny salan’isa, ny median, ny mode ?</li><li>Iza amin’ireo telo ireo no miova betsaka indrindra rehefa misy naoty tsy mahazatra ?</li><li>Rehefa mitovy amin’ny salan’isa ny naotiny farany, inona no mitranga amin’ny salan’isa ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><p>Ho an’ny angona <i>x</i><sub>1</sub>, …, <i>x</i><sub><i>n</i></sub> :</p><ul><li><b>Salan’isa</b> <i>m</i> = (<i>x</i><sub>1</sub> + … + <i>x</i><sub><i>n</i></sub>)/<i>n</i>.</li><li><b>Median</b> : ny sanda afovoany rehefa voalahatra araka ny lehibe ny angona (raha <i>n</i> tsy tambiny), na ny salan’ny roa afovoany (raha <i>n</i> tambiny).</li><li><b>Mode</b> : ny sanda miseho matetika indrindra.</li><li><b>Elanelana</b> : ny lehibe indrindra − ny kely indrindra.</li></ul><div class="thm"><p><b>Teorema 1.</b> Ny fitambaran’ny fahasamihafana amin’ny salan’isa dia 0 : (<i>x</i><sub>1</sub> − <i>m</i>) + … + (<i>x</i><sub><i>n</i></sub> − <i>m</i>) = 0.</p></div><p><b>Porofo.</b> Ny fitambarana = (<i>x</i><sub>1</sub> + … + <i>x</i><sub><i>n</i></sub>) − <i>n</i>·<i>m</i> = <i>n</i>·<i>m</i> − <i>n</i>·<i>m</i> = 0.</p><div class="thm"><p><b>Teorema 2.</b> Raha ampiana sanda vaovao <i>y</i> ny angona <i>n</i>, ny salan’isa vaovao dia (<i>n</i>·<i>m</i> + <i>y</i>)/(<i>n</i> + 1). Raha mitombo <i>d</i> ny sanda iray, dia mitombo <i>d</i>/<i>n</i> ny salan’isa.</p></div><p><b>Porofo.</b> Ny fitambaran’ny angona taloha dia <i>n</i>·<i>m</i>. Ny fitambarana vaovao dia <i>n</i>·<i>m</i> + <i>y</i>, zaraina amin’ny <i>n</i> + 1. Raha mitombo <i>d</i> ny sanda iray, mitombo <i>d</i> ny fitambarana, ary ny salan’isa vaovao dia (<i>n</i>·<i>m</i> + <i>d</i>)/<i>n</i> = <i>m</i> + <i>d</i>/<i>n</i>.</p><p><b>Ohatra.</b> Naoty : 8, 9, 10, 12, 12, 14, 15. Fitambarana = 80, <i>n</i> = 7, ka salan’isa = 80/7 ≈ 11,43. Median = 12 (faha-4). Mode = 12. Elanelana = 15 − 8 = 7.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Vidin’ny 1 kg vary nandritra ny andro 5 : 2 400, 2 500, 2 400, 2 600, 2 600 Ar. Kajio ny salan’isa, ny median ary ny mode.</p><details><summary>Jereo ny vahaolana</summary><p>Fitambarana = 12 500, salan’isa = 12 500/5 = 2 500 Ar. Voalahatra : 2 400, 2 400, 2 500, 2 600, 2 600, ka median = 2 500 Ar. Mode : 2 400 sy 2 600 (roa, miseho indroa avy).</p></details></div><div class="ex"><p>Ao amin’ny kilasy, 2 mpianatra no nahazo 8, 3 nahazo 10, ary 5 nahazo 12. Inona ny salan’isa ?</p><details><summary>Jereo ny vahaolana</summary><p>(2×8 + 3×10 + 5×12)/10 = (16 + 30 + 60)/10 = 106/10 = 10,6.</p></details></div><div class="ex"><p>Ny salan’isan’ny naoty 5 dia 12. Tadiavo ny naoty fahenina mba ho 13 ny salan’isa vaovao.</p><details><summary>Jereo ny vahaolana</summary><p>Fitambarana taloha = 5 × 12 = 60. Fitambarana vaovao = 6 × 13 = 78. Naoty fahenina = 78 − 60 = 18.</p></details></div><div class="ex"><p>Vidin’ny mofo 5 toerana : 200, 200, 250, 300, 1 250 Ar. Iza no mety kokoa : ny salan’isa na ny median ? Fa maninona ?</p><details><summary>Jereo ny vahaolana</summary><p>Salan’isa = 2 200/5 = 440 Ar. Median = 250 Ar. Ny vidy 1 250 Ar dia tsy mahazatra ary misintona ny salan’isa ho any ambony. Ny median (250 Ar) dia manondro tsara kokoa ny vidiny mahazatra.</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p><p>Manaraka ny fomba fanaovan’ny lalana ireo lesona fa mbola tsy nampitahaina tsirairay amin’ny fandaharam-pianarana ofisialy.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

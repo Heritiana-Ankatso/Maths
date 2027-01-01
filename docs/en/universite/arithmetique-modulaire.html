@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modular arithmetic · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/arithmetique-modulaire.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › Modular arithmetic</p>
+<h1>Modular arithmetic</h1><p><span class="tag">Level</span>Algebra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The points 0, 1, …, <i>n</i> − 1 sit on a clock. Each segment joins <i>k</i> to <i>a</i>·<i>k</i> mod <i>n</i>. Fix <i>n</i> = 12 and vary <i>a</i> from 1 to 11: when is the number of distinct values read under the figure equal to <i>n</i> (every point is reached)? Do the same with <i>n</i> = 7, then <i>n</i> = 15. Read the gcd and the number of distinct values.</p><div class="lab" data-lab="adv-modclock"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Under what condition on <i>a</i> and <i>n</i> is every point reached exactly once?</li><li>In that case the readout gives an “inverse” <i>a</i><sup>−1</sup>: how could you find it on the figure?</li><li>For <i>n</i> prime, which <i>a</i> are invertible?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p><i>a</i> ≡ <i>b</i> (mod <i>n</i>) means <i>n</i> divides <i>a</i> − <i>b</i>.</p>
+<div class="thm"><p><b>Proposition 1.</b> If <i>a</i> ≡ <i>a′</i> and <i>b</i> ≡ <i>b′</i> (mod <i>n</i>) then <i>a</i> + <i>b</i> ≡ <i>a′</i> + <i>b′</i> and <i>ab</i> ≡ <i>a′b′</i>. So we may compute with remainders.</p></div>
+<p><b>Proof.</b> <i>a</i> = <i>a′</i> + <i>nk</i>, <i>b</i> = <i>b′</i> + <i>nl</i>. Then <i>a</i> + <i>b</i> = <i>a′</i> + <i>b′</i> + <i>n</i>(<i>k</i> + <i>l</i>) and <i>ab</i> = <i>a′b′</i> + <i>n</i>(<i>a′l</i> + <i>b′k</i> + <i>nkl</i>). ∎</p>
+<div class="thm"><p><b>Theorem 2 (modular inverse).</b> There is <i>x</i> with <i>ax</i> ≡ 1 (mod <i>n</i>) if and only if gcd(<i>a</i>, <i>n</i>) = 1. In that case <i>k</i> ↦ <i>ak</i> mod <i>n</i> is a permutation of {0, …, <i>n</i> − 1}; otherwise it takes exactly <i>n</i>/gcd(<i>a</i>, <i>n</i>) values.</p></div>
+<p><b>Proof.</b> (⇒) If <i>ax</i> − 1 = <i>ny</i>, any common divisor of <i>a</i> and <i>n</i> divides 1. (⇐) <i>Bézout</i>: let <i>d</i> be the smallest positive integer of the form <i>au</i> + <i>nv</i>. Euclidean division: <i>a</i> = <i>qd</i> + <i>r</i> with 0 ≤ <i>r</i> &lt; <i>d</i>; <i>r</i> = <i>a</i> − <i>q</i>(<i>au</i> + <i>nv</i>) has the same form, so <i>r</i> = 0 by minimality and <i>d</i> divides <i>a</i>; likewise <i>d</i> divides <i>n</i>. If the gcd is 1 then <i>d</i> = 1, i.e. <i>au</i> + <i>nv</i> = 1, and <i>x</i> = <i>u</i> works. For the permutation: if <i>ak</i> ≡ <i>ak′</i> with <i>a</i> invertible, multiplying by <i>a</i><sup>−1</sup> gives <i>k</i> ≡ <i>k′</i>: the map is injective on a finite set, hence bijective. The non-invertible case (<i>g</i> = gcd &gt; 1): <i>ak</i> mod <i>n</i> is always a multiple of <i>g</i>, and its values are those of ((<i>a</i>/<i>g</i>)<i>k</i>) mod (<i>n</i>/<i>g</i>) times <i>g</i>, i.e. <i>n</i>/<i>g</i> distinct values (as <i>a</i>/<i>g</i> is coprime to <i>n</i>/<i>g</i>). ∎</p>
+<div class="thm"><p><b>Fermat’s little theorem.</b> If <i>p</i> is prime and <i>p</i> ∤ <i>a</i> then <i>a</i><sup><i>p</i>−1</sup> ≡ 1 (mod <i>p</i>).</p></div>
+<p><b>Proof.</b> By Theorem 2 (gcd(<i>a</i>, <i>p</i>) = 1), <i>k</i> ↦ <i>ak</i> is a permutation of {1, …, <i>p</i> − 1} modulo <i>p</i> (it sends 0 to 0 and is bijective on the rest). Hence (<i>a</i>·1)(<i>a</i>·2)…(<i>a</i>(<i>p</i> − 1)) ≡ 1·2…(<i>p</i> − 1), i.e. <i>a</i><sup><i>p</i>−1</sup>(<i>p</i> − 1)! ≡ (<i>p</i> − 1)!. Since (<i>p</i> − 1)! shares no factor with <i>p</i>, it is invertible modulo <i>p</i> and we can cancel. ∎ This is exactly what the figure shows: for <i>n</i> prime every <i>a</i> ≠ 0 shuffles the points without losing any.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Compute 7<sup>100</sup> mod 5.</p><details><summary>Show the solution</summary><p>7 ≡ 2 (mod 5) and 2<sup>4</sup> = 16 ≡ 1. Since 100 = 4 × 25, 7<sup>100</sup> ≡ (2<sup>4</sup>)<sup>25</sup> ≡ 1 (mod 5).</p></details></div><div class="ex"><p>Solve 7<i>x</i> ≡ 3 (mod 15).</p><details><summary>Show the solution</summary><p>gcd(7, 15) = 1. 7 × 13 = 91 = 6 × 15 + 1, so 7<sup>−1</sup> ≡ 13. <i>x</i> ≡ 13 × 3 = 39 ≡ 9 (mod 15). Check: 7 × 9 = 63 = 4 × 15 + 3 ✓.</p></details></div><div class="ex"><p>Show that 6<i>x</i> ≡ 4 (mod 9) has no solution.</p><details><summary>Show the solution</summary><p>If 6<i>x</i> − 4 = 9<i>y</i> then 3 divides 6<i>x</i> − 9<i>y</i> = 4: absurd. (gcd(6, 9) = 3 does not divide 4.)</p></details></div><div class="ex"><p>What is the last digit of 3<sup>2027</sup>?</p><details><summary>Show the solution</summary><p>Modulo 10: 3<sup>4</sup> = 81 ≡ 1. 2027 = 4 × 506 + 3, so 3<sup>2027</sup> ≡ 3<sup>3</sup> = 27 ≡ 7. The last digit is 7.</p></details></div><div class="ex"><p>Show that 30 divides <i>n</i><sup>5</sup> − <i>n</i> for every integer <i>n</i>.</p><details><summary>Show the solution</summary><p>30 = 2 × 3 × 5, distinct primes: it suffices to prove divisibility by each. Mod 2: <i>n</i><sup>5</sup> ≡ <i>n</i> (test <i>n</i> = 0, 1). Mod 5: Fermat gives <i>n</i><sup>5</sup> ≡ <i>n</i> (if 5 | <i>n</i> both sides are 0; otherwise <i>n</i><sup>4</sup> ≡ 1). Mod 3: <i>n</i><sup>3</sup> ≡ <i>n</i> (same argument), so <i>n</i><sup>5</sup> = <i>n</i><sup>3</sup><i>n</i><sup>2</sup> ≡ <i>n</i>·<i>n</i><sup>2</sup> = <i>n</i><sup>3</sup> ≡ <i>n</i>. The three primes divide <i>n</i><sup>5</sup> − <i>n</i>, hence so does their product 30. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

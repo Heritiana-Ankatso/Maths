@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circles in the coordinate plane · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Circles in the coordinate plane</p>
+<h1>Circles in the coordinate plane</h1><p><span class="tag">Level</span>Geometry and Trigonometry</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Change the centre (<i>h</i>, <i>k</i>) and the radius <i>r</i>. The readout gives the equation of the circle. Then use the line sliders and see when the line touches the circle.</p><div class="lab" data-lab="intl-circle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How do <i>h</i>, <i>k</i> and <i>r</i> appear in the equation? Watch the signs!</li><li>What is the radius if the equation says = 25?</li><li>For a tangent line, how is the distance from the centre related to <i>r</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p>The circle with centre (<i>h</i>, <i>k</i>) and radius <i>r</i> is (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² = <i>r</i>². A point is inside the circle if (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² &lt; <i>r</i>², on it if equal, outside if greater.</p></div>
+<p><b>Why.</b> By the Pythagorean (distance) formula, the distance from (<i>x</i>, <i>y</i>) to the centre is √((<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)²). The point is on the circle exactly when this equals <i>r</i>; squaring gives the equation. <b>Completing the square</b> turns <i>x</i>² + <i>y</i>² + <i>Dx</i> + <i>Ey</i> + <i>F</i> = 0 into this form: add (<i>D</i>/2)² and (<i>E</i>/2)² to both sides.</p>
+<p><b>Tangent line.</b> A line is tangent when it meets the circle at exactly one point; the radius to that point is perpendicular to the line. Substituting the line into the circle’s equation gives a quadratic; the tangent case has discriminant 0.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> The equation <i>x</i>² + <i>y</i>² − 4<i>x</i> + 6<i>y</i> − 12 = 0 defines a circle in the <i>xy</i>-plane. What are the centre and the radius?</p><details><summary>Show the solution</summary><p>Group and complete the squares: (<i>x</i>² − 4<i>x</i> + 4) + (<i>y</i>² + 6<i>y</i> + 9) = 12 + 4 + 9 = 25. So (<i>x</i> − 2)² + (<i>y</i> + 3)² = 25: centre <b>(2, −3)</b>, radius <b>5</b>.</p></details></div><div class="ex"><p><b>2.</b> A circle has centre (−2, 5) and passes through the point (1, 9). Which equation represents the circle?<br>A) (<i>x</i> + 2)² + (<i>y</i> − 5)² = 5 &nbsp; B) (<i>x</i> − 2)² + (<i>y</i> + 5)² = 25 &nbsp; C) (<i>x</i> + 2)² + (<i>y</i> − 5)² = 25 &nbsp; D) (<i>x</i> − 1)² + (<i>y</i> − 9)² = 25</p><details><summary>Show the solution</summary><p>The radius is the distance from the centre to (1, 9): √((1 + 2)² + (9 − 5)²) = √(9 + 16) = 5, so <i>r</i>² = 25. With centre (−2, 5): (<i>x</i> + 2)² + (<i>y</i> − 5)² = 25. <b>Choice C.</b></p></details></div><div class="ex"><p><b>3.</b> The line <i>y</i> = <i>x</i> + <i>k</i>, with <i>k</i> &gt; 0, is tangent to the circle <i>x</i>² + <i>y</i>² = 18. What is <i>k</i>?</p><details><summary>Show the solution</summary><p>Substitute: <i>x</i>² + (<i>x</i> + <i>k</i>)² = 18 ⇒ 2<i>x</i>² + 2<i>kx</i> + <i>k</i>² − 18 = 0. Tangent means discriminant 0: 4<i>k</i>² − 8(<i>k</i>² − 18) = 144 − 4<i>k</i>² = 0 ⇒ <i>k</i>² = 36 ⇒ <b><i>k</i> = 6</b>. (Check with distance: |<i>k</i>|/√2 = √18 = 3√2 ⇒ <i>k</i> = 6 ✓.)</p></details></div><div class="ex"><p><b>4.</b> Is the point (4, −1) inside, on, or outside the circle (<i>x</i> − 1)² + (<i>y</i> + 5)² = 30?</p><details><summary>Show the solution</summary><p>(4 − 1)² + (−1 + 5)² = 9 + 16 = 25, which is less than 30. So the point is <b>inside</b> the circle.</p></details></div><div class="ex"><p><b>5.</b> A circle has equation <i>x</i>² + <i>y</i>² + 10<i>x</i> − 2<i>y</i> + 10 = 0. What is its area, in terms of π?</p><details><summary>Show the solution</summary><p>Complete the squares: (<i>x</i>² + 10<i>x</i> + 25) + (<i>y</i>² − 2<i>y</i> + 1) = −10 + 25 + 1 = 16. So <i>r</i>² = 16 and <i>r</i> = 4. Area = π<i>r</i>² = <b>16π</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
