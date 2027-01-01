@@ -341,3 +341,6 @@ details p:first-of-type{margin-top:.3rem}
 .extra ul,.extra ol{padding-left:1.3rem}
 .readout .ro.long{white-space:normal;flex-basis:100%}
 p:has(.delimsizing),li:has(.delimsizing){line-height:2.5}
+/* tall delimiters + stacked fractions in running text: keep neighbours apart */
+p:has(.delimsizing.size1),li:has(.delimsizing.size1){line-height:2.7}
+.katex .mfrac{margin-top:.08em;margin-bottom:.08em}
