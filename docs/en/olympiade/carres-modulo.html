@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Squares and congruences: what a square cannot be · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/carres-modulo.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › Squares and congruences: what a square cannot be</p>
+<h1>Squares and congruences: what a square cannot be</h1><p><span class="tag">Level</span>Number theory</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>With the slider choose the modulus <i>m</i> = 3, 4, 5, 8, 10, 9. Green cells are the remainders a perfect square can have modulo <i>m</i>. How many are there? Which remainders are forbidden?</p><div class="lab" data-lab="adv-residues"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Modulo 4, which remainders can a square have? Modulo 8? Modulo 10 (last digit)?</li><li>If <i>x</i>² + <i>y</i>² must be congruent to 3 modulo 4, is that possible?</li><li>How can a list of forbidden squares show that an equation has no integer solution?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Proposition.</b> For every integer <i>x</i>: <i>x</i>² ≡ 0 or 1 (mod 4); <i>x</i>² ≡ 0 or 1 (mod 3); <i>x</i>² ≡ 0, 1 or 4 (mod 8); and if <i>x</i> is odd, <i>x</i>² ≡ 1 (mod 8).</p></div>
+<p><b>Proof.</b> If <i>x</i> = 2<i>q</i>, <i>x</i>² = 4<i>q</i>² ≡ 0; if <i>x</i> = 2<i>q</i> + 1, <i>x</i>² = 4<i>q</i>(<i>q</i> + 1) + 1 ≡ 1 (mod 4), and even (mod 8) since <i>q</i>(<i>q</i> + 1) is even. Modulo 3, <i>x</i> = 3<i>q</i> + <i>r</i> with <i>r</i> ∈ {0, 1, 2} gives <i>x</i>² ≡ <i>r</i>² ∈ {0, 1, 4} ≡ {0, 1, 1}. Modulo 8 it suffices to compute the squares of 0, …, 7: 0, 1, 4, 1, 0, 1, 4, 1. ∎</p>
+<div class="thm"><p><b>Theorem.</b> An integer <i>n</i> ≡ 3 (mod 4) is not a sum of two squares.</p></div>
+<p><b>Proof.</b> Modulo 4, <i>x</i>² + <i>y</i>² ∈ {0 + 0, 0 + 1, 1 + 0, 1 + 1} = {0, 1, 2}. Never 3. ∎</p>
+<p><b>Method.</b> To show a Diophantine equation has no solution: choose a modulus <i>m</i>, list the possible values of each side modulo <i>m</i>, observe that they never meet. The choice of <i>m</i> (often 3, 4, 5, 7, 8, 9) is guided by tables like the one in the figure.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Show that 2027 is not a sum of two squares.</p><details><summary>Show the solution</summary><p>2027 = 4·506 + 3 ≡ 3 (mod 4), so by the theorem it is not a sum of two squares.</p></details></div><div class="ex"><p>Show that a perfect square never ends in 2, 3, 7 or 8.</p><details><summary>Show the solution</summary><p>The last digit of <i>x</i>² is the remainder of <i>x</i>² modulo 10, which depends only on the remainder of <i>x</i>: the squares of 0, …, 9 are 0, 1, 4, 9, 16, 25, 36, 49, 64, 81, with remainders 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. The set of possible remainders is {0, 1, 4, 5, 6, 9}.</p></details></div><div class="ex"><p>Show that the sequence 11, 111, 1111, … contains no perfect square.</p><details><summary>Show the solution</summary><p>Such a number (at least two digits) is 100<i>a</i> + 11 for an integer <i>a</i>; since 100 is divisible by 4 it is ≡ 11 ≡ 3 (mod 4). But a square is ≡ 0 or 1 (mod 4). ∎</p></details></div><div class="ex"><p>Find all integers <i>x</i>, <i>y</i>, <i>z</i> with <i>x</i>² + <i>y</i>² = 3<i>z</i>².</p><details><summary>Show the solution</summary><p>The only solution is (0, 0, 0). Suppose a non-zero solution exists and take one with |<i>z</i>| minimal. Modulo 3, <i>x</i>² + <i>y</i>² ≡ 0; squares are 0 or 1 modulo 3, so the sum is 0 only if <i>x</i>² ≡ <i>y</i>² ≡ 0, hence 3 | <i>x</i> and 3 | <i>y</i>. Write <i>x</i> = 3<i>x′</i>, <i>y</i> = 3<i>y′</i>: 9(<i>x′</i>² + <i>y′</i>²) = 3<i>z</i>², i.e. 3(<i>x′</i>² + <i>y′</i>²) = <i>z</i>², so 3 | <i>z</i>² and 3 | <i>z</i> (if <i>z</i> = 3<i>z′</i> then <i>x′</i>² + <i>y′</i>² = 3<i>z′</i>²). This gives a solution (<i>x′</i>, <i>y′</i>, <i>z′</i>) with |<i>z′</i>| &lt; |<i>z</i>| (as <i>z</i> ≠ 0), contradicting minimality. So <i>z</i> = 0 and then <i>x</i> = <i>y</i> = 0. (This is <i>infinite descent</i>.)</p></details></div><div class="ex"><p>Show that <i>x</i>³ + <i>y</i>³ + <i>z</i>³ = <i>n</i> has no integer solution when <i>n</i> ≡ 4 or 5 (mod 9).</p><details><summary>Show the solution</summary><p>Write <i>x</i> = 3<i>q</i> + <i>r</i> with <i>r</i> ∈ {−1, 0, 1}. Then <i>x</i>³ = 27<i>q</i>³ + 27<i>q</i>²<i>r</i> + 9<i>qr</i>² + <i>r</i>³ ≡ <i>r</i>³ = <i>r</i> (mod 9). So a cube is ≡ −1, 0 or 1 modulo 9. A sum of three cubes is ≡ <i>s</i> with <i>s</i> ∈ {−3, …, 3}, i.e. ≡ 6, 7, 8, 0, 1, 2 or 3: never 4 or 5. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

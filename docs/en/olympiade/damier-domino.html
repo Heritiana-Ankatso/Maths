@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invariants: the chessboard and the dominoes · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/damier-domino.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › Invariants: the chessboard and the dominoes</p>
+<h1>Invariants: the chessboard and the dominoes</h1><p><span class="tag">Level</span>Combinatorics</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A domino covers exactly two neighbouring squares. In the figure click “Remove two opposite corners”: the program searches for a domino tiling and finds none. Now click “Remove two squares of different colours”: a tiling appears. Try other squares: remove just one, two of the same colour, two of different colours, four…</p><div class="lab" data-lab="adv-chessboard"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Look at the “dark squares / light squares” count. What happens every time the tiling is impossible?</li><li>When the counts are equal, does a tiling always exist? Try several pairs of squares of different colours.</li><li>Why is the count a necessary condition?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem 1.</b> An 8 × 8 board with two opposite corners removed cannot be tiled by 1 × 2 dominoes.</p></div>
+<p><b>Proof.</b> Colour the board like a chessboard: square (<i>i</i>, <i>j</i>) is light if <i>i</i> + <i>j</i> is even and dark otherwise. Two neighbouring squares differ by one in <i>i</i> or in <i>j</i>, so have different colours: <b>every domino covers one light and one dark square</b>. The opposite corners (1, 1) and (8, 8) have <i>i</i> + <i>j</i> = 2 and 16, both even: same colour (light). The rest has 30 light and 32 dark squares. A tiling with <i>k</i> dominoes would cover <i>k</i> squares of each colour, so 30 = 32, a contradiction. ∎</p>
+<p>This is an <b>invariant</b>: a quantity (here “light − dark”) that each domino leaves unchanged; if it is non-zero at the start, no tiling exists.</p>
+<div class="thm"><p><b>Theorem 2.</b> If one light and one dark square (any ones) are removed from an 8 × 8 board, the rest can be tiled by dominoes.</p></div>
+<p><b>Proof.</b> Walk through the board along a closed cycle visiting every square once, consecutive squares being neighbours: go along row 1 from (1,1) to (1,8), then snake through columns 2 to 8 (row 2 from column 8 to 2, row 3 from 2 to 8, …, row 8 from column 8 to 2), then climb column 1 from (8,1) to (2,1) and return to (1,1). This cycle has 64 squares and its colours alternate. Remove two squares of different colours: they sit at positions <i>p</i> &lt; <i>q</i> of the cycle with <i>q</i> − <i>p</i> odd. The cycle splits into two paths with <i>q</i> − <i>p</i> − 1 and 63 − (<i>q</i> − <i>p</i>) squares, both even numbers (possibly zero). Each path is tiled by grouping its squares two by two in order. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Can a 5 × 5 board be tiled by dominoes? What about a 6 × 6 board with two opposite corners removed?</p><details><summary>Show the solution</summary><p>A 5 × 5 board has 25 squares, an odd number, while a tiling covers an even number: impossible. For 6 × 6 the corners (1,1) and (6,6) have <i>i</i> + <i>j</i> = 2 and 12, same parity: two squares of the same colour are removed, leaving 16 of one colour and 18 of the other: impossible by the argument of Theorem 1.</p></details></div><div class="ex"><p>Show that for every <i>n</i> ≥ 1 a 2<i>n</i> × 2<i>n</i> board with two opposite corners removed cannot be tiled by dominoes.</p><details><summary>Show the solution</summary><p>The corners (1,1) and (2<i>n</i>, 2<i>n</i>) have <i>i</i> + <i>j</i> = 2 and 4<i>n</i>, both even: same colour. The board has 2<i>n</i>² squares of each colour; after removal there are 2<i>n</i>² − 2 of one colour and 2<i>n</i>² of the other, but a tiling needs equality. ∎</p></details></div><div class="ex"><p>Can a 10 × 10 square be tiled by 25 bricks 1 × 4 (placed horizontally or vertically)?</p><details><summary>Show the solution</summary><p>No. Give square (<i>i</i>, <i>j</i>) the colour (<i>i</i> + <i>j</i>) mod 4 (four colours). A 1 × 4 brick covers four consecutive squares of a row or column, hence one square of each of the four colours. A tiling would therefore use 25 squares of each colour. But counting gives 25, 24, 25, 26 squares for colours 0, 1, 2, 3 (summing the ten rows, whose colour counts shift from row to row). The counts are not equal: impossible.</p></details></div><div class="ex"><p>A 6 × 6 board is tiled by 18 dominoes. Show that there is a “fault line”: one of the 10 interior grid lines (5 horizontal, 5 vertical) that cuts no domino.</p><details><summary>Show the solution</summary><p>Suppose every interior line cuts some domino. Take a horizontal line with <i>k</i> rows above it (6<i>k</i> squares). Dominoes entirely above it cover an even number of squares; the other squares above are covered by dominoes crossing the line, each covering one square above. Since 6<i>k</i> is even, the number of dominoes crossing the line is even, hence ≥ 2 (it is ≥ 1 by assumption). The same holds for the 5 vertical lines. In total there are at least 10 × 2 = 20 crossings. But each domino crosses exactly one interior line and there are only 18 dominoes: 20 ≤ 18, absurd. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

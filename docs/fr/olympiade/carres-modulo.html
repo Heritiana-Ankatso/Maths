@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carrés et congruences : ce qu’un carré ne peut pas être · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/carres-modulo.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › Carrés et congruences : ce qu’un carré ne peut pas être</p>
+<h1>Carrés et congruences : ce qu’un carré ne peut pas être</h1><p><span class="tag">Niveau</span>Théorie des nombres</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Avec le curseur, choisissez le module <i>m</i> = 3, 4, 5, 8, 10, 9. Les cases vertes sont les restes que peut avoir un carré parfait modulo <i>m</i>. Combien y en a-t-il ? Quels restes sont interdits ?</p><div class="lab" data-lab="adv-residues"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Modulo 4, quels restes un carré peut-il avoir ? Modulo 8 ? Modulo 10 (dernier chiffre) ?</li><li>Si <i>x</i>² + <i>y</i>² doit être congru à 3 modulo 4, est-ce possible ?</li><li>Comment utiliser une liste de carrés interdits pour montrer qu’une équation n’a pas de solution entière ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Proposition.</b> Pour tout entier <i>x</i> : <i>x</i>² ≡ 0 ou 1 (mod 4) ; <i>x</i>² ≡ 0 ou 1 (mod 3) ; <i>x</i>² ≡ 0, 1 ou 4 (mod 8) ; et si <i>x</i> est impair, <i>x</i>² ≡ 1 (mod 8).</p></div>
+<p><b>Preuve.</b> Si <i>x</i> = 2<i>q</i>, <i>x</i>² = 4<i>q</i>² ≡ 0 ; si <i>x</i> = 2<i>q</i> + 1, <i>x</i>² = 4<i>q</i>(<i>q</i> + 1) + 1 ≡ 1 (mod 4), et même (mod 8) car <i>q</i>(<i>q</i> + 1) est pair. Modulo 3, <i>x</i> = 3<i>q</i> + <i>r</i> avec <i>r</i> ∈ {0, 1, 2} donne <i>x</i>² ≡ <i>r</i>² ∈ {0, 1, 4} ≡ {0, 1, 1}. Modulo 8, il suffit de calculer les carrés de 0, …, 7 : 0, 1, 4, 1, 0, 1, 4, 1. ∎</p>
+<div class="thm"><p><b>Théorème.</b> Un entier <i>n</i> ≡ 3 (mod 4) n’est pas la somme de deux carrés.</p></div>
+<p><b>Preuve.</b> Modulo 4, <i>x</i>² + <i>y</i>² ∈ {0 + 0, 0 + 1, 1 + 0, 1 + 1} = {0, 1, 2}. Jamais 3. ∎</p>
+<p><b>Méthode.</b> Pour montrer qu’une équation diophantienne n’a pas de solution : choisir un module <i>m</i>, lister les valeurs possibles de chaque membre modulo <i>m</i>, constater qu’elles ne se rencontrent pas. Le choix de <i>m</i> (souvent 3, 4, 5, 7, 8, 9) se fait à l’aide de tableaux comme celui de la figure.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Montrer que 2027 n’est pas la somme de deux carrés.</p><details><summary>Voir la solution</summary><p>2027 = 4·506 + 3 ≡ 3 (mod 4), donc par le théorème ce n’est pas une somme de deux carrés.</p></details></div><div class="ex"><p>Montrer qu’un carré parfait ne se termine jamais par 2, 3, 7 ou 8.</p><details><summary>Voir la solution</summary><p>Le dernier chiffre de <i>x</i>² est le reste de <i>x</i>² modulo 10, qui ne dépend que du reste de <i>x</i> : les carrés de 0, …, 9 sont 0, 1, 4, 9, 16, 25, 36, 49, 64, 81, de restes 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. L’ensemble des restes possibles est {0, 1, 4, 5, 6, 9}.</p></details></div><div class="ex"><p>Montrer que la suite 11, 111, 1111, … ne contient aucun carré parfait.</p><details><summary>Voir la solution</summary><p>Un tel nombre (au moins deux chiffres) s’écrit 100<i>a</i> + 11 avec <i>a</i> entier ; comme 100 est divisible par 4, il est ≡ 11 ≡ 3 (mod 4). Or un carré est ≡ 0 ou 1 (mod 4). ∎</p></details></div><div class="ex"><p>Trouver tous les entiers <i>x</i>, <i>y</i>, <i>z</i> tels que <i>x</i>² + <i>y</i>² = 3<i>z</i>².</p><details><summary>Voir la solution</summary><p>Seule solution : (0, 0, 0). Supposons une solution non nulle, et prenons-en une avec |<i>z</i>| minimal. Modulo 3, <i>x</i>² + <i>y</i>² ≡ 0 ; comme les carrés valent 0 ou 1 modulo 3, la somme ne vaut 0 que si <i>x</i>² ≡ <i>y</i>² ≡ 0, donc 3 | <i>x</i> et 3 | <i>y</i>. Écrivons <i>x</i> = 3<i>x′</i>, <i>y</i> = 3<i>y′</i> : 9(<i>x′</i>² + <i>y′</i>²) = 3<i>z</i>², soit 3(<i>x′</i>² + <i>y′</i>²) = <i>z</i>², donc 3 | <i>z</i>² et 3 | <i>z</i> (si <i>z</i> = 3<i>z′</i>, alors <i>x′</i>² + <i>y′</i>² = 3<i>z′</i>²). On obtient une solution (<i>x′</i>, <i>y′</i>, <i>z′</i>) avec |<i>z′</i>| &lt; |<i>z</i>| (car <i>z</i> ≠ 0), contradiction avec la minimalité. Donc <i>z</i> = 0 puis <i>x</i> = <i>y</i> = 0. (C’est la <i>descente infinie</i>.)</p></details></div><div class="ex"><p>Montrer que l’équation <i>x</i>³ + <i>y</i>³ + <i>z</i>³ = <i>n</i> n’a pas de solution entière si <i>n</i> ≡ 4 ou 5 (mod 9).</p><details><summary>Voir la solution</summary><p>Écrivons <i>x</i> = 3<i>q</i> + <i>r</i> avec <i>r</i> ∈ {−1, 0, 1}. Alors <i>x</i>³ = 27<i>q</i>³ + 27<i>q</i>²<i>r</i> + 9<i>qr</i>² + <i>r</i>³ ≡ <i>r</i>³ = <i>r</i> (mod 9). Un cube est donc ≡ −1, 0 ou 1 modulo 9. La somme de trois cubes est ≡ <i>s</i> avec <i>s</i> ∈ {−3, …, 3}, c’est-à-dire ≡ 6, 7, 8, 0, 1, 2 ou 3 : jamais 4 ni 5. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

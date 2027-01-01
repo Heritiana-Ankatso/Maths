@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Induction: tiling with L-trominoes · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/recurrence-triominos.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › Induction: tiling with L-trominoes</p>
+<h1>Induction: tiling with L-trominoes</h1><p><span class="tag">Level</span>Combinatorics · induction</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose <i>n</i> (board of side 2<sup><i>n</i></sup>) then click a square: it is removed (in black). The rest is tiled by L-trominoes (three squares in an L shape), each with its own colour. Try <i>n</i> = 1, 2, 3, 4 and all sorts of removed squares. Does the tiling always work?</p><div class="lab" data-lab="adv-tromino"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Why is the number of remaining squares divisible by 3? How many trominoes?</li><li>In the tiling of an 8 × 8 board look for four 4 × 4 boards, and one tromino in the middle. What do you notice?</li><li>How does a result for side 2<sup><i>n</i></sup> give the result for 2<sup><i>n</i>+1</sup>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> For every <i>n</i> ≥ 1, a 2<sup><i>n</i></sup> × 2<sup><i>n</i></sup> board with any one square removed can be tiled by L-trominoes, and (4<sup><i>n</i></sup> − 1)/3 of them are used.</p></div>
+<p><b>Proof by induction on <i>n</i>.</b> <i>Base case</i> (<i>n</i> = 1): a 2 × 2 board minus one square is exactly one L-tromino. <i>Inductive step</i>: assume the result holds at rank <i>n</i> for <b>every</b> position of the removed square. Take a board of side 2<sup><i>n</i>+1</sup> with a square <i>x</i> removed. Cut it into four quadrants of side 2<sup><i>n</i></sup>. The square <i>x</i> lies in one of them. Put an L-tromino at the centre of the board, on the three central squares not in the quadrant of <i>x</i> (one in each of the other three quadrants). Each quadrant now has exactly one “missing” square: <i>x</i> for the first, the square of the central tromino for the others. By the induction hypothesis each of the four quadrants minus a square can be tiled. Altogether the board is tiled. The number of trominoes is 4·(4<sup><i>n</i></sup> − 1)/3 + 1 = (4<sup><i>n</i>+1</sup> − 1)/3. ∎</p>
+<p><b>Key remark.</b> The theorem must be proved for <i>any</i> removed square: the stronger hypothesis is what makes the inductive step work, since in the other three quadrants the missing square is imposed by the central tromino. Strengthening the statement is a classic induction technique.</p>
+<p><b>Divisibility.</b> The number of squares to cover is 4<sup><i>n</i></sup> − 1, divisible by 3 since 4 ≡ 1 (mod 3), hence 4<sup><i>n</i></sup> ≡ 1.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Prove by induction that 4<sup><i>n</i></sup> − 1 is divisible by 3 for every <i>n</i> ≥ 1.</p><details><summary>Show the solution</summary><p>For <i>n</i> = 1: 4 − 1 = 3. If 3 | 4<sup><i>n</i></sup> − 1 then 4<sup><i>n</i>+1</sup> − 1 = 4(4<sup><i>n</i></sup> − 1) + 3, a sum of two multiples of 3. ∎</p></details></div><div class="ex"><p>How many trominoes for an 8 × 8 board minus one square? For 16 × 16?</p><details><summary>Show the solution</summary><p>(4³ − 1)/3 = 63/3 = 21; (4⁴ − 1)/3 = 255/3 = 85.</p></details></div><div class="ex"><p>Show that a 2 × 3 rectangle can be tiled by two L-trominoes, and hence so can every 2<i>a</i> × 3<i>b</i> rectangle (<i>a</i>, <i>b</i> ≥ 1).</p><details><summary>Show the solution</summary><p>Cut the 2 × 3 rectangle along a “staircase” into two L’s (one occupies squares (1,1), (2,1), (2,2), the other (1,2), (1,3), (2,3)). A 2<i>a</i> × 3<i>b</i> rectangle is an assembly of <i>a</i> × <i>b</i> rectangles 2 × 3, each tiled this way. ∎</p></details></div><div class="ex"><p>Show that every whole amount of 8 cents or more can be paid using 3-cent and 5-cent coins.</p><details><summary>Show the solution</summary><p>Strong induction with three base cases: 8 = 3 + 5, 9 = 3 + 3 + 3, 10 = 5 + 5. For <i>n</i> ≥ 11 assume the result for all amounts from 8 to <i>n</i> − 1. Then <i>n</i> − 3 ≥ 8 can be paid, and adding a 3-cent coin pays <i>n</i>. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

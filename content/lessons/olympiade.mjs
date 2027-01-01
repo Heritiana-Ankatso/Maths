@@ -1,5 +1,5 @@
 /* Lessons of one track. Format: see content/AUTHORING.md */
-export default [
+const base = [
 { id: 'angle-inscrit', track: 'olympiade', lab: 'inscribed',
   fr: {
   title: 'Angle inscrit et angle au centre', level: 'Géométrie',
@@ -39,3 +39,18 @@ export default [
   formalise: '<div class="thm"><p><b>Claim.</b> 1 + 3 + 5 + … + (2<i>n</i> − 1) = <i>n</i>².</p></div><p><b>Proof.</b> The <i>k</i>-th layer is an L of <i>k</i> cells in a row and <i>k</i> − 1 in a column: 2<i>k</i> − 1 cells. Stacking the first <i>n</i> layers rebuilds an <i>n</i> × <i>n</i> square.</p><p><b>To explore.</b> Compute 1³ + 2³ + … + <i>n</i>³ for <i>n</i> = 1, 2, 3, 4. What do you notice?</p>'
   } }
 ];
+
+import { addons } from './olympiade-a.mjs';
+import b from './olympiade-b.mjs';
+import c from './olympiade-c.mjs';
+
+const merged = base.map((l) => {
+  const out = { ...l };
+  for (const lang of ['fr', 'en']) {
+    const a = addons[l.id] && addons[l.id][lang];
+    if (a) out[lang] = { ...l[lang], formalise: l[lang].formalise + a.formaliseMore, practice: a.practice };
+  }
+  return out;
+});
+
+export default [...merged, ...b, ...c];

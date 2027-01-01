@@ -1,5 +1,5 @@
 /* Lessons of one track. Format: see content/AUTHORING.md */
-export default [
+const base = [
 { id: 'limite-derivee', track: 'universite', lab: 'tangent',
   fr: {
   title: 'La dérivée avec ε et δ', level: 'Analyse',
@@ -39,3 +39,18 @@ export default [
   formalise: '<div class="thm"><p><b>Principle of induction.</b> If <i>P</i>(1) is true, and <i>P</i>(<i>n</i>) ⇒ <i>P</i>(<i>n</i> + 1) for every <i>n</i> ≥ 1, then <i>P</i>(<i>n</i>) is true for every <i>n</i> ≥ 1.</p></div><p><b>Example.</b> <i>P</i>(<i>n</i>): 1 + 3 + … + (2<i>n</i> − 1) = <i>n</i>². Base case: 1 = 1². Inductive step: if <i>P</i>(<i>n</i>) holds, then 1 + … + (2<i>n</i> − 1) + (2<i>n</i> + 1) = <i>n</i>² + 2<i>n</i> + 1 = (<i>n</i> + 1)², so <i>P</i>(<i>n</i> + 1).</p>'
   } }
 ];
+
+import { addons } from './universite-a.mjs';
+import b from './universite-b.mjs';
+import c from './universite-c.mjs';
+
+const merged = base.map((l) => {
+  const out = { ...l };
+  for (const lang of ['fr', 'en']) {
+    const a = addons[l.id] && addons[l.id][lang];
+    if (a) out[lang] = { ...l[lang], formalise: l[lang].formalise + a.formaliseMore, practice: a.practice };
+  }
+  return out;
+});
+
+export default [...merged, ...b, ...c];

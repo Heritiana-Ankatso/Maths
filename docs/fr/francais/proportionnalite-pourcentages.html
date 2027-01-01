@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proportionnalité et pourcentages · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Proportionnalité et pourcentages</p>
+<h1>Proportionnalité et pourcentages</h1><p><span class="tag">Niveau</span>Cinquième → Seconde</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La barre bleue représente une valeur initiale <i>V</i> (un prix, une population…). La barre orange représente la valeur après une variation de <i>t</i> %. Faites varier <i>V</i> puis le taux <i>t</i>, en positif (hausse) puis en négatif (baisse).</p><p>Regardez le <b>coefficient multiplicateur</b> <i>k</i> et, tout à droite de la ligne de résultat, le taux qu’il faudrait pour <b>revenir</b> à la valeur de départ.</p><div class="lab" data-lab="fr-pourcentage"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment passer de <i>V</i> à la valeur finale en une seule multiplication ? Quelle est la valeur de <i>k</i> pour +20 % ? pour −30 % ?</li><li>Choisissez +25 % : quel taux faut-il pour revenir à <i>V</i> ? Est-ce −25 % ? Essayez aussi +100 %.</li><li>Une hausse de 20 % suivie d’une baisse de 20 % ramène-t-elle à la valeur de départ ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Deux grandeurs sont <b>proportionnelles</b> s’il existe un nombre <i>k</i> (le coefficient de proportionnalité) tel que <i>y</i> = <i>k</i>·<i>x</i> pour toutes les valeurs. Le tableau est alors « multiplicatif » : on passe d’une ligne à l’autre en multipliant par <i>k</i>, et le graphique est une droite passant par l’origine.</p></div>
+<div class="thm"><p><b>Théorème.</b> Augmenter une valeur <i>V</i> de <i>t</i> % revient à la multiplier par <i>k</i> = 1 + <i>t</i>/100. La diminuer de <i>t</i> % revient à la multiplier par <i>k</i> = 1 − <i>t</i>/100. Deux évolutions successives de coefficients <i>k</i>₁ et <i>k</i>₂ équivalent à une seule, de coefficient <i>k</i>₁ × <i>k</i>₂. L’évolution « réciproque » (qui ramène à <i>V</i>) a pour coefficient 1/<i>k</i>. Le taux d’évolution vaut (<i>V</i><sub>final</sub> − <i>V</i><sub>initial</sub>) / <i>V</i><sub>initial</sub>.</p></div>
+<p><b>Preuve.</b> Prendre <i>t</i> % de <i>V</i>, c’est calculer (<i>t</i>/100)·<i>V</i>. Après une hausse, la valeur est <i>V</i> + (<i>t</i>/100)<i>V</i> = <i>V</i>(1 + <i>t</i>/100). Après une baisse, <i>V</i> − (<i>t</i>/100)<i>V</i> = <i>V</i>(1 − <i>t</i>/100). Si on multiplie d’abord par <i>k</i>₁ puis par <i>k</i>₂, on obtient (<i>V</i><i>k</i>₁)<i>k</i>₂ = <i>V</i>(<i>k</i>₁<i>k</i>₂). Enfin, pour revenir à <i>V</i> depuis <i>Vk</i>, il faut multiplier par le nombre <i>r</i> tel que <i>Vk</i>·<i>r</i> = <i>V</i>, donc <i>r</i> = 1/<i>k</i>. Le taux d’évolution vient de <i>V</i><sub>final</sub> = <i>V</i>(1 + <i>t</i>/100), soit <i>t</i>/100 = (<i>V</i><sub>final</sub> − <i>V</i>)/<i>V</i>. ∎</p>
+<p><b>Conséquence.</b> +20 % puis −20 % : 1,2 × 0,8 = 0,96, soit une baisse globale de 4 %. Pour annuler +25 %, il faut 1/1,25 = 0,8 : une baisse de 20 %, pas de 25 %.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>3 kg de riz coûtent 7 500 Ar. Combien coûtent 5 kg ? Combien de kilos peut-on acheter avec 20 000 Ar ?</p><details><summary>Voir la solution</summary><p>Le prix d’un kilo est 7 500 ÷ 3 = 2 500 Ar, donc <i>y</i> = 2 500<i>x</i>. Pour 5 kg : 5 × 2 500 = <b>12 500 Ar</b>. Avec 20 000 Ar : 20 000 ÷ 2 500 = <b>8 kg</b>.</p></details></div><div class="ex"><p>Un article coûte 15 000 Ar. Pendant les soldes, on applique une remise de 30 %. Quel est le nouveau prix ?</p><details><summary>Voir la solution</summary><p>Coefficient : 1 − 30/100 = 0,7. Prix : 15 000 × 0,7 = <b>10 500 Ar</b> (on vérifie : 30 % de 15 000 = 4 500 et 15 000 − 4 500 = 10 500).</p></details></div><div class="ex"><p>Un prix passe de 8 000 Ar à 9 200 Ar. Quel est le taux d’évolution ?</p><details><summary>Voir la solution</summary><p>(9 200 − 8 000)/8 000 = 1 200/8 000 = 0,15, soit une <b>hausse de 15 %</b> (coefficient 1,15 : 8 000 × 1,15 = 9 200).</p></details></div><div class="ex"><p>Un prix subit une hausse de 10 % puis une baisse de 10 %. Quel est l’effet global ? Quel est le prix final si le prix initial est 20 000 Ar ?</p><details><summary>Voir la solution</summary><p>Coefficient global : 1,1 × 0,9 = 0,99, soit <b>une baisse de 1 %</b>. Prix final : 20 000 × 0,99 = <b>19 800 Ar</b>.</p></details></div><div class="ex"><p>Après une baisse de 20 %, un objet coûte 24 000 Ar. Quel était son prix avant la baisse ? Quelle hausse permettrait de retrouver ce prix ?</p><details><summary>Voir la solution</summary><p>Si <i>P</i> est le prix initial, 0,8<i>P</i> = 24 000 donc <i>P</i> = 24 000 ÷ 0,8 = <b>30 000 Ar</b>. Pour revenir en arrière il faut multiplier par 1/0,8 = 1,25 : <b>une hausse de 25 %</b> (24 000 × 1,25 = 30 000).</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

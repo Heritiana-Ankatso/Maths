@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dérivée et variations · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Dérivée et variations</p>
+<h1>Dérivée et variations</h1><p><span class="tag">Niveau</span>Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez une fonction. Le point orange se déplace sur la courbe quand vous changez <i>x</i> ; la droite verte est la tangente en ce point. Parcourez la courbe de gauche à droite en observant la tangente, et lisez le signe de <i>f′</i>(<i>x</i>) sous la figure.</p><div class="lab" data-lab="fr-variations"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand la tangente monte, que dire de <i>f′</i> et du sens de variation de <i>f</i> ? Et quand elle descend ?</li><li>Où se trouvent les sommets de la courbe (maximum ou minimum locaux) par rapport aux points où <i>f′</i> = 0 ?</li><li>Le fait que <i>f′</i>(<i>x</i>) = 0 suffit-il à avoir un extremum ? (Comparez avec le signe de <i>f′</i> avant et après.)</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Dérivées usuelles.</b> (<i>k</i>)′ = 0, (<i>x</i>)′ = 1, (<i>x</i><sup><i>n</i></sup>)′ = <i>n</i><i>x</i><sup><i>n</i>−1</sup> (<i>n</i> entier ≥ 1), (<i>u</i> + <i>v</i>)′ = <i>u′</i> + <i>v′</i>, (<i>ku</i>)′ = <i>ku′</i>.</p></div>
+<p><b>Preuve de (<i>x</i><sup><i>n</i></sup>)′.</b> Par la formule du binôme, (<i>a</i> + <i>h</i>)<sup><i>n</i></sup> = <i>a</i><sup><i>n</i></sup> + <i>n</i><i>a</i><sup><i>n</i>−1</sup><i>h</i> + <i>h</i>²<i>Q</i>(<i>h</i>) où <i>Q</i> est un polynôme. Le taux d’accroissement vaut <i>n</i><i>a</i><sup><i>n</i>−1</sup> + <i>hQ</i>(<i>h</i>), qui tend vers <i>n</i><i>a</i><sup><i>n</i>−1</sup>. La somme et le produit par une constante se démontrent en écrivant le taux d’accroissement terme à terme. ∎</p>
+<div class="thm"><p><b>Théorème (admis).</b> Soit <i>f</i> dérivable sur un intervalle <i>I</i>. Si <i>f′</i> &gt; 0 sur <i>I</i> (sauf éventuellement en des points isolés), <i>f</i> est strictement croissante ; si <i>f′</i> &lt; 0, strictement décroissante ; si <i>f′</i> = 0, <i>f</i> est constante. Si <i>f′</i> s’annule en changeant de signe en <i>a</i>, <i>f</i> a un extremum local en <i>a</i>.</p></div>
+<p><b>Idée (non démontrée ici).</b> Le signe de <i>f′</i>(<i>a</i>) est celui de la pente de la tangente, donc celui du taux d’accroissement pour <i>h</i> petit : <i>f</i> monte ou descend localement. Le passage du local au global sur tout l’intervalle demande le théorème des accroissements finis, vu en Terminale.</p>
+<p><b>Exemple.</b> <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i>. Alors <i>f′</i>(<i>x</i>) = 3<i>x</i>² − 3 = 3(<i>x</i> − 1)(<i>x</i> + 1), positive pour <i>x</i> &lt; −1 et <i>x</i> &gt; 1, négative entre −1 et 1. Donc <i>f</i> croît sur ]−∞ ; −1], décroît sur [−1 ; 1], croît sur [1 ; +∞[ ; maximum local <i>f</i>(−1) = 2, minimum local <i>f</i>(1) = −2. Pour <i>x</i>³ (dérivée 3<i>x</i>², nulle en 0 mais toujours ≥ 0), <i>f′</i>(0) = 0 sans extremum : il faut un changement de signe.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dériver <i>f</i>(<i>x</i>) = 4<i>x</i>³ − 2<i>x</i>² + 5<i>x</i> − 7.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 4×3<i>x</i>² − 2×2<i>x</i> + 5 = <b>12<i>x</i>² − 4<i>x</i> + 5</b>.</p></details></div><div class="ex"><p>Étudier les variations de <i>f</i>(<i>x</i>) = <i>x</i>² − 4<i>x</i> + 1.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 2<i>x</i> − 4, négatif pour <i>x</i> &lt; 2, positif pour <i>x</i> &gt; 2. <i>f</i> décroît sur ]−∞ ; 2], croît sur [2 ; +∞[ ; minimum <i>f</i>(2) = 4 − 8 + 1 = <b>−3</b>.</p></details></div><div class="ex"><p>Étudier les variations de <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i>² et donner ses extremums locaux.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 3<i>x</i>² − 6<i>x</i> = 3<i>x</i>(<i>x</i> − 2) : positive pour <i>x</i> &lt; 0 et <i>x</i> &gt; 2, négative sur ]0 ; 2[. <i>f</i> croît sur ]−∞ ; 0], décroît sur [0 ; 2], croît sur [2 ; +∞[. Maximum local <i>f</i>(0) = <b>0</b>, minimum local <i>f</i>(2) = 8 − 12 = <b>−4</b>.</p></details></div><div class="ex"><p>On découpe un carré de 12 cm de côté en retirant quatre petits carrés de côté <i>x</i> aux coins pour plier une boîte sans couvercle. Pour quelle valeur de <i>x</i> le volume est-il maximal ?</p><details><summary>Voir la solution</summary><p>La base est un carré de côté 12 − 2<i>x</i> et la hauteur <i>x</i> (0 &lt; <i>x</i> &lt; 6) : <i>V</i>(<i>x</i>) = <i>x</i>(12 − 2<i>x</i>)² = 4<i>x</i>³ − 48<i>x</i>² + 144<i>x</i>. <i>V′</i>(<i>x</i>) = 12<i>x</i>² − 96<i>x</i> + 144 = 12(<i>x</i>² − 8<i>x</i> + 12) = 12(<i>x</i> − 2)(<i>x</i> − 6). Sur ]0 ; 6[, <i>V′</i> &gt; 0 avant 2 et &lt; 0 après. Le maximum est en <b><i>x</i> = 2 cm</b> : <i>V</i>(2) = 2 × 8² = <b>128 cm³</b>.</p></details></div><div class="ex"><p>Où la courbe de <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i> a-t-elle une tangente horizontale ? Donner l’équation de ces tangentes.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 3<i>x</i>² − 3 = 0 ⇔ <i>x</i> = ±1. Tangentes horizontales : <i>y</i> = <i>f</i>(1) = <b>−2</b> et <i>y</i> = <i>f</i>(−1) = <b>2</b>.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

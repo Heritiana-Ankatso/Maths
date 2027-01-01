@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistique : moyenne, médiane, mode · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/statistika.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Statistique : moyenne, médiane, mode</p>
+<h1>Statistique : moyenne, médiane, mode</h1><p><span class="tag">Niveau</span>Fondamentaux</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les points sont les notes de sept élèves sur 20. La dernière note se règle avec le curseur. La ligne verte est la moyenne ; la ligne orange est la médiane.</p><div class="lab" data-lab="mg-stats"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Si la dernière note devient 0, que deviennent la moyenne, la médiane, le mode ?</li><li>Lequel des trois varie le plus quand une note est inhabituelle ?</li><li>Que se passe-t-il pour la moyenne quand la dernière note est égale à la moyenne ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p>Pour des données <i>x</i><sub>1</sub>, …, <i>x</i><sub><i>n</i></sub> :</p><ul><li><b>Moyenne</b> <i>m</i> = (<i>x</i><sub>1</sub> + … + <i>x</i><sub><i>n</i></sub>)/<i>n</i>.</li><li><b>Médiane</b> : valeur centrale des données rangées (si <i>n</i> est impair), ou moyenne des deux valeurs centrales (si <i>n</i> est pair).</li><li><b>Mode</b> : valeur la plus fréquente.</li><li><b>Étendue</b> : plus grande valeur − plus petite valeur.</li></ul><div class="thm"><p><b>Théorème 1.</b> La somme des écarts à la moyenne est nulle : (<i>x</i><sub>1</sub> − <i>m</i>) + … + (<i>x</i><sub><i>n</i></sub> − <i>m</i>) = 0.</p></div><p><b>Preuve.</b> La somme vaut (<i>x</i><sub>1</sub> + … + <i>x</i><sub><i>n</i></sub>) − <i>n</i>·<i>m</i> = <i>n</i>·<i>m</i> − <i>n</i>·<i>m</i> = 0.</p><div class="thm"><p><b>Théorème 2.</b> Si l’on ajoute une valeur <i>y</i> à <i>n</i> données de moyenne <i>m</i>, la nouvelle moyenne est (<i>n</i>·<i>m</i> + <i>y</i>)/(<i>n</i> + 1). Si une valeur augmente de <i>d</i>, la moyenne augmente de <i>d</i>/<i>n</i>.</p></div><p><b>Preuve.</b> La somme initiale est <i>n</i>·<i>m</i> ; la nouvelle somme <i>n</i>·<i>m</i> + <i>y</i> est divisée par <i>n</i> + 1. Si une valeur augmente de <i>d</i>, la somme augmente de <i>d</i> et la moyenne devient (<i>n</i>·<i>m</i> + <i>d</i>)/<i>n</i> = <i>m</i> + <i>d</i>/<i>n</i>.</p><p><b>Exemple.</b> Notes : 8, 9, 10, 12, 12, 14, 15. Somme 80, <i>n</i> = 7, moyenne 80/7 ≈ 11,43. Médiane = 12 (4<sup>e</sup> valeur). Mode = 12. Étendue = 15 − 8 = 7.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Prix du kilo de riz pendant 5 jours : 2 400, 2 500, 2 400, 2 600, 2 600 Ar. Calculez moyenne, médiane, mode.</p><details><summary>Voir la solution</summary><p>Somme 12 500, moyenne 2 500 Ar. Rangées : 2 400, 2 400, 2 500, 2 600, 2 600 : médiane 2 500 Ar. Modes : 2 400 et 2 600 (deux fois chacun).</p></details></div><div class="ex"><p>Dans une classe, 2 élèves ont 8, 3 ont 10 et 5 ont 12. Quelle est la moyenne ?</p><details><summary>Voir la solution</summary><p>(2×8 + 3×10 + 5×12)/10 = 106/10 = 10,6.</p></details></div><div class="ex"><p>La moyenne de 5 nombres est 12. Quel sixième nombre donne une moyenne de 13 ?</p><details><summary>Voir la solution</summary><p>Somme initiale 60, somme voulue 6 × 13 = 78, donc le nombre est 78 − 60 = 18.</p></details></div><div class="ex"><p>Prix du pain dans 5 boutiques : 200, 200, 250, 300, 1 250 Ar. Moyenne ou médiane pour résumer ? Pourquoi ?</p><details><summary>Voir la solution</summary><p>Moyenne = 2 200/5 = 440 Ar ; médiane = 250 Ar. La valeur extrême 1 250 tire la moyenne vers le haut : la médiane représente mieux le prix habituel.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

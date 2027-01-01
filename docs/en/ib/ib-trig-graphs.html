@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trigonometric functions as models · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Trigonometric functions as models</p>
+<h1>Trigonometric functions as models</h1><p><span class="tag">Level</span>Geometry and trigonometry</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The curve is <i>y</i> = <i>a</i> sin(<i>b</i>(<i>x</i> − <i>c</i>)) + <i>d</i>, with <i>x</i> in degrees. The green dashed line is the midline. Start at <i>a</i> = 2, <i>b</i> = 1, <i>c</i> = 0, <i>d</i> = 0, then change one slider at a time. Switch to cos and compare with sin.</p><div class="lab" data-lab="intl-trig"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Which slider changes the height of the waves, and which the length of one wave?</li><li>If <i>b</i> = 2, how long is one period? If <i>b</i> = 3?</li><li>Which shift of the cosine graph gives the sine graph?</li><li>How can you read the maximum and minimum from <i>a</i> and <i>d</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> Let <i>g</i>(<i>x</i>) = <i>a</i> sin(<i>b</i>(<i>x</i> − <i>c</i>)) + <i>d</i> with <i>a</i> ≠ 0, <i>b</i> &gt; 0. Then its range is [<i>d</i> − |<i>a</i>|, <i>d</i> + |<i>a</i>|] (amplitude |<i>a</i>|, midline <i>y</i> = <i>d</i>), and its smallest positive period is 2π/<i>b</i> (360°/<i>b</i> if <i>x</i> is in degrees). The same holds for cos, and cos <i>x</i> = sin(<i>x</i> + 90°).</p></div>
+<p><b>Proof.</b> Since −1 ≤ sin <i>θ</i> ≤ 1 and every value in [−1, 1] is attained, <i>a</i> sin <i>θ</i> takes exactly the values between −|<i>a</i>| and |<i>a</i>|; adding <i>d</i> gives the range. For the period, <i>g</i>(<i>x</i> + <i>p</i>) = <i>g</i>(<i>x</i>) for all <i>x</i> ⇔ sin(<i>θ</i> + <i>bp</i>) = sin <i>θ</i> for all <i>θ</i> (put <i>θ</i> = <i>b</i>(<i>x</i> − <i>c</i>)). Sin has smallest positive period 2π, so <i>bp</i> must be a positive multiple of 2π, and the smallest is <i>p</i> = 2π/<i>b</i>. For the last claim, on the unit circle a rotation of 90° sends (cos <i>x</i>, sin <i>x</i>) to (−sin <i>x</i>, cos <i>x</i>), so sin(<i>x</i> + 90°) = cos <i>x</i>. ∎</p>
+<p><b>Identity used often.</b> sin²<i>θ</i> + cos²<i>θ</i> = 1 (Pythagoras on the unit circle); and sin 2<i>θ</i> = 2 sin <i>θ</i> cos <i>θ</i>.</p>
+<p><b>Solving equations.</b> For sin <i>x</i> = <i>s</i> with 0 &lt; <i>s</i> &lt; 1 in [0°, 360°], the solutions are <i>x</i> = arcsin <i>s</i> and <i>x</i> = 180° − arcsin <i>s</i>, because sin(180° − <i>x</i>) = sin <i>x</i>. Use the symmetry of the graph to find all solutions in the interval.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> The depth of water in a harbour is modelled by <i>h</i>(<i>t</i>) = 6 + 2.5 sin(30<i>t</i>)°, where <i>t</i> is the time in hours after midnight.<br>(a) Write down the maximum and minimum depth and the period.<br>(b) Find the depth at <i>t</i> = 1.<br>(c) Find the values of <i>t</i>, 0 ≤ <i>t</i> ≤ 12, for which <i>h</i> = 7.25.<br>(d) For how long, in the first 12 hours, is the depth at least 8 m? Give your answer to 2 decimal places.</p><details><summary>Show the solution</summary><p>(a) Maximum 6 + 2.5 = <b>8.5 m</b>, minimum 6 − 2.5 = <b>3.5 m</b>, period 360/30 = <b>12 hours</b>.</p><p>(b) <i>h</i>(1) = 6 + 2.5 sin 30° = 6 + 1.25 = <b>7.25 m</b>.</p><p>(c) 2.5 sin(30<i>t</i>) = 1.25 ⇒ sin(30<i>t</i>) = 0.5 ⇒ 30<i>t</i> = 30° or 150°, because 0 ≤ 30<i>t</i> ≤ 360° and sin <i>θ</i> = sin(180° − <i>θ</i>). So <b><i>t</i> = 1 and <i>t</i> = 5</b>.</p><p>(d) <i>h</i> ≥ 8 ⇔ sin(30<i>t</i>) ≥ 0.8. arcsin 0.8 = 53.13°, so 53.13° ≤ 30<i>t</i> ≤ 180° − 53.13° = 126.87°. The interval has width 73.74°, so the time is 73.74/30 = <b>2.46 hours</b>.</p></details></div><div class="ex"><p><b>2.</b> Solve 2 cos <i>x</i> = 1 for 0° ≤ <i>x</i> ≤ 360°.</p><details><summary>Show the solution</summary><p>cos <i>x</i> = ½, so <i>x</i> = 60° or, by symmetry of cosine about 180°, <i>x</i> = 360° − 60° = <b>300°</b>. Solutions: <b>60° and 300°</b>.</p></details></div><div class="ex"><p><b>3.</b> The function <i>y</i> = <i>a</i> cos(<i>bx</i>) + <i>d</i> (<i>x</i> in degrees, <i>a</i>, <i>b</i> &gt; 0) has maximum 7, minimum −1 and period 120°. Find <i>a</i>, <i>b</i> and <i>d</i>.</p><details><summary>Show the solution</summary><p><i>d</i> is the midline = (7 + (−1))/2 = <b>3</b>; amplitude <i>a</i> = (7 − (−1))/2 = <b>4</b>; period 360/<i>b</i> = 120 ⇒ <b><i>b</i> = 3</b>. Check: <i>y</i>(0) = 4 + 3 = 7 (maximum) ✓.</p></details></div><div class="ex"><p><b>4.</b> Solve 2 sin²<i>x</i> + sin <i>x</i> − 1 = 0 for 0 ≤ <i>x</i> ≤ 2π (radians).</p><details><summary>Show the solution</summary><p>Let <i>s</i> = sin <i>x</i>: 2<i>s</i>² + <i>s</i> − 1 = (2<i>s</i> − 1)(<i>s</i> + 1) = 0, so <i>s</i> = ½ or <i>s</i> = −1.</p><p>sin <i>x</i> = ½: <i>x</i> = π/6 or π − π/6 = 5π/6. sin <i>x</i> = −1: <i>x</i> = 3π/2. Solutions: <b>π/6, 5π/6, 3π/2</b>.</p></details></div><div class="ex"><p><b>5.</b> The angle <i>θ</i> is acute and sin <i>θ</i> = 3/5. Find cos <i>θ</i>, tan <i>θ</i> and sin 2<i>θ</i>.</p><details><summary>Show the solution</summary><p>cos²<i>θ</i> = 1 − 9/25 = 16/25 and <i>θ</i> is acute, so cos <i>θ</i> = <b>4/5</b>. tan <i>θ</i> = sin/cos = <b>3/4</b>. sin 2<i>θ</i> = 2 sin <i>θ</i> cos <i>θ</i> = 2 · (3/5)(4/5) = <b>24/25</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -90,18 +90,20 @@ for (const l of LANGS) {
   write(file, layout({ lang: l, file, key: 'home', title: u.home, body }));
 }
 
-/* ---- root page: language chooser ---- */
-write('index.html', `<!doctype html>
+/* ---- root page: language chooser (docs/index.html, and ./index.html for GitHub Pages serving the repo root) ---- */
+const chooser = (pre) => `<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Isa · Mathématiques · Matematika · Mathematics</title>
 <meta name="claude:search" content="Isa is a free interactive mathematics site in French, Malagasy and English. Pick a language, then follow a track: national and international curricula, Olympiad or university basics. Each lesson lets you manipulate a figure, state a conjecture, then read the proof. Light page with sliders and draggable diagrams.">
-<link rel="stylesheet" href="assets/style.css"></head>
+<link rel="stylesheet" href="${pre}assets/style.css"></head>
 <body><main id="main"><div class="wrap">
 <h1>Isa</h1>
 <p class="lead">Mathématiques libres · Matematika maimaim-poana · Free mathematics</p>
-<div class="langpick">${LANGS.map((l) => `<a href="${l}/index.html" lang="${l}" hreflang="${l}">${LANG_NAMES[l]}</a>`).join('')}</div>
+<div class="langpick">${LANGS.map((l) => `<a href="${pre}${l}/index.html" lang="${l}" hreflang="${l}">${LANG_NAMES[l]}</a>`).join('')}</div>
 </div></main></body></html>
-`);
+`;
+write('index.html', chooser(''));
+if (!process.env.OUT) { fs.writeFileSync('index.html', chooser('docs/')); fs.writeFileSync('.nojekyll', ''); }
 
 /* ---- track index + lessons ---- */
 for (const t of TRACKS) for (const l of LANGS) {

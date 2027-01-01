@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logique et ensembles · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/logique-ensembles.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Logique et ensembles</p>
+<h1>Logique et ensembles</h1><p><span class="tag">Niveau</span>Logique · ensembles</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les nombres de 1 à 30 sont rangés selon deux propriétés, A et B, choisies dans les listes. Essayez : multiples de 2 et multiples de 3 ; premiers et impairs ; carrés et multiples de 5. Pour chaque choix, lisez les effectifs en bas. Regardez aussi les nombres « en dehors » des deux cercles.</p><div class="lab" data-lab="adv-venn"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment obtenir |A ∪ B| à partir de |A|, |B| et |A ∩ B| ? Vérifiez sur trois exemples.</li><li>Comment obtenir le nombre d’éléments en dehors des deux cercles ?</li><li>Le complémentaire de « A ou B » est-il « non A ou non B », ou « non A et non B » ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Langage.</b> Une <i>proposition</i> est vraie ou fausse. <i>P</i> ⇒ <i>Q</i> est fausse seulement si <i>P</i> est vraie et <i>Q</i> fausse. Les quantificateurs : ∀<i>x</i> <i>P</i>(<i>x</i>) (« pour tout »), ∃<i>x</i> <i>P</i>(<i>x</i>) (« il existe »). Pour des ensembles <i>A</i>, <i>B</i> contenus dans un ensemble <i>E</i> : <i>A</i> ∩ <i>B</i>, <i>A</i> ∪ <i>B</i>, et le complémentaire <i>A</i><sup><i>c</i></sup> = {<i>x</i> ∈ <i>E</i> : <i>x</i> ∉ <i>A</i>}.</p>
+<div class="thm"><p><b>Négation des quantificateurs.</b> ¬(∀<i>x</i> <i>P</i>(<i>x</i>)) ⇔ ∃<i>x</i> ¬<i>P</i>(<i>x</i>) et ¬(∃<i>x</i> <i>P</i>(<i>x</i>)) ⇔ ∀<i>x</i> ¬<i>P</i>(<i>x</i>).</p></div>
+<p><b>Preuve.</b> « Non (pour tout <i>x</i>, <i>P</i>(<i>x</i>)) » signifie qu’il est faux que <i>P</i> soit vraie partout, c’est-à-dire qu’il existe au moins un <i>x</i> où <i>P</i> est fausse. Le second énoncé se déduit du premier en appliquant la négation à ¬<i>P</i>. ∎</p>
+<div class="thm"><p><b>Contraposée.</b> (<i>P</i> ⇒ <i>Q</i>) ⇔ (¬<i>Q</i> ⇒ ¬<i>P</i>).</p></div>
+<p><b>Preuve.</b> Les deux sont fausses exactement dans le cas où <i>P</i> est vraie et <i>Q</i> fausse. ∎ <i>Exemple</i> : « <i>n</i>² pair ⇒ <i>n</i> pair » : si <i>n</i> est impair, <i>n</i> = 2<i>k</i> + 1 et <i>n</i>² = 2(2<i>k</i>² + 2<i>k</i>) + 1 est impair.</p>
+<div class="thm"><p><b>Lois de De Morgan.</b> (<i>A</i> ∪ <i>B</i>)<sup><i>c</i></sup> = <i>A</i><sup><i>c</i></sup> ∩ <i>B</i><sup><i>c</i></sup> et (<i>A</i> ∩ <i>B</i>)<sup><i>c</i></sup> = <i>A</i><sup><i>c</i></sup> ∪ <i>B</i><sup><i>c</i></sup>.</p></div>
+<p><b>Preuve (par double inclusion, ou équivalences).</b> <i>x</i> ∈ (<i>A</i> ∪ <i>B</i>)<sup><i>c</i></sup> ⇔ <i>x</i> ∉ <i>A</i> ∪ <i>B</i> ⇔ (<i>x</i> ∉ <i>A</i> et <i>x</i> ∉ <i>B</i>) ⇔ <i>x</i> ∈ <i>A</i><sup><i>c</i></sup> ∩ <i>B</i><sup><i>c</i></sup>. La seconde loi se déduit de la première appliquée à <i>A</i><sup><i>c</i></sup> et <i>B</i><sup><i>c</i></sup>, en prenant le complémentaire. ∎</p>
+<div class="thm"><p><b>Formule du crible (deux ensembles).</b> Si <i>A</i> et <i>B</i> sont finis, |<i>A</i> ∪ <i>B</i>| = |<i>A</i>| + |<i>B</i>| − |<i>A</i> ∩ <i>B</i>|.</p></div>
+<p><b>Preuve.</b> <i>A</i> ∪ <i>B</i> est la réunion disjointe de <i>A</i> ∖ <i>B</i>, <i>A</i> ∩ <i>B</i> et <i>B</i> ∖ <i>A</i>. Or |<i>A</i>| = |<i>A</i> ∖ <i>B</i>| + |<i>A</i> ∩ <i>B</i>| et |<i>B</i>| = |<i>B</i> ∖ <i>A</i>| + |<i>A</i> ∩ <i>B</i>|. En additionnant, |<i>A</i>| + |<i>B</i>| compte les éléments de <i>A</i> ∩ <i>B</i> deux fois : on les retire une fois. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Écrire la négation de : (a) ∀<i>x</i> ∈ ℝ, ∃<i>y</i> ∈ ℝ, <i>y</i> &gt; <i>x</i> ; (b) ∃<i>M</i>, ∀<i>n</i>, <i>u</i><sub><i>n</i></sub> ≤ <i>M</i>. Lesquelles sont vraies pour <i>u</i><sub><i>n</i></sub> = <i>n</i> ?</p><details><summary>Voir la solution</summary><p>(a) ∃<i>x</i> ∈ ℝ, ∀<i>y</i> ∈ ℝ, <i>y</i> ≤ <i>x</i>. L’énoncé (a) est vrai (prendre <i>y</i> = <i>x</i> + 1), sa négation est fausse. (b) ∀<i>M</i>, ∃<i>n</i>, <i>u</i><sub><i>n</i></sub> &gt; <i>M</i>. Pour <i>u</i><sub><i>n</i></sub> = <i>n</i>, (b) est faux (la suite n’est pas majorée) et sa négation est vraie : pour tout <i>M</i>, <i>n</i> = ⌊<i>M</i>⌋ + 1 dépasse <i>M</i>.</p></details></div><div class="ex"><p>Comparer « ∀<i>x</i> ∃<i>y</i> : <i>x</i> + <i>y</i> = 0 » et « ∃<i>y</i> ∀<i>x</i> : <i>x</i> + <i>y</i> = 0 » dans ℝ.</p><details><summary>Voir la solution</summary><p>Le premier est vrai : pour tout <i>x</i>, on prend <i>y</i> = −<i>x</i> (ce <i>y</i> dépend de <i>x</i>). Le second est faux : s’il existait <i>y</i> convenant pour tout <i>x</i>, avec <i>x</i> = 0 on aurait <i>y</i> = 0 et avec <i>x</i> = 1 on aurait <i>y</i> = −1, contradiction. L’ordre des quantificateurs compte.</p></details></div><div class="ex"><p>Sur {1, …, 30}, soit <i>A</i> l’ensemble des multiples de 2 et <i>B</i> celui des multiples de 3. Calculer |<i>A</i>|, |<i>B</i>|, |<i>A</i> ∩ <i>B</i>|, |<i>A</i> ∪ <i>B</i>|, et le nombre d’éléments qui ne sont ni l’un ni l’autre.</p><details><summary>Voir la solution</summary><p>|<i>A</i>| = 15, |<i>B</i>| = 10, <i>A</i> ∩ <i>B</i> = multiples de 6 : |<i>A</i> ∩ <i>B</i>| = 5. |<i>A</i> ∪ <i>B</i>| = 15 + 10 − 5 = 20. Ni l’un ni l’autre : 30 − 20 = 10 (ce sont 1, 5, 7, 11, 13, 17, 19, 23, 25, 29), ce qui est |<i>A</i><sup><i>c</i></sup> ∩ <i>B</i><sup><i>c</i></sup> | d’après De Morgan.</p></details></div><div class="ex"><p>Sur 100 élèves, 60 étudient les maths, 45 la physique et 20 les deux. Combien n’étudient ni l’une ni l’autre ?</p><details><summary>Voir la solution</summary><p>|M ∪ P| = 60 + 45 − 20 = 85, donc 100 − 85 = 15 élèves n’étudient aucune des deux.</p></details></div><div class="ex"><p>Montrer que √2 est irrationnel.</p><details><summary>Voir la solution</summary><p>Par l’absurde : supposons √2 = <i>p</i>/<i>q</i> avec <i>p</i>, <i>q</i> entiers premiers entre eux. Alors <i>p</i>² = 2<i>q</i>², donc <i>p</i>² est pair, donc <i>p</i> est pair (contraposée ci-dessus) : <i>p</i> = 2<i>r</i>. Alors 4<i>r</i>² = 2<i>q</i>², soit <i>q</i>² = 2<i>r</i>², donc <i>q</i> est pair aussi. Ainsi 2 divise <i>p</i> et <i>q</i>, contradiction avec « premiers entre eux ». ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

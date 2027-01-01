@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmétique modulaire · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/arithmetique-modulaire.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Arithmétique modulaire</p>
+<h1>Arithmétique modulaire</h1><p><span class="tag">Niveau</span>Algèbre</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les points 0, 1, …, <i>n</i> − 1 sont sur une horloge. Chaque segment relie <i>k</i> à <i>a</i>·<i>k</i> mod <i>n</i>. Fixez <i>n</i> = 12 et faites varier <i>a</i> de 1 à 11 : quand le nombre de valeurs distinctes lu sous la figure est-il égal à <i>n</i> (chaque point est atteint) ? Faites de même avec <i>n</i> = 7, puis <i>n</i> = 15. Lisez le pgcd et le nombre de valeurs distinctes.</p><div class="lab" data-lab="adv-modclock"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>À quelle condition sur <i>a</i> et <i>n</i> chaque point est-il atteint une fois exactement ?</li><li>Dans ce cas, la lecture indique un « inverse » <i>a</i><sup>−1</sup> : comment le retrouver sur la figure ?</li><li>Pour <i>n</i> premier, quels <i>a</i> sont inversibles ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><i>a</i> ≡ <i>b</i> (mod <i>n</i>) signifie que <i>n</i> divise <i>a</i> − <i>b</i>.</p>
+<div class="thm"><p><b>Proposition 1.</b> Si <i>a</i> ≡ <i>a′</i> et <i>b</i> ≡ <i>b′</i> (mod <i>n</i>), alors <i>a</i> + <i>b</i> ≡ <i>a′</i> + <i>b′</i> et <i>ab</i> ≡ <i>a′b′</i>. On peut donc calculer avec les restes.</p></div>
+<p><b>Preuve.</b> <i>a</i> = <i>a′</i> + <i>nk</i>, <i>b</i> = <i>b′</i> + <i>nl</i>. Alors <i>a</i> + <i>b</i> = <i>a′</i> + <i>b′</i> + <i>n</i>(<i>k</i> + <i>l</i>) et <i>ab</i> = <i>a′b′</i> + <i>n</i>(<i>a′l</i> + <i>b′k</i> + <i>nkl</i>). ∎</p>
+<div class="thm"><p><b>Théorème 2 (inverse modulaire).</b> Il existe <i>x</i> tel que <i>ax</i> ≡ 1 (mod <i>n</i>) si et seulement si pgcd(<i>a</i>, <i>n</i>) = 1. Dans ce cas l’application <i>k</i> ↦ <i>ak</i> mod <i>n</i> est une permutation de {0, …, <i>n</i> − 1} ; sinon elle prend exactement <i>n</i>/pgcd(<i>a</i>, <i>n</i>) valeurs.</p></div>
+<p><b>Preuve.</b> (⇒) Si <i>ax</i> − 1 = <i>ny</i>, tout diviseur commun de <i>a</i> et <i>n</i> divise 1. (⇐) <i>Bézout</i> : soit <i>d</i> le plus petit entier strictement positif de la forme <i>au</i> + <i>nv</i>. Division euclidienne : <i>a</i> = <i>qd</i> + <i>r</i> avec 0 ≤ <i>r</i> &lt; <i>d</i> ; <i>r</i> = <i>a</i> − <i>q</i>(<i>au</i> + <i>nv</i>) est de la même forme, donc <i>r</i> = 0 par minimalité, et <i>d</i> divise <i>a</i> ; de même <i>d</i> divise <i>n</i>. Si pgcd = 1, alors <i>d</i> = 1, soit <i>au</i> + <i>nv</i> = 1, et <i>x</i> = <i>u</i> convient. Pour la permutation : si <i>ak</i> ≡ <i>ak′</i> avec <i>a</i> inversible, en multipliant par <i>a</i><sup>−1</sup> on trouve <i>k</i> ≡ <i>k′</i> : l’application est injective sur un ensemble fini, donc bijective. Le cas non inversible (<i>g</i> = pgcd &gt; 1) : <i>ak</i> mod <i>n</i> est toujours un multiple de <i>g</i>, et ses valeurs sont celles de ((<i>a</i>/<i>g</i>)<i>k</i>) mod (<i>n</i>/<i>g</i>) multipliées par <i>g</i>, soit <i>n</i>/<i>g</i> valeurs distinctes (car <i>a</i>/<i>g</i> est premier avec <i>n</i>/<i>g</i>). ∎</p>
+<div class="thm"><p><b>Petit théorème de Fermat.</b> Si <i>p</i> est premier et <i>p</i> ∤ <i>a</i>, alors <i>a</i><sup><i>p</i>−1</sup> ≡ 1 (mod <i>p</i>).</p></div>
+<p><b>Preuve.</b> Par le théorème 2 (pgcd(<i>a</i>, <i>p</i>) = 1), <i>k</i> ↦ <i>ak</i> est une permutation de {1, …, <i>p</i> − 1} modulo <i>p</i> (elle envoie 0 sur 0 et bijecte le reste). Donc (<i>a</i>·1)(<i>a</i>·2)…(<i>a</i>(<i>p</i> − 1)) ≡ 1·2…(<i>p</i> − 1), soit <i>a</i><sup><i>p</i>−1</sup>(<i>p</i> − 1)! ≡ (<i>p</i> − 1)!. Comme (<i>p</i> − 1)! n’est divisible par aucun facteur commun avec <i>p</i>, il est inversible modulo <i>p</i> et l’on simplifie. ∎ C’est exactement ce que la figure montre : pour <i>n</i> premier chaque <i>a</i> ≠ 0 mélange les points sans en perdre.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Calculer 7<sup>100</sup> mod 5.</p><details><summary>Voir la solution</summary><p>7 ≡ 2 (mod 5) et 2<sup>4</sup> = 16 ≡ 1. Comme 100 = 4 × 25, 7<sup>100</sup> ≡ (2<sup>4</sup>)<sup>25</sup> ≡ 1 (mod 5).</p></details></div><div class="ex"><p>Résoudre 7<i>x</i> ≡ 3 (mod 15).</p><details><summary>Voir la solution</summary><p>pgcd(7, 15) = 1. 7 × 13 = 91 = 6 × 15 + 1, donc 7<sup>−1</sup> ≡ 13. <i>x</i> ≡ 13 × 3 = 39 ≡ 9 (mod 15). Vérification : 7 × 9 = 63 = 4 × 15 + 3 ✓.</p></details></div><div class="ex"><p>Montrer que 6<i>x</i> ≡ 4 (mod 9) n’a pas de solution.</p><details><summary>Voir la solution</summary><p>Si 6<i>x</i> − 4 = 9<i>y</i>, alors 3 divise 6<i>x</i> − 9<i>y</i> = 4 : absurde. (pgcd(6, 9) = 3 ne divise pas 4.)</p></details></div><div class="ex"><p>Quel est le dernier chiffre de 3<sup>2027</sup> ?</p><details><summary>Voir la solution</summary><p>Modulo 10 : 3<sup>4</sup> = 81 ≡ 1. 2027 = 4 × 506 + 3, donc 3<sup>2027</sup> ≡ 3<sup>3</sup> = 27 ≡ 7. Le dernier chiffre est 7.</p></details></div><div class="ex"><p>Montrer que 30 divise <i>n</i><sup>5</sup> − <i>n</i> pour tout entier <i>n</i>.</p><details><summary>Voir la solution</summary><p>30 = 2 × 3 × 5, trois nombres premiers distincts : il suffit de montrer la divisibilité par chacun. Mod 2 : <i>n</i><sup>5</sup> ≡ <i>n</i> (testez <i>n</i> = 0, 1). Mod 5 : Fermat donne <i>n</i><sup>5</sup> ≡ <i>n</i> (si 5 | <i>n</i> les deux côtés valent 0 ; sinon <i>n</i><sup>4</sup> ≡ 1). Mod 3 : <i>n</i><sup>3</sup> ≡ <i>n</i> (même raisonnement), donc <i>n</i><sup>5</sup> = <i>n</i><sup>3</sup><i>n</i><sup>2</sup> ≡ <i>n</i>·<i>n</i><sup>2</sup> = <i>n</i><sup>3</sup> ≡ <i>n</i>. Les trois premiers divisent <i>n</i><sup>5</sup> − <i>n</i>, donc leur produit 30 aussi. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

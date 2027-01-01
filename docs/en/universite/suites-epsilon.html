@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sequences and limits: the ε-band · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/suites-epsilon.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › Sequences and limits: the ε-band</p>
+<h1>Sequences and limits: the ε-band</h1><p><span class="tag">Level</span>Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose the sequence 1/<i>n</i>. The green band is the set of values at distance &lt; ε from ℓ. Reduce ε: from which rank <i>N</i> on do all terms stay in the band? Repeat with the other sequences. Finally try (−1)<sup><i>n</i></sup>: what happens for small ε?</p><div class="lab" data-lab="adv-epsilon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For 1/<i>n</i>, what is <i>N</i> as a function of ε?</li><li>Must the rank <i>N</i> depend on ε? In which direction?</li><li>For (−1)<sup><i>n</i></sup>, is there any ℓ and ε for which the band eventually contains all terms?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> (<i>u</i><sub><i>n</i></sub>) converges to ℓ if: ∀ε &gt; 0, ∃<i>N</i>, ∀<i>n</i> ≥ <i>N</i>, |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε.</p></div>
+<div class="thm"><p><b>Theorem 1.</b> 1/<i>n</i> → 0 and (2<i>n</i> + 1)/(<i>n</i> + 1) → 2.</p></div>
+<p><b>Proof.</b> Let ε &gt; 0. By the Archimedean property there is an integer <i>N</i> &gt; 1/ε. For <i>n</i> ≥ <i>N</i>: |1/<i>n</i> − 0| = 1/<i>n</i> ≤ 1/<i>N</i> &lt; ε. For the second sequence, (2<i>n</i> + 1)/(<i>n</i> + 1) − 2 = −1/(<i>n</i> + 1), with absolute value 1/(<i>n</i> + 1) &lt; 1/<i>n</i> &lt; ε for <i>n</i> ≥ <i>N</i>. ∎</p>
+<div class="thm"><p><b>Theorem 2 (uniqueness).</b> A sequence has at most one limit.</p></div>
+<p><b>Proof.</b> Suppose <i>u</i><sub><i>n</i></sub> → ℓ and <i>u</i><sub><i>n</i></sub> → ℓ′ with ℓ ≠ ℓ′. Let ε = |ℓ − ℓ′|/2 &gt; 0. There are <i>N</i><sub>1</sub>, <i>N</i><sub>2</sub> with |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε for <i>n</i> ≥ <i>N</i><sub>1</sub> and |<i>u</i><sub><i>n</i></sub> − ℓ′| &lt; ε for <i>n</i> ≥ <i>N</i><sub>2</sub>. For <i>n</i> = max(<i>N</i><sub>1</sub>, <i>N</i><sub>2</sub>), |ℓ − ℓ′| ≤ |ℓ − <i>u</i><sub><i>n</i></sub>| + |<i>u</i><sub><i>n</i></sub> − ℓ′| &lt; 2ε = |ℓ − ℓ′|: absurd. ∎</p>
+<div class="thm"><p><b>Theorem 3.</b> The sequence ((−1)<sup><i>n</i></sup>) does not converge.</p></div>
+<p><b>Proof.</b> If it converged to ℓ, take ε = 1: there is <i>N</i> with |(−1)<sup><i>n</i></sup> − ℓ| &lt; 1 for all <i>n</i> ≥ <i>N</i>. For two consecutive indices <i>n</i>, <i>n</i> + 1 ≥ <i>N</i>: 2 = |(−1)<sup><i>n</i></sup> − (−1)<sup><i>n</i>+1</sup>| ≤ |(−1)<sup><i>n</i></sup> − ℓ| + |ℓ − (−1)<sup><i>n</i>+1</sup>| &lt; 2: absurd. ∎</p>
+<p><b>Link with the figure.</b> A rank <i>N</i> that “works” for a given ε is what the vertical dashed line indicates. The order of quantifiers matters: <i>N</i> is chosen <i>after</i> ε and depends on it.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Prove that (3<i>n</i> + 1)/<i>n</i> → 3.</p><details><summary>Show the solution</summary><p>(3<i>n</i> + 1)/<i>n</i> − 3 = 1/<i>n</i>. Given ε &gt; 0 take an integer <i>N</i> &gt; 1/ε; for <i>n</i> ≥ <i>N</i>, 1/<i>n</i> ≤ 1/<i>N</i> &lt; ε. ∎</p></details></div><div class="ex"><p>Prove that (<i>n</i> + 2)/(2<i>n</i> + 1) → 1/2 and give an <i>N</i> for ε = 0.01.</p><details><summary>Show the solution</summary><p>(<i>n</i> + 2)/(2<i>n</i> + 1) − 1/2 = (2<i>n</i> + 4 − 2<i>n</i> − 1)/(2(2<i>n</i> + 1)) = 3/(2(2<i>n</i> + 1)), which is &lt; 3/(4<i>n</i>) since 2(2<i>n</i> + 1) &gt; 4<i>n</i>. It suffices that 3/(4<i>n</i>) &lt; ε, i.e. <i>n</i> &gt; 3/(4ε). For ε = 0.01: <i>n</i> &gt; 75, so <i>N</i> = 76 works. ∎</p></details></div><div class="ex"><p>If <i>u</i><sub><i>n</i></sub> → ℓ and <i>v</i><sub><i>n</i></sub> → <i>m</i>, show that <i>u</i><sub><i>n</i></sub> + <i>v</i><sub><i>n</i></sub> → ℓ + <i>m</i>.</p><details><summary>Show the solution</summary><p>Let ε &gt; 0. There is <i>N</i><sub>1</sub> with |<i>u</i><sub><i>n</i></sub> − ℓ| &lt; ε/2 for <i>n</i> ≥ <i>N</i><sub>1</sub>, and <i>N</i><sub>2</sub> with |<i>v</i><sub><i>n</i></sub> − <i>m</i>| &lt; ε/2 for <i>n</i> ≥ <i>N</i><sub>2</sub>. For <i>n</i> ≥ max(<i>N</i><sub>1</sub>, <i>N</i><sub>2</sub>), |(<i>u</i><sub><i>n</i></sub> + <i>v</i><sub><i>n</i></sub>) − (ℓ + <i>m</i>)| ≤ |<i>u</i><sub><i>n</i></sub> − ℓ| + |<i>v</i><sub><i>n</i></sub> − <i>m</i>| &lt; ε. ∎</p></details></div><div class="ex"><p><b>Squeeze theorem.</b> If <i>a</i><sub><i>n</i></sub> ≤ <i>b</i><sub><i>n</i></sub> ≤ <i>c</i><sub><i>n</i></sub> and <i>a</i><sub><i>n</i></sub> → ℓ, <i>c</i><sub><i>n</i></sub> → ℓ, show <i>b</i><sub><i>n</i></sub> → ℓ. Deduce cos(<i>n</i>)/(<i>n</i>² + 1) → 0.</p><details><summary>Show the solution</summary><p>Let ε &gt; 0. From some rank <i>N</i> on: ℓ − ε &lt; <i>a</i><sub><i>n</i></sub> and <i>c</i><sub><i>n</i></sub> &lt; ℓ + ε. Then ℓ − ε &lt; <i>a</i><sub><i>n</i></sub> ≤ <i>b</i><sub><i>n</i></sub> ≤ <i>c</i><sub><i>n</i></sub> &lt; ℓ + ε, i.e. |<i>b</i><sub><i>n</i></sub> − ℓ| &lt; ε. ∎ Application: −1/(<i>n</i>² + 1) ≤ cos(<i>n</i>)/(<i>n</i>² + 1) ≤ 1/(<i>n</i>² + 1), and 1/(<i>n</i>² + 1) ≤ 1/<i>n</i> → 0; both bounds tend to 0, so does the sequence.</p></details></div><div class="ex"><p>Show that if <i>u</i><sub><i>n</i></sub> → ℓ then |<i>u</i><sub><i>n</i></sub>| → |ℓ|. Is the converse true?</p><details><summary>Show the solution</summary><p>By the reverse triangle inequality, ||<i>u</i><sub><i>n</i></sub>| − |ℓ|| ≤ |<i>u</i><sub><i>n</i></sub> − ℓ|, which is &lt; ε for <i>n</i> ≥ <i>N</i>. The converse is false: <i>u</i><sub><i>n</i></sub> = (−1)<sup><i>n</i></sup> has |<i>u</i><sub><i>n</i></sub>| = 1 → 1 but does not converge (Theorem 3).</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

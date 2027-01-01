@@ -75,3 +75,6 @@ footer{border-top:1px solid var(--line);padding:1rem 0 2rem;color:var(--mute);fo
 @media print{header.site,footer,.controls,.skip{display:none}section.step{border:0;break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .ex{border-top:1px solid var(--line);padding-top:.4rem}
+table{border-collapse:collapse;margin:.8rem 0;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:.25rem .6rem;text-align:center}
+th{background:rgba(127,127,127,.12)}

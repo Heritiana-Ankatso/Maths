@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continuity and the intermediate value theorem · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/continuite-tvi.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › Continuity and the intermediate value theorem</p>
+<h1>Continuity and the intermediate value theorem</h1><p><span class="tag">Level</span>Analysis</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The point <i>a</i> and the tolerance ε (horizontal orange band around <i>f</i>(<i>a</i>)) are adjustable. The program finds the largest δ such that for every <i>x</i> in the green vertical band |<i>x</i> − <i>a</i>| &lt; δ the curve stays in the orange band. Try <i>x</i>² at several points <i>a</i>: how does δ vary with <i>a</i> and ε? Then choose the “step” function and put <i>a</i> = 1.</p><div class="lab" data-lab="adv-delta"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When ε decreases, does δ decrease? Roughly proportionally?</li><li>For the step at <i>a</i> = 1, is there a δ that works for ε &lt; 1?</li><li>If a continuous function goes from negative to positive, can it “jump over” the value 0?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> <i>f</i> is continuous at <i>a</i> if ∀ε &gt; 0, ∃δ &gt; 0, ∀<i>x</i>, |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε.</p></div>
+<p><b>Example.</b> <i>f</i>(<i>x</i>) = <i>x</i>² is continuous at <i>a</i>. We have |<i>x</i>² − <i>a</i>²| = |<i>x</i> − <i>a</i>||<i>x</i> + <i>a</i>|. If |<i>x</i> − <i>a</i>| &lt; 1 then |<i>x</i> + <i>a</i>| ≤ |<i>x</i> − <i>a</i>| + 2|<i>a</i>| &lt; 2|<i>a</i>| + 1. With δ = min(1, ε/(2|<i>a</i>| + 1)), |<i>x</i> − <i>a</i>| &lt; δ gives |<i>x</i>² − <i>a</i>²| &lt; ε. The figure shows that δ depends on <i>a</i>: the steeper the curve, the smaller δ.</p>
+<p><b>Counterexample.</b> The step <i>f</i>(<i>x</i>) = 0 for <i>x</i> &lt; 1, 1 for <i>x</i> ≥ 1 is not continuous at 1: for ε = ½ and any δ &gt; 0 the point <i>x</i> = 1 − δ/2 satisfies |<i>x</i> − 1| &lt; δ but |<i>f</i>(<i>x</i>) − <i>f</i>(1)| = 1 ≥ ε.</p>
+<div class="thm"><p><b>Intermediate value theorem.</b> Let <i>f</i> be continuous on [<i>a</i>, <i>b</i>] with <i>f</i>(<i>a</i>) &lt; 0 &lt; <i>f</i>(<i>b</i>). Then there is <i>c</i> ∈ (<i>a</i>, <i>b</i>) with <i>f</i>(<i>c</i>) = 0.</p></div>
+<p><b>Proof.</b> Let <i>S</i> = {<i>x</i> ∈ [<i>a</i>, <i>b</i>] : <i>f</i>(<i>x</i>) &lt; 0}. <i>S</i> contains <i>a</i> and is bounded by <i>b</i>, so it has a supremum <i>c</i> ∈ [<i>a</i>, <i>b</i>] (least upper bound property of ℝ).</p>
+<p><i>Case <i>f</i>(<i>c</i>) &lt; 0.</i> Then <i>c</i> ≠ <i>b</i> (as <i>f</i>(<i>b</i>) &gt; 0). By continuity at <i>c</i> with ε = −<i>f</i>(<i>c</i>) &gt; 0 there is δ &gt; 0 with <i>f</i>(<i>x</i>) &lt; 0 for |<i>x</i> − <i>c</i>| &lt; δ. The point <i>x</i> = min(<i>b</i>, <i>c</i> + δ/2) &gt; <i>c</i> is in <i>S</i>, contradicting <i>c</i> = sup <i>S</i>.</p>
+<p><i>Case <i>f</i>(<i>c</i>) &gt; 0.</i> Then <i>c</i> ≠ <i>a</i>. By continuity with ε = <i>f</i>(<i>c</i>) there is δ &gt; 0 with <i>f</i>(<i>x</i>) &gt; 0 for |<i>x</i> − <i>c</i>| &lt; δ. But <i>c</i> = sup <i>S</i> gives <i>s</i> ∈ <i>S</i> with <i>c</i> − δ &lt; <i>s</i> ≤ <i>c</i>, so <i>f</i>(<i>s</i>) &lt; 0 and <i>f</i>(<i>s</i>) &gt; 0: absurd.</p>
+<p>Hence <i>f</i>(<i>c</i>) = 0, and <i>c</i> ≠ <i>a</i>, <i>b</i> since <i>f</i>(<i>a</i>) ≠ 0 ≠ <i>f</i>(<i>b</i>). ∎ (The case <i>f</i>(<i>a</i>) &gt; 0 &gt; <i>f</i>(<i>b</i>) follows by applying this to −<i>f</i>.)</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>For <i>f</i>(<i>x</i>) = 3<i>x</i> + 1, find δ in terms of ε proving continuity everywhere.</p><details><summary>Show the solution</summary><p>|<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| = 3|<i>x</i> − <i>a</i>|. With δ = ε/3: |<i>x</i> − <i>a</i>| &lt; δ ⇒ |<i>f</i>(<i>x</i>) − <i>f</i>(<i>a</i>)| &lt; ε. (Here δ does not depend on <i>a</i>.)</p></details></div><div class="ex"><p>For <i>f</i>(<i>x</i>) = <i>x</i>² at <i>a</i> = 2 and ε = 0.1, give a suitable δ.</p><details><summary>Show the solution</summary><p>δ = min(1, 0.1/(2·2 + 1)) = min(1, 0.02) = 0.02. Check: for |<i>x</i> − 2| &lt; 0.02, |<i>x</i>² − 4| = |<i>x</i> − 2||<i>x</i> + 2| &lt; 0.02 × 4.02 = 0.0804 &lt; 0.1. (The largest possible δ is √4.1 − 2 ≈ 0.0248, which you can read off the figure.)</p></details></div><div class="ex"><p>Show that <i>f</i>(<i>x</i>) = 1 if <i>x</i> ≥ 0, 0 if <i>x</i> &lt; 0, is not continuous at 0.</p><details><summary>Show the solution</summary><p>Take ε = ½. For any δ &gt; 0 the point <i>x</i> = −δ/2 satisfies |<i>x</i> − 0| &lt; δ and |<i>f</i>(<i>x</i>) − <i>f</i>(0)| = |0 − 1| = 1 ≥ ½. No δ works for this ε. ∎</p></details></div><div class="ex"><p>Show that the equation cos <i>x</i> = <i>x</i> has a solution in (0, 1).</p><details><summary>Show the solution</summary><p><i>g</i>(<i>x</i>) = cos <i>x</i> − <i>x</i> is continuous. <i>g</i>(0) = 1 &gt; 0 and <i>g</i>(1) = cos 1 − 1 &lt; 0 because cos 1 &lt; 1. By the intermediate value theorem (applied to −<i>g</i>) there is <i>c</i> ∈ (0, 1) with <i>g</i>(<i>c</i>) = 0. ∎</p></details></div><div class="ex"><p>Let <i>f</i> : [0, 1] → [0, 1] be continuous. Show there is <i>c</i> with <i>f</i>(<i>c</i>) = <i>c</i> (a fixed point).</p><details><summary>Show the solution</summary><p>Let <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) − <i>x</i>, continuous. <i>g</i>(0) = <i>f</i>(0) ≥ 0 and <i>g</i>(1) = <i>f</i>(1) − 1 ≤ 0. If <i>g</i>(0) = 0 or <i>g</i>(1) = 0, take <i>c</i> = 0 or 1. Otherwise <i>g</i>(0) &gt; 0 &gt; <i>g</i>(1) and the IVT (with −<i>g</i>) gives <i>c</i> ∈ (0, 1) with <i>g</i>(<i>c</i>) = 0. ∎</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

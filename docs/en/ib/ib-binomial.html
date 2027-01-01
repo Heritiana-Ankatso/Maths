@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The binomial distribution · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › The binomial distribution</p>
+<h1>The binomial distribution</h1><p><span class="tag">Level</span>Statistics and probability</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Bars show P(<i>X</i> = <i>k</i>) for <i>X</i> ~ B(<i>n</i>, <i>p</i>). The blue bars are <i>k</i> ≤ the chosen value of <i>k</i>. Set <i>n</i> = 10 and <i>p</i> = 0.5; then change <i>p</i> to 0.2 and 0.8, then increase <i>n</i> to 30.</p><div class="lab" data-lab="intl-binomial"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Where is the tallest bar, compared with <i>np</i>?</li><li>For which <i>p</i> is the shape symmetric?</li><li>What happens to the shape as <i>n</i> grows?</li><li>Compare the variance with <i>np</i> when <i>p</i> = 0.5 and when <i>p</i> is near 0 or 1. Guess a formula.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> Let <i>X</i> be the number of successes in <i>n</i> independent trials, each with probability <i>p</i> of success, and write <i>q</i> = 1 − <i>p</i>. Then P(<i>X</i> = <i>k</i>) = C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> for <i>k</i> = 0, 1, …, <i>n</i>, where C(<i>n</i>, <i>k</i>) = <i>n</i>!/(<i>k</i>!(<i>n</i> − <i>k</i>)!). Moreover E(<i>X</i>) = <i>np</i> and Var(<i>X</i>) = <i>npq</i>.</p></div>
+<p><b>Proof.</b> A particular sequence with exactly <i>k</i> successes and <i>n</i> − <i>k</i> failures has probability <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> by independence. The number of such sequences is the number of ways to choose which <i>k</i> of the <i>n</i> trials are the successes, C(<i>n</i>, <i>k</i>). Adding these disjoint cases gives the formula. The probabilities add to 1 because, by the binomial theorem, Σ C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> = (<i>p</i> + <i>q</i>)<sup><i>n</i></sup> = 1.</p>
+<p>For the mean and variance write <i>X</i> = <i>X</i>₁ + … + <i>X</i><sub><i>n</i></sub>, where <i>X</i><sub><i>i</i></sub> = 1 if trial <i>i</i> succeeds and 0 otherwise. Then E(<i>X</i><sub><i>i</i></sub>) = <i>p</i> and E(<i>X</i><sub><i>i</i></sub>²) = <i>p</i>, so Var(<i>X</i><sub><i>i</i></sub>) = <i>p</i> − <i>p</i>² = <i>pq</i>. Expectation is additive, so E(<i>X</i>) = <i>np</i>; variances of independent variables add, so Var(<i>X</i>) = <i>npq</i>. ∎</p>
+<p><b>Using a calculator.</b> P(<i>X</i> = <i>k</i>) is “binomial pdf”, P(<i>X</i> ≤ <i>k</i>) is “binomial cdf”. For “at least <i>k</i>” use P(<i>X</i> ≥ <i>k</i>) = 1 − P(<i>X</i> ≤ <i>k</i> − 1).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> <i>X</i> ~ B(8, 0.3). Find (a) P(<i>X</i> = 3); (b) P(<i>X</i> ≤ 1); (c) E(<i>X</i>) and Var(<i>X</i>). Give probabilities to 3 significant figures.</p><details><summary>Show the solution</summary><p>(a) C(8, 3) = 56, so P(<i>X</i> = 3) = 56(0.3)³(0.7)⁵ = 56 × 0.027 × 0.16807 = 0.25412 ≈ <b>0.254</b>.</p><p>(b) P(<i>X</i> = 0) + P(<i>X</i> = 1) = 0.7⁸ + 8(0.3)(0.7)⁷ = 0.057648 + 0.197650 = 0.255298 ≈ <b>0.255</b>.</p><p>(c) E(<i>X</i>) = 8 × 0.3 = <b>2.4</b>; Var(<i>X</i>) = 8 × 0.3 × 0.7 = <b>1.68</b>.</p></details></div><div class="ex"><p><b>2.</b> A fair coin is tossed 10 times. Find the probability of at least 8 heads.</p><details><summary>Show the solution</summary><p><i>X</i> ~ B(10, ½). P(<i>X</i> ≥ 8) = [C(10, 8) + C(10, 9) + C(10, 10)]/2¹⁰ = (45 + 10 + 1)/1024 = 56/1024 = 7/128 ≈ <b>0.0547</b>.</p></details></div><div class="ex"><p><b>3.</b> A fair die is rolled <i>n</i> times. (a) Write an expression for the probability that at least one 6 appears. (b) Hence find the smallest <i>n</i> for which this probability exceeds 0.95.</p><details><summary>Show the solution</summary><p>(a) “At least one 6” is the complement of “no 6”: 1 − (5/6)<sup><i>n</i></sup>.</p><p>(b) 1 − (5/6)<sup><i>n</i></sup> &gt; 0.95 ⇔ (5/6)<sup><i>n</i></sup> &lt; 0.05 ⇔ <i>n</i> ln(5/6) &lt; ln 0.05. Since ln(5/6) &lt; 0, dividing reverses the inequality: <i>n</i> &gt; ln 0.05 / ln(5/6) = (−2.9957)/(−0.18232) = 16.43. The smallest integer is <b><i>n</i> = 17</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>X</i> ~ B(<i>n</i>, <i>p</i>) has mean 12 and variance 7.2. Find <i>n</i> and <i>p</i>.</p><details><summary>Show the solution</summary><p><i>np</i> = 12 and <i>npq</i> = 7.2. Dividing, <i>q</i> = 7.2/12 = 0.6, so <b><i>p</i> = 0.4</b> and <i>n</i> = 12/0.4 = <b>30</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

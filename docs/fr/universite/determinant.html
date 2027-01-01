@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le déterminant : aire et inversibilité · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/universite/determinant.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Bases universitaires</a> › Le déterminant : aire et inversibilité</p>
+<h1>Le déterminant : aire et inversibilité</h1><p><span class="tag">Niveau</span>Algèbre linéaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Même figure. Lisez le déterminant <i>ad</i> − <i>bc</i> et l’aire de l’image du carré unité. Cherchez des réglages où le déterminant vaut 1 ; où il vaut −1 ; où il vaut 0. Que devient la lettre F dans chaque cas ? Essayez le bouton « Projection ».</p><div class="lab" data-lab="adv-matrix"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien entre le déterminant et l’aire du parallélogramme ? Que signifie un déterminant négatif ?</li><li>Quand le déterminant est nul, le plan est-il encore « rempli » par l’image ?</li><li>Si on applique deux transformations, comment se combinent les déterminants ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1.</b> Le parallélogramme engendré par <i>u</i> = (<i>a</i>, <i>c</i>) et <i>v</i> = (<i>b</i>, <i>d</i>) a pour aire |<i>ad</i> − <i>bc</i>|.</p></div>
+<p><b>Preuve.</b> L’aire est |<i>u</i>||<i>v</i>| sin θ, où θ est l’angle entre <i>u</i> et <i>v</i>. Donc aire² = |<i>u</i>|²|<i>v</i>|² − (|<i>u</i>||<i>v</i>| cos θ)² = |<i>u</i>|²|<i>v</i>|² − (<i>u</i>·<i>v</i>)². Or (<i>a</i>² + <i>c</i>²)(<i>b</i>² + <i>d</i>²) − (<i>ab</i> + <i>cd</i>)² = <i>a</i>²<i>d</i>² + <i>c</i>²<i>b</i>² − 2<i>abcd</i> = (<i>ad</i> − <i>bc</i>)². ∎ Comme l’image du carré unité est ce parallélogramme, le déterminant est le <b>facteur d’aire</b> de la transformation ; son signe dit si l’orientation est conservée (+) ou inversée (−).</p>
+<div class="thm"><p><b>Théorème 2.</b> det(<i>AB</i>) = det <i>A</i> · det <i>B</i>.</p></div>
+<p><b>Preuve.</b> Avec <i>A</i> = [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] et <i>B</i> = [[<i>e</i>, <i>f</i>], [<i>g</i>, <i>h</i>]], <i>AB</i> = [[<i>ae</i> + <i>bg</i>, <i>af</i> + <i>bh</i>], [<i>ce</i> + <i>dg</i>, <i>cf</i> + <i>dh</i>]]. Son déterminant est (<i>ae</i> + <i>bg</i>)(<i>cf</i> + <i>dh</i>) − (<i>af</i> + <i>bh</i>)(<i>ce</i> + <i>dg</i>) = <i>aecf</i> + <i>aedh</i> + <i>bgcf</i> + <i>bgdh</i> − <i>afce</i> − <i>afdg</i> − <i>bhce</i> − <i>bhdg</i>. Les termes <i>aecf</i> et <i>afce</i> s’annulent, ainsi que <i>bgdh</i> et <i>bhdg</i>. Reste <i>ad</i>(<i>eh</i> − <i>fg</i>) + <i>bc</i>(<i>fg</i> − <i>eh</i>) = (<i>ad</i> − <i>bc</i>)(<i>eh</i> − <i>fg</i>). ∎</p>
+<div class="thm"><p><b>Théorème 3.</b> <i>A</i> est inversible si et seulement si det <i>A</i> ≠ 0 ; alors <i>A</i><sup>−1</sup> = (1/(<i>ad</i> − <i>bc</i>)) [[<i>d</i>, −<i>b</i>], [−<i>c</i>, <i>a</i>]].</p></div>
+<p><b>Preuve.</b> Si Δ = <i>ad</i> − <i>bc</i> ≠ 0, le produit [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] · [[<i>d</i>, −<i>b</i>], [−<i>c</i>, <i>a</i>]] = [[<i>ad</i> − <i>bc</i>, −<i>ab</i> + <i>ba</i>], [<i>cd</i> − <i>dc</i>, −<i>cb</i> + <i>da</i>]] = Δ·<i>I</i>, donc le quotient par Δ est un inverse (et aussi à gauche, par un calcul analogue). Réciproquement, si <i>A</i> a un inverse <i>B</i>, alors det <i>A</i> · det <i>B</i> = det <i>I</i> = 1 par le théorème 2, donc det <i>A</i> ≠ 0. ∎ Quand le déterminant est nul, le plan est écrasé sur une droite ou un point : on ne peut pas revenir en arrière.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Calculer det [[3, 1], [2, 4]] et interpréter.</p><details><summary>Voir la solution</summary><p>3·4 − 1·2 = 10. La transformation multiplie les aires par 10 et conserve l’orientation (déterminant positif).</p></details></div><div class="ex"><p>Pour quelles valeurs de <i>k</i> la matrice [[<i>k</i>, 2], [3, <i>k</i> − 1]] n’est-elle pas inversible ?</p><details><summary>Voir la solution</summary><p>det = <i>k</i>(<i>k</i> − 1) − 6 = <i>k</i>² − <i>k</i> − 6 = (<i>k</i> − 3)(<i>k</i> + 2). Non inversible ssi <i>k</i> = 3 ou <i>k</i> = −2.</p></details></div><div class="ex"><p>Inverser [[2, 1], [5, 3]] et vérifier.</p><details><summary>Voir la solution</summary><p>det = 6 − 5 = 1, donc l’inverse est [[3, −1], [−5, 2]]. Vérification : [[2, 1], [5, 3]]·[[3, −1], [−5, 2]] = [[6 − 5, −2 + 2], [15 − 15, −5 + 6]] = [[1, 0], [0, 1]] ✓.</p></details></div><div class="ex"><p>Calculer l’aire du triangle de sommets (0,0), (4,1), (1,3).</p><details><summary>Voir la solution</summary><p>Le triangle est la moitié du parallélogramme engendré par (4, 1) et (1, 3), d’aire |4·3 − 1·1| = 11. L’aire du triangle est 11/2.</p></details></div><div class="ex"><p>Montrer que det(<i>A</i><sup>−1</sup>) = 1/det <i>A</i> et que le déterminant d’une rotation vaut 1.</p><details><summary>Voir la solution</summary><p>De <i>AA</i><sup>−1</sup> = <i>I</i> et du théorème 2 : det <i>A</i> · det <i>A</i><sup>−1</sup> = 1. Pour la rotation <i>R</i><sub>θ</sub> : cos θ · cos θ − (−sin θ)(sin θ) = cos²θ + sin²θ = 1 : une rotation conserve les aires et l’orientation.</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

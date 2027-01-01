@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La droite d’Euler · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/olympiade/droite-euler.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Olympiades</a> › La droite d’Euler</p>
+<h1>La droite d’Euler</h1><p><span class="tag">Niveau</span>Géométrie · vecteurs</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Déplacez les sommets A, B, C. Trois points sont construits : G (centre de gravité, intersection des médianes), O (centre du cercle circonscrit, pointillé) et H (orthocentre, intersection des hauteurs). Déformez le triangle de toutes les manières : rendez-le isocèle, rectangle, presque plat. Lisez le rapport HG / GO.</p><div class="lab" data-lab="adv-euler"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Les trois points O, G, H semblent-ils toujours alignés ?</li><li>Que vaut le rapport HG / GO ? Change-t-il quand on déforme le triangle ?</li><li>Où sont-ils dans un triangle rectangle ? dans un triangle équilatéral ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème d’Euler.</b> Dans un triangle non aplati, les points O, G, H sont alignés et <span style="white-space:nowrap">⃗OH = 3 ⃗OG</span>, c’est-à-dire HG = 2 GO (G est entre O et H).</p></div>
+<p><b>Preuve.</b> Prenons O pour origine des vecteurs et notons <b>a</b>, <b>b</b>, <b>c</b> les vecteurs ⃗OA, ⃗OB, ⃗OC, avec |<b>a</b>| = |<b>b</b>| = |<b>c</b>| = <i>R</i>. Posons <b>h</b> = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(1) Le point d’extrémité de <b>h</b> est sur la hauteur issue de A.</i> On a <b>h</b> − <b>a</b> = <b>b</b> + <b>c</b> et (<b>b</b> + <b>c</b>)·(<b>b</b> − <b>c</b>) = |<b>b</b>|² − |<b>c</b>|² = 0. Donc ⃗AM est nul ou orthogonal à ⃗CB, où M est ce point : M appartient à la droite passant par A perpendiculaire à (BC). Par symétrie des rôles, M est sur les trois hauteurs. Deux hauteurs ne sont pas parallèles, elles se coupent en un seul point : M = H, donc ⃗OH = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(2)</i> Le centre de gravité vérifie ⃗OG = (<b>a</b> + <b>b</b> + <b>c</b>)/3 = ⃗OH/3. Ainsi ⃗OH = 3⃗OG : O, G, H sont alignés, G au tiers de [OH] à partir de O, donc HG = 2GO. ∎</p>
+<p><b>Conséquences.</b> ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀ où M₀ est le milieu de [BC] : <i>AH = 2 OM₀</i> et (AH) ∥ (OM₀). Dans un triangle équilatéral, G = O = H. Dans un triangle rectangle en A, <b>b</b> = −<b>c</b> donc H = A.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Le cercle circonscrit de ABC est le cercle de centre O = (0,0) et de rayon 5, avec A = (5,0), B = (0,5), C = (−3,−4). Calculer H et G et vérifier les hauteurs.</p><details><summary>Voir la solution</summary><p>H = A + B + C = (2, 1) ; G = (2/3, 1/3). Vérification : ⃗AH = (−3, 1), ⃗BC = (−3, −9), produit scalaire 9 − 9 = 0 ✓ ; ⃗BH = (2, −4), ⃗AC = (−8, −4), produit −16 + 16 = 0 ✓. Et ⃗OH = 3⃗OG ✓.</p></details></div><div class="ex"><p>Dans le triangle rectangle de sommets A = (0,0), B = (3,0), C = (0,4), déterminer O, G, H et vérifier HG = 2GO.</p><details><summary>Voir la solution</summary><p>O est le milieu de l’hypoténuse : O = (3/2, 2) ; G = (1, 4/3) ; H = A = (0,0) (sommet de l’angle droit). HG² = 1 + 16/9 = 25/9 donc HG = 5/3. GO² = (1/2)² + (2/3)² = 1/4 + 4/9 = 25/36 donc GO = 5/6. Ainsi HG = 2GO ✓.</p></details></div><div class="ex"><p>Montrer que dans un triangle isocèle (AB = AC) la droite d’Euler est l’axe de symétrie.</p><details><summary>Voir la solution</summary><p>La symétrie par rapport à la médiatrice de [BC] (qui contient A) échange B et C et fixe le triangle : elle fixe donc G, O et H, qui sont donc sur son axe. Si O ≠ H, la droite (OH), droite d’Euler, est cet axe. (Si O = H, le triangle est équilatéral et la droite n’est pas définie.)</p></details></div><div class="ex"><p>Montrer que AH = 2·OM₀, où M₀ est le milieu de [BC], puis que si ∠A = 60° alors AH = R (rayon du cercle circonscrit).</p><details><summary>Voir la solution</summary><p>D’après la preuve, ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀, donc AH = 2·OM₀. Dans le triangle isocèle OBC (OB = OC = R), ∠BOC = 2∠A = 120° (angle au centre), et OM₀ est à la fois médiane et bissectrice : ∠BOM₀ = 60°, d’où OM₀ = R cos 60° = R/2. Ainsi AH = 2 · R/2 = R. ∎</p></details></div></section>
+
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

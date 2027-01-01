@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The determinant: area and invertibility · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/universite/determinant.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">University basics</a> › The determinant: area and invertibility</p>
+<h1>The determinant: area and invertibility</h1><p><span class="tag">Level</span>Linear algebra</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Same figure. Read the determinant <i>ad</i> − <i>bc</i> and the area of the image of the unit square. Look for settings where the determinant is 1; where it is −1; where it is 0. What happens to the letter F in each case? Try the “Projection” button.</p><div class="lab" data-lab="adv-matrix"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What is the link between the determinant and the area of the parallelogram? What does a negative determinant mean?</li><li>When the determinant is zero, is the plane still “filled” by the image?</li><li>If you apply two transformations, how do the determinants combine?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem 1.</b> The parallelogram spanned by <i>u</i> = (<i>a</i>, <i>c</i>) and <i>v</i> = (<i>b</i>, <i>d</i>) has area |<i>ad</i> − <i>bc</i>|.</p></div>
+<p><b>Proof.</b> The area is |<i>u</i>||<i>v</i>| sin θ where θ is the angle between <i>u</i> and <i>v</i>. So area² = |<i>u</i>|²|<i>v</i>|² − (|<i>u</i>||<i>v</i>| cos θ)² = |<i>u</i>|²|<i>v</i>|² − (<i>u</i>·<i>v</i>)². Now (<i>a</i>² + <i>c</i>²)(<i>b</i>² + <i>d</i>²) − (<i>ab</i> + <i>cd</i>)² = <i>a</i>²<i>d</i>² + <i>c</i>²<i>b</i>² − 2<i>abcd</i> = (<i>ad</i> − <i>bc</i>)². ∎ Since the image of the unit square is this parallelogram, the determinant is the <b>area factor</b> of the transformation; its sign tells whether orientation is preserved (+) or reversed (−).</p>
+<div class="thm"><p><b>Theorem 2.</b> det(<i>AB</i>) = det <i>A</i> · det <i>B</i>.</p></div>
+<p><b>Proof.</b> With <i>A</i> = [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] and <i>B</i> = [[<i>e</i>, <i>f</i>], [<i>g</i>, <i>h</i>]], <i>AB</i> = [[<i>ae</i> + <i>bg</i>, <i>af</i> + <i>bh</i>], [<i>ce</i> + <i>dg</i>, <i>cf</i> + <i>dh</i>]]. Its determinant is (<i>ae</i> + <i>bg</i>)(<i>cf</i> + <i>dh</i>) − (<i>af</i> + <i>bh</i>)(<i>ce</i> + <i>dg</i>) = <i>aecf</i> + <i>aedh</i> + <i>bgcf</i> + <i>bgdh</i> − <i>afce</i> − <i>afdg</i> − <i>bhce</i> − <i>bhdg</i>. The terms <i>aecf</i> and <i>afce</i> cancel, and so do <i>bgdh</i> and <i>bhdg</i>. What remains is <i>ad</i>(<i>eh</i> − <i>fg</i>) + <i>bc</i>(<i>fg</i> − <i>eh</i>) = (<i>ad</i> − <i>bc</i>)(<i>eh</i> − <i>fg</i>). ∎</p>
+<div class="thm"><p><b>Theorem 3.</b> <i>A</i> is invertible if and only if det <i>A</i> ≠ 0; then <i>A</i><sup>−1</sup> = (1/(<i>ad</i> − <i>bc</i>)) [[<i>d</i>, −<i>b</i>], [−<i>c</i>, <i>a</i>]].</p></div>
+<p><b>Proof.</b> If Δ = <i>ad</i> − <i>bc</i> ≠ 0, the product [[<i>a</i>, <i>b</i>], [<i>c</i>, <i>d</i>]] · [[<i>d</i>, −<i>b</i>], [−<i>c</i>, <i>a</i>]] = [[<i>ad</i> − <i>bc</i>, −<i>ab</i> + <i>ba</i>], [<i>cd</i> − <i>dc</i>, −<i>cb</i> + <i>da</i>]] = Δ·<i>I</i>, so dividing by Δ gives an inverse (also on the left, by a similar computation). Conversely if <i>A</i> has an inverse <i>B</i> then det <i>A</i> · det <i>B</i> = det <i>I</i> = 1 by Theorem 2, so det <i>A</i> ≠ 0. ∎ When the determinant is zero the plane is flattened onto a line or a point: there is no way back.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Compute det [[3, 1], [2, 4]] and interpret.</p><details><summary>Show the solution</summary><p>3·4 − 1·2 = 10. The transformation multiplies areas by 10 and preserves orientation (positive determinant).</p></details></div><div class="ex"><p>For which <i>k</i> is [[<i>k</i>, 2], [3, <i>k</i> − 1]] not invertible?</p><details><summary>Show the solution</summary><p>det = <i>k</i>(<i>k</i> − 1) − 6 = <i>k</i>² − <i>k</i> − 6 = (<i>k</i> − 3)(<i>k</i> + 2). Not invertible iff <i>k</i> = 3 or <i>k</i> = −2.</p></details></div><div class="ex"><p>Invert [[2, 1], [5, 3]] and check.</p><details><summary>Show the solution</summary><p>det = 6 − 5 = 1, so the inverse is [[3, −1], [−5, 2]]. Check: [[2, 1], [5, 3]]·[[3, −1], [−5, 2]] = [[6 − 5, −2 + 2], [15 − 15, −5 + 6]] = [[1, 0], [0, 1]] ✓.</p></details></div><div class="ex"><p>Compute the area of the triangle with vertices (0,0), (4,1), (1,3).</p><details><summary>Show the solution</summary><p>The triangle is half the parallelogram spanned by (4, 1) and (1, 3), of area |4·3 − 1·1| = 11. The triangle has area 11/2.</p></details></div><div class="ex"><p>Show that det(<i>A</i><sup>−1</sup>) = 1/det <i>A</i> and that a rotation has determinant 1.</p><details><summary>Show the solution</summary><p>From <i>AA</i><sup>−1</sup> = <i>I</i> and Theorem 2: det <i>A</i> · det <i>A</i><sup>−1</sup> = 1. For the rotation <i>R</i><sub>θ</sub>: cos θ · cos θ − (−sin θ)(sin θ) = cos²θ + sin²θ = 1: a rotation preserves areas and orientation.</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

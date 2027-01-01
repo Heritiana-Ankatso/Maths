@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cosine rule, sine rule and area of a triangle · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">International Baccalaureate (IB)</a> › Cosine rule, sine rule and area of a triangle</p>
+<h1>Cosine rule, sine rule and area of a triangle</h1><p><span class="tag">Level</span>Geometry and trigonometry</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose two sides <i>a</i>, <i>b</i> and the angle <i>C</i> between them. The figure finds the third side <i>c</i>, the other two angles, the area, and the three ratios <i>a</i>/sin <i>A</i>, <i>b</i>/sin <i>B</i>, <i>c</i>/sin <i>C</i>. Set <i>C</i> = 90°, then make it smaller and larger.</p><div class="lab" data-lab="intl-triangle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For <i>C</i> = 90°, what does the value of <i>c</i> tell you? What changes to the formula when <i>C</i> is not 90°?</li><li>Compare <i>c</i>² with <i>a</i>² + <i>b</i>² when <i>C</i> is acute and when it is obtuse.</li><li>What do you notice about the three ratios at the bottom of the readout?</li><li>For which <i>C</i> is the area largest, for fixed <i>a</i> and <i>b</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> In triangle <i>ABC</i> with the usual notation:<br>(1) <i>c</i>² = <i>a</i>² + <i>b</i>² − 2<i>ab</i> cos <i>C</i> (cosine rule);<br>(2) Area = ½<i>ab</i> sin <i>C</i>;<br>(3) <i>a</i>/sin <i>A</i> = <i>b</i>/sin <i>B</i> = <i>c</i>/sin <i>C</i> (sine rule).</p></div>
+<p><b>Proof.</b> Place <i>C</i> at the origin, <i>B</i> = (<i>a</i>, 0) and <i>A</i> = (<i>b</i> cos <i>C</i>, <i>b</i> sin <i>C</i>). By the distance formula,</p>
+<p class="mathline"><i>c</i>² = (<i>a</i> − <i>b</i> cos <i>C</i>)² + (<i>b</i> sin <i>C</i>)² = <i>a</i>² − 2<i>ab</i> cos <i>C</i> + <i>b</i>²(cos²<i>C</i> + sin²<i>C</i>) = <i>a</i>² + <i>b</i>² − 2<i>ab</i> cos <i>C</i>.</p>
+<p>This proves (1) for every angle <i>C</i> (acute, right or obtuse). For (2), take <i>BC</i> as the base: its length is <i>a</i>, and the height is the <i>y</i>-coordinate of <i>A</i>, <i>b</i> sin <i>C</i>. So the area is ½<i>a</i> · <i>b</i> sin <i>C</i>. For (3), the area can be computed from any vertex: ½<i>ab</i> sin <i>C</i> = ½<i>bc</i> sin <i>A</i> = ½<i>ac</i> sin <i>B</i>. Divide all three by ½<i>abc</i>: sin <i>C</i>/<i>c</i> = sin <i>A</i>/<i>a</i> = sin <i>B</i>/<i>b</i>. ∎</p>
+<p><b>Which rule?</b> Two sides and the included angle (SAS) or three sides (SSS): cosine rule. Two angles and a side (AAS) or two sides and a non-included angle (SSA): sine rule. In the SSA case there may be <i>two</i> triangles, because sin <i>θ</i> = sin(180° − <i>θ</i>); check whether 180° minus the calculated angle also fits.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A triangle has sides 3, 5 and 7. <b>Show that</b> its largest angle is 120°. Hence find its area, in exact form.</p><details><summary>Show the solution</summary><p>The largest angle <i>θ</i> is opposite the side 7. cos <i>θ</i> = (3² + 5² − 7²)/(2 · 3 · 5) = (9 + 25 − 49)/30 = −15/30 = −½, and the angle in (0°, 180°) with cosine −½ is 120° ∎.</p><p>Area = ½ · 3 · 5 · sin 120° = (15/2)(√3/2) = <b>15√3/4</b> ≈ 6.50.</p></details></div><div class="ex"><p><b>2.</b> In triangle <i>ABC</i>, <i>AB</i> = 7 cm, <i>AC</i> = 9 cm and angle <i>BAC</i> = 40°. Find (a) <i>BC</i>; (b) the area of the triangle. Give answers to 3 significant figures.</p><details><summary>Show the solution</summary><p>(a) <i>BC</i>² = 7² + 9² − 2 · 7 · 9 cos 40° = 130 − 126(0.76604) = 130 − 96.521 = 33.478, so <i>BC</i> = <b>5.79 cm</b>.</p><p>(b) Area = ½ · 7 · 9 · sin 40° = 31.5 × 0.64279 = <b>20.2 cm²</b>.</p></details></div><div class="ex"><p><b>3.</b> In triangle <i>PQR</i>, angle <i>P</i> = 35°, angle <i>Q</i> = 75° and <i>q</i> = 12 cm (the side opposite <i>Q</i>). Find <i>p</i>.</p><details><summary>Show the solution</summary><p>By the sine rule <i>p</i>/sin 35° = 12/sin 75°, so <i>p</i> = 12 sin 35° / sin 75° = 12(0.57358)/0.96593 = <b>7.13 cm</b>.</p></details></div><div class="ex"><p><b>4.</b> In triangle <i>ABC</i>, <i>AB</i> = 10 cm, <i>BC</i> = 7 cm and angle <i>A</i> = 30°. Find the two possible values of angle <i>C</i>, and explain why both are possible.</p><details><summary>Show the solution</summary><p>Sine rule: sin <i>C</i>/10 = sin 30°/7, so sin <i>C</i> = 10(0.5)/7 = 5/7 = 0.7143. Then <i>C</i> = 45.6° or <i>C</i> = 180° − 45.6° = <b>134.4°</b> (to 1 d.p.).</p><p>Both are possible because in each case <i>A</i> + <i>C</i> &lt; 180° (30° + 134.4° = 164.4°), so a third angle <i>B</i> exists (104.4° or 15.6°). Side <i>BC</i> = 7 is shorter than <i>AB</i> = 10 but longer than 10 sin 30° = 5, which is the condition for two triangles.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

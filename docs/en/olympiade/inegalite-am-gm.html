@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The AM–GM inequality · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/inegalite-am-gm.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Olympiad</a> › The AM–GM inequality</p>
+<h1>The AM–GM inequality</h1><p><span class="tag">Level</span>Algebra · inequalities</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The horizontal segment is cut into pieces of lengths <i>a</i> (blue) and <i>b</i> (orange); the semicircle has diameter <i>a</i> + <i>b</i>. The green segment is perpendicular to the diameter at the junction of the pieces, up to the semicircle; the red dashed line is a radius. Vary <i>a</i> and <i>b</i>. Compare the green and red lengths. When are they equal?</p><div class="lab" data-lab="adv-amgm"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Which is larger: the green segment (√(<i>ab</i>)) or the radius (<i>a</i> + <i>b</i>)/2?</li><li>When are they equal?</li><li>What happens to the gap when <i>a</i> and <i>b</i> are very different?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (AM–GM, two variables).</b> For <i>a</i>, <i>b</i> ≥ 0: (<i>a</i> + <i>b</i>)/2 ≥ √(<i>ab</i>), with equality if and only if <i>a</i> = <i>b</i>.</p></div>
+<p><b>Algebraic proof.</b> (√<i>a</i> − √<i>b</i>)² ≥ 0, i.e. <i>a</i> − 2√(<i>ab</i>) + <i>b</i> ≥ 0. Equality holds iff √<i>a</i> = √<i>b</i>. ∎</p>
+<p><b>Geometric proof.</b> In a semicircle with diameter [<i>AB</i>], <i>AB</i> = <i>a</i> + <i>b</i>, let <i>D</i> ∈ [<i>AB</i>] with <i>AD</i> = <i>a</i>, <i>DB</i> = <i>b</i>, and <i>C</i> the point of the semicircle on the perpendicular at <i>D</i>. Triangle <i>ACB</i> is right-angled at <i>C</i> (Thales) and <i>CD</i> is its altitude: <i>CD</i>² = <i>AD</i> · <i>DB</i> = <i>ab</i>. Since <i>CD</i> is at most the radius (<i>a</i> + <i>b</i>)/2, the inequality follows. ∎</p>
+<div class="thm"><p><b>Theorem (three variables).</b> For <i>a</i>, <i>b</i>, <i>c</i> ≥ 0: (<i>a</i> + <i>b</i> + <i>c</i>)/3 ≥ ∛(<i>abc</i>), with equality iff <i>a</i> = <i>b</i> = <i>c</i>.</p></div>
+<p><b>Proof.</b> For <i>x</i>, <i>y</i>, <i>z</i> ≥ 0 we have the identity <i>x</i>³ + <i>y</i>³ + <i>z</i>³ − 3<i>xyz</i> = (<i>x</i> + <i>y</i> + <i>z</i>)(<i>x</i>² + <i>y</i>² + <i>z</i>² − <i>xy</i> − <i>yz</i> − <i>zx</i>) = ½(<i>x</i> + <i>y</i> + <i>z</i>)[(<i>x</i> − <i>y</i>)² + (<i>y</i> − <i>z</i>)² + (<i>z</i> − <i>x</i>)²] ≥ 0. With <i>x</i> = ∛<i>a</i>, <i>y</i> = ∛<i>b</i>, <i>z</i> = ∛<i>c</i>: <i>a</i> + <i>b</i> + <i>c</i> ≥ 3∛(<i>abc</i>). Equality requires <i>x</i> = <i>y</i> = <i>z</i> (or <i>x</i> + <i>y</i> + <i>z</i> = 0, i.e. all zero). ∎</p>
+<p><b>Useful consequence.</b> For a fixed sum the product is largest when the terms are equal; for a fixed product the sum is smallest when they are equal.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Show that for <i>a</i> &gt; 0, <i>a</i> + 1/<i>a</i> ≥ 2. When is there equality?</p><details><summary>Show the solution</summary><p>AM–GM for <i>a</i> and 1/<i>a</i>: (<i>a</i> + 1/<i>a</i>)/2 ≥ √(<i>a</i> · 1/<i>a</i>) = 1. Equality iff <i>a</i> = 1/<i>a</i>, i.e. <i>a</i> = 1.</p></details></div><div class="ex"><p>Among rectangles of perimeter 20, which has the largest area?</p><details><summary>Show the solution</summary><p>Sides <i>a</i>, <i>b</i> with <i>a</i> + <i>b</i> = 10. Area <i>ab</i> ≤ ((<i>a</i> + <i>b</i>)/2)² = 25 (AM–GM squared), with equality iff <i>a</i> = <i>b</i> = 5: the square of side 5, area 25.</p></details></div><div class="ex"><p>Show that for <i>a</i>, <i>b</i>, <i>c</i> &gt; 0, (<i>a</i> + <i>b</i> + <i>c</i>)(1/<i>a</i> + 1/<i>b</i> + 1/<i>c</i>) ≥ 9.</p><details><summary>Show the solution</summary><p>Three-variable AM–GM: <i>a</i> + <i>b</i> + <i>c</i> ≥ 3∛(<i>abc</i>) and 1/<i>a</i> + 1/<i>b</i> + 1/<i>c</i> ≥ 3/∛(<i>abc</i>). Everything is positive, so multiply: the product is ≥ 9. ∎</p></details></div><div class="ex"><p>For <i>a</i>, <i>b</i>, <i>c</i> &gt; 0, show that <i>a</i>/<i>b</i> + <i>b</i>/<i>c</i> + <i>c</i>/<i>a</i> ≥ 3 and <i>a</i>² + <i>b</i>² + <i>c</i>² ≥ <i>ab</i> + <i>bc</i> + <i>ca</i>.</p><details><summary>Show the solution</summary><p>The three fractions have product (<i>a</i>/<i>b</i>)(<i>b</i>/<i>c</i>)(<i>c</i>/<i>a</i>) = 1; by AM–GM their sum is ≥ 3∛1 = 3. For the second: ½[(<i>a</i> − <i>b</i>)² + (<i>b</i> − <i>c</i>)² + (<i>c</i> − <i>a</i>)²] = <i>a</i>² + <i>b</i>² + <i>c</i>² − <i>ab</i> − <i>bc</i> − <i>ca</i> ≥ 0. ∎</p></details></div><div class="ex"><p>Find the minimum of <i>x</i>² + 16/<i>x</i> for <i>x</i> &gt; 0.</p><details><summary>Show the solution</summary><p>Split 16/<i>x</i> into two equal parts: <i>x</i>² + 8/<i>x</i> + 8/<i>x</i> ≥ 3∛(<i>x</i>² · 8/<i>x</i> · 8/<i>x</i>) = 3∛64 = 12, because the product of the three terms is constant (64). Equality when <i>x</i>² = 8/<i>x</i>, i.e. <i>x</i>³ = 8, <i>x</i> = 2: 4 + 8 = 12 ✓. The minimum is 12, attained at <i>x</i> = 2.</p></details></div></section>
+
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

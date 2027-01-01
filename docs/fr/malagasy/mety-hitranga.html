@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les probabilités · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/mety-hitranga.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Les probabilités</p>
+<h1>Les probabilités</h1><p><span class="tag">Niveau</span>Fondamentaux</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un sac contient 10 boules. Modifiez le nombre de boules rouges. Utilisez les boutons pour tirer : on prend une boule, on note sa couleur, puis on la remet.</p><p>Comparez la barre (nombre de rouges ÷ nombre de tirages) et le point vert (probabilité théorique).</p><div class="lab" data-lab="mg-proba"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Avec 3 boules rouges sur 10, quelle est la probabilité de tirer une rouge ?</li><li>Quand le nombre de tirages augmente, que devient la barre par rapport au point vert ?</li><li>Que se passe-t-il avec 0 ou 10 boules rouges ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Si les <i>n</i> issues possibles sont équiprobables et que <i>k</i> d’entre elles réalisent l’événement A, alors P(A) = <i>k</i>/<i>n</i>.</p><p><b>Théorème.</b> (1) 0 ≤ P(A) ≤ 1. (2) P(A) = 0 si A est impossible, P(A) = 1 si A est certain. (3) P(non A) = 1 − P(A).</p></div><p><b>Preuve.</b> (1) 0 ≤ <i>k</i> ≤ <i>n</i>, donc 0 ≤ <i>k</i>/<i>n</i> ≤ 1. (2) Si <i>k</i> = 0, P = 0 ; si <i>k</i> = <i>n</i>, P = 1. (3) Les <i>n</i> issues se partagent en <i>k</i> qui réalisent A et <i>n</i> − <i>k</i> qui ne le réalisent pas : P(non A) = (<i>n</i> − <i>k</i>)/<i>n</i> = 1 − <i>k</i>/<i>n</i>.</p><p><b>Remarque.</b> Sur un grand nombre de tirages, la fréquence observée se rapproche de P(A). On le constate sur la figure ; ce n’est pas démontré ici.</p><p><b>Exemple.</b> Dé ordinaire : P(nombre pair) = 3/6 = 1/2.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Un sac contient 3 boules rouges, 5 blanches et 2 bleues. On en tire une. Probabilité qu’elle soit rouge ? qu’elle ne soit pas blanche ?</p><details><summary>Voir la solution</summary><p>10 boules. P(rouge) = 3/10. P(non blanche) = 1 − 5/10 = 1/2.</p></details></div><div class="ex"><p>On lance un dé ordinaire. Probabilité d’obtenir un nombre premier (2, 3 ou 5) ? un nombre supérieur à 4 ?</p><details><summary>Voir la solution</summary><p>Premier : 3/6 = 1/2. Supérieur à 4 : 5 ou 6, soit 2/6 = 1/3.</p></details></div><div class="ex"><p>On lance deux pièces. Probabilité d’avoir deux « Face » ? au moins un « Face » ?</p><details><summary>Voir la solution</summary><p>Issues équiprobables : FF, FP, PF, PP (<i>n</i> = 4). Deux Face : 1/4. Au moins un : 3/4 = 1 − P(PP).</p></details></div><div class="ex"><p>On lance deux dés. Probabilité d’obtenir la somme 7 ? la somme 12 ?</p><details><summary>Voir la solution</summary><p>36 issues. Somme 7 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) : 6/36 = 1/6. Somme 12 : (6,6) seul : 1/36.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

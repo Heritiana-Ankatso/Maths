@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le théorème de Thalès · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/index.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Le théorème de Thalès</p>
+<h1>Le théorème de Thalès</h1><p><span class="tag">Niveau</span>Quatrième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le triangle <i>ABC</i> est fixé. Le point <i>M</i> se déplace sur [<i>AB</i>] et le point <i>N</i> sur [<i>AC</i>] de façon que (<i>MN</i>) reste parallèle à (<i>BC</i>). Déplacez <i>M</i>, puis changez aussi la position de <i>A</i> pour déformer le triangle. Lisez les longueurs et les trois rapports sous la figure.</p><div class="lab" data-lab="fr-thales"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que remarquez-vous à propos des trois rapports AM/AB, AN/AC et MN/BC ?</li><li>Cela dépend-il de la forme du triangle ? de la position de <i>M</i> ?</li><li>Si l’on connaît AM, AB et BC, comment calculer MN ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème de Thalès.</b> Soit un triangle <i>ABC</i>, <i>M</i> un point de [<i>AB</i>] et <i>N</i> un point de [<i>AC</i>]. Si (<i>MN</i>) est parallèle à (<i>BC</i>), alors <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i> = <i>MN</i>/<i>BC</i>.</p></div>
+<div class="thm"><p><b>Réciproque.</b> Si <i>M</i> ∈ [<i>AB</i>], <i>N</i> ∈ [<i>AC</i>] et <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>, alors (<i>MN</i>) // (<i>BC</i>).</p></div>
+<p><b>Preuve (par les aires).</b> Notons 𝒜(·) l’aire d’un triangle. Les triangles <i>MBN</i> et <i>MCN</i> ont la même base [<i>MN</i>] et la même hauteur (la distance entre les parallèles (<i>MN</i>) et (<i>BC</i>)), donc 𝒜(<i>MBN</i>) = 𝒜(<i>MCN</i>). Or 𝒜(<i>ABN</i>) = 𝒜(<i>AMN</i>) + 𝒜(<i>MBN</i>) et 𝒜(<i>ACM</i>) = 𝒜(<i>AMN</i>) + 𝒜(<i>MCN</i>) : ces deux aires sont égales.</p>
+<p>Les triangles <i>AMN</i> et <i>ABN</i> ont le même sommet <i>N</i> et leurs bases [<i>AM</i>] et [<i>AB</i>] sont sur la même droite : ils ont même hauteur, donc 𝒜(<i>AMN</i>)/𝒜(<i>ABN</i>) = <i>AM</i>/<i>AB</i>. De même 𝒜(<i>AMN</i>)/𝒜(<i>ACM</i>) = <i>AN</i>/<i>AC</i>. Comme 𝒜(<i>ABN</i>) = 𝒜(<i>ACM</i>), on obtient <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>.</p>
+<p>Pour le troisième rapport, traçons par <i>N</i> la parallèle à (<i>AB</i>) ; elle coupe [<i>BC</i>] en <i>P</i>. Le quadrilatère <i>MNPB</i> a ses côtés opposés parallèles : c’est un parallélogramme, donc <i>MN</i> = <i>BP</i>. Le résultat précédent, appliqué au triangle <i>CAB</i> et à la parallèle (<i>NP</i>) à (<i>AB</i>), donne <i>CN</i>/<i>CA</i> = <i>CP</i>/<i>CB</i>. Alors <i>BP</i>/<i>BC</i> = 1 − <i>CP</i>/<i>CB</i> = 1 − <i>CN</i>/<i>CA</i> = <i>AN</i>/<i>AC</i>, et donc <i>MN</i>/<i>BC</i> = <i>AN</i>/<i>AC</i>. ∎</p>
+<p><b>Preuve de la réciproque.</b> Soit <i>N′</i> le point de [<i>AC</i>] tel que (<i>MN′</i>) // (<i>BC</i>). Par Thalès, <i>AN′</i>/<i>AC</i> = <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>, donc <i>AN′</i> = <i>AN</i> ; comme <i>N</i> et <i>N′</i> sont tous deux sur [<i>AC</i>] à la même distance de <i>A</i>, ils sont confondus. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>(<i>MN</i>) // (<i>BC</i>), <i>AM</i> = 3, <i>AB</i> = 5, <i>BC</i> = 7,5 et <i>AC</i> = 10. Calculer <i>MN</i> et <i>AN</i>.</p><details><summary>Voir la solution</summary><p>Thalès : 3/5 = <i>AN</i>/10 = <i>MN</i>/7,5. Donc <i>MN</i> = 7,5 × 3/5 = <b>4,5</b> et <i>AN</i> = 10 × 3/5 = <b>6</b>.</p></details></div><div class="ex"><p><i>M</i> ∈ [<i>AB</i>], <i>N</i> ∈ [<i>AC</i>], <i>AM</i> = 4, <i>AB</i> = 6, <i>AN</i> = 5, <i>AC</i> = 7,5. Les droites (<i>MN</i>) et (<i>BC</i>) sont-elles parallèles ? Et si <i>AN</i> = 6 ?</p><details><summary>Voir la solution</summary><p>4/6 = 2/3 et 5/7,5 = 2/3 : les rapports sont égaux, les points sont bien placés sur les côtés, donc par la réciproque (<i>MN</i>) // (<i>BC</i>). Avec <i>AN</i> = 6 : 6/7,5 = 0,8 ≠ 2/3, donc <b>(<i>MN</i>) n’est pas parallèle à (<i>BC</i>)</b> (si elles l’étaient, Thalès imposerait l’égalité).</p></details></div><div class="ex"><p>Un bâton de 1,5 m planté verticalement projette une ombre de 2 m au même moment où un arbre projette une ombre de 14 m. Quelle est la hauteur de l’arbre ?</p><details><summary>Voir la solution</summary><p>Les rayons du soleil sont parallèles : on a deux triangles rectangles emboîtés dans la configuration de Thalès. Donc 1,5/<i>h</i> = 2/14, d’où <i>h</i> = 1,5 × 14/2 = <b>10,5 m</b>.</p></details></div><div class="ex"><p>Les droites (<i>AD</i>) et (<i>BC</i>) se coupent en <i>O</i>, avec (<i>AB</i>) // (<i>CD</i>). On donne <i>OA</i> = 4, <i>OD</i> = 10, <i>OB</i> = 3 et <i>AB</i> = 5. Calculer <i>OC</i> et <i>CD</i>.</p><details><summary>Voir la solution</summary><p>Thalès (configuration en « papillon ») : <i>OA</i>/<i>OD</i> = <i>OB</i>/<i>OC</i> = <i>AB</i>/<i>DC</i>, soit 4/10 = 3/<i>OC</i> = 5/<i>DC</i>. Donc <i>OC</i> = 3 × 10/4 = <b>7,5</b> et <i>CD</i> = 5 × 10/4 = <b>12,5</b>.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
