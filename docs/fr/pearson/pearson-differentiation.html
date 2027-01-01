@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tangentes, normales et points stationnaires · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-differentiation.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Tangentes, normales et points stationnaires</p>
+<h1>Tangentes, normales et points stationnaires</h1><p><span class="tag">Niveau</span>A level · Pure · Dérivation</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez <i>f</i>(<i>x</i>) = <i>x</i>² et faites glisser <i>x</i>₀ de −3 à 3 avec <i>h</i> très petit (par exemple 0,05). Lisez la pente de la tangente pour chaque <i>x</i>₀. Faites de même pour <i>x</i>³/4 et pour sin <i>x</i>. Trouvez les <i>x</i>₀ où la tangente est horizontale.</p><div class="lab" data-lab="tangent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour <i>x</i>², quelle est la pente de la tangente sous forme de formule en <i>x</i>₀ ?</li><li>Où la tangente est-elle horizontale pour sin <i>x</i> dans cette fenêtre ? Que fait la courbe à cet endroit ?</li><li>La normale est perpendiculaire à la tangente. Si la pente de la tangente est <i>m</i>, devinez la pente de la normale.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Si <i>f</i> est dérivable en <i>a</i>, la tangente à <i>y</i> = <i>f</i>(<i>x</i>) en <i>x</i> = <i>a</i> est <i>y</i> − <i>f</i>(<i>a</i>) = <i>f′</i>(<i>a</i>)(<i>x</i> − <i>a</i>), et (si <i>f′</i>(<i>a</i>) ≠ 0) la normale est <i>y</i> − <i>f</i>(<i>a</i>) = −(1/<i>f′</i>(<i>a</i>))(<i>x</i> − <i>a</i>). De plus, si deux droites ont pour pentes <i>m</i>₁, <i>m</i>₂, alors elles sont perpendiculaires si et seulement si <i>m</i>₁<i>m</i>₂ = −1.</p></div>
+<p><b>Preuve.</b> La tangente est la droite passant par (<i>a</i>, <i>f</i>(<i>a</i>)) de pente <i>f′</i>(<i>a</i>) (la limite des pentes des sécantes). Pour des droites perpendiculaires : les vecteurs directeurs (1, <i>m</i>₁) et (1, <i>m</i>₂) sont perpendiculaires si et seulement si leur produit scalaire est nul : 1 + <i>m</i>₁<i>m</i>₂ = 0. ∎</p>
+<p><b>À partir de la définition.</b> Pour <i>f</i>(<i>x</i>) = <i>x</i>² : (<i>f</i>(<i>x</i> + <i>h</i>) − <i>f</i>(<i>x</i>))/<i>h</i> = 2<i>x</i> + <i>h</i> → 2<i>x</i>. Plus généralement d/d<i>x</i>(<i>ax</i><sup><i>n</i></sup>) = <i>anx</i><sup><i>n</i>−1</sup>.</p>
+<p><b>Points stationnaires.</b> Résolvez <i>f′</i>(<i>x</i>) = 0. La fonction est croissante là où <i>f′</i> &gt; 0, décroissante là où <i>f′</i> &lt; 0. En un point stationnaire, <i>f″</i> &lt; 0 indique un maximum et <i>f″</i> &gt; 0 un minimum ; si <i>f″</i> = 0, examinez le signe de <i>f′</i> de chaque côté.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> La courbe <i>C</i> a pour équation <i>y</i> = <i>x</i>² − 4<i>x</i> + 1. Trouver (Find) les équations de la tangente et de la normale à <i>C</i> au point d’abscisse <i>x</i> = 3.</p><details><summary>Voir la solution</summary><p><i>y</i>(3) = 9 − 12 + 1 = −2. <i>y′</i> = 2<i>x</i> − 4 = 2 en <i>x</i> = 3. Tangente : <i>y</i> + 2 = 2(<i>x</i> − 3) ⇒ <b><i>y</i> = 2<i>x</i> − 8</b>. Normale : pente −½ : <i>y</i> + 2 = −½(<i>x</i> − 3) ⇒ <b><i>y</i> = −½<i>x</i> − ½</b>, ou <i>x</i> + 2<i>y</i> + 1 = 0.</p></details></div><div class="ex"><p><b>2.</b> Trouver les coordonnées du point de la courbe <i>y</i> = <i>x</i>² où la tangente est parallèle à la droite <i>y</i> = 6<i>x</i> + 1.</p><details><summary>Voir la solution</summary><p>Parallèle signifie pente 6 : 2<i>x</i> = 6 ⇒ <i>x</i> = 3, <i>y</i> = 9. Le point est <b>(3, 9)</b>.</p></details></div><div class="ex"><p><b>3.</b> <i>f</i>(<i>x</i>) = 2<i>x</i>³ − 9<i>x</i>² + 12<i>x</i>. (a) Trouver les points stationnaires et déterminer leur nature. (b) Donner (State) les valeurs de <i>x</i> pour lesquelles <i>f</i> est croissante.</p><details><summary>Voir la solution</summary><p>(a) <i>f′</i>(<i>x</i>) = 6<i>x</i>² − 18<i>x</i> + 12 = 6(<i>x</i> − 1)(<i>x</i> − 2). Stationnaire en <i>x</i> = 1 : <i>f</i> = 2 − 9 + 12 = 5 ; et en <i>x</i> = 2 : <i>f</i> = 16 − 36 + 24 = 4. <i>f″</i> = 12<i>x</i> − 18 : <i>f″</i>(1) = −6 &lt; 0 donc <b>(1, 5) est un maximum local</b> ; <i>f″</i>(2) = 6 &gt; 0 donc <b>(2, 4) est un minimum local</b>.</p><p>(b) <i>f′</i> &gt; 0 quand (<i>x</i> − 1)(<i>x</i> − 2) &gt; 0 : <b><i>x</i> &lt; 1 ou <i>x</i> &gt; 2</b>.</p></details></div><div class="ex"><p><b>4.</b> La droite <i>y</i> = 3<i>x</i> − 1 touche la courbe <i>y</i> = <i>x</i>² + <i>px</i> + <i>q</i> au point d’abscisse <i>x</i> = 2. Trouver <i>p</i> et <i>q</i>.</p><details><summary>Voir la solution</summary><p>Les pentes coïncident en <i>x</i> = 2 : 2(2) + <i>p</i> = 3 ⇒ <b><i>p</i> = −1</b>. Les valeurs de <i>y</i> coïncident : la droite donne 3(2) − 1 = 5, la courbe donne 4 − 2 + <i>q</i> = 2 + <i>q</i>, donc <b><i>q</i> = 3</b>. Vérification : <i>y</i> = <i>x</i>² − <i>x</i> + 3 rencontre <i>y</i> = 3<i>x</i> − 1 là où <i>x</i>² − 4<i>x</i> + 4 = (<i>x</i> − 2)² = 0, une racine double ✓.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

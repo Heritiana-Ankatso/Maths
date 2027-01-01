@@ -12,7 +12,7 @@
 <header class="site"><div class="wrap">
 <a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
 <nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
-<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/sat/sat-scatter.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
 </div></header>
 <main id="main"><div class="wrap">
 <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">SAT</a> › Scatter plots and lines of best fit</p>
@@ -23,7 +23,7 @@
 <p><b>Proof.</b> Minimise <i>S</i> = Σ(<i>y</i><sub><i>i</i></sub> − <i>m</i><i>x</i><sub><i>i</i></sub> − <i>c</i>)². Write the residual as (<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) − <i>m</i>(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>) − <i>d</i>, where <i>d</i> = <i>c</i> − (<i>ȳ</i> − <i>m</i><i>x̄</i>). Expanding, the cross terms with <i>d</i> vanish because Σ(<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) = 0 = Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>), leaving <i>S</i> = Σ((<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) − <i>m</i>(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>))² + <i>n</i><i>d</i>². The last term is smallest (zero) when <i>d</i> = 0, i.e. <i>c</i> = <i>ȳ</i> − <i>m</i><i>x̄</i>. The first term is a quadratic in <i>m</i>, <i>S<sub>yy</sub></i> − 2<i>mS<sub>xy</sub></i> + <i>m</i>²<i>S<sub>xx</sub></i>, minimised at <i>m</i> = <i>S<sub>xy</sub></i>/<i>S<sub>xx</sub></i> (vertex of a parabola). ∎</p>
 <p><b>Reading models.</b> The gradient is the predicted change in <i>y</i> per 1 unit of <i>x</i>; the intercept is the prediction at <i>x</i> = 0 (may be meaningless). A residual = actual − predicted. Predicting outside the range of the data (extrapolation) is unreliable. Correlation does not show cause.</p></section>
 <section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> A line of best fit for score <i>y</i> against hours <i>x</i> is <i>y</i> = 4.2<i>x</i> + 35. (a) Interpret the number 4.2. (b) What score does the model predict for 8 hours?</p><details><summary>Show the solution</summary><p>(a) For each additional hour of revision the model predicts the score to be <b>4.2 points higher</b>. (b) 4.2(8) + 35 = 33.6 + 35 = <b>68.6</b>.</p></details></div><div class="ex"><p><b>2.</b> For the model <i>y</i> = 4.2<i>x</i> + 35, a student who revised 7 hours scored 64. What is the residual for this student?</p><details><summary>Show the solution</summary><p>Predicted = 4.2(7) + 35 = 64.4. Residual = actual − predicted = 64 − 64.4 = <b>−0.4</b>. The negative sign means the student scored slightly below the prediction.</p></details></div><div class="ex"><p><b>3.</b> A line of best fit passes through (2, 50) and (6, 70). What score does it predict at <i>x</i> = 10?</p><details><summary>Show the solution</summary><p>Gradient = (70 − 50)/(6 − 2) = 5. Intercept: 50 = 5(2) + <i>c</i> ⇒ <i>c</i> = 40. So <i>y</i> = 5<i>x</i> + 40 and at <i>x</i> = 10: <b>90</b>. (Quicker: from <i>x</i> = 6 to 10 is 4 more, 4 × 5 = 20 more: 70 + 20 = 90.)</p></details></div><div class="ex"><p><b>4.</b> A least-squares line is <i>y</i> = 2<i>x</i> + 5 and the mean of the <i>x</i>-values is 10. What is the mean of the <i>y</i>-values?</p><details><summary>Show the solution</summary><p>The least-squares line passes through (<i>x̄</i>, <i>ȳ</i>), so <i>ȳ</i> = 2(10) + 5 = <b>25</b>.</p></details></div></section>
-<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
 <p><a href="index.html">← Back to the track</a></p>
 </div></main>
 <footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
@@ -35,6 +35,7 @@
 <script src="../../assets/labs/international.js" defer></script>
 <script src="../../assets/labs/malagasy-b.js" defer></script>
 <script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
 <script src="../../assets/labs/malagasy.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aire d’un triangle, loi des sinus et relèvements · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-triangle-area.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Aire d’un triangle, loi des sinus et relèvements</p>
+<h1>Aire d’un triangle, loi des sinus et relèvements</h1><p><span class="tag">Niveau</span>International GCSE · Trigonométrie</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Fixez les deux côtés <i>a</i> et <i>b</i> et l’angle <i>C</i> compris entre eux. Lisez l’aire dans l’affichage. Fixez <i>a</i> = 8 et <i>b</i> = 6, et faites passer <i>C</i> de 20° à 160°. Notez la valeur de <i>C</i> pour laquelle l’aire est maximale.</p><div class="lab" data-lab="intl-triangle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour <i>a</i> = 8, <i>b</i> = 6 et <i>C</i> = 90°, quelle est l’aire ? Pouvez-vous obtenir une formule en <i>a</i>, <i>b</i> et <i>C</i> ?</li><li>Les aires pour <i>C</i> = 30° et <i>C</i> = 150° sont égales. Pourquoi ?</li><li>Regardez les trois rapports <i>a</i>/sin <i>A</i>, <i>b</i>/sin <i>B</i>, <i>c</i>/sin <i>C</i>. Que constatez-vous ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans un triangle de côtés <i>a</i>, <i>b</i>, <i>c</i> opposés aux angles <i>A</i>, <i>B</i>, <i>C</i> : Aire = ½<i>ab</i> sin <i>C</i>, et <i>a</i>/sin <i>A</i> = <i>b</i>/sin <i>B</i> = <i>c</i>/sin <i>C</i>. De plus <i>c</i>² = <i>a</i>² + <i>b</i>² − 2<i>ab</i> cos <i>C</i>.</p></div>
+<p><b>Preuve.</b> Traçons la hauteur <i>h</i> issue de <i>A</i> sur la droite <i>BC</i>. Dans le triangle rectangle formé avec le côté <i>b</i>, <i>h</i> = <i>b</i> sin <i>C</i> (cela reste vrai pour <i>C</i> obtus, puisque sin(180° − <i>C</i>) = sin <i>C</i>). Aire = ½ × base × hauteur = ½<i>a</i> · <i>b</i> sin <i>C</i>. La même hauteur, vue depuis le triangle de côté <i>c</i>, donne <i>h</i> = <i>c</i> sin <i>B</i>. Donc <i>b</i> sin <i>C</i> = <i>c</i> sin <i>B</i>, soit <i>b</i>/sin <i>B</i> = <i>c</i>/sin <i>C</i> ; en recommençant avec une autre hauteur, on obtient le troisième rapport. ∎</p>
+<p><b>Relèvements (bearings).</b> Un relèvement est un angle mesuré dans le sens des aiguilles d’une montre à partir du nord, écrit avec trois chiffres (par ex. 040°). Le relèvement de <i>A</i> depuis <i>B</i> et celui de <i>B</i> depuis <i>A</i> diffèrent de 180°. Tracez une ligne nord en chaque point et utilisez « les angles co-intérieurs ont pour somme 180° » ou « les angles alternes-internes sont égaux » pour trouver les angles du triangle.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Trouver (Find) l’aire d’un triangle ayant deux côtés de 8 cm et 11 cm et un angle compris de 37°. Donner la réponse avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>Aire = ½ × 8 × 11 × sin 37° = 44 × 0,60182 = <b>26,5 cm²</b>.</p></details></div><div class="ex"><p><b>2.</b> Dans le triangle <i>ABC</i>, <i>AB</i> = 12 cm, l’angle <i>A</i> = 48° et l’angle <i>B</i> = 71°. Trouver <i>BC</i>.</p><details><summary>Voir la solution</summary><p>Angle <i>C</i> = 180° − 48° − 71° = 61°. <i>BC</i> est opposé à <i>A</i> et <i>AB</i> est opposé à <i>C</i> : <i>BC</i>/sin 48° = 12/sin 61°. <i>BC</i> = 12 × 0,74314/0,87462 = <b>10,2 cm</b>.</p></details></div><div class="ex"><p><b>3.</b> Un navire quitte le port <i>P</i> et parcourt 15 km au relèvement 040° jusqu’en <i>Q</i>. Il parcourt ensuite 20 km au relèvement 110° jusqu’en <i>R</i>. Trouver (a) la distance <i>PR</i> ; (b) le relèvement de <i>R</i> depuis <i>P</i>.</p><details><summary>Voir la solution</summary><p>(a) Le relèvement de <i>P</i> depuis <i>Q</i> est 040° + 180° = 220°. Le navire vire au 110°, donc l’angle <i>PQR</i> = 220° − 110° = 110°. Loi des cosinus : <i>PR</i>² = 15² + 20² − 2 × 15 × 20 × cos 110° = 625 + 600 × 0,34202 = 830,2, donc <i>PR</i> = <b>28,8 km</b>.</p><p>(b) Loi des sinus : sin(<i>QPR</i>)/20 = sin 110°/28,81, donc sin(<i>QPR</i>) = 20 × 0,93969/28,813 = 0,6523, angle <i>QPR</i> = 40,7° (aigu, car il est opposé au côté le plus court 20 &lt; 28,8 et ne peut pas être obtus). Le relèvement de <i>R</i> depuis <i>P</i> est 040° + 40,7° = <b>081°</b> au degré près.</p></details></div><div class="ex"><p><b>4.</b> Un triangle a des côtés de 10 cm et 12 cm et une aire de 30 cm². Trouver les deux mesures possibles de l’angle compris entre ces côtés.</p><details><summary>Voir la solution</summary><p>½ × 10 × 12 × sin <i>θ</i> = 30 ⇒ 60 sin <i>θ</i> = 30 ⇒ sin <i>θ</i> = ½. Donc <b><i>θ</i> = 30° ou <i>θ</i> = 150°</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

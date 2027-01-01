@@ -12,7 +12,7 @@
 <header class="site"><div class="wrap">
 <a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
 <nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
-<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/pearson/pearson-normal.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
 </div></header>
 <main id="main"><div class="wrap">
 <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Pearson Edexcel</a> › The normal distribution</p>
@@ -23,7 +23,7 @@
 <p><b>Proof.</b> P(<i>a</i> &lt; <i>X</i> &lt; <i>b</i>) = ∫<sub><i>a</i></sub><sup><i>b</i></sup> (1/(σ√(2π))) e<sup>−(<i>x</i>−μ)²/(2σ²)</sup> d<i>x</i>. Substitute <i>z</i> = (<i>x</i> − μ)/σ, d<i>x</i> = σ d<i>z</i>: the integral becomes ∫<sub>(<i>a</i>−μ)/σ</sub><sup>(<i>b</i>−μ)/σ</sup> (1/√(2π)) e<sup>−<i>z</i>²/2</sup> d<i>z</i>, which is the area under the standard curve between those limits. The symmetry comes from the density being an even function of <i>z</i>. Finally P(|<i>Z</i>| &lt; 1) = Φ(1) − Φ(−1) = 2Φ(1) − 1 = 2(0.8413) − 1 = 0.6827, and likewise for 2 and 3. ∎</p>
 <p><b>Calculator.</b> Use “normal cdf” with lower bound, upper bound, μ and σ (the standard deviation, not the variance). For inverse problems use “inverse normal”. Useful values: Φ(1) = 0.8413, Φ(1.5) = 0.9332, Φ(1.645) = 0.95, Φ(2) = 0.9772.</p></section>
 <section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><b>1.</b> <i>X</i> ~ N(50, 10²). Find (a) P(<i>X</i> &lt; 65); (b) P(40 &lt; <i>X</i> &lt; 65).</p><details><summary>Show the solution</summary><p>(a) <i>z</i> = (65 − 50)/10 = 1.5, so P = Φ(1.5) = <b>0.9332</b>.</p><p>(b) <i>z</i> from (40 − 50)/10 = −1 to 1.5: Φ(1.5) − Φ(−1) = 0.9332 − (1 − 0.8413) = 0.9332 − 0.1587 = <b>0.7745</b>. (Check with the figure: μ = 50, σ = 10, from = 40, to = 65 gives 0.7745.)</p></details></div><div class="ex"><p><b>2.</b> The heights of students are modelled by N(170, 8²) cm. Find the probability that a randomly chosen student is taller than 182 cm.</p><details><summary>Show the solution</summary><p><i>z</i> = (182 − 170)/8 = 1.5. P(<i>X</i> &gt; 182) = 1 − Φ(1.5) = 1 − 0.9332 = <b>0.0668</b>.</p></details></div><div class="ex"><p><b>3.</b> The mass of a packet of rice is N(250, 4²) g. The lightest 5% of packets are rejected. Find the mass below which a packet is rejected.</p><details><summary>Show the solution</summary><p>Find <i>m</i> with P(<i>X</i> &lt; <i>m</i>) = 0.05. Φ(<i>z</i>) = 0.05 gives <i>z</i> = −1.645 (by symmetry with Φ(1.645) = 0.95). So <i>m</i> = 250 − 1.645 × 4 = 250 − 6.58 = <b>243.4 g</b> (1 d.p.).</p></details></div><div class="ex"><p><b>4.</b> <i>X</i> ~ N(μ, σ²) with P(<i>X</i> &lt; 20) = 0.1587 and P(<i>X</i> &lt; 50) = 0.9332. Find μ and σ.</p><details><summary>Show the solution</summary><p>From the tables Φ(−1) = 0.1587 and Φ(1.5) = 0.9332, so (20 − μ)/σ = −1 and (50 − μ)/σ = 1.5. Subtract: 30/σ = 2.5 ⇒ <b>σ = 12</b>. Then μ = 20 + 12 = <b>32</b>. Check: (50 − 32)/12 = 1.5 ✓.</p></details></div></section>
-<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<div class="notice"><p>A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.</p></div>
 <p><a href="index.html">← Back to the track</a></p>
 </div></main>
 <footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
@@ -35,6 +35,7 @@
 <script src="../../assets/labs/international.js" defer></script>
 <script src="../../assets/labs/malagasy-b.js" defer></script>
 <script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
 <script src="../../assets/labs/malagasy.js" defer></script>
 </body>
 </html>

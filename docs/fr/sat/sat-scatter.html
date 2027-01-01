@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuages de points et droites de régression · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-scatter.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Nuages de points et droites de régression</p>
+<h1>Nuages de points et droites de régression</h1><p><span class="tag">Niveau</span>Problem-Solving and Data Analysis (résolution de problèmes et analyse de données)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Chaque point est un élève : heures de révision (horizontal) et note au test (vertical). Déplacez les curseurs de pente (gradient) et d’ordonnée à l’origine pour que la droite suive les points. Les segments orange sont les résidus. Observez la somme des carrés des résidus : rendez-la aussi petite que possible, puis appuyez sur « Best fit ».</p><div class="lab" data-lab="intl-scatter"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que signifie la pente pour un élève ? Que signifie l’ordonnée à l’origine ?</li><li>La meilleure droite passe-t-elle par tous les points ? Par quel point particulier passe-t-elle (pensez à la moyenne des heures et à la moyenne des notes) ?</li><li>En partant de la droite de meilleur ajustement, si vous la montez de 1, la somme des carrés des résidus augmente-t-elle ou diminue-t-elle ? Pourquoi ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>La droite des moindres carrés (least-squares line) <i>y</i> = <i>mx</i> + <i>c</i> pour les données (<i>x</i><sub><i>i</i></sub>, <i>y</i><sub><i>i</i></sub>) a pour pente <i>m</i> = Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>)(<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) / Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>)² et pour ordonnée à l’origine <i>c</i> = <i>ȳ</i> − <i>m</i><i>x̄</i>. Ainsi la droite passe par le point moyen (<i>x̄</i>, <i>ȳ</i>).</p></div>
+<p><b>Preuve.</b> On minimise <i>S</i> = Σ(<i>y</i><sub><i>i</i></sub> − <i>m</i><i>x</i><sub><i>i</i></sub> − <i>c</i>)². On écrit le résidu (<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) − <i>m</i>(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>) − <i>d</i>, où <i>d</i> = <i>c</i> − (<i>ȳ</i> − <i>m</i><i>x̄</i>). En développant, les termes croisés en <i>d</i> disparaissent car Σ(<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) = 0 = Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>), et il reste <i>S</i> = Σ((<i>y</i><sub><i>i</i></sub> − <i>ȳ</i>) − <i>m</i>(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>))² + <i>n</i><i>d</i>². Le dernier terme est minimal (nul) quand <i>d</i> = 0, c’est-à-dire <i>c</i> = <i>ȳ</i> − <i>m</i><i>x̄</i>. Le premier terme est un trinôme en <i>m</i>, <i>S<sub>yy</sub></i> − 2<i>mS<sub>xy</sub></i> + <i>m</i>²<i>S<sub>xx</sub></i>, minimal en <i>m</i> = <i>S<sub>xy</sub></i>/<i>S<sub>xx</sub></i> (sommet d’une parabole). ∎</p>
+<p><b>Lire les modèles.</b> La pente est la variation prévue de <i>y</i> pour 1 unité de <i>x</i> ; l’ordonnée à l’origine est la prévision en <i>x</i> = 0 (elle peut n’avoir aucun sens). Un résidu = valeur réelle − valeur prévue. Prévoir en dehors de l’étendue des données (extrapolation) n’est pas fiable. Une corrélation ne prouve pas une causalité.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une droite de régression de la note <i>y</i> selon les heures <i>x</i> est <i>y</i> = 4,2<i>x</i> + 35. (a) Interprétez le nombre 4,2. (b) Quelle note le modèle prévoit-il pour 8 heures ?</p><details><summary>Voir la solution</summary><p>(a) Pour chaque heure de révision supplémentaire, le modèle prévoit une note <b>supérieure de 4,2 points</b>. (b) 4,2(8) + 35 = 33,6 + 35 = <b>68,6</b>.</p></details></div><div class="ex"><p><b>2.</b> Pour le modèle <i>y</i> = 4,2<i>x</i> + 35, un élève qui a révisé 7 heures a obtenu 64. Quel est le résidu de cet élève ?</p><details><summary>Voir la solution</summary><p>Prévu = 4,2(7) + 35 = 64,4. Résidu = réel − prévu = 64 − 64,4 = <b>−0,4</b>. Le signe négatif signifie que l’élève a obtenu un peu moins que la prévision.</p></details></div><div class="ex"><p><b>3.</b> Une droite de régression passe par (2, 50) et (6, 70). Quelle note prévoit-elle en <i>x</i> = 10 ?</p><details><summary>Voir la solution</summary><p>Pente = (70 − 50)/(6 − 2) = 5. Ordonnée à l’origine : 50 = 5(2) + <i>c</i> ⇒ <i>c</i> = 40. Donc <i>y</i> = 5<i>x</i> + 40 et en <i>x</i> = 10 : <b>90</b>. (Plus rapide : de <i>x</i> = 6 à 10 il y a 4 de plus, 4 × 5 = 20 de plus : 70 + 20 = 90.)</p></details></div><div class="ex"><p><b>4.</b> Une droite des moindres carrés est <i>y</i> = 2<i>x</i> + 5 et la moyenne des valeurs de <i>x</i> est 10. Quelle est la moyenne des valeurs de <i>y</i> ?</p><details><summary>Voir la solution</summary><p>La droite des moindres carrés passe par (<i>x̄</i>, <i>ȳ</i>), donc <i>ȳ</i> = 2(10) + 5 = <b>25</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

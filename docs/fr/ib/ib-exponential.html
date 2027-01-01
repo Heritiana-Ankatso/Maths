@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions exponentielles et logarithmes · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-exponential.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Fonctions exponentielles et logarithmes</p>
+<h1>Fonctions exponentielles et logarithmes</h1><p><span class="tag">Niveau</span>Fonctions</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe est <i>y</i> = <i>a</i> × <i>b</i><sup><i>x</i></sup>. Les points verts marquent <i>x</i> = 0, 1, 2, 3, 4, 5. Fixez <i>a</i> = 1 et <i>b</i> = 2, puis lisez la hauteur des points. Fixez ensuite <i>b</i> = 1,5, puis <i>b</i> = 0,5.</p><p>Lisez le texte sous le graphique : il donne le temps de doublement (ou de division par deux) pour les valeurs de <i>b</i> que vous choisissez.</p><div class="lab" data-lab="intl-exp"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Par quel nombre multiplie-t-on la hauteur d’un point pour obtenir le suivant ? Quel lien a ce nombre avec <i>b</i> ?</li><li>Que fait <i>a</i> à la courbe ? Où chaque courbe coupe-t-elle l’axe des <i>y</i> ?</li><li>La courbe touche-t-elle ou coupe-t-elle jamais l’axe des <i>x</i> ?</li><li>Pour <i>b</i> = 2, combien de temps faut-il pour doubler ? Pour <i>b</i> = 4 ? Devinez le temps de doublement sous forme de formule en <i>b</i>.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1.</b> Pour <i>f</i>(<i>x</i>) = <i>a</i> <i>b</i><sup><i>x</i></sup> (<i>a</i> &gt; 0, <i>b</i> &gt; 0, <i>b</i> ≠ 1) : <i>f</i>(0) = <i>a</i> ; <i>f</i>(<i>x</i> + 1) = <i>b</i> <i>f</i>(<i>x</i>) pour tout <i>x</i> ; <i>f</i>(<i>x</i>) &gt; 0 pour tout <i>x</i> ; et pour <i>b</i> &gt; 1 la valeur double au bout de <i>T</i> = ln 2 / ln <i>b</i>, quel que soit le point de départ <i>x</i>.</p><p><b>Théorème 2 (propriétés des logarithmes).</b> Pour <i>b</i> &gt; 0, <i>b</i> ≠ 1, et <i>m</i>, <i>n</i> &gt; 0 : log<sub><i>b</i></sub>(<i>mn</i>) = log<sub><i>b</i></sub><i>m</i> + log<sub><i>b</i></sub><i>n</i> ; log<sub><i>b</i></sub>(<i>m</i><sup><i>k</i></sup>) = <i>k</i> log<sub><i>b</i></sub><i>m</i> ; log<sub><i>b</i></sub><i>m</i> = ln <i>m</i> / ln <i>b</i>.</p></div>
+<p><b>Preuve du théorème 1.</b> <i>f</i>(0) = <i>a</i><i>b</i>⁰ = <i>a</i>. <i>f</i>(<i>x</i> + 1) = <i>a</i><i>b</i><sup><i>x</i>+1</sup> = <i>b</i> · <i>a</i><i>b</i><sup><i>x</i></sup>. Une puissance d’un nombre positif est positive. Pour le doublement : <i>f</i>(<i>x</i> + <i>T</i>) = 2<i>f</i>(<i>x</i>) ⇔ <i>b</i><sup><i>T</i></sup> = 2 ⇔ <i>T</i> ln <i>b</i> = ln 2 ⇔ <i>T</i> = ln 2 / ln <i>b</i>, indépendant de <i>x</i>. ∎</p>
+<p><b>Preuve du théorème 2.</b> Posons <i>p</i> = log<sub><i>b</i></sub><i>m</i> et <i>q</i> = log<sub><i>b</i></sub><i>n</i>, donc <i>m</i> = <i>b</i><sup><i>p</i></sup> et <i>n</i> = <i>b</i><sup><i>q</i></sup>. Alors <i>mn</i> = <i>b</i><sup><i>p</i></sup><i>b</i><sup><i>q</i></sup> = <i>b</i><sup><i>p</i>+<i>q</i></sup>, ce qui signifie log<sub><i>b</i></sub>(<i>mn</i>) = <i>p</i> + <i>q</i>. De plus <i>m</i><sup><i>k</i></sup> = (<i>b</i><sup><i>p</i></sup>)<sup><i>k</i></sup> = <i>b</i><sup><i>kp</i></sup>, donc log<sub><i>b</i></sub>(<i>m</i><sup><i>k</i></sup>) = <i>kp</i>. Pour le changement de base, on prend le ln de <i>m</i> = <i>b</i><sup><i>p</i></sup> : ln <i>m</i> = <i>p</i> ln <i>b</i>. ∎</p>
+<p><b>Modèles exponentiels.</b> Comme <i>b</i><sup><i>x</i></sup> = e<sup><i>x</i> ln <i>b</i></sup>, tout modèle <i>a</i><i>b</i><sup><i>x</i></sup> peut s’écrire <i>a</i>e<sup><i>kx</i></sup> avec <i>k</i> = ln <i>b</i>. Croissance si <i>k</i> &gt; 0, décroissance si <i>k</i> &lt; 0.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une population de bactéries est modélisée par <i>P</i> = 200 × 1,5<sup><i>t</i></sup>, où <i>t</i> est en heures.<br>(a) Écrire la population initiale.<br>(b) Trouver la population après 3 heures.<br>(c) Trouver le temps nécessaire pour que la population atteigne 1000. Donner la réponse avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>(a) <i>P</i>(0) = <b>200</b>.</p><p>(b) <i>P</i>(3) = 200 × 1,5³ = 200 × 3,375 = <b>675</b>.</p><p>(c) 200 × 1,5<sup><i>t</i></sup> = 1000 ⇒ 1,5<sup><i>t</i></sup> = 5 ⇒ <i>t</i> = ln 5 / ln 1,5 = 1,6094 / 0,40547 = 3,9694… ≈ <b>3,97 heures</b>.</p></details></div><div class="ex"><p><b>2.</b> Résoudre (Solve) log₂(<i>x</i> + 3) + log₂(<i>x</i> − 3) = 4.</p><details><summary>Voir la solution</summary><p>Avec la propriété du produit, log₂((<i>x</i> + 3)(<i>x</i> − 3)) = 4, donc <i>x</i>² − 9 = 2⁴ = 16 et <i>x</i>² = 25, <i>x</i> = ±5. Les logarithmes exigent <i>x</i> − 3 &gt; 0, donc <i>x</i> = −5 est rejeté. <b><i>x</i> = 5</b>. Vérification : log₂ 8 + log₂ 2 = 3 + 1 = 4 ✓.</p></details></div><div class="ex"><p><b>3.</b> On donne log<sub><i>a</i></sub> 5 = <i>p</i> et log<sub><i>a</i></sub> 3 = <i>q</i>. Exprimer en fonction de <i>p</i> et <i>q</i> :<br>(a) log<sub><i>a</i></sub> 15 ; (b) log<sub><i>a</i></sub>(25/3) ; (c) log<sub><i>a</i></sub> √45.</p><details><summary>Voir la solution</summary><p>(a) log<sub><i>a</i></sub>(5 × 3) = <b><i>p</i> + <i>q</i></b>.</p><p>(b) log<sub><i>a</i></sub> 25 − log<sub><i>a</i></sub> 3 = 2<i>p</i> − <i>q</i>, donc <b>2<i>p</i> − <i>q</i></b>.</p><p>(c) 45 = 3² × 5, donc log<sub><i>a</i></sub> √45 = ½(2<i>q</i> + <i>p</i>) = <b><i>q</i> + ½<i>p</i></b>.</p></details></div><div class="ex"><p><b>4.</b> La masse d’un échantillon radioactif est <i>m</i> = 80e<sup>−0,05<i>t</i></sup> grammes, <i>t</i> en années.<br>(a) Trouver la demi-vie.<br>(b) En déduire, ou par une autre méthode, à quel moment il reste 10 g.</p><details><summary>Voir la solution</summary><p>(a) e<sup>−0,05<i>T</i></sup> = ½ ⇒ −0,05<i>T</i> = −ln 2 ⇒ <i>T</i> = ln 2 / 0,05 = 13,86… ≈ <b>13,9 ans</b>.</p><p>(b) 10 = 80 × (½)³, donc il faut trois demi-vies : 3 × 13,863 = 41,59… ≈ <b>41,6 ans</b>. (Directement : e<sup>−0,05<i>t</i></sup> = 1/8 ⇒ <i>t</i> = ln 8 / 0,05 ✓.)</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

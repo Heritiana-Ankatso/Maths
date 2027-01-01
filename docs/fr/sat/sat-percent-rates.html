@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pourcentages de variation et taux · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-percent-rates.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Pourcentages de variation et taux</p>
+<h1>Pourcentages de variation et taux</h1><p><span class="tag">Niveau</span>Problem-Solving and Data Analysis (résolution de problèmes et analyse de données)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La première barre est la valeur de départ. Réglez-la à 200, mettez la variation 1 à +20 % et la variation 2 à −20 %. Lisez dans l’affichage les trois valeurs et la variation globale. Essayez ensuite +50 % suivi de −50 %, puis +25 % suivi de −20 %.</p><div class="lab" data-lab="intl-percent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Une hausse de 20 % suivie d’une baisse de 20 % ramène-t-elle au départ ? Par quel nombre unique multiplie-t-on pour chaque variation ?</li><li>Comment trouver le multiplicateur global de deux variations successives ?</li><li>Après une variation de +25 %, quelle variation en pourcentage ramène au départ ? Est-ce −25 % ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Une variation de <i>p</i> % multiplie une quantité par 1 + <i>p</i>/100 (une baisse correspond à un <i>p</i> négatif). Des variations successives de <i>p</i>₁ % et <i>p</i>₂ % multiplient par (1 + <i>p</i>₁/100)(1 + <i>p</i>₂/100), et non par 1 + (<i>p</i>₁ + <i>p</i>₂)/100. Pour annuler une variation, on divise par son multiplicateur : <i>ancien</i> = <i>nouveau</i>/(1 + <i>p</i>/100). La variation en pourcentage de <i>a</i> à <i>b</i> est (<i>b</i> − <i>a</i>)/<i>a</i> × 100 : on divise toujours par la valeur de <i>départ</i>.</p></div>
+<p><b>Pourquoi.</b> <i>p</i> % de <i>x</i> vaut (<i>p</i>/100)<i>x</i>, donc <i>x</i> + (<i>p</i>/100)<i>x</i> = (1 + <i>p</i>/100)<i>x</i>. Une seconde variation multiplie à nouveau ce résultat, donc les deux multiplicateurs se multiplient. Exemple : 1,2 × 0,8 = 0,96, soit une <i>baisse</i> globale de 4 %. Pour annuler ×1,2 il faut ×(1/1,2) = ×0,8333…, soit une baisse de 16,67 %, et non de 20 %, car le second pourcentage est pris sur la valeur la plus grande. ∎</p>
+<p><b>Taux et unités.</b> Un taux (rate) compare deux grandeurs d’unités différentes (miles par gallon, dollars par heure). On convertit les unités en multipliant par des fractions égales à 1 : 18 km/h = 18 × (1000 m/1 km) × (1 h/3600 s) = 5 m/s. Gardez les unités à chaque étape et vérifiez qu’elles se simplifient. <b>Relations proportionnelles</b> : si un taux est constant, quantité = taux × montant, donc doubler le montant double la quantité.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une veste coûte 80 $. Son prix est réduit de 25 %, puis un coupon retire 10 % du prix réduit. (a) Quel est le prix final, en dollars ? (b) Quelle remise unique en pourcentage sur 80 $ est équivalente ?</p><details><summary>Voir la solution</summary><p>(a) 80 × 0,75 × 0,90 = 80 × 0,675 = <b>54 $</b>.</p><p>(b) Le multiplicateur global est 0,675, donc la remise globale est 1 − 0,675 = 0,325, soit <b>32,5 %</b> (et non 35 %).</p></details></div><div class="ex"><p><b>2.</b> Le prix d’une chemise est augmenté de 25 %, puis le nouveau prix est diminué de 20 %. Le prix final représente quel pourcentage du prix initial ?<br>A) 95 % &nbsp; B) 100 % &nbsp; C) 105 % &nbsp; D) 120 %</p><details><summary>Voir la solution</summary><p>Le multiplicateur global est 1,25 × 0,80 = 1,00, donc le prix final est <b>100 %</b> du prix initial : <b>réponse B</b>. (La réponse C vient de l’addition des pourcentages, +25 − 20 = +5 ; la baisse est prise sur le prix plus grand, déjà augmenté, donc les deux variations s’annulent exactement.)</p></details></div><div class="ex"><p><b>3.</b> Après une hausse de 20 %, un abonnement mensuel coûte 36 $. Quel était le prix avant la hausse, en dollars ?</p><details><summary>Voir la solution</summary><p>36 = 1,20 × <i>ancien</i>, donc <i>ancien</i> = 36/1,2 = <b>30</b>. Vérification : 30 × 1,2 = 36 ✓. (Retirer 20 % de 36 $ donnerait 28,80 $, ce qui est faux.)</p></details></div><div class="ex"><p><b>4.</b> La population d’une ville est passée de 12 500 à 14 000. Environ de quel pourcentage a-t-elle augmenté ?<br>A) 1,2 % &nbsp; B) 10,7 % &nbsp; C) 12 % &nbsp; D) 89,3 %</p><details><summary>Voir la solution</summary><p>L’augmentation est 14 000 − 12 500 = 1 500. Variation en pourcentage = 1 500/12 500 × 100 = <b>12 %</b> : <b>réponse C</b>. (B vient d’une division par la nouvelle valeur, 1 500/14 000 ≈ 10,7 %, erreur fréquente.)</p></details></div><div class="ex"><p><b>5.</b> (a) Une voiture consomme 6 gallons de carburant pour parcourir 150 miles. Au même rythme, combien de gallons faut-il pour parcourir 400 miles ? (b) Un cycliste roule à 18 kilomètres par heure. De combien de minutes a-t-il besoin pour parcourir 2 kilomètres, au dixième de minute près ?</p><details><summary>Voir la solution</summary><p>(a) Le taux est 6/150 = 0,04 gallon par mile, donc 400 miles demandent 400 × 0,04 = <b>16 gallons</b>. (De façon équivalente, 400/150 = 8/3 fois plus loin, et 6 × 8/3 = 16.)</p><p>(b) Temps = distance/vitesse = 2/18 heure = 1/9 heure = 60/9 minutes = <b>6,7 minutes</b>. (En m/s la vitesse est 5, et 2000/5 = 400 s = 6,67 min ✓.)</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

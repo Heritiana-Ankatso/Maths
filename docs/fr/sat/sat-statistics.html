@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moyenne, médiane et dispersion · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-statistics.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Moyenne, médiane et dispersion</p>
+<h1>Moyenne, médiane et dispersion</h1><p><span class="tag">Niveau</span>Problem-Solving and Data Analysis (résolution de problèmes et analyse de données)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Dix valeurs sont représentées par des points sur une droite graduée. Déplacez un point (ou utilisez les flèches du clavier). Observez la moyenne (ligne verte en tirets), la médiane (ligne orange en pointillés), l’étendue et l’écart type. Faites glisser la plus grande valeur loin vers la droite, puis ramenez-la. Ensuite, déplacez les points pour que toutes les valeurs soient proches les unes des autres.</p><div class="lab" data-lab="intl-dots"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Laquelle de la moyenne et de la médiane bouge le plus quand une valeur devient très grande ?</li><li>Que devient l’écart type quand les valeurs sont regroupées ? Quand elles sont dispersées ?</li><li>Si l’on ajoute 5 à chaque valeur, que deviennent la moyenne et l’écart type ? Et si l’on double chaque valeur ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Soit des données de moyenne <i>x̄</i> et d’écart type de population <i>s</i>. Alors pour les données <i>kx</i> + <i>b</i> : la moyenne est <i>kx̄</i> + <i>b</i>, l’écart type est |<i>k</i>|<i>s</i>. La moyenne est la valeur <i>c</i> qui minimise Σ(<i>x</i><sub><i>i</i></sub> − <i>c</i>)² ; la médiane n’est pas modifiée par une seule valeur extrême, mais la moyenne l’est.</p></div>
+<p><b>Preuve.</b> La moyenne de <i>kx</i><sub><i>i</i></sub> + <i>b</i> est (Σ(<i>kx</i><sub><i>i</i></sub> + <i>b</i>))/<i>n</i> = <i>kx̄</i> + <i>b</i>. Chaque écart devient (<i>kx</i><sub><i>i</i></sub> + <i>b</i>) − (<i>kx̄</i> + <i>b</i>) = <i>k</i>(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>), donc les écarts au carré sont multipliés par <i>k</i>² et l’écart type par |<i>k</i>|. Pour la propriété de minimum : Σ(<i>x</i><sub><i>i</i></sub> − <i>c</i>)² = Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>)² + <i>n</i>(<i>x̄</i> − <i>c</i>)² (le terme croisé disparaît car Σ(<i>x</i><sub><i>i</i></sub> − <i>x̄</i>) = 0), qui est minimal quand <i>c</i> = <i>x̄</i>. ∎</p>
+<p><b>Au test.</b> Les questions sur l’écart type (standard deviation) portent sur la comparaison : l’ensemble dont les valeurs sont plus éloignées de la moyenne a le plus grand écart type. Problèmes de sommes : total = moyenne × effectif.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Un jeu de données est 3, 5, 5, 6, 7, 7, 8, 9, 10, 10. (a) Trouvez la moyenne et la médiane. (b) L’un des 10 est remplacé par 40. Trouvez la nouvelle moyenne et la nouvelle médiane.</p><details><summary>Voir la solution</summary><p>(a) Somme = 70, donc la moyenne est 70/10 = <b>7</b>. Les 5<sup>e</sup> et 6<sup>e</sup> valeurs sont 7 et 7 : médiane <b>7</b>.</p><p>(b) La somme devient 100, moyenne <b>10</b>. Rangées : 3, 5, 5, 6, 7, 7, 8, 9, 10, 40 ; la médiane reste <b>7</b>. La moyenne a changé de 3, la médiane pas du tout.</p></details></div><div class="ex"><p><b>2.</b> Le jeu de données A est 10, 20, 30, 40, 50. Le jeu B est 28, 29, 30, 31, 32. Quelle affirmation est vraie ?<br>A) A a le plus grand écart type. &nbsp; B) B a le plus grand écart type. &nbsp; C) Ils sont égaux car les moyennes sont égales. &nbsp; D) On ne peut pas le déterminer.</p><details><summary>Voir la solution</summary><p>Les deux ont pour moyenne 30, mais les valeurs de A sont plus éloignées de 30 (écarts ±10, ±20 contre ±1, ±2). <b>A</b> a le plus grand écart type. (Écarts types de population : A = √200 ≈ 14,1, B = √2 ≈ 1,4.)</p></details></div><div class="ex"><p><b>3.</b> La moyenne de 5 nombres est 12. Un sixième nombre, 24, est ajouté. Quelle est la moyenne des six nombres ?</p><details><summary>Voir la solution</summary><p>Le total des cinq premiers est 5 × 12 = 60. Nouveau total 84 pour 6 nombres : 84/6 = <b>14</b>.</p></details></div><div class="ex"><p><b>4.</b> La moyenne de quatre nombres est 15. Trois d’entre eux sont 10, 12 et 20. Quel est le quatrième ?</p><details><summary>Voir la solution</summary><p>Total = 4 × 15 = 60. Les trois connus font 42. Le quatrième est 60 − 42 = <b>18</b>.</p></details></div><div class="ex"><p><b>5.</b> Un jeu de données a pour moyenne 6 et pour écart type 2. Chaque valeur est multipliée par 3 puis on ajoute 2. Quels sont la nouvelle moyenne et le nouvel écart type ?</p><details><summary>Voir la solution</summary><p>Moyenne : 3(6) + 2 = <b>20</b>. Écart type : |3| × 2 = <b>6</b> (ajouter 2 décale toutes les valeurs et ne change pas la dispersion).</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

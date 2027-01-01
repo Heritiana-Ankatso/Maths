@@ -6,6 +6,17 @@
   var svgEl = L.svgEl, html = L.html, slider = L.slider, button = L.button, frame = L.frame,
       readout = L.readout, fmt = L.fmt, line = L.line, clamp = L.clamp, labs = L.labs;
   var TWO_PI = 2 * Math.PI;
+  var NOTEN = L.lang === 'en';
+  /* _(en, fr): string of the current language (mg falls back to English) */
+  function _(en, fr) { return L.t({ en: en, fr: fr }); }
+  /* FT(en, fr, v0, v1, ...): same, with {0}, {1}… replaced by the values */
+  function FT(en, fr) {
+    var args = arguments;
+    return _(en, fr).replace(/\{(\d+)\}/g, function (m, i) { return args[+i + 2]; });
+  }
+  /* (x, y) in English, (x ; y) when the decimal separator is a comma */
+  function pair(x, y) { return '(' + x + (NOTEN ? ', ' : ' ; ') + y + ')'; }
+  var SEP = NOTEN ? ', ' : ' ; ';
 
   /* ---------- helpers ---------- */
   function txt(svg, s, x, y, anchor) {
@@ -48,7 +59,7 @@
   }
   function Phi(z) { return 0.5 * (1 + erf(z / Math.SQRT2)); }
   function setSlider(s, v) { s.input.value = v; s.out.textContent = fmt(+v); }
-  function signed(v, d) { v = +R(v, d); return (v < 0 ? '− ' : '+ ') + R(Math.abs(v), d); }
+  function signed(v, d) { var q = Math.pow(10, d === undefined ? 2 : d); v = Math.round(v * q) / q; return (v < 0 ? '− ' : '+ ') + R(Math.abs(v), d); }
 
   /* ---------- 1. transformations of graphs ---------- */
   labs['intl-transform'] = function (root) {
@@ -56,16 +67,16 @@
       'x²': function (x) { return x * x; },
       '|x|': Math.abs,
       'x³': function (x) { return x * x * x; },
-      'sin x (x in radians)': Math.sin
+      'sin': Math.sin
     };
     var st = { fn: 'x²', a: 1, b: 1, h: 0, k: 0 };
     var ctl = html('div', { 'class': 'controls' }, root);
     var wrap = html('div', { 'class': 'ctl' }, ctl);
     html('label', { 'for': 'tr-fn' }, wrap, 'f(x) =');
     var sel = html('select', { id: 'tr-fn' }, wrap);
-    Object.keys(F).forEach(function (k) { html('option', { value: k }, sel, k); });
+    Object.keys(F).forEach(function (k) { html('option', { value: k }, sel, k === 'sin' ? _('sin x (x in radians)', 'sin x (x en radians)') : k); });
     sel.addEventListener('change', function () { st.fn = sel.value; update(); });
-    var svg = frame(root, 400, 300, 'Graph of y = a f(b(x − h)) + k compared with y = f(x)');
+    var svg = frame(root, 400, 300, _('Graph of y = a f(b(x − h)) + k compared with y = f(x)', 'Graphe de y = a f(b(x − h)) + k comparé à celui de y = f(x)'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: -6, x1: 6, y0: -6, y1: 6, dx: 1, dy: 1 });
     var ref = svgEl('path', { 'class': 'dash', fill: 'none' }, svg);
@@ -79,9 +90,9 @@
       var mx = h, my = a * f(0) + k;
       mark.setAttribute('cx', P.X(mx)); mark.setAttribute('cy', P.Y(my));
       var s = 'y = ' + R(a) + ' f(' + R(b) + '(x ' + signed(-h, 2).replace('+ ', '+ ').replace('− ', '− ') + ')) ' + signed(k, 2) + '. ';
-      s += 'Dashed: y = f(x). The orange point is the image of (0, f(0)) = (0, ' + R(f(0)) + ') → (' + R(mx) + ', ' + R(my) + '). ';
-      s += 'Vertical stretch factor ' + R(Math.abs(a)) + (a < 0 ? ' with reflection in the x-axis' : '') + '; ';
-      s += b === 0 ? 'b = 0 gives a constant function.' : 'horizontal stretch factor ' + R(1 / Math.abs(b), 3) + (b < 0 ? ' with reflection in the y-axis' : '') + '; translation (' + R(h) + ', ' + R(k) + ').';
+      s += FT('Dashed: y = f(x). The orange point is the image of (0, f(0)) = (0, {0}) → ({1}, {2}). ', 'Pointillés : y = f(x). Le point orange est l’image de (0 ; f(0)) = (0 ; {0}) → ({1} ; {2}). ', R(f(0)), R(mx), R(my));
+      s += _('Vertical stretch factor ', 'Facteur d’étirement vertical ') + R(Math.abs(a)) + (a < 0 ? _(' with reflection in the x-axis', ' avec symétrie par rapport à l’axe des x') : '') + '; ';
+      s += b === 0 ? _('b = 0 gives a constant function.', 'b = 0 donne une fonction constante.') : _('horizontal stretch factor ', 'facteur d’étirement horizontal ') + R(1 / Math.abs(b), 3) + (b < 0 ? _(' with reflection in the y-axis', ' avec symétrie par rapport à l’axe des y') : '') + _('; translation ', '; translation de vecteur ') + pair(R(h), R(k)) + '.';
       out.textContent = s;
     }
     slider(ctl, 'a', -3, 3, 0.5, st.a, function (v) { st.a = v; update(); });
@@ -95,7 +106,7 @@
   labs['intl-linsys'] = function (root) {
     var st = { m1: 1, c1: 1, m2: -1, c2: 5 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Two straight lines and their intersection');
+    var svg = frame(root, 400, 300, _('Two straight lines and their intersection', 'Deux droites et leur point d’intersection'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: -6, x1: 6, y0: -8, y1: 8, dx: 1, dy: 2 });
     var l1 = line(svg, 0, 0, 0, 0, 'curve'), l2 = line(svg, 0, 0, 0, 0, 'seg');
@@ -108,15 +119,15 @@
     function eq(m, c) { return 'y = ' + R(m) + 'x ' + signed(c); }
     function update() {
       seg(l1, st.m1, st.c1); seg(l2, st.m2, st.c2);
-      var s = 'Blue: ' + eq(st.m1, st.c1) + '. Orange: ' + eq(st.m2, st.c2) + '. ';
+      var s = _('Blue: ', 'Bleu : ') + eq(st.m1, st.c1) + _('. Orange: ', '. Orange : ') + eq(st.m2, st.c2) + '. ';
       if (st.m1 === st.m2) {
         pt.setAttribute('cx', -99);
-        s += st.c1 === st.c2 ? 'Same line: infinitely many solutions.' : 'Parallel lines (same gradient, different intercepts): no solution.';
+        s += st.c1 === st.c2 ? _('Same line: infinitely many solutions.', 'Droites confondues : une infinité de solutions.') : _('Parallel lines (same gradient, different intercepts): no solution.', 'Droites parallèles (même pente, ordonnées à l’origine différentes) : aucune solution.');
       } else {
         var x = (st.c2 - st.c1) / (st.m1 - st.m2), y = st.m1 * x + st.c1;
         var inside = Math.abs(x) <= 6 && Math.abs(y) <= 8;
         pt.setAttribute('cx', inside ? P.X(x) : -99); pt.setAttribute('cy', P.Y(y));
-        s += 'Exactly one solution: (' + R(x, 3) + ', ' + R(y, 3) + ')' + (inside ? '.' : ' (outside the window).');
+        s += _('Exactly one solution: ', 'Une seule solution : ') + pair(R(x, 3), R(y, 3)) + (inside ? '.' : _(' (outside the window).', ' (hors de la fenêtre).'));
       }
       out.textContent = s;
     }
@@ -131,7 +142,7 @@
   labs['intl-exp'] = function (root) {
     var st = { a: 1, b: 2 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Exponential graph y = a × b^x');
+    var svg = frame(root, 400, 300, _('Exponential graph y = a × b^x', 'Graphe exponentiel y = a × b^x'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: -3, x1: 5, y0: 0, y1: 16, dx: 1, dy: 2, zeroLbl: true });
     var cur = svgEl('path', { 'class': 'curve', fill: 'none' }, svg);
@@ -144,10 +155,10 @@
         var y = a * Math.pow(b, x);
         if (y <= 16.5) svgEl('circle', { cx: P.X(x), cy: P.Y(y), r: 4, 'class': 'pt2' }, dots);
       }
-      var s = 'y = ' + R(a) + ' × ' + R(b) + '^x. y-intercept ' + R(a) + '. Each step of +1 in x multiplies y by ' + R(b) + ' (a change of ' + R((b - 1) * 100, 1) + ' %). ';
-      if (b > 1) s += 'Growth: y doubles every ln 2 / ln ' + R(b) + ' = ' + R(Math.LN2 / Math.log(b), 3) + ' units of x.';
-      else if (b < 1) s += 'Decay: y halves every ' + R(Math.LN2 / -Math.log(b), 3) + ' units of x.';
-      else s += 'b = 1: constant function.';
+      var s = FT('y = {0} × {1}^x. y-intercept {0}. Each step of +1 in x multiplies y by {1} (a change of {2} %). ', 'y = {0} × {1}^x. Ordonnée à l’origine {0}. Chaque pas de +1 sur x multiplie y par {1} (variation de {2} %). ', R(a), R(b), R((b - 1) * 100, 1));
+      if (b > 1) s += FT('Growth: y doubles every ln 2 / ln {0} = {1} units of x.', 'Croissance : y double tous les ln 2 / ln {0} = {1} unités de x.', R(b), R(Math.LN2 / Math.log(b), 3));
+      else if (b < 1) s += FT('Decay: y halves every {0} units of x.', 'Décroissance : y est divisé par 2 tous les {0} unités de x.', R(Math.LN2 / -Math.log(b), 3));
+      else s += _('b = 1: constant function.', 'b = 1 : fonction constante.');
       out.textContent = s;
     }
     slider(ctl, 'a', 0.5, 4, 0.5, st.a, function (v) { st.a = v; update(); });
@@ -159,7 +170,7 @@
   labs['intl-normal'] = function (root) {
     var st = { mu: 50, sigma: 10, lo: 40, hi: 65 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Normal distribution with shaded area between two values');
+    var svg = frame(root, 400, 300, _('Normal distribution with shaded area between two values', 'Loi normale avec l’aire colorée entre deux valeurs'));
     var out = readout(root);
     var x0 = 0, x1 = 100, l = 16, rr = 10, t = 16, b = 24, W = 400, H = 300;
     function X(x) { return l + (x - x0) / (x1 - x0) * (W - l - rr); }
@@ -181,12 +192,12 @@
       shade.setAttribute('d', sh);
       mline.setAttribute('x1', X(mu)); mline.setAttribute('x2', X(mu)); mline.setAttribute('y1', H - b); mline.setAttribute('y2', Yv(mu));
       var zl = (lo - mu) / s, zh = (hi - mu) / s, p = Phi(zh) - Phi(zl);
-      out.textContent = 'X ~ N(' + R(mu, 0) + ', ' + R(s, 0) + '²). P(' + R(lo, 0) + ' < X < ' + R(hi, 0) + ') = Φ(' + R(zh, 2) + ') − Φ(' + R(zl, 2) + ') = ' + R(p, 4) + '. Standardised: z from ' + R(zl, 2) + ' to ' + R(zh, 2) + '.';
+      out.textContent = FT('X ~ N({0}, {1}²). P({2} < X < {3}) = Φ({4}) − Φ({5}) = {6}. Standardised: z from {5} to {4}.', 'X ~ N({0} ; {1}²). P({2} < X < {3}) = Φ({4}) − Φ({5}) = {6}. Centrée réduite : z de {5} à {4}.', R(mu, 0), R(s, 0), R(lo, 0), R(hi, 0), R(zh, 2), R(zl, 2), R(p, 4));
     }
     slider(ctl, 'μ', 30, 70, 1, st.mu, function (v) { st.mu = v; update(); });
     slider(ctl, 'σ', 3, 20, 1, st.sigma, function (v) { st.sigma = v; update(); });
-    slider(ctl, 'from', 0, 100, 1, st.lo, function (v) { st.lo = v; update(); });
-    slider(ctl, 'to', 0, 100, 1, st.hi, function (v) { st.hi = v; update(); });
+    slider(ctl, _('from', 'de'), 0, 100, 1, st.lo, function (v) { st.lo = v; update(); });
+    slider(ctl, _('to', 'à'), 0, 100, 1, st.hi, function (v) { st.hi = v; update(); });
     update();
   };
 
@@ -194,7 +205,7 @@
   labs['intl-binomial'] = function (root) {
     var st = { n: 10, p: 0.5, K: 5 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Binomial probabilities P(X = k)');
+    var svg = frame(root, 400, 300, _('Binomial probabilities P(X = k)', 'Probabilités binomiales P(X = k)'));
     var out = readout(root);
     var g = svgEl('g', {}, svg);
     function pmf(n, p) {
@@ -215,7 +226,7 @@
         if (k <= K) cum += a[k];
       }
       line(g, l, H - b, 380, H - b, 'axis');
-      out.textContent = 'X ~ B(' + n + ', ' + R(p, 2) + '). Mean np = ' + R(n * p, 2) + ', variance np(1 − p) = ' + R(n * p * (1 - p), 3) + ', standard deviation = ' + R(Math.sqrt(n * p * (1 - p)), 3) + '. P(X = ' + K + ') = ' + R(a[K], 4) + ', P(X ≤ ' + K + ') = ' + R(cum, 4) + ' (blue bars).';
+      out.textContent = FT('X ~ B({0}, {1}). Mean np = {2}, variance np(1 − p) = {3}, standard deviation = {4}. P(X = {5}) = {6}, P(X ≤ {5}) = {7} (blue bars).', 'X ~ B({0} ; {1}). Espérance np = {2}, variance np(1 − p) = {3}, écart type = {4}. P(X = {5}) = {6}, P(X ≤ {5}) = {7} (barres bleues).', n, R(p, 2), R(n * p, 2), R(n * p * (1 - p), 3), R(Math.sqrt(n * p * (1 - p)), 3), K, R(a[K], 4), R(cum, 4));
     }
     slider(ctl, 'n', 1, 30, 1, st.n, function (v) { st.n = v; update(); });
     slider(ctl, 'p', 0.05, 0.95, 0.05, st.p, function (v) { st.p = v; update(); });
@@ -228,11 +239,11 @@
     var st = { fn: 'sin', a: 2, b: 1, c: 0, d: 0 };
     var ctl = html('div', { 'class': 'controls' }, root);
     var wrap = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'trg-fn' }, wrap, 'function');
+    html('label', { 'for': 'trg-fn' }, wrap, _('function', 'fonction'));
     var sel = html('select', { id: 'trg-fn' }, wrap);
     html('option', { value: 'sin' }, sel, 'sin'); html('option', { value: 'cos' }, sel, 'cos');
     sel.addEventListener('change', function () { st.fn = sel.value; update(); });
-    var svg = frame(root, 400, 300, 'Graph of y = a sin(b(x − c)) + d, x in degrees');
+    var svg = frame(root, 400, 300, _('Graph of y = a sin(b(x − c)) + d, x in degrees', 'Graphe de y = a sin(b(x − c)) + d, x en degrés'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: -360, x1: 360, y0: -5, y1: 5, dx: 90, dy: 1 });
     var mid = line(svg, 0, 0, 0, 0, 'tangent');
@@ -241,7 +252,7 @@
       var f = st.fn === 'sin' ? Math.sin : Math.cos, a = st.a, b = st.b, c = st.c, d = st.d;
       cur.setAttribute('d', pathOf(P, function (x) { return a * f(b * (x - c) * Math.PI / 180) + d; }, -360, 360, 720, 50));
       mid.setAttribute('x1', P.X(-360)); mid.setAttribute('x2', P.X(360)); mid.setAttribute('y1', P.Y(d)); mid.setAttribute('y2', P.Y(d));
-      out.textContent = 'y = ' + R(a) + ' ' + st.fn + '(' + R(b) + '(x ' + signed(-c, 0) + '°)) ' + signed(d) + '. Amplitude |a| = ' + R(Math.abs(a)) + '; period 360° / b = ' + R(360 / b, 1) + '° (2π / b = ' + R(TWO_PI / b, 3) + ' rad); midline y = ' + R(d) + '; maximum ' + R(d + Math.abs(a)) + ', minimum ' + R(d - Math.abs(a)) + '.';
+      out.textContent = 'y = ' + R(a) + ' ' + st.fn + '(' + R(b) + '(x ' + signed(-c, 0) + '°)) ' + signed(d) + FT('. Amplitude |a| = {0}; period 360° / b = {1}° (2π / b = {2} rad); midline y = {3}; maximum {4}, minimum {5}.', '. Amplitude |a| = {0} ; période 360° / b = {1}° (2π / b = {2} rad) ; droite médiane y = {3} ; maximum {4}, minimum {5}.', R(Math.abs(a)), R(360 / b, 1), R(TWO_PI / b, 3), R(d), R(d + Math.abs(a)), R(d - Math.abs(a)));
     }
     slider(ctl, 'a', -3, 3, 0.5, st.a, function (v) { st.a = v; update(); });
     slider(ctl, 'b', 0.5, 3, 0.5, st.b, function (v) { st.b = v; update(); });
@@ -253,24 +264,24 @@
   /* ---------- 7. Riemann sums ---------- */
   labs['intl-riemann'] = function (root) {
     var F = {
-      'x² on [0, 3]': { f: function (x) { return x * x; }, a: 0, b: 3, I: 9, ex: '9' },
-      'x³ on [0, 2]': { f: function (x) { return x * x * x; }, a: 0, b: 2, I: 4, ex: '4' },
-      'sin x on [0, π]': { f: Math.sin, a: 0, b: Math.PI, I: 2, ex: '2' },
-      '√x on [0, 4]': { f: Math.sqrt, a: 0, b: 4, I: 16 / 3, ex: '16/3 ≈ 5.3333' }
+      sq: { lbl: _('x² on [0, 3]', 'x² sur [0 ; 3]'), f: function (x) { return x * x; }, a: 0, b: 3, I: 9, ex: '9' },
+      cu: { lbl: _('x³ on [0, 2]', 'x³ sur [0 ; 2]'), f: function (x) { return x * x * x; }, a: 0, b: 2, I: 4, ex: '4' },
+      sin: { lbl: _('sin x on [0, π]', 'sin x sur [0 ; π]'), f: Math.sin, a: 0, b: Math.PI, I: 2, ex: '2' },
+      sqrt: { lbl: _('√x on [0, 4]', '√x sur [0 ; 4]'), f: Math.sqrt, a: 0, b: 4, I: 16 / 3, ex: '16/3 ≈ ' + fmt(16 / 3, 4) }
     };
-    var st = { fn: 'x² on [0, 3]', rule: 'left', n: 6 };
+    var st = { fn: 'sq', rule: 'left', n: 6 };
     var ctl = html('div', { 'class': 'controls' }, root);
     var w1 = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'rm-fn' }, w1, 'f on interval');
+    html('label', { 'for': 'rm-fn' }, w1, _('f on interval', 'f sur l’intervalle'));
     var sel = html('select', { id: 'rm-fn' }, w1);
-    Object.keys(F).forEach(function (k) { html('option', { value: k }, sel, k); });
+    Object.keys(F).forEach(function (k) { html('option', { value: k }, sel, F[k].lbl); });
     sel.addEventListener('change', function () { st.fn = sel.value; update(); });
     var w2 = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'rm-rule' }, w2, 'rule');
+    html('label', { 'for': 'rm-rule' }, w2, _('rule', 'méthode'));
     var sel2 = html('select', { id: 'rm-rule' }, w2);
-    [['left', 'left rectangles'], ['right', 'right rectangles'], ['mid', 'midpoint rectangles'], ['trap', 'trapeziums']].forEach(function (o) { html('option', { value: o[0] }, sel2, o[1]); });
+    [['left', _('left rectangles', 'rectangles à gauche')], ['right', _('right rectangles', 'rectangles à droite')], ['mid', _('midpoint rectangles', 'rectangles au milieu')], ['trap', _('trapeziums', 'trapèzes')]].forEach(function (o) { html('option', { value: o[0] }, sel2, o[1]); });
     sel2.addEventListener('change', function () { st.rule = sel2.value; update(); });
-    var svg = frame(root, 400, 300, 'Area under a curve approximated by rectangles');
+    var svg = frame(root, 400, 300, _('Area under a curve approximated by rectangles', 'Aire sous une courbe approchée par des rectangles'));
     var out = readout(root);
     var g = svgEl('g', {}, svg), cur = svgEl('path', { 'class': 'curve', fill: 'none' }, svg);
     line(svg, 20, 270, 390, 270, 'axis');
@@ -296,7 +307,7 @@
       for (i = 0; i <= 200; i++) { var x = a + (b - a) * i / 200; d += (i ? 'L' : 'M') + X(x).toFixed(1) + ' ' + Y(f(x)).toFixed(1); }
       cur.setAttribute('d', d);
       txt(ticks, R(a, 0), X(a), 286); txt(ticks, R(b, 3), X(b), 286);
-      out.textContent = n + ' strips of width ' + R(dx, 4) + '. Approximation = ' + R(sum, 4) + '. Exact area = ' + o.ex + '. Error = ' + R(Math.abs(sum - o.I), 4) + '.';
+      out.textContent = FT('{0} strips of width {1}. Approximation = {2}. Exact area = {3}. Error = {4}.', '{0} {5} de largeur {1}. Approximation = {2}. Aire exacte = {3}. Erreur = {4}.', n, R(dx, 4), R(sum, 4), o.ex, R(Math.abs(sum - o.I), 4), n > 1 ? 'bandes' : 'bande');
     }
     slider(ctl, 'n', 1, 100, 1, st.n, function (v) { st.n = v; update(); });
     update();
@@ -311,7 +322,7 @@
     var bm = sxy / sxx, bc = my - bm * mx, rr = sxy / Math.sqrt(sxx * syy);
     var st = { m: 3, c: 40 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Scatter plot of scores against hours of revision with a line');
+    var svg = frame(root, 400, 300, _('Scatter plot of scores against hours of revision with a line', 'Nuage de points des notes en fonction des heures de révision, avec une droite'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: 0, x1: 11, y0: 0, y1: 100, dx: 1, dy: 10 });
     var res = svgEl('g', {}, svg), ln = line(svg, 0, 0, 0, 0, 'curve');
@@ -327,11 +338,11 @@
         line(res, P.X(xs[j]), P.Y(ys[j]), P.X(xs[j]), P.Y(m * xs[j] + c), 'seg');
       }
       var best = 0; for (j = 0; j < n; j++) best += Math.pow(ys[j] - (bm * xs[j] + bc), 2);
-      out.textContent = 'Line: y = ' + R(m, 1) + 'x ' + signed(c, 0) + '. Sum of squared residuals = ' + R(sse, 1) + ' (least possible = ' + R(best, 1) + ', at y = ' + R(bm, 3) + 'x ' + signed(bc, 3) + '). Correlation coefficient r = ' + R(rr, 4) + '.';
+      out.textContent = FT('Line: y = {0}x {1}. Sum of squared residuals = {2} (least possible = {3}, at y = {4}x {5}). Correlation coefficient r = {6}.', 'Droite : y = {0}x {1}. Somme des carrés des résidus = {2} (minimum possible = {3}, pour y = {4}x {5}). Coefficient de corrélation r = {6}.', R(m, 1), signed(c, 0), R(sse, 1), R(best, 1), R(bm, 3), signed(bc, 3), R(rr, 4));
     }
-    sl1 = slider(ctl, 'gradient', 0, 10, 0.1, st.m, function (v) { st.m = v; update(); });
-    sl2 = slider(ctl, 'intercept', 0, 60, 1, st.c, function (v) { st.c = v; update(); });
-    button(ctl, 'Best fit', function () { st.m = Math.round(bm * 10) / 10; st.c = Math.round(bc); setSlider(sl1, st.m); setSlider(sl2, st.c); update(); });
+    sl1 = slider(ctl, _('gradient', 'pente'), 0, 10, 0.1, st.m, function (v) { st.m = v; update(); });
+    sl2 = slider(ctl, _('intercept', 'ordonnée à l’origine'), 0, 60, 1, st.c, function (v) { st.c = v; update(); });
+    button(ctl, _('Best fit', 'Meilleur ajustement'), function () { st.m = Math.round(bm * 10) / 10; st.c = Math.round(bc); setSlider(sl1, st.m); setSlider(sl2, st.c); update(); });
     update();
   };
 
@@ -339,9 +350,9 @@
   labs['intl-dots'] = function (root) {
     var init = [3, 5, 5, 6, 7, 7, 8, 9, 10, 10];
     var data = init.slice();
-    L.html('p', { 'class': 'hint' }, root, 'Drag a dot sideways (or focus it and use the left/right arrow keys).');
+    L.html('p', { 'class': 'hint' }, root, _('Drag a dot sideways (or focus it and use the left/right arrow keys).', 'Faites glisser un point latéralement (ou donnez-lui le focus et utilisez les flèches gauche/droite).'));
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Ten data values on a number line with mean and median');
+    var svg = frame(root, 400, 300, _('Ten data values on a number line with mean and median', 'Dix valeurs sur une droite graduée, avec la moyenne et la médiane'));
     var out = readout(root);
     var l = 20, W = 400, sx = (W - 2 * l) / 20, top = 24, gap = 20;
     function X(v) { return l + v * sx; }
@@ -351,7 +362,7 @@
     var mL = line(svg, 0, 0, 0, 0, 'tangent'), dL = line(svg, 0, 0, 0, 0, 'seg');
     mL.setAttribute('stroke-width', 3); dL.setAttribute('stroke-width', 3);
     var hs = data.map(function (d, i) {
-      var h = svgEl('circle', { cy: top + i * gap, r: 8, 'class': 'pt', 'aria-label': 'value ' + (i + 1) }, svg);
+      var h = svgEl('circle', { cy: top + i * gap, r: 8, 'class': 'pt', 'aria-label': _('value ', 'valeur ') + (i + 1) }, svg);
       L.drag(svg, h, function (x) { data[i] = clamp(Math.round((x - l) / sx), 0, 20); update(); },
         function (dx) { data[i] = clamp(data[i] + dx, 0, 20); update(); });
       return h;
@@ -367,9 +378,9 @@
       mL.setAttribute('x1', X(mean)); mL.setAttribute('x2', X(mean)); mL.setAttribute('y1', top - 8); mL.setAttribute('y2', 262);
       dL.setAttribute('x1', X(med)); dL.setAttribute('x2', X(med)); dL.setAttribute('y1', top - 8); dL.setAttribute('y2', 262);
       dL.setAttribute('stroke-dasharray', '2 4');
-      out.textContent = 'Values: ' + sorted.join(', ') + '. Mean (green dashed) = ' + R(mean, 2) + '; median (orange dotted) = ' + R(med, 2) + '; range = ' + (sorted[n - 1] - sorted[0]) + '; standard deviation (population) = ' + R(Math.sqrt(ss / n), 3) + '.';
+      out.textContent = FT('Values: {0}. Mean (green dashed) = {1}; median (orange dotted) = {2}; range = {3}; standard deviation (population) = {4}.', 'Valeurs : {0}. Moyenne (vert, tirets) = {1} ; médiane (orange, pointillés) = {2} ; étendue = {3} ; écart type (population) = {4}.', sorted.join(SEP), R(mean, 2), R(med, 2), sorted[n - 1] - sorted[0], R(Math.sqrt(ss / n), 3));
     }
-    button(ctl, 'Reset', function () { data = init.slice(); update(); });
+    button(ctl, _('Reset', 'Réinitialiser'), function () { data = init.slice(); update(); });
     update();
   };
 
@@ -377,7 +388,7 @@
   labs['intl-circle'] = function (root) {
     var st = { h: 1, k: 1, r: 3, m: 1, c: 0 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 320, 'Circle and straight line in the coordinate plane');
+    var svg = frame(root, 400, 320, _('Circle and straight line in the coordinate plane', 'Cercle et droite dans le plan repéré'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 320, x0: -10, x1: 10, y0: -7, y1: 7, dx: 2, dy: 2, l: 20, r: 6, t: 6, b: 20 });
     var circ = svgEl('ellipse', { 'class': 'circ', fill: 'rgba(74,144,194,.12)', 'stroke-width': 3 }, svg);
@@ -393,15 +404,15 @@
       /* substitute y = mx + c: A x² + B x + C = 0 */
       var A = 1 + m * m, B = 2 * (m * (c - k) - h), C = h * h + (c - k) * (c - k) - r * r;
       var D = B * B - 4 * A * C, dist = Math.abs(m * h - k + c) / Math.sqrt(1 + m * m);
-      var s = '(x ' + signed(-h) + ')² + (y ' + signed(-k) + ')² = ' + R(r * r) + ' ; line y = ' + R(m) + 'x ' + signed(c) + '. Distance from centre to line = ' + R(dist, 3) + ', radius = ' + R(r) + '. ';
+      var s = '(x ' + signed(-h) + ')² + (y ' + signed(-k) + ')² = ' + R(r * r) + FT(' ; line y = {0}x {1}. Distance from centre to line = {2}, radius = {3}. ', ' ; droite y = {0}x {1}. Distance du centre à la droite = {2}, rayon = {3}. ', R(m), signed(c), R(dist, 3), R(r));
       if (Math.abs(D) < 1e-9) {
         var x = -B / (2 * A); svgEl('circle', { cx: P.X(x), cy: P.Y(m * x + c), r: 6, 'class': 'pt2' }, pts);
-        s += 'Tangent: one point of contact (' + R(x, 3) + ', ' + R(m * x + c, 3) + '); discriminant 0.';
+        s += FT('Tangent: one point of contact ({0}, {1}); discriminant 0.', 'Tangente : un seul point de contact ({0} ; {1}) ; discriminant nul.', R(x, 3), R(m * x + c, 3));
       } else if (D > 0) {
         var x1 = (-B - Math.sqrt(D)) / (2 * A), x2 = (-B + Math.sqrt(D)) / (2 * A);
         [x1, x2].forEach(function (xx) { svgEl('circle', { cx: P.X(xx), cy: P.Y(m * xx + c), r: 6, 'class': 'pt2' }, pts); });
-        s += 'Two intersection points: (' + R(x1, 3) + ', ' + R(m * x1 + c, 3) + ') and (' + R(x2, 3) + ', ' + R(m * x2 + c, 3) + ').';
-      } else s += 'No intersection (discriminant ' + R(D, 2) + ' < 0).';
+        s += FT('Two intersection points: ({0}, {1}) and ({2}, {3}).', 'Deux points d’intersection : ({0} ; {1}) et ({2} ; {3}).', R(x1, 3), R(m * x1 + c, 3), R(x2, 3), R(m * x2 + c, 3));
+      } else s += FT('No intersection (discriminant {0} < 0).', 'Aucune intersection (discriminant {0} < 0).', R(D, 2));
       out.textContent = s;
     }
     slider(ctl, 'h', -5, 5, 0.5, st.h, function (v) { st.h = v; update(); });
@@ -416,7 +427,7 @@
   labs['intl-triangle'] = function (root) {
     var st = { a: 6, b: 5, C: 60 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Triangle ABC with sides a, b and angle C');
+    var svg = frame(root, 400, 300, _('Triangle ABC with sides a, b and angle C', 'Triangle ABC de côtés a, b et d’angle C'));
     var out = readout(root);
     var g = svgEl('g', {}, svg);
     function update() {
@@ -442,7 +453,7 @@
       txt(g, 'b', (q.A[0] + q.C[0]) / 2 - 10, (q.A[1] + q.C[1]) / 2).setAttribute('style', 'font-size:14px');
       txt(g, 'c', (q.A[0] + q.B[0]) / 2 + 10, (q.A[1] + q.B[1]) / 2).setAttribute('style', 'font-size:14px');
       var deg = function (r) { return r * 180 / Math.PI; };
-      out.textContent = 'c² = a² + b² − 2ab cos C gives c = ' + R(c, 3) + '. A = ' + R(deg(A), 2) + '°, B = ' + R(deg(B), 2) + '°, A + B + C = ' + R(deg(A) + deg(B) + st.C, 2) + '°. Area = ½ab sin C = ' + R(area, 3) + '. Ratios a/sin A = ' + R(a / Math.sin(A), 4) + ', b/sin B = ' + R(b / Math.sin(B), 4) + ', c/sin C = ' + R(c / Math.sin(C), 4) + '.';
+      out.textContent = FT('c² = a² + b² − 2ab cos C gives c = {0}. A = {1}°, B = {2}°, A + B + C = {3}°. Area = ½ab sin C = {4}. Ratios a/sin A = {5}, b/sin B = {6}, c/sin C = {7}.', 'c² = a² + b² − 2ab cos C donne c = {0}. A = {1}°, B = {2}°, A + B + C = {3}°. Aire = ½ab sin C = {4}. Rapports a/sin A = {5}, b/sin B = {6}, c/sin C = {7}.', R(c, 3), R(deg(A), 2), R(deg(B), 2), R(deg(A) + deg(B) + st.C, 2), R(area, 3), R(a / Math.sin(A), 4), R(b / Math.sin(B), 4), R(c / Math.sin(C), 4));
     }
     slider(ctl, 'a', 2, 10, 0.5, st.a, function (v) { st.a = v; update(); });
     slider(ctl, 'b', 2, 10, 0.5, st.b, function (v) { st.b = v; update(); });
@@ -454,7 +465,7 @@
   labs['intl-righttri'] = function (root) {
     var st = { t: 30 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Right triangle with hypotenuse 1 and angle θ');
+    var svg = frame(root, 400, 300, _('Right triangle with hypotenuse 1 and angle θ', 'Triangle rectangle d’hypoténuse 1 et d’angle θ'));
     var out = readout(root);
     var g = svgEl('g', {}, svg);
     function update() {
@@ -470,7 +481,7 @@
       big('cos θ', (ox + bx) / 2, oy + 16);
       big('sin θ', bx + 8, (oy + by) / 2, 'start');
       var s = Math.sin(t), c = Math.cos(t);
-      out.textContent = 'sin ' + st.t + '° = ' + R(s, 4) + ', cos ' + st.t + '° = ' + R(c, 4) + ', tan ' + st.t + '° = ' + R(s / c, 4) + '. The other acute angle is ' + (90 - st.t) + '°: sin ' + (90 - st.t) + '° = ' + R(Math.cos(t), 4) + ' = cos ' + st.t + '°. Check: sin² + cos² = ' + R(s * s + c * c, 4) + '.';
+      out.textContent = FT('sin {0}° = {1}, cos {0}° = {2}, tan {0}° = {3}. The other acute angle is {4}°: sin {4}° = {5} = cos {0}°. Check: sin² + cos² = {6}.', 'sin {0}° = {1}, cos {0}° = {2}, tan {0}° = {3}. L’autre angle aigu mesure {4}° : sin {4}° = {5} = cos {0}°. Vérification : sin² + cos² = {6}.', st.t, R(s, 4), R(c, 4), R(s / c, 4), 90 - st.t, R(Math.cos(t), 4), R(s * s + c * c, 4));
     }
     slider(ctl, 'θ (°)', 5, 85, 1, st.t, function (v) { st.t = v; update(); });
     update();
@@ -481,11 +492,11 @@
     var st = { type: 'arithmetic', u: 3, d: 2, r: 0.5, n: 8 };
     var ctl = html('div', { 'class': 'controls' }, root);
     var wrap = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'se-type' }, wrap, 'type');
+    html('label', { 'for': 'se-type' }, wrap, _('type', 'type'));
     var sel = html('select', { id: 'se-type' }, wrap);
-    html('option', { value: 'arithmetic' }, sel, 'arithmetic');
-    html('option', { value: 'geometric' }, sel, 'geometric');
-    var svg = frame(root, 400, 300, 'Terms of a sequence as bars and partial sums as points');
+    html('option', { value: 'arithmetic' }, sel, _('arithmetic', 'arithmétique'));
+    html('option', { value: 'geometric' }, sel, _('geometric', 'géométrique'));
+    var svg = frame(root, 400, 300, _('Terms of a sequence as bars and partial sums as points', 'Termes d’une suite en barres et sommes partielles en points'));
     var out = readout(root);
     var g = svgEl('g', {}, svg);
     var sd, sr;
@@ -516,15 +527,15 @@
       txt(g, R(hi, 1), l - 4, Y(hi) + 3, 'end'); txt(g, R(lo, 1), l - 4, Y(lo) + 3, 'end');
       var s;
       if (!geo) {
-        s = 'Arithmetic: u₁ = ' + R(st.u) + ', d = ' + R(st.d) + '. uₙ = u₁ + (n − 1)d gives u' + n + ' = ' + R(terms[n - 1]) + '. Sₙ = n(u₁ + uₙ)/2 gives S' + n + ' = ' + R(sums[n - 1]) + '.';
+        s = FT('Arithmetic: u₁ = {0}, d = {1}. uₙ = u₁ + (n − 1)d gives u{2} = {3}. Sₙ = n(u₁ + uₙ)/2 gives S{2} = {4}.', 'Suite arithmétique : u₁ = {0}, raison d = {1}. uₙ = u₁ + (n − 1)d donne u{2} = {3}. Sₙ = n(u₁ + uₙ)/2 donne S{2} = {4}.', R(st.u), R(st.d), n, R(terms[n - 1]), R(sums[n - 1]));
       } else {
-        s = 'Geometric: u₁ = ' + R(st.u) + ', r = ' + R(st.r) + '. uₙ = u₁rⁿ⁻¹ gives u' + n + ' = ' + R(terms[n - 1], 4) + '. ';
-        if (Math.abs(st.r - 1) < 1e-9) s += 'r = 1: every term is equal and S' + n + ' = n u₁ = ' + R(sums[n - 1]) + '.';
-        else s += 'Sₙ = u₁(1 − rⁿ)/(1 − r) gives S' + n + ' = ' + R(sums[n - 1], 4) + '. ';
-        if (Math.abs(st.r) < 1) s += 'Since |r| < 1 the sums approach S∞ = u₁/(1 − r) = ' + R(st.u / (1 - st.r), 4) + '.';
-        else if (Math.abs(st.r - 1) >= 1e-9) s += 'Since |r| ≥ 1 the sums do not settle on a value.';
+        s = FT('Geometric: u₁ = {0}, r = {1}. uₙ = u₁rⁿ⁻¹ gives u{2} = {3}. ', 'Suite géométrique : u₁ = {0}, raison r = {1}. uₙ = u₁rⁿ⁻¹ donne u{2} = {3}. ', R(st.u), R(st.r), n, R(terms[n - 1], 4));
+        if (Math.abs(st.r - 1) < 1e-9) s += FT('r = 1: every term is equal and S{0} = n u₁ = {1}.', 'r = 1 : tous les termes sont égaux et S{0} = n u₁ = {1}.', n, R(sums[n - 1]));
+        else s += FT('Sₙ = u₁(1 − rⁿ)/(1 − r) gives S{0} = {1}. ', 'Sₙ = u₁(1 − rⁿ)/(1 − r) donne S{0} = {1}. ', n, R(sums[n - 1], 4));
+        if (Math.abs(st.r) < 1) s += FT('Since |r| < 1 the sums approach S∞ = u₁/(1 − r) = {0}.', 'Comme |r| < 1, les sommes se rapprochent de S∞ = u₁/(1 − r) = {0}.', R(st.u / (1 - st.r), 4));
+        else if (Math.abs(st.r - 1) >= 1e-9) s += _('Since |r| ≥ 1 the sums do not settle on a value.', 'Comme |r| ≥ 1, les sommes ne se stabilisent pas.');
       }
-      out.textContent = s + ' Blue bars: the terms. Green points: the partial sums.';
+      out.textContent = s + _(' Blue bars: the terms. Green points: the partial sums.', ' Barres bleues : les termes. Points verts : les sommes partielles.');
     }
     sel.addEventListener('change', function () { st.type = sel.value; update(); });
     slider(ctl, 'u₁', -10, 10, 1, st.u, function (v) { st.u = v; update(); });
@@ -538,7 +549,7 @@
   labs['intl-vectors'] = function (root) {
     var st = { a1: 3, a2: 1, b1: 1, b2: 3 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 360, 360, 'Vectors a and b drawn from the origin, with their sum');
+    var svg = frame(root, 360, 360, _('Vectors a and b drawn from the origin, with their sum', 'Vecteurs a et b tracés depuis l’origine, avec leur somme'));
     var out = readout(root);
     var P = plane(svg, { W: 360, H: 360, x0: -9, x1: 9, y0: -9, y1: 9, dx: 3, dy: 3, l: 22, r: 8, t: 8, b: 20 });
     var tr = line(svg, 0, 0, 0, 0, 'dash'), tr2 = line(svg, 0, 0, 0, 0, 'dash');
@@ -552,15 +563,15 @@
       seg(tr, a1, a2, a1 + b1, a2 + b2); seg(tr2, b1, b2, a1 + b1, a2 + b2);
       [[ta, a1, a2], [tb, b1, b2], [ts, a1 + b1, a2 + b2]].forEach(function (o) { o[0].setAttribute('cx', P.X(o[1])); o[0].setAttribute('cy', P.Y(o[2])); });
       var na = Math.sqrt(a1 * a1 + a2 * a2), nb = Math.sqrt(b1 * b1 + b2 * b2), dot = a1 * b1 + a2 * b2, cross = a1 * b2 - a2 * b1;
-      var s = 'a = (' + a1 + ', ' + a2 + '), b = (' + b1 + ', ' + b2 + '). a + b = (' + (a1 + b1) + ', ' + (a2 + b2) + '), a − b = (' + (a1 - b1) + ', ' + (a2 - b2) + '). |a| = ' + R(na, 3) + ', |b| = ' + R(nb, 3) + '. a·b = ' + dot + '. ';
-      if (na === 0 || nb === 0) s += 'One vector is zero, so the angle is not defined.';
+      var s = 'a = ' + pair(a1, a2) + ', b = ' + pair(b1, b2) + '. a + b = ' + pair(a1 + b1, a2 + b2) + ', a − b = ' + pair(a1 - b1, a2 - b2) + '. |a| = ' + R(na, 3) + ', |b| = ' + R(nb, 3) + '. a·b = ' + dot + '. ';
+      if (na === 0 || nb === 0) s += _('One vector is zero, so the angle is not defined.', 'Un des vecteurs est nul : l’angle n’est pas défini.');
       else {
         var th = Math.acos(clamp(dot / (na * nb), -1, 1)) * 180 / Math.PI;
-        s += 'Angle between a and b: ' + R(th, 2) + '°.';
-        if (dot === 0) s += ' The vectors are perpendicular.';
-        else if (cross === 0) s += ' The vectors are parallel.';
+        s += FT('Angle between a and b: {0}°.', 'Angle entre a et b : {0}°.', R(th, 2));
+        if (dot === 0) s += _(' The vectors are perpendicular.', ' Les vecteurs sont orthogonaux.');
+        else if (cross === 0) s += _(' The vectors are parallel.', ' Les vecteurs sont colinéaires.');
       }
-      out.textContent = s + ' Blue: a. Orange: b. Green: a + b.';
+      out.textContent = s + _(' Blue: a. Orange: b. Green: a + b.', ' Bleu : a. Orange : b. Vert : a + b.');
     }
     slider(ctl, 'a₁', -4, 4, 1, st.a1, function (v) { st.a1 = v; update(); });
     slider(ctl, 'a₂', -4, 4, 1, st.a2, function (v) { st.a2 = v; update(); });
@@ -572,24 +583,35 @@
   /* ---------- 15. geometric transformations of a triangle ---------- */
   labs['intl-gtransform'] = function (root) {
     var T = {
-      'translation': function (p, s) { return [p[0] + s.p, p[1] + s.q]; },
-      'reflection in the x-axis': function (p) { return [p[0], -p[1]]; },
-      'reflection in the y-axis': function (p) { return [-p[0], p[1]]; },
-      'reflection in the line y = x': function (p) { return [p[1], p[0]]; },
-      'reflection in the line y = −x': function (p) { return [-p[1], -p[0]]; },
-      'rotation 90° anticlockwise about O': function (p) { return [-p[1], p[0]]; },
-      'rotation 180° about O': function (p) { return [-p[0], -p[1]]; },
-      'rotation 90° clockwise about O': function (p) { return [p[1], -p[0]]; },
-      'enlargement, centre O': function (p, s) { return [p[0] * s.k, p[1] * s.k]; }
+      translation: function (p, s) { return [p[0] + s.p, p[1] + s.q]; },
+      refx: function (p) { return [p[0], -p[1]]; },
+      refy: function (p) { return [-p[0], p[1]]; },
+      refyx: function (p) { return [p[1], p[0]]; },
+      refymx: function (p) { return [-p[1], -p[0]]; },
+      rot90: function (p) { return [-p[1], p[0]]; },
+      rot180: function (p) { return [-p[0], -p[1]]; },
+      rotm90: function (p) { return [p[1], -p[0]]; },
+      enl: function (p, s) { return [p[0] * s.k, p[1] * s.k]; }
+    };
+    var LBL = {
+      translation: _('translation', 'translation'),
+      refx: _('reflection in the x-axis', 'symétrie par rapport à l’axe des x'),
+      refy: _('reflection in the y-axis', 'symétrie par rapport à l’axe des y'),
+      refyx: _('reflection in the line y = x', 'symétrie par rapport à la droite y = x'),
+      refymx: _('reflection in the line y = −x', 'symétrie par rapport à la droite y = −x'),
+      rot90: _('rotation 90° anticlockwise about O', 'rotation de 90° dans le sens antihoraire autour de O'),
+      rot180: _('rotation 180° about O', 'rotation de 180° autour de O'),
+      rotm90: _('rotation 90° clockwise about O', 'rotation de 90° dans le sens horaire autour de O'),
+      enl: _('enlargement, centre O', 'homothétie de centre O')
     };
     var V = [[1, 1], [4, 1], [1, 3]], names = ['A', 'B', 'C'];
     var st = { t: 'translation', p: 3, q: 2, k: 2 };
     var ctl = html('div', { 'class': 'controls' }, root);
     var wrap = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'gt-t' }, wrap, 'transformation');
+    html('label', { 'for': 'gt-t' }, wrap, _('transformation', 'transformation'));
     var sel = html('select', { id: 'gt-t' }, wrap);
-    Object.keys(T).forEach(function (k) { html('option', { value: k }, sel, k); });
-    var svg = frame(root, 360, 360, 'Triangle ABC and its image A′B′C′ under a transformation');
+    Object.keys(T).forEach(function (k) { html('option', { value: k }, sel, LBL[k]); });
+    var svg = frame(root, 360, 360, _('Triangle ABC and its image A′B′C′ under a transformation', 'Triangle ABC et son image A′B′C′ par une transformation'));
     var out = readout(root);
     var P = plane(svg, { W: 360, H: 360, x0: -10, x1: 10, y0: -10, y1: 10, dx: 2, dy: 2, l: 22, r: 8, t: 8, b: 20 });
     var g = svgEl('g', {}, svg), sp, sq, sk;
@@ -599,7 +621,7 @@
     function update() {
       var f = T[st.t], img = V.map(function (p) { return f(p, st); }), i;
       sp.input.parentNode.style.display = sq.input.parentNode.style.display = st.t === 'translation' ? '' : 'none';
-      sk.input.parentNode.style.display = st.t === 'enlargement, centre O' ? '' : 'none';
+      sk.input.parentNode.style.display = st.t === 'enl' ? '' : 'none';
       g.textContent = '';
       poly(V, 'curve', 'rgba(74,144,194,.25)');
       poly(img, 'seg', 'rgba(217,130,43,.25)');
@@ -607,16 +629,16 @@
         txt(g, names[i], P.X(V[i][0]) - 8, P.Y(V[i][1]) - 6).setAttribute('style', 'font-size:13px');
         txt(g, names[i] + '′', P.X(img[i][0]) + 10, P.Y(img[i][1]) - 6).setAttribute('style', 'font-size:13px');
       }
-      var s = st.t === 'translation' ? 'translation by the column vector (' + st.p + ', ' + st.q + ')' : st.t === 'enlargement, centre O' ? 'enlargement, centre O, scale factor ' + R(st.k) : st.t;
-      s = 'Blue: ABC. Orange: its image under ' + s + '. ' + names.map(function (nm, j) { return nm + '(' + V[j][0] + ', ' + V[j][1] + ') → ' + nm + '′(' + R(img[j][0]) + ', ' + R(img[j][1]) + ')'; }).join('; ') + '. ';
-      if (st.t === 'enlargement, centre O') s += 'Lengths are multiplied by ' + R(Math.abs(st.k)) + ' and the area by ' + R(st.k * st.k) + ' (original area 3 → ' + R(3 * st.k * st.k) + ').' + (st.k < 0 ? ' A negative scale factor puts the image on the opposite side of the centre.' : '');
-      else s += 'The image is congruent to ABC (same lengths, same area 3).' + (st.t.indexOf('reflection') === 0 ? ' Orientation is reversed.' : '');
+      var s = st.t === 'translation' ? _('translation by the column vector ', 'translation de vecteur ') + pair(st.p, st.q) : st.t === 'enl' ? FT('enlargement, centre O, scale factor {0}', 'homothétie de centre O, de rapport {0}', R(st.k)) : LBL[st.t];
+      s = FT('Blue: ABC. Orange: its image under {0}. {1}. ', 'Bleu : ABC. Orange : son image par {0}. {1}. ', s, names.map(function (nm, j) { return nm + pair(V[j][0], V[j][1]) + ' → ' + nm + '′' + pair(R(img[j][0]), R(img[j][1])); }).join(SEP === ', ' ? '; ' : ' ; '));
+      if (st.t === 'enl') s += FT('Lengths are multiplied by {0} and the area by {1} (original area 3 → {2}).', 'Les longueurs sont multipliées par {0} et l’aire par {1} (aire initiale 3 → {2}).', R(Math.abs(st.k)), R(st.k * st.k), R(3 * st.k * st.k)) + (st.k < 0 ? _(' A negative scale factor puts the image on the opposite side of the centre.', ' Un rapport négatif place l’image de l’autre côté du centre.') : '');
+      else s += _('The image is congruent to ABC (same lengths, same area 3).', 'L’image est isométrique à ABC (mêmes longueurs, même aire 3).') + (st.t.indexOf('ref') === 0 ? _(' Orientation is reversed.', ' L’orientation est inversée.') : '');
       out.textContent = s;
     }
     sel.addEventListener('change', function () { st.t = sel.value; update(); });
-    sp = slider(ctl, 'vector x', -6, 6, 1, st.p, function (v) { st.p = v; update(); });
-    sq = slider(ctl, 'vector y', -6, 6, 1, st.q, function (v) { st.q = v; update(); });
-    sk = slider(ctl, 'scale factor k', -2.5, 2.5, 0.5, st.k, function (v) { st.k = v; update(); });
+    sp = slider(ctl, _('vector x', 'vecteur x'), -6, 6, 1, st.p, function (v) { st.p = v; update(); });
+    sq = slider(ctl, _('vector y', 'vecteur y'), -6, 6, 1, st.q, function (v) { st.q = v; update(); });
+    sk = slider(ctl, _('scale factor k', 'rapport k'), -2.5, 2.5, 0.5, st.k, function (v) { st.k = v; update(); });
     update();
   };
 
@@ -624,12 +646,12 @@
   labs['intl-percent'] = function (root) {
     var st = { v: 200, p1: 20, p2: -20 };
     var ctl = html('div', { 'class': 'controls' }, root);
-    var svg = frame(root, 400, 300, 'Three bars: the original value and the value after each percent change');
+    var svg = frame(root, 400, 300, _('Three bars: the original value and the value after each percent change', 'Trois barres : la valeur initiale et la valeur après chaque variation en pourcentage'));
     var out = readout(root);
     var g = svgEl('g', {}, svg);
     function update() {
       var m1 = 1 + st.p1 / 100, m2 = 1 + st.p2 / 100, v0 = st.v, v1 = v0 * m1, v2 = v1 * m2;
-      var mx = Math.max(v0, v1, v2) * 1.1, vals = [v0, v1, v2], lab = ['original', 'after change 1', 'after change 2'], cols = ['#4a90c2', '#d9822b', '#2d7a4f'];
+      var mx = Math.max(v0, v1, v2) * 1.1, vals = [v0, v1, v2], lab = [_('original', 'initiale'), _('after change 1', 'après variation 1'), _('after change 2', 'après variation 2')], cols = ['#4a90c2', '#d9822b', '#2d7a4f'];
       g.textContent = '';
       vals.forEach(function (v, i) {
         var h = v / mx * 230, x = 40 + i * 110;
@@ -638,13 +660,13 @@
         txt(g, lab[i], x + 40, 276);
       });
       line(g, 30, 260, 390, 260, 'axis');
-      var overall = (m1 * m2 - 1) * 100, s = 'Multipliers: ×' + R(m1, 3) + ' then ×' + R(m2, 3) + '. Values: ' + R(v0, 2) + ' → ' + R(v1, 2) + ' → ' + R(v2, 2) + '. Overall multiplier ' + R(m1 * m2, 4) + ', an overall change of ' + R(overall, 2) + ' %. ';
-      s += 'To get from change 1 back to the original you would need a change of ' + R((1 / m1 - 1) * 100, 2) + ' %, not ' + R(-st.p1, 2) + ' %.';
+      var overall = (m1 * m2 - 1) * 100, s = FT('Multipliers: ×{0} then ×{1}. Values: {2} → {3} → {4}. Overall multiplier {5}, an overall change of {6} %. ', 'Coefficients multiplicateurs : ×{0} puis ×{1}. Valeurs : {2} → {3} → {4}. Coefficient global {5}, soit une variation globale de {6} %. ', R(m1, 3), R(m2, 3), R(v0, 2), R(v1, 2), R(v2, 2), R(m1 * m2, 4), R(overall, 2));
+      s += FT('To get from change 1 back to the original you would need a change of {0} %, not {1} %.', 'Pour revenir de la variation 1 à la valeur initiale, il faudrait une variation de {0} %, et non de {1} %.', R((1 / m1 - 1) * 100, 2), R(-st.p1, 2));
       out.textContent = s;
     }
-    slider(ctl, 'start value', 20, 500, 10, st.v, function (v) { st.v = v; update(); });
-    slider(ctl, 'change 1 (%)', -50, 100, 5, st.p1, function (v) { st.p1 = v; update(); });
-    slider(ctl, 'change 2 (%)', -50, 100, 5, st.p2, function (v) { st.p2 = v; update(); });
+    slider(ctl, _('start value', 'valeur de départ'), 20, 500, 10, st.v, function (v) { st.v = v; update(); });
+    slider(ctl, _('change 1 (%)', 'variation 1 (%)'), -50, 100, 5, st.p1, function (v) { st.p1 = v; update(); });
+    slider(ctl, _('change 2 (%)', 'variation 2 (%)'), -50, 100, 5, st.p2, function (v) { st.p2 = v; update(); });
     update();
   };
 
@@ -653,11 +675,11 @@
     var st = { a: 2, b: -3, k: 7, op: '≤' };
     var ctl = html('div', { 'class': 'controls' }, root);
     var wrap = html('div', { 'class': 'ctl' }, ctl);
-    html('label', { 'for': 'ab-op' }, wrap, 'inequality');
+    html('label', { 'for': 'ab-op' }, wrap, _('inequality', 'inégalité'));
     var sel = html('select', { id: 'ab-op' }, wrap);
     ['<', '≤', '>', '≥'].forEach(function (o) { html('option', { value: o }, sel, '|ax + b| ' + o + ' k'); });
     sel.value = st.op;
-    var svg = frame(root, 400, 300, 'Graph of y = |ax + b| and y = k with the solution set marked on the x-axis');
+    var svg = frame(root, 400, 300, _('Graph of y = |ax + b| and y = k with the solution set marked on the x-axis', 'Graphe de y = |ax + b| et de y = k, avec l’ensemble des solutions marqué sur l’axe des x'));
     var out = readout(root);
     var P = plane(svg, { W: 400, H: 300, x0: -8, x1: 8, y0: -2, y1: 10, dx: 2, dy: 2, l: 26 });
     var cur = svgEl('path', { 'class': 'curve', fill: 'none' }, svg), hk = line(svg, 0, 0, 0, 0, 'seg');
@@ -675,21 +697,21 @@
       var lo = (-k - b) / a, hi = (k - b) / a, c = -b / a, s = '|' + a + 'x ' + signed(b, 0) + '| ' + op + ' ' + k + '. ';
       var eq = function (x) { return x === 0 ? 0 : x; };
       if (k < 0) {
-        s += less ? 'Since k < 0 and an absolute value is never negative, there is no solution.' : 'Since k < 0 every real x is a solution.';
+        s += less ? _('Since k < 0 and an absolute value is never negative, there is no solution.', 'Comme k < 0 et qu’une valeur absolue n’est jamais négative, il n’y a aucune solution.') : _('Since k < 0 every real x is a solution.', 'Comme k < 0, tout réel x est solution.');
         if (!less) bar(-8, 8);
       } else if (k === 0) {
-        if (op === '<') s += 'No solution (an absolute value is never less than 0).';
-        else if (op === '≤') { s += 'Only x = ' + R(eq(c), 3) + '.'; cap(c, true); }
-        else if (op === '>') { s += 'All real x except x = ' + R(eq(c), 3) + '.'; bar(-8, 8); cap(c, false); }
-        else { s += 'Every real x is a solution.'; bar(-8, 8); }
+        if (op === '<') s += _('No solution (an absolute value is never less than 0).', 'Aucune solution (une valeur absolue n’est jamais inférieure à 0).');
+        else if (op === '≤') { s += _('Only x = ', 'Seulement x = ') + R(eq(c), 3) + '.'; cap(c, true); }
+        else if (op === '>') { s += _('All real x except x = ', 'Tout réel x sauf x = ') + R(eq(c), 3) + '.'; bar(-8, 8); cap(c, false); }
+        else { s += _('Every real x is a solution.', 'Tout réel x est solution.'); bar(-8, 8); }
       } else if (less) {
-        s += R(eq(lo), 3) + (closed ? ' ≤ x ≤ ' : ' < x < ') + R(eq(hi), 3) + '. (Centre ' + R(eq(c), 3) + ', half-width ' + R(k / a, 3) + '.)';
+        s += R(eq(lo), 3) + (closed ? ' ≤ x ≤ ' : ' < x < ') + R(eq(hi), 3) + FT('. (Centre {0}, half-width {1}.)', '. (Centre {0}, demi-largeur {1}.)', R(eq(c), 3), R(k / a, 3));
         bar(lo, hi); cap(lo, closed); cap(hi, closed);
       } else {
-        s += 'x ' + (closed ? '≤ ' : '< ') + R(eq(lo), 3) + ' or x ' + (closed ? '≥ ' : '> ') + R(eq(hi), 3) + '.';
+        s += 'x ' + (closed ? '≤ ' : '< ') + R(eq(lo), 3) + _(' or x ', ' ou x ') + (closed ? '≥ ' : '> ') + R(eq(hi), 3) + '.';
         bar(-8, lo); bar(hi, 8); cap(lo, closed); cap(hi, closed);
       }
-      out.textContent = s + ' Blue: y = |ax + b|. Orange: y = k. Green: the solutions.';
+      out.textContent = s + _(' Blue: y = |ax + b|. Orange: y = k. Green: the solutions.', ' Bleu : y = |ax + b|. Orange : y = k. Vert : les solutions.');
     }
     sel.addEventListener('change', function () { st.op = sel.value; update(); });
     slider(ctl, 'a', 1, 3, 1, st.a, function (v) { st.a = v; update(); });

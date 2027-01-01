@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercles et droites en coordonnées · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-circle-line.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Cercles et droites en coordonnées</p>
+<h1>Cercles et droites en coordonnées</h1><p><span class="tag">Niveau</span>A level · Pure · Géométrie analytique</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le cercle a pour centre (<i>h</i>, <i>k</i>) et pour rayon <i>r</i> ; la droite est <i>y</i> = <i>mx</i> + <i>c</i>. Déplacez la droite jusqu’à ce qu’elle touche tout juste le cercle. Lisez la distance du centre à la droite et comparez-la au rayon.</p><div class="lab" data-lab="intl-circle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand la droite coupe-t-elle le cercle deux fois, le touche-t-elle, ou le manque-t-elle ? Comparez la distance au centre avec <i>r</i>.</li><li>Au point de contact, quel angle la tangente forme-t-elle avec le rayon ?</li><li>Voyez-vous un lien avec le discriminant de l’équation obtenue en substituant la droite dans l’équation du cercle ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> (1) Le cercle de centre (<i>h</i>, <i>k</i>) et de rayon <i>r</i> a pour équation (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² = <i>r</i>². (2) La droite <i>y</i> = <i>mx</i> + <i>c</i> le rencontre en deux points, en un point (tangente) ou en aucun selon que la distance <i>d</i> = |<i>mh</i> − <i>k</i> + <i>c</i>|/√(1 + <i>m</i>²) du centre à la droite est inférieure à, égale à ou supérieure à <i>r</i>. (3) La tangente en un point <i>T</i> est perpendiculaire au rayon passant par <i>T</i>.</p></div>
+<p><b>Preuve.</b> (1) Un point (<i>x</i>, <i>y</i>) est sur le cercle exactement quand sa distance au centre est <i>r</i> ; on élève au carré la formule de la distance. (2) Abaissons la perpendiculaire du centre à la droite. En <i>x</i> = <i>h</i>, l’écart vertical entre le centre et la droite est |<i>mh</i> + <i>c</i> − <i>k</i>|. La distance perpendiculaire est cet écart multiplié par cos φ, où φ est l’angle de la droite avec l’horizontale, tan φ = <i>m</i>, donc cos φ = 1/√(1 + <i>m</i>²) ; cela donne <i>d</i>. Le point de la droite le plus proche du centre est le pied de la perpendiculaire. Si <i>d</i> &lt; <i>r</i>, ce point est à l’intérieur du cercle et la droite sort du cercle des deux côtés ; si <i>d</i> = <i>r</i>, il est sur le cercle et tout autre point de la droite est plus éloigné (à l’extérieur) ; si <i>d</i> &gt; <i>r</i>, tous les points sont à l’extérieur. (3) C’est le cas <i>d</i> = <i>r</i> : le point de contact est le pied de la perpendiculaire issue du centre. ∎</p>
+<p><b>Test algébrique.</b> Substituons <i>y</i> = <i>mx</i> + <i>c</i> dans l’équation : (1 + <i>m</i>²)<i>x</i>² + 2(<i>m</i>(<i>c</i> − <i>k</i>) − <i>h</i>)<i>x</i> + <i>h</i>² + (<i>c</i> − <i>k</i>)² − <i>r</i>² = 0. Son discriminant est positif, nul ou négatif exactement dans les trois cas ci-dessus. <b>Forme générale.</b> <i>x</i>² + <i>y</i>² + 2<i>gx</i> + 2<i>fy</i> + <i>c</i> = 0 a pour centre (−<i>g</i>, −<i>f</i>) et pour rayon √(<i>g</i>² + <i>f</i>² − <i>c</i>) (lorsque cette quantité est réelle et positive).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Un cercle a pour équation <i>x</i>² + <i>y</i>² − 6<i>x</i> + 4<i>y</i> − 12 = 0. Trouver (Find) son centre et son rayon.</p><details><summary>Voir la solution</summary><p>On complète les carrés : (<i>x</i> − 3)² − 9 + (<i>y</i> + 2)² − 4 − 12 = 0 ⇒ (<i>x</i> − 3)² + (<i>y</i> + 2)² = 25. Centre <b>(3, −2)</b>, rayon <b>5</b>.</p></details></div><div class="ex"><p><b>2.</b> Les points <i>A</i>(1, 2) et <i>B</i>(7, 10) sont les extrémités d’un diamètre d’un cercle. Trouver l’équation du cercle.</p><details><summary>Voir la solution</summary><p>Centre = milieu de <i>AB</i> = (4, 6). Rayon = ½<i>AB</i> = ½√(6² + 8²) = ½ × 10 = 5. Équation : <b>(<i>x</i> − 4)² + (<i>y</i> − 6)² = 25</b>. Vérification avec <i>A</i> : 9 + 16 = 25 ✓.</p></details></div><div class="ex"><p><b>3.</b> Trouver l’équation de la tangente au cercle <i>x</i>² + <i>y</i>² = 25 au point (3, 4).</p><details><summary>Voir la solution</summary><p>Le rayon de (0, 0) à (3, 4) a pour pente 4/3. La tangente est perpendiculaire, de pente −3/4. Équation : <i>y</i> − 4 = −(3/4)(<i>x</i> − 3) ⇒ 4<i>y</i> − 16 = −3<i>x</i> + 9 ⇒ <b>3<i>x</i> + 4<i>y</i> = 25</b>.</p></details></div><div class="ex"><p><b>4.</b> La droite <i>y</i> = <i>x</i> + <i>k</i> et le cercle <i>x</i>² + <i>y</i>² = 8. Trouver les valeurs de <i>k</i> pour lesquelles la droite est tangente, et l’intervalle de valeurs de <i>k</i> pour lesquelles elle coupe le cercle en deux points.</p><details><summary>Voir la solution</summary><p>Substituons : <i>x</i>² + (<i>x</i> + <i>k</i>)² = 8 ⇒ 2<i>x</i>² + 2<i>kx</i> + <i>k</i>² − 8 = 0. Discriminant : 4<i>k</i>² − 8(<i>k</i>² − 8) = 64 − 4<i>k</i>². Tangente quand 64 − 4<i>k</i>² = 0 : <b><i>k</i> = ±4</b>. Deux points quand 64 − 4<i>k</i>² &gt; 0 : <b>−4 &lt; <i>k</i> &lt; 4</b>. (Vérification avec la distance : |<i>k</i>|/√2 = 2√2 ⇒ |<i>k</i>| = 4 ✓.)</p></details></div><div class="ex"><p><b>5.</b> La droite <i>y</i> = 2<i>x</i> − 5 coupe le cercle <i>x</i>² + <i>y</i>² = 25 en <i>P</i> et <i>Q</i>. Trouver les coordonnées de <i>P</i> et <i>Q</i> et la longueur de la corde <i>PQ</i>.</p><details><summary>Voir la solution</summary><p>Substituons : <i>x</i>² + (2<i>x</i> − 5)² = 25 ⇒ 5<i>x</i>² − 20<i>x</i> = 0 ⇒ <i>x</i> = 0 ou 4. Les points sont <b>(0, −5)</b> et <b>(4, 3)</b> (vérification : 16 + 9 = 25 ✓). <i>PQ</i> = √(4² + 8²) = √80 = <b>4√5</b> ≈ 8,94. Vérification : la distance du centre à la droite 2<i>x</i> − <i>y</i> − 5 = 0 est 5/√5 = √5, et la demi-corde est √(25 − 5) = √20 = 2√5 ✓.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

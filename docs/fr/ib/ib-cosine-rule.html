@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loi des cosinus, loi des sinus et aire d’un triangle · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-cosine-rule.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Loi des cosinus, loi des sinus et aire d’un triangle</p>
+<h1>Loi des cosinus, loi des sinus et aire d’un triangle</h1><p><span class="tag">Niveau</span>Géométrie et trigonométrie</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez deux côtés <i>a</i>, <i>b</i> et l’angle <i>C</i> compris entre eux. La figure détermine le troisième côté <i>c</i>, les deux autres angles, l’aire, et les trois rapports <i>a</i>/sin <i>A</i>, <i>b</i>/sin <i>B</i>, <i>c</i>/sin <i>C</i>. Fixez <i>C</i> = 90°, puis diminuez-le et augmentez-le.</p><div class="lab" data-lab="intl-triangle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Pour <i>C</i> = 90°, que vous apprend la valeur de <i>c</i> ? Qu’est-ce qui change dans la formule quand <i>C</i> n’est pas de 90° ?</li><li>Comparez <i>c</i>² avec <i>a</i>² + <i>b</i>² quand <i>C</i> est aigu et quand il est obtus.</li><li>Que remarquez-vous à propos des trois rapports en bas de l’affichage ?</li><li>Pour quel <i>C</i> l’aire est-elle maximale, <i>a</i> et <i>b</i> étant fixés ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans le triangle <i>ABC</i>, avec les notations usuelles :<br>(1) <i>c</i>² = <i>a</i>² + <i>b</i>² − 2<i>ab</i> cos <i>C</i> (loi des cosinus, cosine rule) ;<br>(2) Aire = ½<i>ab</i> sin <i>C</i> ;<br>(3) <i>a</i>/sin <i>A</i> = <i>b</i>/sin <i>B</i> = <i>c</i>/sin <i>C</i> (loi des sinus, sine rule).</p></div>
+<p><b>Preuve.</b> Plaçons <i>C</i> à l’origine, <i>B</i> = (<i>a</i>, 0) et <i>A</i> = (<i>b</i> cos <i>C</i>, <i>b</i> sin <i>C</i>). Par la formule de la distance,</p>
+<p class="mathline"><i>c</i>² = (<i>a</i> − <i>b</i> cos <i>C</i>)² + (<i>b</i> sin <i>C</i>)² = <i>a</i>² − 2<i>ab</i> cos <i>C</i> + <i>b</i>²(cos²<i>C</i> + sin²<i>C</i>) = <i>a</i>² + <i>b</i>² − 2<i>ab</i> cos <i>C</i>.</p>
+<p>Cela démontre (1) pour tout angle <i>C</i> (aigu, droit ou obtus). Pour (2), prenons <i>BC</i> comme base : sa longueur est <i>a</i>, et la hauteur est l’ordonnée de <i>A</i>, <i>b</i> sin <i>C</i>. Donc l’aire est ½<i>a</i> · <i>b</i> sin <i>C</i>. Pour (3), l’aire peut se calculer à partir de n’importe quel sommet : ½<i>ab</i> sin <i>C</i> = ½<i>bc</i> sin <i>A</i> = ½<i>ac</i> sin <i>B</i>. Divisons les trois par ½<i>abc</i> : sin <i>C</i>/<i>c</i> = sin <i>A</i>/<i>a</i> = sin <i>B</i>/<i>b</i>. ∎</p>
+<p><b>Quelle loi utiliser ?</b> Deux côtés et l’angle compris (SAS) ou trois côtés (SSS) : loi des cosinus. Deux angles et un côté (AAS) ou deux côtés et un angle non compris (SSA) : loi des sinus. Dans le cas SSA, il peut y avoir <i>deux</i> triangles, car sin <i>θ</i> = sin(180° − <i>θ</i>) ; vérifiez si 180° moins l’angle calculé convient aussi.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Un triangle a pour côtés 3, 5 et 7. <b>Montrer que (Show that)</b> son plus grand angle est de 120°. En déduire (Hence) son aire, sous forme exacte.</p><details><summary>Voir la solution</summary><p>Le plus grand angle <i>θ</i> est opposé au côté 7. cos <i>θ</i> = (3² + 5² − 7²)/(2 · 3 · 5) = (9 + 25 − 49)/30 = −15/30 = −½, et l’angle de ]0°, 180°[ dont le cosinus vaut −½ est 120° ∎.</p><p>Aire = ½ · 3 · 5 · sin 120° = (15/2)(√3/2) = <b>15√3/4</b> ≈ 6,50.</p></details></div><div class="ex"><p><b>2.</b> Dans le triangle <i>ABC</i>, <i>AB</i> = 7 cm, <i>AC</i> = 9 cm et l’angle <i>BAC</i> = 40°. Trouver (a) <i>BC</i> ; (b) l’aire du triangle. Donner les réponses avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>(a) <i>BC</i>² = 7² + 9² − 2 · 7 · 9 cos 40° = 130 − 126(0,76604) = 130 − 96,521 = 33,478, donc <i>BC</i> = <b>5,79 cm</b>.</p><p>(b) Aire = ½ · 7 · 9 · sin 40° = 31,5 × 0,64279 = <b>20,2 cm²</b>.</p></details></div><div class="ex"><p><b>3.</b> Dans le triangle <i>PQR</i>, l’angle <i>P</i> = 35°, l’angle <i>Q</i> = 75° et <i>q</i> = 12 cm (le côté opposé à <i>Q</i>). Trouver <i>p</i>.</p><details><summary>Voir la solution</summary><p>Par la loi des sinus, <i>p</i>/sin 35° = 12/sin 75°, donc <i>p</i> = 12 sin 35° / sin 75° = 12(0,57358)/0,96593 = <b>7,13 cm</b>.</p></details></div><div class="ex"><p><b>4.</b> Dans le triangle <i>ABC</i>, <i>AB</i> = 10 cm, <i>BC</i> = 7 cm et l’angle <i>A</i> = 30°. Trouver les deux valeurs possibles de l’angle <i>C</i>, et expliquer (explain) pourquoi les deux sont possibles.</p><details><summary>Voir la solution</summary><p>Loi des sinus : sin <i>C</i>/10 = sin 30°/7, donc sin <i>C</i> = 10(0,5)/7 = 5/7 = 0,7143. Alors <i>C</i> = 45,6° ou <i>C</i> = 180° − 45,6° = <b>134,4°</b> (à 0,1 près).</p><p>Les deux sont possibles car dans chaque cas <i>A</i> + <i>C</i> &lt; 180° (30° + 134,4° = 164,4°), donc un troisième angle <i>B</i> existe (104,4° ou 15,6°). Le côté <i>BC</i> = 7 est plus court que <i>AB</i> = 10 mais plus long que 10 sin 30° = 5, ce qui est la condition pour avoir deux triangles.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

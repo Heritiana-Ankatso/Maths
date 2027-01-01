@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le théorème de Pythagore et sa réciproque · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-pythagoras.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Le théorème de Pythagore et sa réciproque</p>
+<h1>Le théorème de Pythagore et sa réciproque</h1><p><span class="tag">Niveau</span>International GCSE · Géométrie</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Le triangle a pour côtés de l’angle droit <i>a</i> et <i>b</i> ; un carré est construit sur chaque côté. Modifiez <i>a</i> et <i>b</i>. Lisez les aires des trois carrés dans l’affichage. Essayez <i>a</i> = 3, <i>b</i> = 4, puis <i>a</i> = 6, <i>b</i> = 8.</p><div class="lab" data-lab="pythag"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien y a-t-il entre l’aire du plus grand carré (sur l’hypoténuse) et celles des deux autres ?</li><li>Dépend-il de la taille ou de la forme du triangle ?</li><li>Si les trois carrés vérifient cette relation, le triangle est-il nécessairement rectangle ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Dans un triangle rectangle de côtés de l’angle droit <i>a</i>, <i>b</i> et d’hypoténuse <i>c</i>, <i>a</i>² + <i>b</i>² = <i>c</i>². <b>Réciproque.</b> Si un triangle a des côtés vérifiant <i>a</i>² + <i>b</i>² = <i>c</i>², il est rectangle, l’angle droit étant opposé à <i>c</i>.</p></div>
+<p><b>Preuve.</b> Prenons quatre exemplaires du triangle et disposons-les dans un carré de côté <i>a</i> + <i>b</i>, de sorte que leurs hypoténuses forment un carré incliné de côté <i>c</i> au milieu. Le grand carré a pour aire (<i>a</i> + <i>b</i>)² = <i>a</i>² + 2<i>ab</i> + <i>b</i>². C’est aussi le carré incliné plus quatre triangles : <i>c</i>² + 4 · ½<i>ab</i> = <i>c</i>² + 2<i>ab</i>. En égalant, <i>a</i>² + <i>b</i>² = <i>c</i>².</p>
+<p><b>Preuve de la réciproque.</b> Soit un triangle de côtés <i>a</i>, <i>b</i>, <i>c</i> avec <i>a</i>² + <i>b</i>² = <i>c</i>² ; construisons un triangle rectangle de côtés de l’angle droit <i>a</i> et <i>b</i>. D’après le théorème, son hypoténuse <i>c′</i> vérifie <i>c′</i>² = <i>a</i>² + <i>b</i>² = <i>c</i>², donc <i>c′</i> = <i>c</i>. Les deux triangles ont trois côtés égaux, ils sont donc isométriques (SSS), et le triangle initial a un angle droit opposé à <i>c</i>. ∎</p>
+<p><b>Triplets pythagoriciens.</b> Solutions en nombres entiers comme (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (20, 21, 29). Les multiples d’un triplet sont des triplets.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Un triangle rectangle a des côtés de l’angle droit de 7 cm et 24 cm. Trouver (Find) l’hypoténuse.</p><details><summary>Voir la solution</summary><p><i>c</i>² = 7² + 24² = 49 + 576 = 625, donc <i>c</i> = <b>25 cm</b>.</p></details></div><div class="ex"><p><b>2.</b> Une échelle de 6,5 m de long est appuyée contre un mur vertical. Son pied est à 2,5 m du mur. À quelle hauteur sur le mur arrive-t-elle ?</p><details><summary>Voir la solution</summary><p>L’échelle est l’hypoténuse : hauteur² = 6,5² − 2,5² = 42,25 − 6,25 = 36, donc la hauteur est <b>6 m</b>.</p></details></div><div class="ex"><p><b>3.</b> Montrer qu’un triangle de côtés 20 cm, 21 cm et 29 cm est rectangle (Show that).</p><details><summary>Voir la solution</summary><p>Le plus grand côté est 29. 20² + 21² = 400 + 441 = 841 et 29² = 841. Comme 20² + 21² = 29², la réciproque du théorème de Pythagore montre que le triangle est rectangle, l’angle droit étant opposé au côté de 29 cm ∎.</p></details></div><div class="ex"><p><b>4.</b> Un pavé droit mesure 3 cm sur 4 cm sur 12 cm. Trouver la longueur de la plus grande diagonale (d’un coin au coin opposé).</p><details><summary>Voir la solution</summary><p>La diagonale de la face 3 sur 4 vaut √(9 + 16) = 5. Cette diagonale et l’arête de 12 cm sont les côtés de l’angle droit d’un triangle rectangle dont l’hypoténuse est la diagonale de l’espace : √(5² + 12²) = √169 = <b>13 cm</b>. (De façon équivalente √(3² + 4² + 12²).)</p></details></div><div class="ex"><p><b>5.</b> Un triangle isocèle a deux côtés égaux de 13 cm et une base de 10 cm. Trouver sa hauteur et son aire.</p><details><summary>Voir la solution</summary><p>La hauteur partage la base en deux moitiés de 5 cm. Hauteur² = 13² − 5² = 169 − 25 = 144, donc la hauteur est <b>12 cm</b>. Aire = ½ × 10 × 12 = <b>60 cm²</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

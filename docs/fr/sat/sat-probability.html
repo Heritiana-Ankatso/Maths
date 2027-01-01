@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probabilités avec deux dés · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-probability.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Probabilités avec deux dés</p>
+<h1>Probabilités avec deux dés</h1><p><span class="tag">Niveau</span>Problem-Solving and Data Analysis (résolution de problèmes et analyse de données)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Lancez deux dés un grand nombre de fois. Les barres montrent la fréquence de chaque somme ; les points montrent la probabilité théorique.</p><div class="lab" data-lab="dice"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle somme est la plus fréquente ? Pourquoi ?</li><li>Les barres correspondent-elles mieux aux points après 10 lancers ou après 1 000 ?</li><li>Devinez la probabilité d’obtenir un 7.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Avec des dés équilibrés, il y a 36 issues équiprobables. P(événement) = (issues favorables) / 36. Pour la somme <i>s</i>, le nombre d’issues favorables est 6 − |<i>s</i> − 7|. Règle du complémentaire : P(non <i>A</i>) = 1 − P(<i>A</i>). Probabilité conditionnelle : P(<i>A</i> | <i>B</i>) = P(<i>A</i> et <i>B</i>)/P(<i>B</i>), ce qui, avec des issues équiprobables, vaut (issues communes aux deux)/(issues dans <i>B</i>).</p></div>
+<p><b>Preuve du dénombrement.</b> Fixons la somme <i>s</i>. Le premier dé montre <i>i</i> et le second doit montrer <i>s</i> − <i>i</i>, qui doit être compris entre 1 et 6. Donc <i>i</i> varie de max(1, <i>s</i> − 6) à min(6, <i>s</i> − 1). Pour <i>s</i> ≤ 7 cela fait <i>s</i> − 1 = 6 − (7 − <i>s</i>) valeurs ; pour <i>s</i> ≥ 7 cela fait 13 − <i>s</i> = 6 − (<i>s</i> − 7) valeurs. Les deux valent 6 − |<i>s</i> − 7|. Le nombre est maximal (6) en <i>s</i> = 7, donc P(7) = 6/36 = 1/6. ∎</p>
+<p><b>Conseils pour le test.</b> Pour « au moins un », utilisez le complémentaire. Pour les tableaux à double entrée, restreignez-vous à la ligne ou à la colonne indiquée avant de diviser. Événements indépendants : P(<i>A</i> et <i>B</i>) = P(<i>A</i>)P(<i>B</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> On lance deux fois un dé équilibré. Quelle est la probabilité que la somme soit au moins égale à 10 ?</p><details><summary>Voir la solution</summary><p>Somme 10 : 3 façons, 11 : 2 façons, 12 : 1 façon. Au total 6 sur 36 = <b>1/6</b>.</p></details></div><div class="ex"><p><b>2.</b> On lance deux dés équilibrés. Quelle est la probabilité qu’au moins un dé montre un 6 ?</p><details><summary>Voir la solution</summary><p>Complémentaire : aucun dé ne montre 6, soit 5 × 5 = 25 issues. Donc P = 1 − 25/36 = <b>11/36</b>.</p></details></div><div class="ex"><p><b>3.</b> On lance deux dés équilibrés et la somme est 8. Sachant cela, quelle est la probabilité qu’au moins un dé montre un 3 ?</p><details><summary>Voir la solution</summary><p>Somme 8 : (2,6), (3,5), (4,4), (5,3), (6,2) : 5 issues. Celles avec un 3 : (3,5) et (5,3) : 2. Probabilité <b>2/5</b>.</p></details></div><div class="ex"><p><b>4.</b> Parmi 80 élèves qui pratiquent un sport, 30 sont en classe de 11<sup>e</sup> année (Grade 11). Parmi 120 élèves qui ne pratiquent pas de sport, 45 sont en Grade 11. On choisit au hasard un élève de Grade 11. Quelle est la probabilité que cet élève pratique un sport ?</p><details><summary>Voir la solution</summary><p>Élèves de Grade 11 : 30 + 45 = 75. Parmi eux, 30 pratiquent un sport : 30/75 = <b>2/5</b>.</p></details></div><div class="ex"><p><b>5.</b> Dans un jeu, vous lancez un dé équilibré. Vous gagnez 6 $ s’il montre 6, vous gagnez 2 $ s’il montre 5, et sinon vous perdez 1 $. Quel est le gain espéré par lancer ?</p><details><summary>Voir la solution</summary><p>E = (1/6)(6) + (1/6)(2) + (4/6)(−1) = (6 + 2 − 4)/6 = 4/6 = <b>2/3 $</b> ≈ 0,67 $ par lancer.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

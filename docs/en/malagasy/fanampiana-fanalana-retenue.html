@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Column addition and subtraction (carrying) · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/fanampiana-fanalana-retenue.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/fanampiana-fanalana-retenue.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Column addition and subtraction (carrying)</p>
+<h1>Column addition and subtraction (carrying)</h1><p><span class="tag">Level</span>Primary</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose “Addition”. Change the two numbers and watch the columns: ones, tens, hundreds, thousands. Spot the small orange “1” at the top: that is the carry.</p><p>Try 478 + 365, then 1 000 + 999. Switch to “Subtraction” and try 1 000 − 467.</p><div class="lab" data-lab="mgd-addsub"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When the digits of a column add up to more than 9, what do we do?</li><li>When the top digit is too small in a subtraction, what do we do?</li><li>How can the result of a subtraction be checked?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem 1 (addition).</b> For each column <i>i</i> compute <i>s</i> = <i>a</i><sub><i>i</i></sub> + <i>b</i><sub><i>i</i></sub> + <i>r</i><sub><i>i</i>−1</sub> (the carry from the previous column, 0 for the ones). The digit written is the remainder of <i>s</i> on division by 10, and the new carry <i>r</i><sub><i>i</i></sub> is the quotient, which is 0 or 1. The number obtained is <i>a</i> + <i>b</i>.</p></div><p><b>Proof.</b> <i>s</i> ≤ 9 + 9 + 1 = 19, so the carry is 0 or 1. Write <i>s</i> = 10<i>r</i><sub><i>i</i></sub> + <i>c</i><sub><i>i</i></sub>: 10 units of column <i>i</i> equal 1 unit of the next column, because 10×10<sup><i>i</i></sup> = 10<sup><i>i</i>+1</sup>. The total value is preserved.</p><div class="thm"><p><b>Theorem 2 (subtraction).</b> If <i>a</i> ≥ <i>b</i>, subtract column by column: if <i>a</i><sub><i>i</i></sub> − <i>r</i> &lt; <i>b</i><sub><i>i</i></sub>, borrow 10 from the next column (<i>r</i> = 1) and compute 10 + <i>a</i><sub><i>i</i></sub> − <i>r</i> − <i>b</i><sub><i>i</i></sub>. The result is <i>a</i> − <i>b</i>, and (<i>a</i> − <i>b</i>) + <i>b</i> = <i>a</i>.</p></div><p><b>Proof.</b> Borrowing 1 from column <i>i</i> + 1 is the same as adding 10 to column <i>i</i> (10×10<sup><i>i</i></sup> = 10<sup><i>i</i>+1</sup>), so the total value of <i>a</i> does not change. After borrowing, each digit of the result lies between 0 and 9. Check: adding <i>b</i> to the result must give back <i>a</i>.</p><p><b>Remember.</b> Addition and subtraction undo each other: (<i>a</i> + <i>b</i>) − <i>b</i> = <i>a</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Set out 478 + 365. How many carries are there?</p><details><summary>Show the solution</summary><p>Ones: 8 + 5 = 13, write 3, carry 1. Tens: 7 + 6 + 1 = 14, write 4, carry 1. Hundreds: 4 + 3 + 1 = 8. Result: 843, with 2 carries.</p></details></div><div class="ex"><p>At the market you buy rice for 12 500 Ar, oil for 8 750 Ar and sugar for 3 900 Ar. What is the total?</p><details><summary>Show the solution</summary><p>12 500 + 8 750 = 21 250; 21 250 + 3 900 = 25 150 Ar.</p></details></div><div class="ex"><p>Set out 1 000 − 467. Check with an addition.</p><details><summary>Show the solution</summary><p>Ones: 0 − 7 is impossible, so borrow; the chain of borrows goes through the tens and the hundreds. Result: 533. Check: 533 + 467 = 1 000. ✓</p></details></div><div class="ex"><p>Compute 7 203 − 4 568. You have 5 000 Ar and buy an item for 3 275 Ar: how much is left?</p><details><summary>Show the solution</summary><p>7 203 − 4 568 = 2 635 (check: 4 568 + 2 635 = 7 203 ✓). 5 000 − 3 275 = 1 725 Ar (1 725 + 3 275 = 5 000 ✓).</p></details></div></section>
+<div class="notice"><p>These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valeur de position et lecture des grands nombres · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/isa-toerana-lehibe.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/isa-toerana-lehibe.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Valeur de position et lecture des grands nombres</p>
+<h1>Valeur de position et lecture des grands nombres</h1><p><span class="tag">Niveau</span>Primaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Modifiez les trois curseurs au-dessus de la figure. Observez le tableau : colonnes unités, dizaines, centaines, mille, dizaines de mille, centaines de mille et millions. Lisez le nombre écrit et sa décomposition sous la figure.</p><p>Réglez 4 millions, 82 mille et 359. Puis mettez la partie « unités » à 0 et regardez ce qui change.</p><div class="lab" data-lab="mgd-place"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle est la valeur du chiffre 8 dans 4 082 359 ? Et du 2 ?</li><li>Quand on multiplie un nombre par 10, que deviennent ses chiffres dans le tableau ?</li><li>Comment savoir qu’un nombre est plus grand qu’un autre ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1 (écriture en base dix).</b> Tout entier <i>n</i> s’écrit de façon unique <i>n</i> = <i>d</i><sub><i>k</i></sub>×10<sup><i>k</i></sup> + … + <i>d</i><sub>1</sub>×10 + <i>d</i><sub>0</sub> avec <i>d</i><sub><i>i</i></sub> ∈ {0, …, 9} et <i>d</i><sub><i>k</i></sub> ≠ 0. La valeur du chiffre <i>d</i><sub><i>i</i></sub> est <i>d</i><sub><i>i</i></sub>×10<sup><i>i</i></sup>.</p></div><p><b>Preuve.</b> Divisez <i>n</i> par 10 (division euclidienne) : <i>n</i> = 10<i>q</i><sub>0</sub> + <i>d</i><sub>0</sub> avec 0 ≤ <i>d</i><sub>0</sub> ≤ 9. Recommencez avec <i>q</i><sub>0</sub> : <i>q</i><sub>0</sub> = 10<i>q</i><sub>1</sub> + <i>d</i><sub>1</sub>, etc. Les quotients diminuent à chaque étape et finissent par atteindre 0 ; les restes sont les chiffres. Unicité : deux écritures de <i>n</i> ont le même reste dans la division par 10, donc le même <i>d</i><sub>0</sub> et le même <i>q</i><sub>0</sub>, et ainsi de suite.</p><div class="thm"><p><b>Théorème 2 (comparaison).</b> Un nombre à <i>k</i> + 1 chiffres vérifie 10<sup><i>k</i></sup> ≤ <i>n</i> &lt; 10<sup><i>k</i>+1</sup>. Donc plus un nombre a de chiffres, plus il est grand. À nombre de chiffres égal, on compare de gauche à droite : le premier chiffre différent décide.</p></div><p><b>Preuve.</b> <i>n</i> ≥ <i>d</i><sub><i>k</i></sub>×10<sup><i>k</i></sup> ≥ 10<sup><i>k</i></sup>, et <i>n</i> ≤ 9×(10<sup><i>k</i></sup> + … + 1) = 10<sup><i>k</i>+1</sup> − 1. Si les chiffres coïncident jusqu’au rang <i>j</i> + 1 et que <i>a</i> &lt; <i>b</i> au rang <i>j</i>, l’écart entre les deux nombres est au moins 10<sup><i>j</i></sup> − (10<sup><i>j</i></sup> − 1) = 1 &gt; 0, car les chiffres de rang inférieur du plus petit nombre valent au plus 10<sup><i>j</i></sup> − 1.</p><div class="thm"><p><b>Théorème 3.</b> Multiplier par 10 décale tous les chiffres d’un rang vers la gauche (on ajoute un 0) ; diviser par 10 les décale vers la droite.</p></div><p><b>Preuve.</b> 10×(<i>d</i><sub><i>i</i></sub>×10<sup><i>i</i></sup>) = <i>d</i><sub><i>i</i></sub>×10<sup><i>i</i>+1</sup>. <b>Rappel :</b> 1 million = 1 000 milliers = 10 centaines de mille.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dans 4 072 351, quels sont le rang et la valeur du chiffre 7 ? Écrivez le nombre comme une somme.</p><details><summary>Voir la solution</summary><p>4 072 351 : 4 millions, 0 centaine de mille, 7 dizaines de mille, 2 mille, 3 centaines, 5 dizaines, 1 unité. Le 7 est aux dizaines de mille : valeur 70 000. 4 072 351 = 4 000 000 + 70 000 + 2 000 + 300 + 50 + 1.</p></details></div><div class="ex"><p>Rangez du plus petit au plus grand : 1 000 001 ; 99 999 ; 1 000 000 ; 999 999.</p><details><summary>Voir la solution</summary><p>99 999 a 5 chiffres ; 999 999 en a 6 ; 1 000 000 et 1 000 001 en ont 7. Donc 99 999 &lt; 999 999 &lt; 1 000 000 &lt; 1 000 001.</p></details></div><div class="ex"><p>Un zébu coûte 850 000 Ar. Combien de billets de 10 000 Ar faut-il pour l’acheter ? Combien de pièces de 100 Ar ?</p><details><summary>Voir la solution</summary><p>850 000 ÷ 10 000 = 85 billets. 850 000 ÷ 100 = 8 500 pièces de 100 Ar (on enlève deux zéros en divisant par 100).</p></details></div><div class="ex"><p>Avec les chiffres 3, 0, 9, 5, 1, 7, 2 (chacun une fois) : quel est le plus grand nombre possible ? Le plus petit (sans commencer par 0) ? Arrondissez 3 467 892 au millier.</p><details><summary>Voir la solution</summary><p>Plus grand : chiffres décroissants, 9 753 210. Plus petit : 1 023 579 (le 0 se place au deuxième rang, pas au premier). 3 467 892 : le chiffre des centaines est 8, donc on arrondit vers le haut : 3 468 000.</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

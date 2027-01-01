@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Place value and reading large numbers · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/isa-toerana-lehibe.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/isa-toerana-lehibe.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Place value and reading large numbers</p>
+<h1>Place value and reading large numbers</h1><p><span class="tag">Level</span>Primary</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Move the three sliders above the figure. Watch the table: columns for ones, tens, hundreds, thousands, ten-thousands, hundred-thousands and millions. Read the number written under the figure and its expansion.</p><p>Set 4 million, 82 thousand and 359. Then set the “ones” part to 0 and see what changes.</p><div class="lab" data-lab="mgd-place"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What is the value of the digit 8 in 4 082 359? And of the 2?</li><li>When a number is multiplied by 10, what happens to its digits in the table?</li><li>How can you tell that one number is larger than another?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem 1 (base-ten writing).</b> Every whole number <i>n</i> can be written in exactly one way as <i>n</i> = <i>d</i><sub><i>k</i></sub>×10<sup><i>k</i></sup> + … + <i>d</i><sub>1</sub>×10 + <i>d</i><sub>0</sub> with <i>d</i><sub><i>i</i></sub> ∈ {0, …, 9} and <i>d</i><sub><i>k</i></sub> ≠ 0. The value of the digit <i>d</i><sub><i>i</i></sub> is <i>d</i><sub><i>i</i></sub>×10<sup><i>i</i></sup>.</p></div><p><b>Proof.</b> Divide <i>n</i> by 10 (Euclidean division): <i>n</i> = 10<i>q</i><sub>0</sub> + <i>d</i><sub>0</sub> with 0 ≤ <i>d</i><sub>0</sub> ≤ 9. Repeat with <i>q</i><sub>0</sub>: <i>q</i><sub>0</sub> = 10<i>q</i><sub>1</sub> + <i>d</i><sub>1</sub>, and so on. The quotients decrease at every step and reach 0; the remainders are the digits. Uniqueness: two such writings of <i>n</i> give the same remainder on division by 10, so the same <i>d</i><sub>0</sub> and the same <i>q</i><sub>0</sub>, and so on.</p><div class="thm"><p><b>Theorem 2 (comparison).</b> A number with <i>k</i> + 1 digits satisfies 10<sup><i>k</i></sup> ≤ <i>n</i> &lt; 10<sup><i>k</i>+1</sup>. So the more digits, the larger the number. With the same number of digits, compare from the left: the first digit that differs decides.</p></div><p><b>Proof.</b> <i>n</i> ≥ <i>d</i><sub><i>k</i></sub>×10<sup><i>k</i></sup> ≥ 10<sup><i>k</i></sup>, and <i>n</i> ≤ 9×(10<sup><i>k</i></sup> + … + 1) = 10<sup><i>k</i>+1</sup> − 1. If the digits agree down to position <i>j</i> + 1 and <i>a</i> &lt; <i>b</i> at position <i>j</i>, the difference of the numbers is at least 10<sup><i>j</i></sup> − (10<sup><i>j</i></sup> − 1) = 1 &gt; 0, because the lower digits of the smaller number add up to at most 10<sup><i>j</i></sup> − 1.</p><div class="thm"><p><b>Theorem 3.</b> Multiplying by 10 shifts every digit one place to the left (a 0 is added); dividing by 10 shifts them to the right.</p></div><p><b>Proof.</b> 10×(<i>d</i><sub><i>i</i></sub>×10<sup><i>i</i></sup>) = <i>d</i><sub><i>i</i></sub>×10<sup><i>i</i>+1</sup>. <b>Remember:</b> 1 million = 1 000 thousands = 10 hundred-thousands.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>In 4 072 351, what are the place and the value of the digit 7? Write the number as a sum.</p><details><summary>Show the solution</summary><p>4 072 351: 4 millions, 0 hundred-thousands, 7 ten-thousands, 2 thousands, 3 hundreds, 5 tens, 1 one. The 7 is in the ten-thousands place: value 70 000. 4 072 351 = 4 000 000 + 70 000 + 2 000 + 300 + 50 + 1.</p></details></div><div class="ex"><p>Order from smallest to largest: 1 000 001; 99 999; 1 000 000; 999 999.</p><details><summary>Show the solution</summary><p>99 999 has 5 digits; 999 999 has 6; 1 000 000 and 1 000 001 have 7. So 99 999 &lt; 999 999 &lt; 1 000 000 &lt; 1 000 001.</p></details></div><div class="ex"><p>A zebu costs 850 000 Ar. How many 10 000 Ar notes are needed to buy it? How many 100 Ar coins?</p><details><summary>Show the solution</summary><p>850 000 ÷ 10 000 = 85 notes. 850 000 ÷ 100 = 8 500 coins of 100 Ar (dividing by 100 removes two zeros).</p></details></div><div class="ex"><p>Using the digits 3, 0, 9, 5, 1, 7, 2 (each once): what is the largest possible number? The smallest (not starting with 0)? Round 3 467 892 to the nearest thousand.</p><details><summary>Show the solution</summary><p>Largest: digits in decreasing order, 9 753 210. Smallest: 1 023 579 (the 0 goes in second place, not first). 3 467 892: the hundreds digit is 8, so round up: 3 468 000.</p></details></div></section>
+<div class="notice"><p>These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

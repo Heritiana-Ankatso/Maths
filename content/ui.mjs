@@ -19,7 +19,9 @@ export const UI = {
     backTrack: 'Retour au parcours',
     practice: 'S’exercer', solution: 'Voir la solution',
     noteMg: 'Ce texte malagasy n’a pas encore été relu par un locuteur natif ni par des enseignants : des erreurs de langue ou de vocabulaire sont possibles.',
-    noteSyl: 'Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.',
+    noteSylFrance: 'Ces leçons ont été comparées aux programmes officiels publiés de l’Éducation nationale (cycles 3 et 4, Seconde, Première et Terminale de spécialité). Elles n’en couvrent qu’une partie. Ce site n’est pas un outil officiel et ne remplace pas votre cours.',
+    noteSylMadagascar: 'Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.',
+    noteSylIntl: 'Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.',
     footer: 'Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.'
   },
   mg: {
@@ -39,7 +41,9 @@ export const UI = {
     backTrack: 'Miverina amin’ny lalana',
     practice: 'Fanazaran-tena', solution: 'Jereo ny vahaolana',
     noteMg: 'Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.',
-    noteSyl: 'Manaraka ny fomba fanaovan’ny lalana ireo lesona fa mbola tsy nampitahaina tsirairay amin’ny fandaharam-pianarana ofisialy.',
+    noteSylFrance: 'Ireto lesona ireto dia nampitahaina tamin’ny fandaharam-pianarana ofisialy navoakan’ny Fanabeazam-pirenena frantsay (cycle 3 sy 4, Seconde, Première ary Terminale). Ampahany ihany no voarakotra. Tsy ofisialy ity tranokala ity ary tsy manolo ny lesona ataonao.',
+    noteSylMadagascar: 'Ireto lesona ireto dia momba ny lohahevitra mahazatra amin’ny CEG sy lisea. Tsy mbola nampitahaina tamin’ny fandaharam-pianarana ofisialin’ny Minisiteran’ny Fanabeazam-pirenena izy ireo, satria tsy nahita lahatsoratra ofisialy misokatra izahay.',
+    noteSylIntl: 'Safidin’ny lohahevitra akaiky ny fandaharam-pianarana IB, Pearson (International GCSE / A level) ary College Board. Tsy feno izany, ary tsy mifandray amin’ireo fikambanana ireo ity tranokala ity.',
     footer: 'Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.'
   },
   en: {
@@ -59,7 +63,9 @@ export const UI = {
     backTrack: 'Back to the track',
     practice: 'Practise', solution: 'Show the solution',
     noteMg: 'This Malagasy text has not yet been reviewed by a native speaker or by teachers: language or vocabulary mistakes are possible.',
-    noteSyl: 'The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.',
+    noteSylFrance: 'These lessons have been compared with the published French national programmes (cycles 3 and 4, Seconde, and the Première and Terminale specialist maths courses). They cover only part of each programme. This site is not an official resource and does not replace your course.',
+    noteSylMadagascar: 'These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.',
+    noteSylIntl: 'A selection of topics close to the IB, Pearson (International GCSE and A level) and College Board syllabuses. It is not a complete coverage of any of them, and this site is not affiliated with those organisations.',
     footer: 'Free software (AGPL-3.0). No data is collected.'
   }
 };

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La loi binomiale · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-binomial.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › La loi binomiale</p>
+<h1>La loi binomiale</h1><p><span class="tag">Niveau</span>Statistiques et probabilités</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les barres montrent P(<i>X</i> = <i>k</i>) pour <i>X</i> ~ B(<i>n</i>, <i>p</i>). Les barres bleues correspondent à <i>k</i> ≤ la valeur choisie de <i>k</i>. Fixez <i>n</i> = 10 et <i>p</i> = 0,5 ; puis changez <i>p</i> en 0,2 et 0,8, puis augmentez <i>n</i> jusqu’à 30.</p><div class="lab" data-lab="intl-binomial"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Où se trouve la barre la plus haute, par rapport à <i>np</i> ?</li><li>Pour quel <i>p</i> la forme est-elle symétrique ?</li><li>Que devient la forme quand <i>n</i> augmente ?</li><li>Comparez la variance avec <i>np</i> quand <i>p</i> = 0,5 et quand <i>p</i> est proche de 0 ou de 1. Devinez une formule.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Soit <i>X</i> le nombre de succès dans <i>n</i> épreuves indépendantes, chacune de probabilité de succès <i>p</i>, et posons <i>q</i> = 1 − <i>p</i>. Alors P(<i>X</i> = <i>k</i>) = C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> pour <i>k</i> = 0, 1, …, <i>n</i>, où C(<i>n</i>, <i>k</i>) = <i>n</i>!/(<i>k</i>!(<i>n</i> − <i>k</i>)!). De plus E(<i>X</i>) = <i>np</i> et Var(<i>X</i>) = <i>npq</i>.</p></div>
+<p><b>Preuve.</b> Une suite particulière comportant exactement <i>k</i> succès et <i>n</i> − <i>k</i> échecs a pour probabilité <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> par indépendance. Le nombre de telles suites est le nombre de façons de choisir lesquelles des <i>n</i> épreuves sont des succès, C(<i>n</i>, <i>k</i>). L’addition de ces cas disjoints donne la formule. Les probabilités ont pour somme 1 car, d’après la formule du binôme, Σ C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i>−<i>k</i></sup> = (<i>p</i> + <i>q</i>)<sup><i>n</i></sup> = 1.</p>
+<p>Pour l’espérance et la variance, écrivons <i>X</i> = <i>X</i>₁ + … + <i>X</i><sub><i>n</i></sub>, où <i>X</i><sub><i>i</i></sub> = 1 si l’épreuve <i>i</i> réussit et 0 sinon. Alors E(<i>X</i><sub><i>i</i></sub>) = <i>p</i> et E(<i>X</i><sub><i>i</i></sub>²) = <i>p</i>, donc Var(<i>X</i><sub><i>i</i></sub>) = <i>p</i> − <i>p</i>² = <i>pq</i>. L’espérance est additive, donc E(<i>X</i>) = <i>np</i> ; les variances de variables indépendantes s’additionnent, donc Var(<i>X</i>) = <i>npq</i>. ∎</p>
+<p><b>Avec une calculatrice.</b> P(<i>X</i> = <i>k</i>) est « binomial pdf » (BinomialFDP), P(<i>X</i> ≤ <i>k</i>) est « binomial cdf » (BinomialFRép). Pour « au moins <i>k</i> », utilisez P(<i>X</i> ≥ <i>k</i>) = 1 − P(<i>X</i> ≤ <i>k</i> − 1).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> <i>X</i> ~ B(8 ; 0,3). Trouver (Find) (a) P(<i>X</i> = 3) ; (b) P(<i>X</i> ≤ 1) ; (c) E(<i>X</i>) et Var(<i>X</i>). Donner les probabilités avec 3 chiffres significatifs.</p><details><summary>Voir la solution</summary><p>(a) C(8, 3) = 56, donc P(<i>X</i> = 3) = 56(0,3)³(0,7)⁵ = 56 × 0,027 × 0,16807 = 0,25412 ≈ <b>0,254</b>.</p><p>(b) P(<i>X</i> = 0) + P(<i>X</i> = 1) = 0,7⁸ + 8(0,3)(0,7)⁷ = 0,057648 + 0,197650 = 0,255298 ≈ <b>0,255</b>.</p><p>(c) E(<i>X</i>) = 8 × 0,3 = <b>2,4</b> ; Var(<i>X</i>) = 8 × 0,3 × 0,7 = <b>1,68</b>.</p></details></div><div class="ex"><p><b>2.</b> Une pièce équilibrée est lancée 10 fois. Trouver la probabilité d’obtenir au moins 8 fois pile.</p><details><summary>Voir la solution</summary><p><i>X</i> ~ B(10, ½). P(<i>X</i> ≥ 8) = [C(10, 8) + C(10, 9) + C(10, 10)]/2¹⁰ = (45 + 10 + 1)/1024 = 56/1024 = 7/128 ≈ <b>0,0547</b>.</p></details></div><div class="ex"><p><b>3.</b> Un dé équilibré est lancé <i>n</i> fois. (a) Écrire une expression de la probabilité d’obtenir au moins un 6. (b) En déduire (Hence) la plus petite valeur de <i>n</i> pour laquelle cette probabilité dépasse 0,95.</p><details><summary>Voir la solution</summary><p>(a) « Au moins un 6 » est le contraire de « aucun 6 » : 1 − (5/6)<sup><i>n</i></sup>.</p><p>(b) 1 − (5/6)<sup><i>n</i></sup> &gt; 0,95 ⇔ (5/6)<sup><i>n</i></sup> &lt; 0,05 ⇔ <i>n</i> ln(5/6) &lt; ln 0,05. Comme ln(5/6) &lt; 0, la division renverse l’inégalité : <i>n</i> &gt; ln 0,05 / ln(5/6) = (−2,9957)/(−0,18232) = 16,43. Le plus petit entier est <b><i>n</i> = 17</b>.</p></details></div><div class="ex"><p><b>4.</b> <i>X</i> ~ B(<i>n</i>, <i>p</i>) a pour espérance 12 et pour variance 7,2. Trouver <i>n</i> et <i>p</i>.</p><details><summary>Voir la solution</summary><p><i>np</i> = 12 et <i>npq</i> = 7,2. En divisant, <i>q</i> = 7,2/12 = 0,6, donc <b><i>p</i> = 0,4</b> et <i>n</i> = 12/0,4 = <b>30</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
