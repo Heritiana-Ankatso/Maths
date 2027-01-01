@@ -100,3 +100,45 @@ export const METHOD = {
   mg: '<p>Ny lesona rehetra dia manaraka lalana iray ihany, izay ilay lalan’ny matematisiana : tsy manomboka amin’ny fitsipika isika fa tonga aminy.</p><h2>Ho an’ny mpianatra</h2><ul><li><b>Jereo</b> : kitiho daholo. Apetraho amin’ny toe-javatra faran’izay mafy ny sary.</li><li><b>Manaova tombana</b> : soraty fehezanteny iray, na dia diso aza. Tsara kokoa ny hevitra diso voasedra toy izay tsy misy hevitra.</li><li><b>Ataovy ara-dalàna</b> : vakio ny porofo andalana tsirairay ary anontanio ny tenanao hoe nahoana no azo atao ilay andalana.</li></ul><h2>Ho an’ny mpampianatra</h2><ul><li>Aseho amin’ny efijery lehibe ny sary ary asaivo mandinika ny mpianatra alohan’ny hamindrana ny kitro.</li><li>Avelao samy hanoratra ny tombany alohan’ny hijerena ny fanambarana.</li><li>Tadiavo ny ohatra mifanohitra amin’ny tombana diso roa : amin’izany no ianarana ny hentitra.</li></ul><p>Azo ampiasaina amin’ny rantsan-tànana, totozy na klavie, ary tsy mila internet aorian’ny fampidinana ny pejy.</p>',
   en: '<p>Every lesson follows the same path mathematicians take: we do not start with the rule, we arrive at it.</p><h2>For students</h2><ul><li><b>Observe</b>: touch everything. Push the figure to extreme cases.</li><li><b>Conjecture</b>: write one sentence, even a wrong one. A wrong idea that you test beats no idea.</li><li><b>Formalise</b>: read the proof one line at a time and ask why each line is allowed.</li></ul><h2>For teachers</h2><ul><li>Project the figure and ask the class to guess before you move the sliders.</li><li>Let everyone write a conjecture before showing the statement.</li><li>Hunt for a counterexample to two false conjectures: that is where rigour is learnt.</li></ul><p>The figures work by finger, mouse or keyboard, and offline once the page has loaded.</p>'
 };
+
+/* Extra UI strings (design pass). */
+export const LANG_CODES = { fr: 'FR', mg: 'MG', en: 'EN' };
+Object.assign(UI.fr, {
+  menu: 'Menu', langLabel: 'Langue', crumbs: 'Fil d’Ariane', stepsNav: 'Étapes de la leçon',
+  stepsShort: { observe: 'Observer', conjecture: 'Conjecturer', formalise: 'Formaliser', practice: 'S’exercer' },
+  stepsText4: { practice: 'S’entraîner sur des exercices, puis comparer avec la solution détaillée.' },
+  heroTitle: 'Comprendre les maths en les manipulant',
+  chips: ['Gratuit', 'Sans publicité ni suivi', 'Fonctionne hors ligne', 'Pensé pour le téléphone'],
+  readIn: 'Lire en', start: 'Voir les parcours',
+  lessonCount: (n) => (n === 1 ? '1 leçon' : `${n} leçons`),
+  prev: 'Leçon précédente', next: 'Leçon suivante',
+  filterLabel: 'Chercher une leçon', filterPh: 'Chercher une leçon…', noMatch: 'Aucune leçon ne correspond.',
+  chooserLead: 'Mathématiques libres · Matematika maimaim-poana · Free mathematics', exercise: 'Exercice',
+  home2: 'Accueil', otherLangs: 'Aussi disponible en'
+});
+Object.assign(UI.mg, {
+  menu: 'Menio', langLabel: 'Fiteny', crumbs: 'Lalana', stepsNav: 'Dingana amin’ny lesona',
+  stepsShort: { observe: 'Jereo', conjecture: 'Tombana', formalise: 'Porofo', practice: 'Fanazaran-tena' },
+  stepsText4: { practice: 'Mampiasa ny fahalalana amin’ny fanazaran-tena, avy eo jereo ny vahaolana feno.' },
+  heroTitle: 'Matematika azo kitihina',
+  chips: ['Maimaim-poana', 'Tsy misy dokam-barotra na fanaraha-maso', 'Mandeha tsy mila internet', 'Natao ho an’ny finday'],
+  readIn: 'Vakio amin’ny', start: 'Jereo ny lalana fianarana',
+  lessonCount: (n) => `Lesona ${n}`,
+  prev: 'Lesona teo aloha', next: 'Lesona manaraka',
+  filterLabel: 'Mitadiava lesona', filterPh: 'Mitadiava lesona…', noMatch: 'Tsy misy lesona mifanaraka.',
+  chooserLead: 'Mathématiques libres · Matematika maimaim-poana · Free mathematics', exercise: 'Fanazaran-tena',
+  home2: 'Fandraisana', otherLangs: 'Misy ihany koa amin’ny'
+});
+Object.assign(UI.en, {
+  menu: 'Menu', langLabel: 'Language', crumbs: 'Breadcrumb', stepsNav: 'Lesson steps',
+  stepsShort: { observe: 'Observe', conjecture: 'Conjecture', formalise: 'Formalise', practice: 'Practise' },
+  stepsText4: { practice: 'Try exercises, then compare with the worked solution.' },
+  heroTitle: 'Understand maths by playing with it',
+  chips: ['Free', 'No ads, no tracking', 'Works offline', 'Built for phones'],
+  readIn: 'Read in', start: 'Browse the tracks',
+  lessonCount: (n) => (n === 1 ? '1 lesson' : `${n} lessons`),
+  prev: 'Previous lesson', next: 'Next lesson',
+  filterLabel: 'Find a lesson', filterPh: 'Find a lesson…', noMatch: 'No lesson matches.',
+  chooserLead: 'Mathématiques libres · Matematika maimaim-poana · Free mathematics', exercise: 'Exercise',
+  home2: 'Home', otherLangs: 'Also available in'
+});
