@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Division with remainder (Euclidean division) · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/fizarana-sisa-euclide.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/fizarana-sisa-euclide.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Division with remainder (Euclidean division)</p>
+<h1>Division with remainder (Euclidean division)</h1><p><span class="tag">Level</span>Primary</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Change the dividend <i>a</i> and the divisor <i>b</i>. The cells are grouped by <i>b</i>: full groups alternate blue and orange, the remainder is red. Read the equality <i>a</i> = <i>b</i> × <i>q</i> + <i>r</i>.</p><p>Try 47 divided by 6. Then fix the divisor at 6 and vary <i>a</i>: which values does the remainder take?</p><div class="lab" data-lab="mgd-div"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Can the remainder be larger than the divisor? Why not?</li><li>What does a remainder of 0 mean?</li><li>How can a division be checked with a multiplication and an addition?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (Euclidean division).</b> Let <i>a</i> be an integer ≥ 0 and <i>b</i> an integer ≥ 1. There is exactly one pair (<i>q</i>, <i>r</i>) with <i>a</i> = <i>b</i><i>q</i> + <i>r</i> and 0 ≤ <i>r</i> &lt; <i>b</i>. <i>q</i> is the <i>quotient</i> and <i>r</i> the <i>remainder</i>.</p></div><p><b>Proof.</b> <i>Existence.</i> The multiples of <i>b</i>: 0, <i>b</i>, 2<i>b</i>, … eventually exceed <i>a</i>. Let <i>q</i> be the largest integer with <i>b</i><i>q</i> ≤ <i>a</i> and put <i>r</i> = <i>a</i> − <i>b</i><i>q</i> ≥ 0. If <i>r</i> ≥ <i>b</i>, then <i>b</i>(<i>q</i> + 1) ≤ <i>a</i>, contradicting the choice of <i>q</i>. So <i>r</i> &lt; <i>b</i>. <i>Uniqueness.</i> If <i>a</i> = <i>b</i><i>q</i> + <i>r</i> = <i>b</i><i>q</i>′ + <i>r</i>′ with <i>q</i> &lt; <i>q</i>′, then <i>r</i> − <i>r</i>′ = <i>b</i>(<i>q</i>′ − <i>q</i>) ≥ <i>b</i>, impossible since <i>r</i> &lt; <i>b</i> and <i>r</i>′ ≥ 0. So <i>q</i> = <i>q</i>′ and <i>r</i> = <i>r</i>′.</p><p><b>Consequences.</b> <i>r</i> = 0 means <i>b</i> divides <i>a</i>. Check: <i>b</i> × <i>q</i> + <i>r</i> must give back <i>a</i>. The remainder on division by 7 can only be 0, 1, …, 6, which is why the days of the week repeat every 7 days.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Divide 47 by 6 and write the Euclidean division equality.</p><details><summary>Show the solution</summary><p>6 × 7 = 42 ≤ 47 and 6 × 8 = 48 &gt; 47, so <i>q</i> = 7 and <i>r</i> = 47 − 42 = 5. 47 = 6 × 7 + 5 with 5 &lt; 6.</p></details></div><div class="ex"><p>250 eggs are packed in trays of 30. How many full trays and how many eggs are left?</p><details><summary>Show the solution</summary><p>250 = 30 × 8 + 10 (30 × 8 = 240; 30 × 9 = 270 &gt; 250). 8 full trays, 10 eggs left.</p></details></div><div class="ex"><p>1 000 kg of rice are shared equally among 18 families. How much does each get and how much is left?</p><details><summary>Show the solution</summary><p>18 × 55 = 990 and 18 × 56 = 1 008 &gt; 1 000. So 1 000 = 18 × 55 + 10: 55 kg per family, 10 kg left.</p></details></div><div class="ex"><p>Today is Monday. What day will it be in 100 days? (Look at the remainder of 100 divided by 7.)</p><details><summary>Show the solution</summary><p>100 = 7 × 14 + 2. After 14 whole weeks it is Monday again, then 2 more days: Wednesday.</p></details></div></section>
+<div class="notice"><p>These lessons cover standard collège and lycée topics. We could not find an official public maths programme from the Malagasy ministry, so no comparison with it has been made.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

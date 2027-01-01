@@ -16,7 +16,7 @@ for (const l of LANGS) {
   for (const t of TRACKS) add(`track:${t.id}`, l, `${l}/${t.id}/index.html`);
   add('method', l, `${l}/method.html`);
 }
-for (const ls of LESSONS) for (const l of LANGS) if (ls[l]) add(`lesson:${ls.id}`, l, `${l}/${ls.track}/${ls.id}.html`);
+for (const ls of LESSONS) for (const l of LANGS) if (ls[l]) add(`lesson:${ls.track}/${ls.id}`, l, `${l}/${ls.track}/${ls.id}.html`);
 
 const rel = (from, to) => { const r = path.relative(path.dirname(from), to).split(path.sep).join('/'); return r || path.basename(to); };
 
@@ -67,7 +67,9 @@ const crumbs = (file, lang, parts) => {
 const notes = (l, track) => {
   const u = UI[l], out = [];
   if (l === 'mg') out.push(u.noteMg);
-  if (track !== 'olympiade' && track !== 'universite') out.push(u.noteSyl);
+  if (track === 'francais') out.push(u.noteSylFrance);
+  else if (track === 'malagasy') out.push(u.noteSylMadagascar);
+  else if (['ib', 'pearson', 'sat'].includes(track)) out.push(u.noteSylIntl);
   return out.length ? `<div class="notice">${out.map((x) => `<p>${x}</p>`).join('')}</div>` : '';
 };
 const labDiv = (id) => `<div class="lab" data-lab="${id}"></div>`;
@@ -132,7 +134,7 @@ ${sec('formalise', 3, c.formalise)}
 ${c.practice ? `<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>${u.practice}</h2>${c.practice.map((q) => `<div class="ex">${q.q}<details><summary>${u.solution}</summary>${q.a}</details></div>`).join('')}</section>` : ''}
 ${notes(l, ls.track)}
 <p><a href="${rel(file, `${l}/${ls.track}/index.html`)}">← ${u.backTrack}</a></p>`;
-  write(file, layout({ lang: l, file, key: `lesson:${ls.id}`, title: c.title, body }));
+  write(file, layout({ lang: l, file, key: `lesson:${ls.track}/${ls.id}`, title: c.title, body }));
 }
 
 /* ---- method page ---- */

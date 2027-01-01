@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions trigonométriques comme modèles · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-trig-graphs.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Fonctions trigonométriques comme modèles</p>
+<h1>Fonctions trigonométriques comme modèles</h1><p><span class="tag">Niveau</span>Géométrie et trigonométrie</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe est <i>y</i> = <i>a</i> sin(<i>b</i>(<i>x</i> − <i>c</i>)) + <i>d</i>, avec <i>x</i> en degrés. La droite verte en pointillés est l’axe médian (midline). Commencez avec <i>a</i> = 2, <i>b</i> = 1, <i>c</i> = 0, <i>d</i> = 0, puis modifiez un curseur à la fois. Passez à cos et comparez avec sin.</p><div class="lab" data-lab="intl-trig"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel curseur change la hauteur des ondes, et lequel la longueur d’une onde ?</li><li>Si <i>b</i> = 2, quelle est la longueur d’une période ? Et si <i>b</i> = 3 ?</li><li>Quelle translation du graphique du cosinus donne celui du sinus ?</li><li>Comment lire le maximum et le minimum à partir de <i>a</i> et <i>d</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Soit <i>g</i>(<i>x</i>) = <i>a</i> sin(<i>b</i>(<i>x</i> − <i>c</i>)) + <i>d</i> avec <i>a</i> ≠ 0, <i>b</i> &gt; 0. Alors son ensemble image est [<i>d</i> − |<i>a</i>|, <i>d</i> + |<i>a</i>|] (amplitude |<i>a</i>|, axe médian <i>y</i> = <i>d</i>), et sa plus petite période strictement positive est 2π/<i>b</i> (360°/<i>b</i> si <i>x</i> est en degrés). Il en va de même pour cos, et cos <i>x</i> = sin(<i>x</i> + 90°).</p></div>
+<p><b>Preuve.</b> Comme −1 ≤ sin <i>θ</i> ≤ 1 et que toute valeur de [−1, 1] est atteinte, <i>a</i> sin <i>θ</i> prend exactement les valeurs comprises entre −|<i>a</i>| et |<i>a</i>| ; l’ajout de <i>d</i> donne l’ensemble image. Pour la période, <i>g</i>(<i>x</i> + <i>p</i>) = <i>g</i>(<i>x</i>) pour tout <i>x</i> ⇔ sin(<i>θ</i> + <i>bp</i>) = sin <i>θ</i> pour tout <i>θ</i> (on pose <i>θ</i> = <i>b</i>(<i>x</i> − <i>c</i>)). Le sinus a pour plus petite période strictement positive 2π, donc <i>bp</i> doit être un multiple entier strictement positif de 2π, et le plus petit est <i>p</i> = 2π/<i>b</i>. Pour la dernière affirmation, sur le cercle unité une rotation de 90° envoie (cos <i>x</i>, sin <i>x</i>) sur (−sin <i>x</i>, cos <i>x</i>), donc sin(<i>x</i> + 90°) = cos <i>x</i>. ∎</p>
+<p><b>Identité très utilisée.</b> sin²<i>θ</i> + cos²<i>θ</i> = 1 (Pythagore sur le cercle unité) ; et sin 2<i>θ</i> = 2 sin <i>θ</i> cos <i>θ</i>.</p>
+<p><b>Résolution d’équations.</b> Pour sin <i>x</i> = <i>s</i> avec 0 &lt; <i>s</i> &lt; 1 dans [0°, 360°], les solutions sont <i>x</i> = arcsin <i>s</i> et <i>x</i> = 180° − arcsin <i>s</i>, car sin(180° − <i>x</i>) = sin <i>x</i>. Utilisez la symétrie du graphique pour trouver toutes les solutions dans l’intervalle.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> La profondeur de l’eau dans un port est modélisée par <i>h</i>(<i>t</i>) = 6 + 2,5 sin(30<i>t</i>)°, où <i>t</i> est le temps en heures après minuit.<br>(a) Écrire (Write down) la profondeur maximale, la profondeur minimale et la période.<br>(b) Trouver (Find) la profondeur à <i>t</i> = 1.<br>(c) Trouver les valeurs de <i>t</i>, 0 ≤ <i>t</i> ≤ 12, pour lesquelles <i>h</i> = 7,25.<br>(d) Pendant combien de temps, durant les 12 premières heures, la profondeur est-elle d’au moins 8 m ? Donner la réponse avec 2 décimales.</p><details><summary>Voir la solution</summary><p>(a) Maximum 6 + 2,5 = <b>8,5 m</b>, minimum 6 − 2,5 = <b>3,5 m</b>, période 360/30 = <b>12 heures</b>.</p><p>(b) <i>h</i>(1) = 6 + 2,5 sin 30° = 6 + 1,25 = <b>7,25 m</b>.</p><p>(c) 2,5 sin(30<i>t</i>) = 1,25 ⇒ sin(30<i>t</i>) = 0,5 ⇒ 30<i>t</i> = 30° ou 150°, car 0 ≤ 30<i>t</i> ≤ 360° et sin <i>θ</i> = sin(180° − <i>θ</i>). Donc <b><i>t</i> = 1 et <i>t</i> = 5</b>.</p><p>(d) <i>h</i> ≥ 8 ⇔ sin(30<i>t</i>) ≥ 0,8. arcsin 0,8 = 53,13°, donc 53,13° ≤ 30<i>t</i> ≤ 180° − 53,13° = 126,87°. L’intervalle a une largeur de 73,74°, donc la durée est 73,74/30 = <b>2,46 heures</b>.</p></details></div><div class="ex"><p><b>2.</b> Résoudre 2 cos <i>x</i> = 1 pour 0° ≤ <i>x</i> ≤ 360°.</p><details><summary>Voir la solution</summary><p>cos <i>x</i> = ½, donc <i>x</i> = 60° ou, par symétrie du cosinus par rapport à 180°, <i>x</i> = 360° − 60° = <b>300°</b>. Solutions : <b>60° et 300°</b>.</p></details></div><div class="ex"><p><b>3.</b> La fonction <i>y</i> = <i>a</i> cos(<i>bx</i>) + <i>d</i> (<i>x</i> en degrés, <i>a</i>, <i>b</i> &gt; 0) a pour maximum 7, pour minimum −1 et pour période 120°. Trouver <i>a</i>, <i>b</i> et <i>d</i>.</p><details><summary>Voir la solution</summary><p><i>d</i> est l’axe médian = (7 + (−1))/2 = <b>3</b> ; l’amplitude <i>a</i> = (7 − (−1))/2 = <b>4</b> ; période 360/<i>b</i> = 120 ⇒ <b><i>b</i> = 3</b>. Vérification : <i>y</i>(0) = 4 + 3 = 7 (maximum) ✓.</p></details></div><div class="ex"><p><b>4.</b> Résoudre 2 sin²<i>x</i> + sin <i>x</i> − 1 = 0 pour 0 ≤ <i>x</i> ≤ 2π (radians).</p><details><summary>Voir la solution</summary><p>Posons <i>s</i> = sin <i>x</i> : 2<i>s</i>² + <i>s</i> − 1 = (2<i>s</i> − 1)(<i>s</i> + 1) = 0, donc <i>s</i> = ½ ou <i>s</i> = −1.</p><p>sin <i>x</i> = ½ : <i>x</i> = π/6 ou π − π/6 = 5π/6. sin <i>x</i> = −1 : <i>x</i> = 3π/2. Solutions : <b>π/6, 5π/6, 3π/2</b>.</p></details></div><div class="ex"><p><b>5.</b> L’angle <i>θ</i> est aigu et sin <i>θ</i> = 3/5. Trouver cos <i>θ</i>, tan <i>θ</i> et sin 2<i>θ</i>.</p><details><summary>Voir la solution</summary><p>cos²<i>θ</i> = 1 − 9/25 = 16/25 et <i>θ</i> est aigu, donc cos <i>θ</i> = <b>4/5</b>. tan <i>θ</i> = sin/cos = <b>3/4</b>. sin 2<i>θ</i> = 2 sin <i>θ</i> cos <i>θ</i> = 2 · (3/5)(4/5) = <b>24/25</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

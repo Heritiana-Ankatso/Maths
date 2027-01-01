@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La dérivée comme limite · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-derivative.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › La dérivée comme limite</p>
+<h1>La dérivée comme limite</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez une fonction et un point <i>x</i>₀. La droite orange est une sécante passant par deux points à la distance <i>h</i>. La droite verte en pointillés est la tangente. Rendez <i>h</i> de plus en plus petit, des deux côtés.</p><div class="lab" data-lab="tangent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que devient la pente de la sécante quand <i>h</i> → 0 ?</li><li>Pour <i>f</i>(<i>x</i>) = <i>x</i>², comment la pente de la tangente dépend-elle de <i>x</i>₀ ?</li><li>Devinez la pente de la tangente à <i>x</i>³/4 en <i>x</i>₀ = 2, puis vérifiez.</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> <i>f′</i>(<i>a</i>) = lim<sub><i>h</i>→0</sub> (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i>. Le coefficient directeur (gradient) de la tangente en <i>x</i> = <i>a</i> est <i>f′</i>(<i>a</i>).</p><p><b>Théorème (dérivée d’une puissance).</b> Pour un entier strictement positif <i>n</i>, d/d<i>x</i> <i>x</i><sup><i>n</i></sup> = <i>n</i><i>x</i><sup><i>n</i>−1</sup>.</p></div>
+<p><b>Montrer que (Show that)</b> si <i>f</i>(<i>x</i>) = <i>x</i>³ alors <i>f′</i>(<i>x</i>) = 3<i>x</i>². <i>Réponse.</i> ((<i>x</i> + <i>h</i>)³ − <i>x</i>³)/<i>h</i> = (3<i>x</i>²<i>h</i> + 3<i>x</i><i>h</i>² + <i>h</i>³)/<i>h</i> = 3<i>x</i>² + 3<i>x</i><i>h</i> + <i>h</i>², qui tend vers 3<i>x</i>².</p>
+<p><b>Preuve de la dérivée d’une puissance.</b> D’après la formule du binôme, (<i>x</i> + <i>h</i>)<sup><i>n</i></sup> = <i>x</i><sup><i>n</i></sup> + <i>n</i><i>x</i><sup><i>n</i>−1</sup><i>h</i> + <i>h</i>²·(un polynôme en <i>x</i> et <i>h</i>). On soustrait <i>x</i><sup><i>n</i></sup> et on divise par <i>h</i> : le quotient vaut <i>n</i><i>x</i><sup><i>n</i>−1</sup> + <i>h</i>·(un polynôme), qui tend vers <i>n</i><i>x</i><sup><i>n</i>−1</sup> quand <i>h</i> → 0. ∎</p>
+<p><b>Utiliser la dérivée.</b> Là où <i>f′</i>(<i>x</i>) = 0, le graphique a un point stationnaire. Si <i>f″</i> &gt; 0 en ce point, c’est un minimum local ; si <i>f″</i> &lt; 0, un maximum local. La tangente en <i>x</i> = <i>a</i> a pour équation <i>y</i> − <i>f</i>(<i>a</i>) = <i>f′</i>(<i>a</i>)(<i>x</i> − <i>a</i>) ; la normale a pour pente −1/<i>f′</i>(<i>a</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Utiliser la définition de la dérivée pour trouver (Find) <i>f′</i>(<i>x</i>) avec <i>f</i>(<i>x</i>) = <i>x</i>² + 3<i>x</i>.</p><details><summary>Voir la solution</summary><p>(<i>f</i>(<i>x</i> + <i>h</i>) − <i>f</i>(<i>x</i>))/<i>h</i> = ((<i>x</i> + <i>h</i>)² + 3(<i>x</i> + <i>h</i>) − <i>x</i>² − 3<i>x</i>)/<i>h</i> = (2<i>xh</i> + <i>h</i>² + 3<i>h</i>)/<i>h</i> = 2<i>x</i> + 3 + <i>h</i>. Quand <i>h</i> → 0, <b><i>f′</i>(<i>x</i>) = 2<i>x</i> + 3</b>.</p></details></div><div class="ex"><p><b>2.</b> La courbe <i>y</i> = <i>x</i>³ − 3<i>x</i> passe par le point d’abscisse <i>x</i> = 2. Trouver l’équation (a) de la tangente ; (b) de la normale, en ce point.</p><details><summary>Voir la solution</summary><p><i>y</i>(2) = 8 − 6 = 2. <i>y′</i> = 3<i>x</i>² − 3, donc la pente en <i>x</i> = 2 est 12 − 3 = 9.</p><p>(a) <i>y</i> − 2 = 9(<i>x</i> − 2), soit <b><i>y</i> = 9<i>x</i> − 16</b>.</p><p>(b) La normale a pour pente −1/9 : <i>y</i> − 2 = −(1/9)(<i>x</i> − 2), soit <b><i>x</i> + 9<i>y</i> = 20</b>.</p></details></div><div class="ex"><p><b>3.</b> Soit <i>f</i>(<i>x</i>) = <i>x</i>³ − 6<i>x</i>² + 9<i>x</i> + 1. Trouver les coordonnées des points stationnaires et déterminer leur nature.</p><details><summary>Voir la solution</summary><p><i>f′</i>(<i>x</i>) = 3<i>x</i>² − 12<i>x</i> + 9 = 3(<i>x</i> − 1)(<i>x</i> − 3) = 0 ⇒ <i>x</i> = 1 ou 3. <i>f</i>(1) = 1 − 6 + 9 + 1 = 5 ; <i>f</i>(3) = 27 − 54 + 27 + 1 = 1. <i>f″</i>(<i>x</i>) = 6<i>x</i> − 12.</p><p><i>f″</i>(1) = −6 &lt; 0 : <b>maximum local en (1, 5)</b>. <i>f″</i>(3) = 6 &gt; 0 : <b>minimum local en (3, 1)</b>.</p></details></div><div class="ex"><p><b>4.</b> Une boîte ouverte a une base carrée de côté <i>x</i> cm et un volume de 500 cm³. (a) <b>Montrer que (Show that)</b> l’aire extérieure (base et quatre côtés) est <i>S</i> = <i>x</i>² + 2000/<i>x</i>. (b) Trouver la valeur de <i>x</i> qui minimise <i>S</i>, et justifier qu’il s’agit d’un minimum. (c) Trouver la valeur minimale de <i>S</i>.</p><details><summary>Voir la solution</summary><p>(a) La hauteur est <i>h</i> = 500/<i>x</i>². Base <i>x</i>², quatre côtés 4<i>xh</i> = 4<i>x</i> · 500/<i>x</i>² = 2000/<i>x</i>. Donc <i>S</i> = <i>x</i>² + 2000/<i>x</i> ∎.</p><p>(b) <i>S′</i> = 2<i>x</i> − 2000/<i>x</i>² = 0 ⇒ <i>x</i>³ = 1000 ⇒ <b><i>x</i> = 10</b>. <i>S″</i> = 2 + 4000/<i>x</i>³ &gt; 0 pour <i>x</i> &gt; 0, donc c’est un minimum.</p><p>(c) <i>S</i>(10) = 100 + 200 = <b>300 cm²</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Croissance et décroissance exponentielles · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-exponential.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Croissance et décroissance exponentielles</p>
+<h1>Croissance et décroissance exponentielles</h1><p><span class="tag">Niveau</span>Advanced Math (mathématiques avancées)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La courbe est <i>y</i> = <i>a</i>·<i>b</i><sup><i>x</i></sup>. Prenez <i>a</i> = 1 et <i>b</i> = 1,5, puis lisez dans l’affichage le pourcentage de variation à chaque pas. Essayez <i>b</i> = 0,5 et <i>b</i> = 2. Utilisez <i>a</i> pour changer la valeur de départ.</p><div class="lab" data-lab="intl-exp"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel est le lien entre le facteur de croissance <i>b</i> et une augmentation en pourcentage ? Une diminution en pourcentage ?</li><li>Que représente <i>a</i> dans une situation concrète ?</li><li>Si <i>b</i> = 2, que se passe-t-il après 3 pas ? Après 10 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Une quantité qui part de <i>a</i> et varie d’un pourcentage fixe <i>r</i> (en décimal) par période vérifie <i>f</i>(<i>t</i>) = <i>a</i>(1 + <i>r</i>)<sup><i>t</i></sup> (croissance si <i>r</i> &gt; 0, décroissance si <i>r</i> &lt; 0), où <i>t</i> compte les périodes. Si une quantité est multipliée par <i>b</i> toutes les <i>p</i> périodes, <i>f</i>(<i>t</i>) = <i>a</i><i>b</i><sup><i>t</i>/<i>p</i></sup>.</p></div>
+<p><b>Pourquoi.</b> Une période multiplie la quantité par 1 + <i>r</i> : nouveau = ancien + <i>r</i> × ancien = (1 + <i>r</i>) × ancien. Après <i>t</i> périodes, on a multiplié <i>t</i> fois : <i>a</i>(1 + <i>r</i>)(1 + <i>r</i>)…(1 + <i>r</i>) = <i>a</i>(1 + <i>r</i>)<sup><i>t</i></sup>. Pour « toutes les <i>p</i> périodes », le nombre de blocs accomplis est <i>t</i>/<i>p</i>.</p>
+<p><b>Lire la forme.</b> Dans <i>a</i>·<i>b</i><sup><i>t</i>/<i>p</i></sup>, <i>a</i> est la quantité initiale, <i>b</i> le facteur par bloc et <i>p</i> la longueur du bloc (pour une demi-vie, <i>b</i> = ½ et <i>p</i> = la demi-vie). Réécriture : <i>a</i>·<i>b</i><sup><i>t</i></sup> = <i>a</i>·(<i>b</i><sup>2</sup>)<sup><i>t</i>/2</sup>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Une ville compte 50 000 habitants et sa population croît de 4 % par an. Quelle fonction donne la population après <i>t</i> années, et quelle est la population après 3 ans, à la personne près ?<br>A) 50 000(0,04)<sup><i>t</i></sup> &nbsp; B) 50 000 + 1,04<sup><i>t</i></sup> &nbsp; C) 50 000(1,04)<sup><i>t</i></sup> &nbsp; D) 50 000(1,4)<sup><i>t</i></sup></p><details><summary>Voir la solution</summary><p>Une augmentation de 4 % multiplie par 1,04 chaque année, donc la fonction est <b>C) 50 000(1,04)<sup><i>t</i></sup></b>. Après 3 ans : 50 000 × 1,04³ = 50 000 × 1,124864 = 56 243,2 ≈ <b>56 243</b>.</p></details></div><div class="ex"><p><b>2.</b> Une voiture achetée 24 000 $ perd 15 % de sa valeur chaque année. Quelle est sa valeur après 2 ans, en dollars ?</p><details><summary>Voir la solution</summary><p>Chaque année multiplie par 0,85 : 24 000 × 0,85² = 24 000 × 0,7225 = <b>17 340</b>. (Remarque : deux pertes de 15 % ne font pas une perte de 30 %.)</p></details></div><div class="ex"><p><b>3.</b> Une culture de bactéries est décrite par <i>P</i>(<i>t</i>) = 800 · 2<sup><i>t</i>/3</sup>, où <i>t</i> est en heures. (a) Combien de temps faut-il pour que <i>P</i> double ? (b) Par quel facteur <i>P</i> augmente-t-elle toutes les 9 heures ?</p><details><summary>Voir la solution</summary><p>(a) L’exposant <i>t</i>/3 augmente de 1 toutes les 3 heures, et chaque +1 multiplie par 2 : elle double toutes les <b>3 heures</b>.</p><p>(b) 9 heures font 3 blocs de 3 heures : 2³ = <b>8</b>. (Vérification : <i>P</i>(9)/<i>P</i>(0) = 2<sup>3</sup> = 8.)</p></details></div><div class="ex"><p><b>4.</b> Quelle fonction est équivalente à <i>f</i>(<i>t</i>) = 100(1,2)<sup><i>t</i></sup>, où <i>t</i> est en années, et montre le facteur de croissance pour chaque période de 2 ans ?<br>A) 100(2,4)<sup><i>t</i>/2</sup> &nbsp; B) 100(1,44)<sup><i>t</i>/2</sup> &nbsp; C) 100(1,44)<sup>2<i>t</i></sup> &nbsp; D) 100(1,1)<sup><i>t</i>/2</sup></p><details><summary>Voir la solution</summary><p>(1,2)<sup><i>t</i></sup> = ((1,2)²)<sup><i>t</i>/2</sup> = (1,44)<sup><i>t</i>/2</sup>. <b>Réponse B.</b> Cela signifie que la quantité augmente de 44 % tous les 2 ans.</p></details></div><div class="ex"><p><b>5.</b> Une culture débute avec 500 cellules et double toutes les 20 minutes. Combien y a-t-il de cellules après 2 heures ?</p><details><summary>Voir la solution</summary><p>2 heures = 120 minutes = 6 blocs de 20 minutes, donc 6 doublements : 500 × 2⁶ = 500 × 64 = <b>32 000</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

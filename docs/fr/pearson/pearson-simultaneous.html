@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Systèmes d’équations · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/pearson/pearson-simultaneous.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Pearson Edexcel</a> › Systèmes d’équations</p>
+<h1>Systèmes d’équations</h1><p><span class="tag">Niveau</span>International GCSE · Algèbre</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Chaque droite est la représentation graphique d’une équation <i>y</i> = <i>mx</i> + <i>c</i>. Le point vert marque leur intersection. Modifiez les coefficients directeurs et les ordonnées à l’origine. Trouvez des réglages où les droites sont parallèles, et des réglages où elles sont confondues.</p><div class="lab" data-lab="intl-linsys"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand deux droites se coupent-elles en un seul point ? Quels curseurs en décident ?</li><li>Quand n’y a-t-il aucune solution ? Quand y en a-t-il une infinité ?</li><li>L’abscisse du point d’intersection résout <i>m</i>₁<i>x</i> + <i>c</i>₁ = <i>m</i>₂<i>x</i> + <i>c</i>₂. Pouvez-vous résoudre cette équation en <i>x</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> Le système <i>a</i>₁<i>x</i> + <i>b</i>₁<i>y</i> = <i>k</i>₁, <i>a</i>₂<i>x</i> + <i>b</i>₂<i>y</i> = <i>k</i>₂ a exactement une solution si et seulement si <i>a</i>₁<i>b</i>₂ − <i>a</i>₂<i>b</i>₁ ≠ 0, à savoir <i>x</i> = (<i>k</i>₁<i>b</i>₂ − <i>k</i>₂<i>b</i>₁)/(<i>a</i>₁<i>b</i>₂ − <i>a</i>₂<i>b</i>₁), <i>y</i> = (<i>a</i>₁<i>k</i>₂ − <i>a</i>₂<i>k</i>₁)/(<i>a</i>₁<i>b</i>₂ − <i>a</i>₂<i>b</i>₁). Si cette quantité est nulle, les droites sont parallèles : soit aucune solution, soit une infinité (droites confondues).</p></div>
+<p><b>Preuve.</b> Multiplions la première équation par <i>b</i>₂, la seconde par <i>b</i>₁, et soustrayons : (<i>a</i>₁<i>b</i>₂ − <i>a</i>₂<i>b</i>₁)<i>x</i> = <i>k</i>₁<i>b</i>₂ − <i>k</i>₂<i>b</i>₁. Si la parenthèse est non nulle, cela donne <i>x</i>. En multipliant la première équation par <i>a</i>₂, la seconde par <i>a</i>₁ et en soustrayant, on obtient (<i>a</i>₁<i>b</i>₂ − <i>a</i>₂<i>b</i>₁)<i>y</i> = <i>a</i>₁<i>k</i>₂ − <i>a</i>₂<i>k</i>₁, ce qui donne <i>y</i>. Ces valeurs vérifient les deux équations (par substitution), donc la solution existe et est unique. Si la parenthèse est nulle, les coefficients directeurs −<i>a</i>/<i>b</i> sont égaux et les droites sont parallèles. ∎</p>
+<p><b>Méthodes.</b> <i>Substitution</i> : résoudre une équation pour une variable et la substituer. <i>Élimination</i> : additionner ou soustraire des multiples des équations pour supprimer une variable. Pour une droite et une courbe, substituez la droite dans la courbe et résolvez l’équation du second degré obtenue : le discriminant indique si la droite coupe la courbe, la touche ou la manque.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Résoudre (Solve) 3<i>x</i> + 2<i>y</i> = 16 et <i>x</i> − <i>y</i> = 2.</p><details><summary>Voir la solution</summary><p>D’après la seconde, <i>x</i> = <i>y</i> + 2. Substituons : 3(<i>y</i> + 2) + 2<i>y</i> = 16 ⇒ 5<i>y</i> = 10 ⇒ <i>y</i> = 2, <i>x</i> = 4. Vérification : 12 + 4 = 16 ✓, 4 − 2 = 2 ✓. <b><i>x</i> = 4, <i>y</i> = 2</b>.</p></details></div><div class="ex"><p><b>2.</b> Résoudre 2<i>x</i> + 3<i>y</i> = 12 et 5<i>x</i> − 2<i>y</i> = 11.</p><details><summary>Voir la solution</summary><p>Multiplions la première par 2 : 4<i>x</i> + 6<i>y</i> = 24. Multiplions la seconde par 3 : 15<i>x</i> − 6<i>y</i> = 33. Additionnons : 19<i>x</i> = 57, <i>x</i> = 3. Puis 6 + 3<i>y</i> = 12, <i>y</i> = 2. Vérification : 15 − 4 = 11 ✓. <b><i>x</i> = 3, <i>y</i> = 2</b>.</p></details></div><div class="ex"><p><b>3.</b> Les billets d’un spectacle coûtent 8000 Ar pour un adulte et 5000 Ar pour un enfant. 120 billets ont été vendus pour un total de 795 000 Ar. Combien de billets adultes ont été vendus ?</p><details><summary>Voir la solution</summary><p>Soit <i>a</i> adultes et <i>c</i> enfants : <i>a</i> + <i>c</i> = 120 et 8000<i>a</i> + 5000<i>c</i> = 795 000, soit 8<i>a</i> + 5<i>c</i> = 795. En substituant <i>c</i> = 120 − <i>a</i> : 8<i>a</i> + 600 − 5<i>a</i> = 795 ⇒ 3<i>a</i> = 195 ⇒ <i>a</i> = <b>65</b> (et <i>c</i> = 55). Vérification : 520 + 275 = 795 ✓.</p></details></div><div class="ex"><p><b>4.</b> Résoudre <i>y</i> = <i>x</i> + 1 et <i>x</i>² + <i>y</i>² = 25.</p><details><summary>Voir la solution</summary><p>Substituons : <i>x</i>² + (<i>x</i> + 1)² = 25 ⇒ 2<i>x</i>² + 2<i>x</i> − 24 = 0 ⇒ <i>x</i>² + <i>x</i> − 12 = 0 ⇒ (<i>x</i> + 4)(<i>x</i> − 3) = 0. Donc <i>x</i> = −4, <i>y</i> = −3 ou <i>x</i> = 3, <i>y</i> = 4. Vérification de (3, 4) : 9 + 16 = 25 ✓. Solutions : <b>(−4, −3) et (3, 4)</b>.</p></details></div><div class="ex"><p><b>5.</b> La droite <i>y</i> = <i>x</i> + <i>k</i> et la courbe <i>y</i> = <i>x</i>² − 3<i>x</i> + 5 se rencontrent en des points dont les abscisses vérifient une équation du second degré. (a) Trouver cette équation. (b) Trouver la valeur de <i>k</i> pour laquelle la droite est tangente à la courbe, ainsi que le point de contact. (c) Donner (State) les valeurs de <i>k</i> pour lesquelles la droite ne rencontre pas la courbe.</p><details><summary>Voir la solution</summary><p>(a) <i>x</i> + <i>k</i> = <i>x</i>² − 3<i>x</i> + 5 ⇒ <b><i>x</i>² − 4<i>x</i> + (5 − <i>k</i>) = 0</b>.</p><p>(b) Tangente quand le discriminant est nul : 16 − 4(5 − <i>k</i>) = 4<i>k</i> − 4 = 0 ⇒ <b><i>k</i> = 1</b>. Alors <i>x</i>² − 4<i>x</i> + 4 = 0, <i>x</i> = 2, <i>y</i> = 3 : le point de contact est <b>(2, 3)</b>. Vérification sur la courbe : 4 − 6 + 5 = 3 ✓.</p><p>(c) Pas d’intersection quand 4<i>k</i> − 4 &lt; 0, soit <b><i>k</i> &lt; 1</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

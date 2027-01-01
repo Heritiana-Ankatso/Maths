@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intégration : aire sous une courbe · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/ib/ib-integration.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Baccalauréat International (IB)</a> › Intégration : aire sous une courbe</p>
+<h1>Intégration : aire sous une courbe</h1><p><span class="tag">Niveau</span>Analyse</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez une fonction et un intervalle. Utilisez les « rectangles à gauche » et faites passer <i>n</i> de 1 à 100 ; observez l’approximation et l’erreur dans l’affichage. Comparez ensuite « à droite », « point milieu » et « trapèzes » pour le même <i>n</i>.</p><div class="lab" data-lab="intl-riemann"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand <i>n</i> augmente, vers quel nombre les approximations tendent-elles ?</li><li>Pour <i>x</i>² sur [0, 3], les rectangles à gauche sont-ils trop petits ou trop grands ? Pourquoi ? Et les rectangles à droite ?</li><li>Quelle méthode a la plus petite erreur pour le même <i>n</i> ?</li><li>L’aire exacte de <i>x</i>² sur [0, 3] est 9 et celle de <i>x</i>³ sur [0, 2] est 4. Devinez l’aire de <i>x</i>² sur [0, <i>b</i>].</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème.</b> ∫<sub>0</sub><sup><i>b</i></sup> <i>x</i>² d<i>x</i> = <i>b</i>³/3, et plus généralement ∫ <i>x</i><sup><i>n</i></sup> d<i>x</i> = <i>x</i><sup><i>n</i>+1</sup>/(<i>n</i> + 1) + <i>C</i> (<i>n</i> ≠ −1). Le théorème fondamental : si <i>F′</i> = <i>f</i> alors ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i>(<i>x</i>) d<i>x</i> = <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>).</p></div>
+<p><b>Preuve de la première affirmation.</b> Découpons [0, <i>b</i>] en <i>n</i> bandes de largeur <i>b</i>/<i>n</i>. Comme <i>x</i>² est croissante, les rectangles à droite donnent une somme supérieure <i>U</i><sub><i>n</i></sub> et les rectangles à gauche une somme inférieure <i>L</i><sub><i>n</i></sub>, avec <i>L</i><sub><i>n</i></sub> ≤ aire ≤ <i>U</i><sub><i>n</i></sub>. Or</p>
+<p class="mathline"><i>U</i><sub><i>n</i></sub> = Σ<sub><i>i</i>=1</sub><sup><i>n</i></sup> (<i>ib</i>/<i>n</i>)² · (<i>b</i>/<i>n</i>) = (<i>b</i>³/<i>n</i>³) · <i>n</i>(<i>n</i> + 1)(2<i>n</i> + 1)/6 = (<i>b</i>³/3)(1 + 1/<i>n</i>)(1 + 1/(2<i>n</i>)),</p>
+<p>en utilisant Σ <i>i</i>² = <i>n</i>(<i>n</i> + 1)(2<i>n</i> + 1)/6. De plus <i>U</i><sub><i>n</i></sub> − <i>L</i><sub><i>n</i></sub> = (<i>b</i>/<i>n</i>)(<i>b</i>² − 0) = <i>b</i>³/<i>n</i> (les sommes ne diffèrent que par le dernier et le premier rectangle). Quand <i>n</i> → ∞, <i>U</i><sub><i>n</i></sub> → <i>b</i>³/3 et <i>L</i><sub><i>n</i></sub> → <i>b</i>³/3, donc l’aire est encadrée et vaut <i>b</i>³/3 ∎. Pour <i>b</i> = 3, cela donne 9, la valeur de la figure.</p>
+<p><b>Pourquoi le théorème fondamental fonctionne.</b> Soit <i>A</i>(<i>x</i>) l’aire jusqu’à <i>x</i>. Une bande fine de largeur <i>h</i> a une aire d’environ <i>f</i>(<i>x</i>)<i>h</i>, donc (<i>A</i>(<i>x</i> + <i>h</i>) − <i>A</i>(<i>x</i>))/<i>h</i> → <i>f</i>(<i>x</i>) : la dérivée de la fonction aire est <i>f</i>. Toute primitive <i>F</i> diffère de <i>A</i> d’une constante, donc <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>) = <i>A</i>(<i>b</i>) − <i>A</i>(<i>a</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Trouver (Find) ∫ (3<i>x</i>² − 4<i>x</i> + 5) d<i>x</i>.</p><details><summary>Voir la solution</summary><p>On intègre terme à terme : <b><i>x</i>³ − 2<i>x</i>² + 5<i>x</i> + <i>C</i></b>. (La dérivation donne 3<i>x</i>² − 4<i>x</i> + 5 ✓.)</p></details></div><div class="ex"><p><b>2.</b> Trouver l’aire de la région délimitée par la courbe <i>y</i> = <i>x</i>² − 4 et l’axe des <i>x</i>.</p><details><summary>Voir la solution</summary><p>La courbe coupe l’axe en <i>x</i> = ±2 et se situe sous lui entre ces valeurs, donc l’aire est ∫<sub>−2</sub><sup>2</sup> (4 − <i>x</i>²) d<i>x</i> = [4<i>x</i> − <i>x</i>³/3]<sub>−2</sub><sup>2</sup> = (8 − 8/3) − (−8 + 8/3) = 16 − 16/3 = <b>32/3</b>.</p></details></div><div class="ex"><p><b>3.</b> Une fonction vérifie <i>f′</i>(<i>x</i>) = 6<i>x</i>² − 2 et <i>f</i>(1) = 5. Trouver <i>f</i>(<i>x</i>).</p><details><summary>Voir la solution</summary><p><i>f</i>(<i>x</i>) = 2<i>x</i>³ − 2<i>x</i> + <i>C</i>. <i>f</i>(1) = 2 − 2 + <i>C</i> = 5 ⇒ <i>C</i> = 5. Donc <b><i>f</i>(<i>x</i>) = 2<i>x</i>³ − 2<i>x</i> + 5</b>.</p></details></div><div class="ex"><p><b>4.</b> Trouver l’aire comprise entre la droite <i>y</i> = <i>x</i> + 2 et la courbe <i>y</i> = <i>x</i>².</p><details><summary>Voir la solution</summary><p>Intersections : <i>x</i>² = <i>x</i> + 2 ⇒ (<i>x</i> − 2)(<i>x</i> + 1) = 0 ⇒ <i>x</i> = −1, 2. Entre ces valeurs la droite est au-dessus de la courbe, donc aire = ∫<sub>−1</sub><sup>2</sup> (<i>x</i> + 2 − <i>x</i>²) d<i>x</i> = [<i>x</i>²/2 + 2<i>x</i> − <i>x</i>³/3]<sub>−1</sub><sup>2</sup> = (2 + 4 − 8/3) − (½ − 2 + 1/3) = 10/3 + 7/6 = <b>9/2</b>.</p></details></div><div class="ex"><p><b>5.</b> Utiliser la méthode des trapèzes avec 4 bandes pour estimer (Estimate) ∫<sub>0</sub><sup>2</sup> <i>x</i>² d<i>x</i>. L’estimation est-elle par excès ou par défaut ? Donner une raison.</p><details><summary>Voir la solution</summary><p>Largeur <i>h</i> = 0,5, valeurs 0 ; 0,25 ; 1 ; 2,25 ; 4. Estimation = ½ · 0,5 · [0 + 4 + 2(0,25 + 1 + 2,25)] = 0,25 × 11 = <b>2,75</b>. La valeur exacte est 8/3 ≈ 2,667, c’est donc une <b>estimation par excès</b> : <i>x</i>² est convexe (courbée vers le haut), donc chaque corde se situe au-dessus de la courbe.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

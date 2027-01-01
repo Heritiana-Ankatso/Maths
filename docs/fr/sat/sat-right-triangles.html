@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triangles rectangles et trigonométrie · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-right-triangles.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Triangles rectangles et trigonométrie</p>
+<h1>Triangles rectangles et trigonométrie</h1><p><span class="tag">Niveau</span>Geometry and Trigonometry (géométrie et trigonométrie)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>L’hypoténuse vaut 1. Faites glisser θ et lisez sin θ, cos θ et tan θ. Comparez les valeurs pour θ et pour 90° − θ, par exemple 30° et 60°, ou 20° et 70°.</p><div class="lab" data-lab="intl-righttri"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelles deux valeurs s’échangent quand on remplace θ par 90° − θ ?</li><li>Que vaut sin² + cos² pour tout angle ?</li><li>Quel est le lien entre tan θ, sin θ et cos θ ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Dans un triangle rectangle d’angle aigu θ : sin θ = côté opposé/hypoténuse, cos θ = côté adjacent/hypoténuse, tan θ = opposé/adjacent = sin θ/cos θ. Alors (1) sin θ = cos(90° − θ) ; (2) sin²θ + cos²θ = 1. Triangles particuliers : le triangle 45°-45°-90° a des côtés dans le rapport 1 : 1 : √2 ; le triangle 30°-60°-90° a des côtés dans le rapport 1 : √3 : 2.</p></div>
+<p><b>Preuve.</b> (1) L’autre angle aigu est 90° − θ. Le côté opposé à θ est adjacent à 90° − θ, donc sin θ = opp/hyp = cos(90° − θ). (2) Soit les côtés de l’angle droit <i>a</i> (opposé) et <i>b</i> (adjacent), l’hypoténuse <i>c</i> : sin²θ + cos²θ = (<i>a</i>² + <i>b</i>²)/<i>c</i>² = 1 d’après le théorème de Pythagore. Les triangles particuliers viennent de la diagonale d’un carré de côté 1 (√2) et de la moitié d’un triangle équilatéral de côté 2 (hauteur √(4 − 1) = √3). ∎</p>
+<p><b>Triangles semblables.</b> Des triangles ayant les mêmes angles ont des côtés proportionnels, donc les rapports trigonométriques ne dépendent que de l’angle, pas de la taille. <b>Radians.</b> 180° = π radians, donc on multiplie les degrés par π/180.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Dans le triangle rectangle <i>ABC</i>, l’angle droit est en <i>C</i> et sin <i>A</i> = 5/13. Que vaut cos <i>B</i> ?</p><details><summary>Voir la solution</summary><p><i>A</i> et <i>B</i> sont complémentaires, donc cos <i>B</i> = cos(90° − <i>A</i>) = sin <i>A</i> = <b>5/13</b>.</p></details></div><div class="ex"><p><b>2.</b> Dans un triangle rectangle, tan <i>A</i> = 3/4 et l’hypoténuse vaut 20. Quelle est la longueur du plus petit côté de l’angle droit ?</p><details><summary>Voir la solution</summary><p>Les côtés de l’angle droit sont dans le rapport 3 : 4, donc le triangle est semblable au triangle 3-4-5 (hypoténuse 5). Le facteur d’échelle est 20/5 = 4 ; les côtés sont 12 et 16. Le plus petit est <b>12</b>.</p></details></div><div class="ex"><p><b>3.</b> Pour les angles aigus d’un triangle rectangle, sin(3<i>k</i>)° = cos(2<i>k</i> + 5)°. Que vaut <i>k</i> ?</p><details><summary>Voir la solution</summary><p>sin <i>x</i> = cos(90° − <i>x</i>), donc les angles 3<i>k</i> et 2<i>k</i> + 5 sont complémentaires : 3<i>k</i> + 2<i>k</i> + 5 = 90 ⇒ 5<i>k</i> = 85 ⇒ <b><i>k</i> = 17</b>. Vérification : sin 51° = cos 39° ✓.</p></details></div><div class="ex"><p><b>4.</b> Le plus petit côté d’un triangle 30°-60°-90° mesure 7. Quelles sont les longueurs de l’hypoténuse et de l’autre côté de l’angle droit ?</p><details><summary>Voir la solution</summary><p>Les côtés sont dans le rapport 1 : √3 : 2. Le plus petit côté (opposé à 30°) mesure 7, donc l’hypoténuse mesure <b>14</b> et l’autre côté <b>7√3</b> ≈ 12,12.</p></details></div><div class="ex"><p><b>5.</b> Le triangle <i>DEF</i> est semblable au triangle <i>ABC</i>, avec <i>D</i> ↔ <i>A</i>, <i>E</i> ↔ <i>B</i>, <i>F</i> ↔ <i>C</i>. Si <i>AB</i> = 6, <i>DE</i> = 9 et <i>BC</i> = 8, que vaut <i>EF</i> ?</p><details><summary>Voir la solution</summary><p>Le facteur d’échelle est <i>DE</i>/<i>AB</i> = 9/6 = 1,5. <i>EF</i> correspond à <i>BC</i> : 1,5 × 8 = <b>12</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

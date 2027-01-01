@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrale : velarana eo ambanin’ny courbe · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/integrale-velarana-ambanin-courbe.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/malagasy/integrale-velarana-ambanin-courbe.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Fandaharam-pianarana malagasy</a> › Integrale : velarana eo ambanin’ny courbe</p>
+<h1>Integrale : velarana eo ambanin’ny courbe</h1><p><span class="tag">Haavo</span>Lycée · Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Ny courbe dia <i>y</i> = <i>x</i>² eo anelanelan’ny 0 sy <i>b</i>. Ovay ny isan’ny efatra-zoro mahitsizoro <i>n</i>. Ny manga dia ambanin’ny courbe (fitambarana ambany) ; ny sisiny volomboasary dia ambonin’ny courbe (fitambarana ambony). Vakio ny lanjan’izy roa sy ny velarana marina.</p><p>Ataovy <i>b</i> = 3 ary <i>n</i> = 3, 6, 12 ary 40.</p><div class="lab" data-lab="mgd-integral"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Rehefa mitombo ny <i>n</i>, inona no mitranga amin’ny fitambarana roa ?</li><li>Eo anelanelan’iza no misy ny velarana marina foana ?</li><li>Inona ny velarana ho an’ny <i>b</i> = 3 ? Ahoana no mifandray amin’ny <i>b</i><sup>3</sup>/3 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><div class="thm"><p><b>Famaritana (intuitive).</b> Ho an’ny courbe mitombo (<i>f</i> ≥ 0) eo amin’ny [0 ; <i>b</i>], ny <b>integrale</b> ∫<sub>0</sub><sup><i>b</i></sup> <i>f</i>(<i>x</i>) d<i>x</i> dia ny velarana eo anelanelan’ny courbe sy ny axe <i>x</i>, eo anelanelan’ny 0 sy <i>b</i>. Raisina ho fetran’ny fitambaran’ny velaran’ny efatra-zoro mahitsizoro ira-banga, ka ny fitambarana ambany ≤ velarana ≤ fitambarana ambony.</p></div><div class="thm"><p><b>Teorema 1.</b> ∫<sub>0</sub><sup><i>b</i></sup> <i>c</i> d<i>x</i> = <i>c</i><i>b</i> ary ∫<sub>0</sub><sup><i>b</i></sup> <i>x</i> d<i>x</i> = <i>b</i><sup>2</sup>/2.</p></div><p><b>Porofo.</b> Ny voalohany dia efatra-zoro mahitsizoro <i>b</i> × <i>c</i>. Ny faharoa dia telozoro mahitsizoro manana fototra <i>b</i> sy haavo <i>b</i> : <i>b</i>×<i>b</i>/2.</p><div class="thm"><p><b>Teorema 2.</b> ∫<sub>0</sub><sup><i>b</i></sup> <i>x</i><sup>2</sup> d<i>x</i> = <i>b</i><sup>3</sup>/3.</p></div><p><b>Porofo.</b> Zarao ho <i>n</i> ampahany mitovy ny [0 ; <i>b</i>] ; ny sakany <i>b</i>/<i>n</i>. Ny efatra-zoro faha-<i>k</i> (<i>k</i> = 0, …, <i>n</i> − 1) dia manana haavo <i>x</i><sup>2</sup> ambany indrindra = (<i>k</i><i>b</i>/<i>n</i>)<sup>2</sup>. Fitambarana ambany : <i>S</i><sub><i>n</i></sub> = (<i>b</i>/<i>n</i>)·Σ(<i>k</i><i>b</i>/<i>n</i>)<sup>2</sup> = (<i>b</i><sup>3</sup>/<i>n</i><sup>3</sup>)·Σ<sub><i>k</i>=0</sub><sup><i>n</i>−1</sup> <i>k</i><sup>2</sup> = <i>b</i><sup>3</sup>(<i>n</i> − 1)<i>n</i>(2<i>n</i> − 1)/(6<i>n</i><sup>3</sup>). Ny fitambarana ambony dia <i>T</i><sub><i>n</i></sub> = <i>b</i><sup>3</sup><i>n</i>(<i>n</i> + 1)(2<i>n</i> + 1)/(6<i>n</i><sup>3</sup>), ka <i>T</i><sub><i>n</i></sub> − <i>S</i><sub><i>n</i></sub> = <i>b</i><sup>3</sup>/<i>n</i> (mikely rehefa mitombo ny <i>n</i>). Rehefa <i>n</i> → ∞, <i>S</i><sub><i>n</i></sub> = (<i>b</i><sup>3</sup>/6)(1 − 1/<i>n</i>)(2 − 1/<i>n</i>) → <i>b</i><sup>3</sup>/3 ary <i>T</i><sub><i>n</i></sub> → <i>b</i><sup>3</sup>/3. Ny velarana eo anelanelan’izy roa dia <i>b</i><sup>3</sup>/3.</p><p><b>Fanamarihana (tsy porofoina eto).</b> <i>F</i>(<i>x</i>) = <i>x</i><sup>3</sup>/3 dia primitive an’ny <i>x</i><sup>2</sup> (<i>F</i>′ = <i>x</i><sup>2</sup>) ary ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i> = <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>) : fampifandraisana ny velarana sy ny derivé.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Kajio ny velarana eo ambanin’ny <i>y</i> = 3 eo amin’ny [0 ; 5], ary eo ambanin’ny <i>y</i> = <i>x</i> eo amin’ny [0 ; 4].</p><details><summary>Jereo ny vahaolana</summary><p>Efatra-zoro mahitsizoro 5 × 3 = 15. Telozoro 4 × 4/2 = 8.</p></details></div><div class="ex"><p>Ho an’ny <i>y</i> = <i>x</i>² eo amin’ny [0 ; 3] sy <i>n</i> = 3, kajio ny fitambarana ambany sy ambony. Ampitahao amin’ny 3<sup>3</sup>/3.</p><details><summary>Jereo ny vahaolana</summary><p>Sakana 1. Ambany : 1×(0 + 1 + 4) = 5. Ambony : 1×(1 + 4 + 9) = 14. Marina : 27/3 = 9, ka 5 ≤ 9 ≤ 14. ✓ (Ny elanelana 14 − 5 = 9 = 27/3 = <i>b</i><sup>3</sup>/<i>n</i>.)</p></details></div><div class="ex"><p>Kajio ∫<sub>0</sub><sup>2</sup> <i>x</i><sup>2</sup> d<i>x</i>. Ary inona ny velarana eo ambanin’ny <i>y</i> = <i>x</i><sup>2</sup> eo amin’ny [0 ; 6] raha ny <i>x</i> sy <i>y</i> dia refy amin’ny minitra sy litatra isa-minitra ?</p><details><summary>Jereo ny vahaolana</summary><p>∫<sub>0</sub><sup>2</sup> <i>x</i><sup>2</sup> d<i>x</i> = 8/3 ≈ 2,67. Amin’ny [0 ; 6] : 216/3 = 72 litatra (velarana = habetsaky ny rano nivoaka).</p></details></div><div class="ex"><p>Ny tahan’ny rano mankany amin’ny tanimbary dia <i>r</i>(<i>t</i>) = 2<i>t</i> litatra isa-minitra, eo amin’ny <i>t</i> = 0 ka hatramin’ny 5 minitra. Firy litatra no tonga ?</p><details><summary>Jereo ny vahaolana</summary><p>Velarana eo ambanin’ny <i>y</i> = 2<i>t</i> eo amin’ny [0 ; 5] : telozoro fototra 5, haavo 10 : 5×10/2 = 25 litatra. (Na ∫ 2<i>t</i> d<i>t</i> = <i>t</i><sup>2</sup> : 25.)</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p><p>Ireto lesona ireto dia momba ny lohahevitra mahazatra amin’ny CEG sy lisea. Tsy mbola nampitahaina tamin’ny fandaharam-pianarana ofisialin’ny Minisiteran’ny Fanabeazam-pirenena izy ireo, satria tsy nahita lahatsoratra ofisialy misokatra izahay.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

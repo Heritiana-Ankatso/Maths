@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Systèmes d’équations linéaires · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-linear-systems.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Systèmes d’équations linéaires</p>
+<h1>Systèmes d’équations linéaires</h1><p><span class="tag">Niveau</span>Algebra (algèbre)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Deux droites, deux équations. Le point vert est la solution du système. Modifiez les pentes (gradients) et les ordonnées à l’origine. Trouvez des réglages sans solution, et des réglages avec une infinité de solutions.</p><div class="lab" data-lab="intl-linsys"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Que doit-on avoir pour les pentes afin que les droites se coupent exactement une fois ?</li><li>Que doit-on avoir pour les pentes et les ordonnées à l’origine quand les droites ne se rencontrent jamais ? Quand elles sont confondues ?</li><li>Lors du test, comment reconnaître « aucune solution » ou « une infinité de solutions » simplement en comparant les équations ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Pour le système <i>y</i> = <i>m</i>₁<i>x</i> + <i>c</i>₁ et <i>y</i> = <i>m</i>₂<i>x</i> + <i>c</i>₂ : si <i>m</i>₁ ≠ <i>m</i>₂ il y a exactement une solution, <i>x</i> = (<i>c</i>₂ − <i>c</i>₁)/(<i>m</i>₁ − <i>m</i>₂). Si <i>m</i>₁ = <i>m</i>₂ et <i>c</i>₁ ≠ <i>c</i>₂ il n’y a aucune solution. Si <i>m</i>₁ = <i>m</i>₂ et <i>c</i>₁ = <i>c</i>₂ il y en a une infinité.</p></div>
+<p><b>Preuve.</b> Une solution exige <i>m</i>₁<i>x</i> + <i>c</i>₁ = <i>m</i>₂<i>x</i> + <i>c</i>₂, c’est-à-dire (<i>m</i>₁ − <i>m</i>₂)<i>x</i> = <i>c</i>₂ − <i>c</i>₁. Si <i>m</i>₁ ≠ <i>m</i>₂ on divise et on obtient un seul <i>x</i> (puis <i>y</i> s’en déduit). Si <i>m</i>₁ = <i>m</i>₂ le membre de gauche vaut 0 pour tout <i>x</i> : l’équation devient 0 = <i>c</i>₂ − <i>c</i>₁, ce qui est faux quand <i>c</i>₁ ≠ <i>c</i>₂ (aucun <i>x</i> ne convient) et vrai pour tout <i>x</i> quand <i>c</i>₁ = <i>c</i>₂. ∎</p>
+<p><b>Règle rapide pour les formes <i>ax</i> + <i>by</i> = <i>e</i>.</b> Si une équation est un multiple de l’autre (les trois nombres multipliés par le même facteur), il y a une infinité de solutions. Si les membres de gauche sont multiples mais pas ceux de droite, il n’y a aucune solution.</p>
+<p><b>Stratégies.</b> L’élimination (additionner ou soustraire pour supprimer une variable) et la substitution conviennent toutes deux ; utilisez l’intersection de courbes de la calculatrice pour vérifier.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> Pour le système <i>x</i> + <i>y</i> = 10 et 2<i>x</i> − <i>y</i> = 5, quelle est la valeur de <i>x</i> ?</p><details><summary>Voir la solution</summary><p>On additionne les équations : 3<i>x</i> = 15, donc <b><i>x</i> = 5</b> (et <i>y</i> = 5).</p></details></div><div class="ex"><p><b>2.</b> Le système 3<i>x</i> + <i>ky</i> = 7 et 6<i>x</i> + 8<i>y</i> = 14 a une infinité de solutions. Que vaut <i>k</i> ?</p><details><summary>Voir la solution</summary><p>La deuxième équation doit être le double de la première : 2(3<i>x</i> + <i>ky</i>) = 6<i>x</i> + 2<i>ky</i> = 6<i>x</i> + 8<i>y</i> ⇒ 2<i>k</i> = 8 ⇒ <b><i>k</i> = 4</b>. Membres de droite : 2 × 7 = 14 ✓.</p></details></div><div class="ex"><p><b>3.</b> Le système <i>y</i> = −2<i>x</i> + 5 et 4<i>x</i> + 2<i>y</i> = <i>c</i> a une infinité de solutions. Que vaut <i>c</i> ?</p><details><summary>Voir la solution</summary><p>On réécrit la seconde : 2<i>y</i> = −4<i>x</i> + <i>c</i>, donc <i>y</i> = −2<i>x</i> + <i>c</i>/2. Les pentes sont déjà égales ; les droites sont confondues lorsque <i>c</i>/2 = 5, donc <b><i>c</i> = 10</b>. (Pour toute autre valeur de <i>c</i> les droites sont parallèles : aucune solution.)</p></details></div><div class="ex"><p><b>4.</b> Une salle de sport demande des frais d’inscription uniques plus un abonnement mensuel fixe. Après 3 mois le total payé est de 190 $, et après 7 mois de 330 $. Quels sont les frais d’inscription, en dollars ?</p><details><summary>Voir la solution</summary><p>Total = <i>f</i> + <i>m</i>·(mois). On soustrait : 4<i>m</i> = 330 − 190 = 140, donc <i>m</i> = 35. Alors <i>f</i> = 190 − 3(35) = 190 − 105 = <b>85</b>. Vérification : 85 + 7(35) = 330 ✓.</p></details></div><div class="ex"><p><b>5.</b> Un magasin a vendu 60 cahiers. Les cahiers ordinaires coûtent 3 $ pièce et les cahiers premium 5 $ pièce, et les ventes totales sont de 230 $. Combien de cahiers premium ont été vendus ?</p><details><summary>Voir la solution</summary><p>Soit <i>r</i> ordinaires et <i>p</i> premium : <i>r</i> + <i>p</i> = 60, 3<i>r</i> + 5<i>p</i> = 230. En substituant <i>r</i> = 60 − <i>p</i> : 180 − 3<i>p</i> + 5<i>p</i> = 230 ⇒ 2<i>p</i> = 50 ⇒ <b><i>p</i> = 25</b>. Vérification : 35(3) + 25(5) = 105 + 125 = 230 ✓.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

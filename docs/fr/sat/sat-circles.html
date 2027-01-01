@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercles dans le plan cartésien · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/sat/sat-circles.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">SAT</a> › Cercles dans le plan cartésien</p>
+<h1>Cercles dans le plan cartésien</h1><p><span class="tag">Niveau</span>Geometry and Trigonometry (géométrie et trigonométrie)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Modifiez le centre (<i>h</i>, <i>k</i>) et le rayon <i>r</i>. L’affichage donne l’équation du cercle. Utilisez ensuite les curseurs de la droite et regardez quand la droite touche le cercle.</p><div class="lab" data-lab="intl-circle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment <i>h</i>, <i>k</i> et <i>r</i> apparaissent-ils dans l’équation ? Attention aux signes !</li><li>Quel est le rayon si l’équation indique = 25 ?</li><li>Pour une tangente, quel est le lien entre la distance au centre et <i>r</i> ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p>Le cercle de centre (<i>h</i>, <i>k</i>) et de rayon <i>r</i> est (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² = <i>r</i>². Un point est à l’intérieur du cercle si (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² &lt; <i>r</i>², sur le cercle s’il y a égalité, à l’extérieur si c’est supérieur.</p></div>
+<p><b>Pourquoi.</b> D’après le théorème de Pythagore (formule de distance), la distance de (<i>x</i>, <i>y</i>) au centre est √((<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)²). Le point est sur le cercle exactement quand cette distance vaut <i>r</i> ; en élevant au carré, on obtient l’équation. <b>Compléter le carré</b> transforme <i>x</i>² + <i>y</i>² + <i>Dx</i> + <i>Ey</i> + <i>F</i> = 0 en cette forme : on ajoute (<i>D</i>/2)² et (<i>E</i>/2)² aux deux membres.</p>
+<p><b>Tangente.</b> Une droite est tangente lorsqu’elle rencontre le cercle en exactement un point ; le rayon qui aboutit à ce point est perpendiculaire à la droite. En substituant la droite dans l’équation du cercle on obtient une équation du second degré ; le cas tangent correspond à un discriminant nul.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p><b>1.</b> L’équation <i>x</i>² + <i>y</i>² − 4<i>x</i> + 6<i>y</i> − 12 = 0 définit un cercle dans le plan <i>xy</i>. Quels sont son centre et son rayon ?</p><details><summary>Voir la solution</summary><p>On regroupe et on complète les carrés : (<i>x</i>² − 4<i>x</i> + 4) + (<i>y</i>² + 6<i>y</i> + 9) = 12 + 4 + 9 = 25. Donc (<i>x</i> − 2)² + (<i>y</i> + 3)² = 25 : centre <b>(2, −3)</b>, rayon <b>5</b>.</p></details></div><div class="ex"><p><b>2.</b> Un cercle a pour centre (−2, 5) et passe par le point (1, 9). Quelle équation représente ce cercle ?<br>A) (<i>x</i> + 2)² + (<i>y</i> − 5)² = 5 &nbsp; B) (<i>x</i> − 2)² + (<i>y</i> + 5)² = 25 &nbsp; C) (<i>x</i> + 2)² + (<i>y</i> − 5)² = 25 &nbsp; D) (<i>x</i> − 1)² + (<i>y</i> − 9)² = 25</p><details><summary>Voir la solution</summary><p>Le rayon est la distance du centre à (1, 9) : √((1 + 2)² + (9 − 5)²) = √(9 + 16) = 5, donc <i>r</i>² = 25. Avec le centre (−2, 5) : (<i>x</i> + 2)² + (<i>y</i> − 5)² = 25. <b>Réponse C.</b></p></details></div><div class="ex"><p><b>3.</b> La droite <i>y</i> = <i>x</i> + <i>k</i>, avec <i>k</i> &gt; 0, est tangente au cercle <i>x</i>² + <i>y</i>² = 18. Que vaut <i>k</i> ?</p><details><summary>Voir la solution</summary><p>On substitue : <i>x</i>² + (<i>x</i> + <i>k</i>)² = 18 ⇒ 2<i>x</i>² + 2<i>kx</i> + <i>k</i>² − 18 = 0. Tangente signifie discriminant nul : 4<i>k</i>² − 8(<i>k</i>² − 18) = 144 − 4<i>k</i>² = 0 ⇒ <i>k</i>² = 36 ⇒ <b><i>k</i> = 6</b>. (Vérification avec la distance : |<i>k</i>|/√2 = √18 = 3√2 ⇒ <i>k</i> = 6 ✓.)</p></details></div><div class="ex"><p><b>4.</b> Le point (4, −1) est-il à l’intérieur, sur, ou à l’extérieur du cercle (<i>x</i> − 1)² + (<i>y</i> + 5)² = 30 ?</p><details><summary>Voir la solution</summary><p>(4 − 1)² + (−1 + 5)² = 9 + 16 = 25, ce qui est inférieur à 30. Le point est donc <b>à l’intérieur</b> du cercle.</p></details></div><div class="ex"><p><b>5.</b> Un cercle a pour équation <i>x</i>² + <i>y</i>² + 10<i>x</i> − 2<i>y</i> + 10 = 0. Quelle est son aire, en fonction de π ?</p><details><summary>Voir la solution</summary><p>On complète les carrés : (<i>x</i>² + 10<i>x</i> + 25) + (<i>y</i>² − 2<i>y</i> + 1) = −10 + 25 + 1 = 16. Donc <i>r</i>² = 16 et <i>r</i> = 4. Aire = π<i>r</i>² = <b>16π</b>.</p></details></div></section>
+<div class="notice"><p>Sélection de sujets proches des programmes IB, Pearson (International GCSE / A level) et College Board. Ce n’est pas une couverture complète, et ce site n’est affilié à aucune de ces organisations.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

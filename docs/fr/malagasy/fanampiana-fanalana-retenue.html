@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Addition et soustraction posées (retenues) · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/fanampiana-fanalana-retenue.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/fanampiana-fanalana-retenue.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Addition et soustraction posées (retenues)</p>
+<h1>Addition et soustraction posées (retenues)</h1><p><span class="tag">Niveau</span>Primaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Choisissez « Addition ». Modifiez les deux nombres et regardez les colonnes : unités, dizaines, centaines, mille. Repérez le petit « 1 » orange en haut : c’est la retenue.</p><p>Essayez 478 + 365, puis 1 000 + 999. Passez en « Soustraction » et essayez 1 000 − 467.</p><div class="lab" data-lab="mgd-addsub"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand la somme des chiffres d’une colonne dépasse 9, que fait-on ?</li><li>Quand le chiffre du haut est trop petit dans une soustraction, comment fait-on ?</li><li>Comment vérifier le résultat d’une soustraction ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1 (addition).</b> Pour chaque colonne <i>i</i>, calculez <i>s</i> = <i>a</i><sub><i>i</i></sub> + <i>b</i><sub><i>i</i></sub> + <i>r</i><sub><i>i</i>−1</sub> (retenue de la colonne précédente, 0 pour les unités). Le chiffre écrit est le reste de <i>s</i> dans la division par 10, et la nouvelle retenue <i>r</i><sub><i>i</i></sub> est le quotient, qui vaut 0 ou 1. Le résultat obtenu est bien <i>a</i> + <i>b</i>.</p></div><p><b>Preuve.</b> <i>s</i> ≤ 9 + 9 + 1 = 19, donc la retenue vaut 0 ou 1. On écrit <i>s</i> = 10<i>r</i><sub><i>i</i></sub> + <i>c</i><sub><i>i</i></sub> : 10 unités de la colonne <i>i</i> valent 1 unité de la colonne suivante, car 10×10<sup><i>i</i></sup> = 10<sup><i>i</i>+1</sup>. La valeur totale est donc conservée.</p><div class="thm"><p><b>Théorème 2 (soustraction).</b> Si <i>a</i> ≥ <i>b</i>, on soustrait colonne par colonne : si <i>a</i><sub><i>i</i></sub> − <i>r</i> &lt; <i>b</i><sub><i>i</i></sub>, on emprunte 10 à la colonne suivante (<i>r</i> = 1) et on calcule 10 + <i>a</i><sub><i>i</i></sub> − <i>r</i> − <i>b</i><sub><i>i</i></sub>. Le résultat est <i>a</i> − <i>b</i>, et (<i>a</i> − <i>b</i>) + <i>b</i> = <i>a</i>.</p></div><p><b>Preuve.</b> Emprunter 1 dans la colonne <i>i</i> + 1 revient à ajouter 10 dans la colonne <i>i</i> (10×10<sup><i>i</i></sup> = 10<sup><i>i</i>+1</sup>) : la valeur totale de <i>a</i> ne change pas. Après emprunt, chaque chiffre du résultat est entre 0 et 9. Vérification : additionner <i>b</i> au résultat doit redonner <i>a</i>.</p><p><b>À retenir.</b> L’addition et la soustraction sont des opérations inverses : (<i>a</i> + <i>b</i>) − <i>b</i> = <i>a</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Posez 478 + 365. Combien y a-t-il de retenues ?</p><details><summary>Voir la solution</summary><p>Unités : 8 + 5 = 13, on écrit 3, retenue 1. Dizaines : 7 + 6 + 1 = 14, on écrit 4, retenue 1. Centaines : 4 + 3 + 1 = 8. Résultat : 843, avec 2 retenues.</p></details></div><div class="ex"><p>Au marché vous achetez du riz 12 500 Ar, de l’huile 8 750 Ar et du sucre 3 900 Ar. Quel est le total ?</p><details><summary>Voir la solution</summary><p>12 500 + 8 750 = 21 250 ; 21 250 + 3 900 = 25 150 Ar.</p></details></div><div class="ex"><p>Posez 1 000 − 467. Vérifiez par une addition.</p><details><summary>Voir la solution</summary><p>Unités : 0 − 7 impossible, on emprunte, et la chaîne d’emprunts passe par les dizaines et les centaines. Résultat : 533. Vérification : 533 + 467 = 1 000. ✓</p></details></div><div class="ex"><p>Calculez 7 203 − 4 568. Vous avez 5 000 Ar et vous achetez un article à 3 275 Ar : combien vous reste-t-il ?</p><details><summary>Voir la solution</summary><p>7 203 − 4 568 = 2 635 (vérif. : 4 568 + 2 635 = 7 203 ✓). 5 000 − 3 275 = 1 725 Ar (1 725 + 3 275 = 5 000 ✓).</p></details></div></section>
+<div class="notice"><p>Ces leçons portent sur des notions classiques du collège et du lycée. Elles n’ont pas été comparées au programme officiel du ministère malgache, dont nous n’avons pas trouvé de texte public.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy-d.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
