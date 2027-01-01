@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loi binomiale · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/loi-binomiale.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Loi binomiale</p>
+<h1>Loi binomiale</h1><p><span class="tag">Niveau</span>Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>On répète <i>n</i> fois, de façon indépendante, une épreuve qui réussit avec la probabilité <i>p</i> ; <i>X</i> est le nombre de succès. Le diagramme montre P(<i>X</i> = <i>i</i>) pour chaque <i>i</i> ; la barre orange est celle de <i>k</i>.</p><p>Faites varier <i>n</i>, <i>p</i>, puis <i>k</i>. Regardez où se trouve le sommet du diagramme, et comparez-le à <i>np</i>.</p><div class="lab" data-lab="frc-binomiale"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Où se situe le sommet du diagramme par rapport à E(<i>X</i>) = <i>np</i> ?</li><li>Que devient le diagramme si <i>p</i> = 0,5 ? si <i>p</i> est proche de 0 ou de 1 ?</li><li>Comment compter les issues qui contiennent exactement <i>k</i> succès ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Une <b>épreuve de Bernoulli</b> a deux issues : succès (probabilité <i>p</i>) et échec (<i>q</i> = 1 − <i>p</i>). Un <b>schéma de Bernoulli</b> répète <i>n</i> fois, de façon indépendante, la même épreuve. Le nombre <i>X</i> de succès suit la <b>loi binomiale</b> B(<i>n</i> ; <i>p</i>).</p></div>
+<div class="thm"><p><b>Théorème.</b> Pour 0 ≤ <i>k</i> ≤ <i>n</i> : P(<i>X</i> = <i>k</i>) = C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup> (1 − <i>p</i>)<sup><i>n</i> − <i>k</i></sup>. De plus E(<i>X</i>) = <i>np</i> et V(<i>X</i>) = <i>np</i>(1 − <i>p</i>).</p></div>
+<p><b>Preuve.</b> Une issue du schéma est une liste de <i>n</i> résultats (S ou É). Pour une liste donnée contenant <i>k</i> succès et <i>n</i> − <i>k</i> échecs, l’indépendance donne la probabilité <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i> − <i>k</i></sup>. Le nombre de listes à <i>k</i> succès est le nombre de façons de choisir les <i>k</i> positions des succès : C(<i>n</i>, <i>k</i>). D’où la formule.</p>
+<p>Espérance : E(<i>X</i>) = Σ<sub><i>k</i>=0</sub><sup><i>n</i></sup> <i>k</i> C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i> − <i>k</i></sup>. Le terme <i>k</i> = 0 est nul ; pour <i>k</i> ≥ 1, <i>k</i> C(<i>n</i>, <i>k</i>) = <i>n</i> C(<i>n</i> − 1, <i>k</i> − 1) (leçon sur le dénombrement). Donc E(<i>X</i>) = <i>np</i> Σ<sub><i>k</i>=1</sub><sup><i>n</i></sup> C(<i>n</i> − 1, <i>k</i> − 1) <i>p</i><sup><i>k</i> − 1</sup><i>q</i><sup><i>n</i> − <i>k</i></sup> = <i>np</i> (<i>p</i> + <i>q</i>)<sup><i>n</i> − 1</sup> = <i>np</i>, par la formule du binôme (<i>p</i> + <i>q</i> = 1).</p>
+<p>Variance (admise ici comme conséquence de l’indépendance) : <i>X</i> est la somme de <i>n</i> variables de Bernoulli indépendantes, chacune de variance <i>p</i>(1 − <i>p</i>) [car E(<i>B</i>²) − E(<i>B</i>)² = <i>p</i> − <i>p</i>²], et les variances s’additionnent pour des variables indépendantes. ∎</p>
+<p><b>Usage.</b> P(<i>X</i> ≥ 1) = 1 − (1 − <i>p</i>)<sup><i>n</i></sup> ; l’écart type est σ = √(<i>np</i>(1 − <i>p</i>)).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>On lance 5 fois une pièce équilibrée. Quelle est la probabilité d’obtenir exactement 2 fois « face » ?</p><details><summary>Voir la solution</summary><p><i>X</i> ~ B(5 ; 0,5). P(<i>X</i> = 2) = C(5, 2) × 0,5² × 0,5³ = 10/32 = <b>5/16 = 0,3125</b>.</p></details></div><div class="ex"><p>Un QCM compte 6 questions à 4 réponses dont une seule est juste. Un élève répond au hasard. Soit <i>X</i> le nombre de bonnes réponses. Donner la loi de <i>X</i>, P(<i>X</i> = 2), P(<i>X</i> ≥ 1) et E(<i>X</i>).</p><details><summary>Voir la solution</summary><p><i>X</i> ~ B(6 ; 1/4). P(<i>X</i> = 2) = C(6, 2)(1/4)²(3/4)⁴ = 15 × 81/4096 = 1 215/4 096 ≈ <b>0,297</b>. P(<i>X</i> ≥ 1) = 1 − (3/4)⁶ = 1 − 729/4 096 = 3 367/4 096 ≈ <b>0,822</b>. E(<i>X</i>) = 6 × 1/4 = <b>1,5</b>.</p></details></div><div class="ex"><p><i>X</i> ~ B(10 ; 0,1). Calculer P(<i>X</i> ≤ 1).</p><details><summary>Voir la solution</summary><p>P(<i>X</i> = 0) = 0,9¹⁰ ≈ 0,3487 ; P(<i>X</i> = 1) = 10 × 0,1 × 0,9⁹ ≈ 0,3874. Donc P(<i>X</i> ≤ 1) ≈ <b>0,736</b>.</p></details></div><div class="ex"><p>On lance un dé équilibré <i>n</i> fois. Quel est le plus petit <i>n</i> tel que la probabilité d’obtenir au moins un 6 soit supérieure ou égale à 0,9 ?</p><details><summary>Voir la solution</summary><p>P(au moins un 6) = 1 − (5/6)<sup><i>n</i></sup> ≥ 0,9 ⇔ (5/6)<sup><i>n</i></sup> ≤ 0,1 ⇔ <i>n</i> ln(5/6) ≤ ln 0,1 ⇔ <i>n</i> ≥ ln 0,1/ln(5/6) ≈ 12,63 (on divise par ln(5/6) &lt; 0 : le sens change). Le plus petit entier est <b><i>n</i> = 13</b>. (Vérif. : 1 − (5/6)¹² ≈ 0,888 &lt; 0,9 et 1 − (5/6)¹³ ≈ 0,907.)</p></details></div><div class="ex"><p><i>X</i> ~ B(20 ; 0,3). Donner E(<i>X</i>), σ(<i>X</i>) et P(<i>X</i> = 6). Pourquoi P(<i>X</i> = 6) est-elle la plus grande des probabilités P(<i>X</i> = <i>k</i>) ?</p><details><summary>Voir la solution</summary><p>E(<i>X</i>) = 20 × 0,3 = <b>6</b> ; σ = √(20 × 0,3 × 0,7) = √4,2 ≈ <b>2,05</b> ; P(<i>X</i> = 6) = C(20, 6) × 0,3⁶ × 0,7¹⁴ = 38 760 × 0,3⁶ × 0,7¹⁴ ≈ <b>0,192</b>. Pour comparer deux termes consécutifs : P(<i>X</i> = <i>k</i> + 1)/P(<i>X</i> = <i>k</i>) = ((<i>n</i> − <i>k</i>)/(<i>k</i> + 1)) × (<i>p</i>/<i>q</i>) = ((20 − <i>k</i>)/(<i>k</i> + 1)) × (3/7). Ce rapport est &gt; 1 ⇔ 3(20 − <i>k</i>) &gt; 7(<i>k</i> + 1) ⇔ <i>k</i> &lt; 5,3. Les probabilités croissent jusqu’à <i>k</i> = 6 (pour <i>k</i> = 5 le rapport est &gt; 1, pour <i>k</i> = 6 il est &lt; 1), puis décroissent : le maximum est en 6.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

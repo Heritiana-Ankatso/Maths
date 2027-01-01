@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dérivée et sens de variation · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/derivee-variations-mg.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/derivee-variations-mg.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Dérivée et sens de variation</p>
+<h1>Dérivée et sens de variation</h1><p><span class="tag">Niveau</span>Lycée · Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La fonction est <i>f</i>(<i>x</i>) = <i>a</i><i>x</i>³ + <i>b</i><i>x</i>² + <i>c</i><i>x</i>. Modifiez <i>x</i><sub>0</sub> : la tangente en ce point se déplace. Lisez <i>f</i>′(<i>x</i><sub>0</sub>) (la pente de la tangente).</p><p>Prenez <i>a</i> = 0,5, <i>b</i> = 0, <i>c</i> = −3. Parcourez la courbe de gauche à droite : observez le signe de <i>f</i>′(<i>x</i><sub>0</sub>) et si la courbe monte ou descend.</p><div class="lab" data-lab="mgc-deriv"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand la courbe monte, quel est le signe de la pente de la tangente ? Quand elle descend ?</li><li>Que devient la tangente au sommet ou au creux de la courbe ?</li><li>Comment trouver les zones où la fonction monte ou descend sans regarder la courbe ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Le nombre dérivé de <i>f</i> en <i>a</i> est <i>f</i>′(<i>a</i>) = lim<sub><i>h</i>→0</sub> (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i>, s’il existe. C’est la pente de la tangente au point (<i>a</i> ; <i>f</i>(<i>a</i>)), dont l’équation est <i>y</i> = <i>f</i>(<i>a</i>) + <i>f</i>′(<i>a</i>)(<i>x</i> − <i>a</i>).</p><p><b>Théorème 1.</b> (<i>x</i>²)′ = 2<i>x</i> ; (<i>x</i>³)′ = 3<i>x</i>² ; (1/<i>x</i>)′ = −1/<i>x</i>² (<i>x</i> ≠ 0). De plus (<i>k</i><i>f</i>)′ = <i>k</i><i>f</i>′ et (<i>f</i> + <i>g</i>)′ = <i>f</i>′ + <i>g</i>′ (admis), donc (<i>a</i><i>x</i>³ + <i>b</i><i>x</i>² + <i>c</i><i>x</i>)′ = 3<i>a</i><i>x</i>² + 2<i>b</i><i>x</i> + <i>c</i>.</p></div><p><b>Preuve.</b> ((<i>a</i> + <i>h</i>)² − <i>a</i>²)/<i>h</i> = 2<i>a</i> + <i>h</i> → 2<i>a</i>. ((<i>a</i> + <i>h</i>)³ − <i>a</i>³)/<i>h</i> = 3<i>a</i>² + 3<i>a</i><i>h</i> + <i>h</i>² → 3<i>a</i>². (1/(<i>a</i> + <i>h</i>) − 1/<i>a</i>)/<i>h</i> = (<i>a</i> − (<i>a</i> + <i>h</i>))/(<i>h</i>·<i>a</i>(<i>a</i> + <i>h</i>)) = −1/(<i>a</i>(<i>a</i> + <i>h</i>)) → −1/<i>a</i>².</p><div class="thm"><p><b>Théorème 2.</b> Sur un intervalle <i>I</i> : si <i>f</i>′ ≥ 0, <i>f</i> est croissante ; si <i>f</i>′ ≤ 0, <i>f</i> est décroissante ; si <i>f</i>′ = 0, <i>f</i> est constante. Si <i>f</i>′ change de signe en <i>x</i><sub>0</sub> (avec <i>f</i>′(<i>x</i><sub>0</sub>) = 0), <i>f</i>(<i>x</i><sub>0</sub>) est un extremum local.</p></div><p><b>Preuve (esquisse ; le détail est admis).</b> Pour <i>a</i> &lt; <i>b</i>, le théorème des accroissements finis (admis) donne <i>f</i>(<i>b</i>) − <i>f</i>(<i>a</i>) = <i>f</i>′(<i>c</i>)(<i>b</i> − <i>a</i>) pour un <i>c</i> entre <i>a</i> et <i>b</i>. Comme <i>b</i> − <i>a</i> &gt; 0, le signe de <i>f</i>(<i>b</i>) − <i>f</i>(<i>a</i>) est celui de <i>f</i>′(<i>c</i>).</p><p><b>Exemple.</b> <i>f</i>(<i>x</i>) = <i>x</i>³ − 3<i>x</i> : <i>f</i>′(<i>x</i>) = 3<i>x</i>² − 3 = 3(<i>x</i> − 1)(<i>x</i> + 1). Croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[. <i>f</i>(−1) = 2 (maximum local) ; <i>f</i>(1) = −2 (minimum local).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dérivez <i>f</i>(<i>x</i>) = 3<i>x</i>² − 5<i>x</i> + 2 ; <i>g</i>(<i>x</i>) = <i>x</i>³ + 2<i>x</i> ; <i>h</i>(<i>x</i>) = 1/<i>x</i> + <i>x</i>.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = 6<i>x</i> − 5. <i>g</i>′(<i>x</i>) = 3<i>x</i>² + 2. <i>h</i>′(<i>x</i>) = −1/<i>x</i>² + 1.</p></details></div><div class="ex"><p>Donnez l’équation de la tangente à la courbe <i>y</i> = <i>x</i>² en <i>x</i> = 3.</p><details><summary>Voir la solution</summary><p><i>f</i>(3) = 9 et <i>f</i>′(3) = 6. <i>y</i> = 9 + 6(<i>x</i> − 3) = 6<i>x</i> − 9.</p></details></div><div class="ex"><p>Étudiez les variations de <i>f</i>(<i>x</i>) = 2<i>x</i>³ − 9<i>x</i>² + 12<i>x</i> + 1.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = 6<i>x</i>² − 18<i>x</i> + 12 = 6(<i>x</i> − 1)(<i>x</i> − 2) : positif à l’extérieur de [1 ; 2], négatif à l’intérieur. Croissante sur ]−∞ ; 1], décroissante sur [1 ; 2], croissante sur [2 ; +∞[. <i>f</i>(1) = 6 (maximum local) ; <i>f</i>(2) = 5 (minimum local).</p></details></div><div class="ex"><p>Un paysan dispose de 40 m de clôture pour un enclos à zébus rectangulaire adossé à un mur (clôture sur trois côtés). Si <i>x</i> est la longueur des deux côtés égaux, quelle valeur de <i>x</i> rend l’aire maximale ?</p><details><summary>Voir la solution</summary><p>Le 3<sup>e</sup> côté vaut 40 − 2<i>x</i> et l’aire <i>A</i>(<i>x</i>) = <i>x</i>(40 − 2<i>x</i>) = 40<i>x</i> − 2<i>x</i>² pour 0 &lt; <i>x</i> &lt; 20. <i>A</i>′(<i>x</i>) = 40 − 4<i>x</i>, positif si <i>x</i> &lt; 10 et négatif si <i>x</i> &gt; 10 : maximum en <i>x</i> = 10. <i>A</i>(10) = 10×20 = 200 m² (10 m × 20 m).</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

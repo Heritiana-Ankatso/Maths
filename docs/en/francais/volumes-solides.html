@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volumes: prism, cylinder, pyramid, cone and sphere · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/volumes-solides.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Volumes: prism, cylinder, pyramid, cone and sphere</p>
+<h1>Volumes: prism, cylinder, pyramid, cone and sphere</h1><p><span class="tag">Level</span>Year 9 → Year 10 (Quatrième → Troisième)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The three bars compare the volume of a <b>cylinder</b> of radius <i>r</i> and height <i>h</i>, that of the <b>cone</b> with the same base and height, and that of the <b>sphere</b> of radius <i>r</i>. Change <i>r</i> and <i>h</i> and read the ratios in the result line.</p><p>Choose <i>h</i> = 2<i>r</i> (for example <i>r</i> = 3 and <i>h</i> = 6): the cylinder is then the smallest cylindrical box containing the sphere.</p><div class="lab" data-lab="frb-volumes"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What is the ratio (volume of the cone)/(volume of the cylinder), and does it depend on <i>r</i> and <i>h</i>?</li><li>For <i>h</i> = 2<i>r</i>, what fraction of the cylinder does the sphere fill?</li><li>If the radius of the sphere is doubled, by what factor does its volume change?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> Volume of a cuboid with dimensions <i>a</i>, <i>b</i>, <i>c</i>: <i>abc</i>. Of a right prism or a cylinder with base area <i>B</i> and height <i>h</i>: <i>B</i>·<i>h</i> (cylinder: π<i>r</i>²<i>h</i>). Of a pyramid or a cone: <i>B</i>·<i>h</i>/3 (cone: π<i>r</i>²<i>h</i>/3). Of a ball (sphere) of radius <i>r</i>: 4π<i>r</i>³/3. Units: 1 dm³ = 1 L, 1 m³ = 1 000 L, 1 cm³ = 1 mL.</p></div>
+<p><b>Proof.</b> <i>Cuboid</i>: it contains <i>c</i> layers of <i>a</i> × <i>b</i> unit cubes. <i>Prism and cylinder</i>: stack <i>h</i> identical layers of area <i>B</i> (Cavalieri’s principle: two solids of the same height whose parallel slices all have equal areas have equal volumes). <i>Pyramid</i>: a cube of edge <i>a</i> can be cut into three identical square-based pyramids with a common apex at one vertex of the cube (each has as base one of the three faces not containing that vertex); each has volume <i>a</i>³/3 = (<i>a</i>² × <i>a</i>)/3, which is <i>B</i>·<i>h</i>/3. For a general pyramid or a cone, slices parallel to the base scale like (distance to apex)²/<i>h</i>², which gives in the same way one third of the prism or cylinder with the same base and height (Cavalieri). <i>Ball</i>: at distance <i>t</i> from the centre, the slice of the half-ball is a disc of area π(<i>r</i>² − <i>t</i>²) (Pythagoras). In the cylinder of radius <i>r</i> and height <i>r</i>, with the cone whose apex is the centre removed, the slice at distance <i>t</i> is a ring of area π<i>r</i>² − π<i>t</i>²: the same area. By Cavalieri the half-ball has the volume of the cylinder minus the cone: π<i>r</i>³ − π<i>r</i>³/3 = 2π<i>r</i>³/3, and the ball 4π<i>r</i>³/3. ∎</p>
+<p><b>Enlargement.</b> If all lengths are multiplied by <i>k</i>, areas are multiplied by <i>k</i>² and volumes by <i>k</i>³.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>A cuboid tank is 2 m long, 1.5 m wide and 1 m high. What is its volume in m³ and its capacity in litres?</p><details><summary>Show the solution</summary><p>Volume: 2 × 1.5 × 1 = <b>3 m³</b>. Since 1 m³ = 1 000 L, the capacity is <b>3 000 L</b>.</p></details></div><div class="ex"><p>A cylinder has radius 3 cm and height 10 cm. Give its volume exactly, then rounded to the nearest cm³.</p><details><summary>Show the solution</summary><p>V = π × 3² × 10 = <b>90π cm³ ≈ 283 cm³</b> (90π ≈ 282.74), about 0.28 L.</p></details></div><div class="ex"><p>A cone has radius 6 cm and height 8 cm. Compute its volume and the length of its slant height (segment from the apex to a point on the base circle).</p><details><summary>Show the solution</summary><p>V = (1/3) × π × 6² × 8 = 96π ≈ <b>301.6 cm³</b>. The slant height is the hypotenuse of a right triangle with sides 6 and 8: √(36 + 64) = √100 = <b>10 cm</b>.</p></details></div><div class="ex"><p>A spherical ball has radius 5 cm. Compute its volume. It is stored in a cylindrical box of radius 5 cm and height 10 cm: what fraction of the box does it fill?</p><details><summary>Show the solution</summary><p>V<sub>ball</sub> = (4/3)π × 5³ = 500π/3 ≈ <b>523.6 cm³</b>. V<sub>box</sub> = π × 5² × 10 = 250π. Ratio: (500π/3)/(250π) = 2/3: the ball fills <b>two thirds</b> of the box (≈ 66.7 %).</p></details></div><div class="ex"><p>A cone of height 12 cm stands point down; it is filled with water to a height of 6 cm. What fraction of its capacity does the water fill? Justify.</p><details><summary>Show the solution</summary><p>The water forms a small cone similar to the big one, with scale factor 6/12 = 1/2. Volumes are multiplied by the cube of the factor: (1/2)³ = <b>1/8</b>. The water fills 1/8 of the capacity (not half!). Check with radius <i>R</i> at the top: the water’s radius is <i>R</i>/2; V<sub>water</sub> = π(<i>R</i>/2)² × 6/3 = π<i>R</i>²/2 and V<sub>total</sub> = π<i>R</i>² × 12/3 = 4π<i>R</i>²: ratio 1/8. ✓</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

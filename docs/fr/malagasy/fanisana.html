@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dénombrement : arrangements et combinaisons · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/fanisana.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/fanisana.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Dénombrement : arrangements et combinaisons</p>
+<h1>Dénombrement : arrangements et combinaisons</h1><p><span class="tag">Niveau</span>Lycée · Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Modifiez <i>n</i> (nombre total d’éléments) et <i>k</i> (nombre d’éléments choisis). Lisez <i>n</i>!, les arrangements <i>A</i>(<i>n</i>, <i>k</i>) (l’ordre compte) et les combinaisons <i>C</i>(<i>n</i>, <i>k</i>) (l’ordre ne compte pas).</p><p>Prenez <i>n</i> = 6 et faites varier <i>k</i> : regardez les barres. Que semble valoir leur somme ?</p><div class="lab" data-lab="mgc-count"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien entre <i>A</i>(<i>n</i>, <i>k</i>) et <i>C</i>(<i>n</i>, <i>k</i>) ? Un facteur apparaît-il, comme <i>k</i>! ?</li><li><i>C</i>(<i>n</i>, <i>k</i>) et <i>C</i>(<i>n</i>, <i>n</i> − <i>k</i>) sont-ils égaux ? Pourquoi ?</li><li>Combien vaut la somme de toutes les barres pour <i>n</i> = 6 ? pour <i>n</i> = 5 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Principe multiplicatif.</b> Si une première étape offre <i>n</i><sub>1</sub> choix et que, pour chacun, une seconde en offre <i>n</i><sub>2</sub>, il y a <i>n</i><sub>1</sub>×<i>n</i><sub>2</sub> résultats.</p><p><b>Théorème 1.</b> Le nombre de listes ordonnées de <i>k</i> éléments distincts pris parmi <i>n</i> (arrangements) est <i>A</i>(<i>n</i>, <i>k</i>) = <i>n</i>(<i>n</i> − 1)…(<i>n</i> − <i>k</i> + 1) = <i>n</i>!/(<i>n</i> − <i>k</i>)!. Le nombre de façons d’ordonner <i>n</i> éléments (permutations) est <i>n</i>! = <i>n</i>(<i>n</i> − 1)…1.</p></div><p><b>Preuve.</b> Il y a <i>n</i> choix pour la 1<sup>re</sup> place, <i>n</i> − 1 pour la 2<sup>e</sup>, …, <i>n</i> − <i>k</i> + 1 pour la <i>k</i>-ième ; on multiplie (principe multiplicatif). Pour <i>k</i> = <i>n</i> : <i>n</i>!/0! = <i>n</i>! (avec 0! = 1).</p><div class="thm"><p><b>Théorème 2.</b> Le nombre de parties à <i>k</i> éléments (combinaisons, sans ordre) d’un ensemble à <i>n</i> éléments est <i>C</i>(<i>n</i>, <i>k</i>) = <i>n</i>!/(<i>k</i>!(<i>n</i> − <i>k</i>)!). De plus <i>C</i>(<i>n</i>, <i>k</i>) = <i>C</i>(<i>n</i>, <i>n</i> − <i>k</i>).</p></div><p><b>Preuve.</b> Chaque arrangement de <i>k</i> éléments se construit en choisissant d’abord une partie à <i>k</i> éléments (<i>C</i>(<i>n</i>, <i>k</i>) façons) puis en l’ordonnant (<i>k</i>! façons). Donc <i>A</i>(<i>n</i>, <i>k</i>) = <i>C</i>(<i>n</i>, <i>k</i>)·<i>k</i>!, soit <i>C</i>(<i>n</i>, <i>k</i>) = <i>n</i>!/(<i>k</i>!(<i>n</i> − <i>k</i>)!). La symétrie se lit sur cette formule : elle est inchangée en remplaçant <i>k</i> par <i>n</i> − <i>k</i>.</p><div class="thm"><p><b>Théorème 3 (Pascal).</b> Pour 1 ≤ <i>k</i> ≤ <i>n</i> − 1 : <i>C</i>(<i>n</i>, <i>k</i>) = <i>C</i>(<i>n</i> − 1, <i>k</i> − 1) + <i>C</i>(<i>n</i> − 1, <i>k</i>). Et la somme des <i>C</i>(<i>n</i>, <i>k</i>) pour <i>k</i> = 0…<i>n</i> vaut 2<sup><i>n</i></sup>.</p></div><p><b>Preuve.</b> Fixons un élément <i>s</i>. Les parties à <i>k</i> éléments qui contiennent <i>s</i> sont au nombre de <i>C</i>(<i>n</i> − 1, <i>k</i> − 1) (on choisit les <i>k</i> − 1 autres parmi <i>n</i> − 1) ; celles qui ne le contiennent pas sont au nombre de <i>C</i>(<i>n</i> − 1, <i>k</i>). Le nombre total de parties (de toute taille) est 2×2×…×2 = 2<sup><i>n</i></sup> : chaque élément est dans la partie ou non. C’est donc la somme des <i>C</i>(<i>n</i>, <i>k</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>5 coureurs participent à une course. Combien de podiums possibles (1<sup>er</sup>, 2<sup>e</sup>, 3<sup>e</sup>) ? Combien de façons de choisir un comité de 3 parmi eux ?</p><details><summary>Voir la solution</summary><p>Podiums : <i>A</i>(5, 3) = 5×4×3 = 60. Comités (sans ordre) : <i>C</i>(5, 3) = 60/3! = 10.</p></details></div><div class="ex"><p>Un code est formé de 4 chiffres. Combien de codes si les chiffres peuvent se répéter ? S’ils sont tous distincts ?</p><details><summary>Voir la solution</summary><p>Avec répétition : 10×10×10×10 = 10 000. Distincts : <i>A</i>(10, 4) = 10×9×8×7 = 5 040.</p></details></div><div class="ex"><p>Une classe compte 30 élèves. Combien de façons de choisir deux délégués (sans ordre) ? Un président et un vice-président (avec ordre) ?</p><details><summary>Voir la solution</summary><p>Deux délégués : <i>C</i>(30, 2) = 30×29/2 = 435. Président et vice-président : <i>A</i>(30, 2) = 30×29 = 870 (= 2 × 435).</p></details></div><div class="ex"><p>On forme un comité de 4 personnes parmi 6 femmes et 4 hommes (10 personnes). Combien de comités comptent au moins un homme ?</p><details><summary>Voir la solution</summary><p>Total : <i>C</i>(10, 4) = 210. Sans homme (4 femmes) : <i>C</i>(6, 4) = 15. Donc 210 − 15 = 195.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

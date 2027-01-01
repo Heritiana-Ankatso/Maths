@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiples et diviseurs : PGCD et PPCM · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/pgcd-ppcm.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/pgcd-ppcm.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Multiples et diviseurs : PGCD et PPCM</p>
+<h1>Multiples et diviseurs : PGCD et PPCM</h1><p><span class="tag">Niveau</span>Intermédiaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Un champ rectangulaire a pour longueur <i>m</i> et pour largeur <i>n</i>. On veut le découper en carrés identiques sans rien laisser. Modifiez <i>m</i> et <i>n</i> et regardez le plus grand côté possible des carrés.</p><p>Lisez les listes de diviseurs et de multiples sous la figure. Essayez <i>m</i> = 48 et <i>n</i> = 36, puis 35 et 12.</p><div class="lab" data-lab="mgb-pgcd"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quel lien y a-t-il entre le plus grand côté de carré et les diviseurs communs de <i>m</i> et <i>n</i> ?</li><li>Pour 35 et 12, quel est le côté des carrés ? Que signifie ce résultat ?</li><li>Regardez le produit PGCD × PPCM : à quoi est-il égal ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définitions.</b> <i>d</i> est un diviseur de <i>a</i> s’il existe un entier <i>k</i> tel que <i>a</i> = <i>d</i>×<i>k</i> ; on dit que <i>a</i> est un multiple de <i>d</i>. Le <b>PGCD</b> de <i>a</i> et <i>b</i> est leur plus grand diviseur commun ; le <b>PPCM</b> est leur plus petit multiple commun non nul.</p><div class="thm"><p><b>Théorème 1 (Euclide).</b> Si <i>a</i> = <i>b</i>×<i>q</i> + <i>r</i> (division euclidienne), alors PGCD(<i>a</i> ; <i>b</i>) = PGCD(<i>b</i> ; <i>r</i>).</p></div><p><b>Preuve.</b> Si <i>d</i> divise <i>a</i> et <i>b</i>, il divise <i>r</i> = <i>a</i> − <i>b</i>×<i>q</i>. Si <i>d</i> divise <i>b</i> et <i>r</i>, il divise <i>a</i> = <i>b</i>×<i>q</i> + <i>r</i>. Les couples (<i>a</i>, <i>b</i>) et (<i>b</i>, <i>r</i>) ont donc les mêmes diviseurs communs, donc le même plus grand.</p><p><b>Algorithme.</b> On divise sans cesse le diviseur par le reste jusqu’à obtenir un reste nul : le dernier reste non nul est le PGCD.</p><div class="thm"><p><b>Théorème 2.</b> PGCD(<i>a</i> ; <i>b</i>) × PPCM(<i>a</i> ; <i>b</i>) = <i>a</i> × <i>b</i>.</p></div><p><b>Preuve.</b> Posons <i>g</i> = PGCD(<i>a</i> ; <i>b</i>), <i>a</i> = <i>g</i><i>a</i>′ et <i>b</i> = <i>g</i><i>b</i>′, où <i>a</i>′ et <i>b</i>′ n’ont pas de diviseur commun autre que 1. Un multiple commun est <i>M</i> = <i>g</i><i>a</i>′<i>k</i> ; il doit être multiple de <i>b</i> = <i>g</i><i>b</i>′, donc <i>a</i>′<i>k</i> est multiple de <i>b</i>′. Comme <i>a</i>′ et <i>b</i>′ n’ont pas de diviseur commun, <i>k</i> est multiple de <i>b</i>′. Le plus petit est <i>k</i> = <i>b</i>′. Donc PPCM = <i>g</i><i>a</i>′<i>b</i>′ et PGCD × PPCM = <i>g</i> × <i>g</i><i>a</i>′<i>b</i>′ = (<i>g</i><i>a</i>′)(<i>g</i><i>b</i>′) = <i>a</i><i>b</i>.</p><p><b>Exemple.</b> 48 = 1×36 + 12 ; 36 = 3×12 + 0, donc PGCD(48 ; 36) = 12 et PPCM = 48×36/12 = 144. Le champ de 48 m sur 36 m se découpe en carrés de 12 m, soit 4 × 3 = 12 carrés. Le PGCD sert aussi à simplifier : 36/48 = 3/4.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Listez les diviseurs de 36 et de 48. Trouvez leur PGCD et leur PPCM.</p><details><summary>Voir la solution</summary><p>36 : 1, 2, 3, 4, 6, 9, 12, 18, 36. 48 : 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. Diviseurs communs : 1, 2, 3, 4, 6, 12, donc PGCD = 12. PPCM = 36×48/12 = 144.</p></details></div><div class="ex"><p>Avec l’algorithme d’Euclide, calculez PGCD(168 ; 120). Simplifiez 120/168.</p><details><summary>Voir la solution</summary><p>168 = 1×120 + 48 ; 120 = 2×48 + 24 ; 48 = 2×24 + 0. PGCD = 24. 120/168 = (24×5)/(24×7) = 5/7.</p></details></div><div class="ex"><p>Deux taxis-brousse quittent la gare à 6 h. L’un revient toutes les 40 minutes, l’autre toutes les 60 minutes. À quelle heure sont-ils de nouveau ensemble à la gare ?</p><details><summary>Voir la solution</summary><p>On cherche PPCM(40 ; 60) = 40×60/20 = 120 minutes (PGCD = 20). Soit 2 h après 6 h : à 8 h.</p></details></div><div class="ex"><p>Un champ rectangulaire de 252 m sur 198 m est découpé en carrés identiques, les plus grands possible. Quel est le côté des carrés et combien y en a-t-il ?</p><details><summary>Voir la solution</summary><p>On cherche PGCD(252 ; 198) : 252 = 1×198 + 54 ; 198 = 3×54 + 36 ; 54 = 1×36 + 18 ; 36 = 2×18. PGCD = 18. Côté 18 m ; 252/18 = 14 et 198/18 = 11, donc 14 × 11 = 154 carrés.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

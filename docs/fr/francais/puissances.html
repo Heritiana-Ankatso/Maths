@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puissances et notation scientifique · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/puissances.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Puissances et notation scientifique</p>
+<h1>Puissances et notation scientifique</h1><p><span class="tag">Niveau</span>Quatrième</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Chaque case contient le facteur <i>a</i>. Les <i>m</i> cases orange représentent <i>a</i><sup><i>m</i></sup>, les <i>n</i> cases bleues représentent <i>a</i><sup><i>n</i></sup>. Mises bout à bout, elles forment une rangée de <i>m</i> + <i>n</i> facteurs.</p><p>Réglez <i>a</i> = 2, <i>m</i> = 3, <i>n</i> = 2 puis modifiez les exposants. Lisez le produit, le quotient et la puissance d’une puissance. Mettez ensuite <i>n</i> = 0.</p><div class="lab" data-lab="frb-puissances"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment passe-t-on des exposants <i>m</i> et <i>n</i> à l’exposant du produit <i>a</i><sup><i>m</i></sup> × <i>a</i><sup><i>n</i></sup> ? et à celui du quotient ?</li><li>Que vaut <i>a</i><sup>0</sup> ? Quelle valeur « doit » avoir <i>a</i><sup>−1</sup> pour que les règles continuent à fonctionner ?</li><li>Et pour (<i>a</i><sup><i>m</i></sup>)<sup><i>n</i></sup> : combien de facteurs <i>a</i> y a-t-il au total ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Pour <i>a</i> réel et <i>n</i> entier ≥ 1 : <i>a</i><sup><i>n</i></sup> = <i>a</i> × <i>a</i> × … × <i>a</i> (<i>n</i> facteurs). Pour <i>a</i> ≠ 0 : <i>a</i><sup>0</sup> = 1 et <i>a</i><sup>−<i>n</i></sup> = 1/<i>a</i><sup><i>n</i></sup>.</p></div>
+<div class="thm"><p><b>Théorème.</b> Pour <i>a</i>, <i>b</i> non nuls et <i>m</i>, <i>n</i> entiers relatifs :</p><p><i>a</i><sup><i>m</i></sup> × <i>a</i><sup><i>n</i></sup> = <i>a</i><sup><i>m</i>+<i>n</i></sup> &nbsp;·&nbsp; <i>a</i><sup><i>m</i></sup> / <i>a</i><sup><i>n</i></sup> = <i>a</i><sup><i>m</i>−<i>n</i></sup> &nbsp;·&nbsp; (<i>a</i><sup><i>m</i></sup>)<sup><i>n</i></sup> = <i>a</i><sup><i>mn</i></sup> &nbsp;·&nbsp; (<i>ab</i>)<sup><i>n</i></sup> = <i>a</i><sup><i>n</i></sup><i>b</i><sup><i>n</i></sup></p></div>
+<p><b>Preuve</b> (pour <i>m</i>, <i>n</i> entiers ≥ 1, c’est ce que montre la figure). <i>a</i><sup><i>m</i></sup> × <i>a</i><sup><i>n</i></sup> est un produit de <i>m</i> facteurs <i>a</i> par <i>n</i> facteurs <i>a</i> : en tout <i>m</i> + <i>n</i> facteurs. Pour (<i>a</i><sup><i>m</i></sup>)<sup><i>n</i></sup>, on multiplie <i>n</i> groupes de <i>m</i> facteurs : <i>mn</i> facteurs. Pour (<i>ab</i>)<sup><i>n</i></sup>, on réordonne les <i>n</i> facteurs <i>a</i> et les <i>n</i> facteurs <i>b</i>. Pour le quotient avec <i>m</i> &gt; <i>n</i> : <i>a</i><sup><i>m</i></sup> = <i>a</i><sup><i>m</i>−<i>n</i></sup> × <i>a</i><sup><i>n</i></sup> ; on simplifie par <i>a</i><sup><i>n</i></sup>. <b>Pourquoi les définitions de <i>a</i><sup>0</sup> et <i>a</i><sup>−<i>n</i></sup> ?</b> On veut que la règle du produit reste vraie : <i>a</i><sup><i>n</i></sup> × <i>a</i><sup>0</sup> = <i>a</i><sup><i>n</i>+0</sup> = <i>a</i><sup><i>n</i></sup> impose <i>a</i><sup>0</sup> = 1 ; et <i>a</i><sup><i>n</i></sup> × <i>a</i><sup>−<i>n</i></sup> = <i>a</i><sup>0</sup> = 1 impose <i>a</i><sup>−<i>n</i></sup> = 1/<i>a</i><sup><i>n</i></sup>. On vérifie ensuite que les règles restent vraies avec ces définitions (par exemple <i>a</i><sup>2</sup>/<i>a</i><sup>5</sup> = <i>a</i><sup>2</sup> × <i>a</i><sup>−5</sup> = <i>a</i><sup>−3</sup>). ∎</p>
+<p><b>Notation scientifique.</b> Tout nombre décimal positif s’écrit <i>d</i> × 10<sup><i>p</i></sup> avec 1 ≤ <i>d</i> &lt; 10 et <i>p</i> entier relatif : 0,000 45 = 4,5 × 10<sup>−4</sup> ; 3 200 000 = 3,2 × 10<sup>6</sup>. Attention : −2<sup>4</sup> = −16 mais (−2)<sup>4</sup> = 16.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Calculez 2<sup>5</sup>, (−3)<sup>3</sup>, 5<sup>−2</sup>, (2/3)<sup>3</sup>, −2<sup>4</sup> et (−2)<sup>4</sup>.</p><details><summary>Voir la solution</summary><p>2<sup>5</sup> = <b>32</b>. (−3)<sup>3</sup> = −27 (<b>−27</b>). 5<sup>−2</sup> = 1/25 = <b>0,04</b>. (2/3)<sup>3</sup> = 8/27. −2<sup>4</sup> = −(2<sup>4</sup>) = <b>−16</b> mais (−2)<sup>4</sup> = <b>16</b>.</p></details></div><div class="ex"><p>Simplifiez (3<sup>4</sup> × 3<sup>−2</sup>)/3<sup>5</sup> et (2<i>a</i><sup>3</sup>)<sup>2</sup> × <i>a</i><sup>−4</sup> (<i>a</i> ≠ 0).</p><details><summary>Voir la solution</summary><p>(3<sup>4</sup> × 3<sup>−2</sup>)/3<sup>5</sup> = 3<sup>4−2−5</sup> = 3<sup>−3</sup> = <b>1/27</b>. (2<i>a</i><sup>3</sup>)<sup>2</sup> × <i>a</i><sup>−4</sup> = 2<sup>2</sup> × <i>a</i><sup>6</sup> × <i>a</i><sup>−4</sup> = <b>4<i>a</i><sup>2</sup></b>.</p></details></div><div class="ex"><p>Calculez 0,000 045 × 3 200 000 et donnez le résultat en notation scientifique.</p><details><summary>Voir la solution</summary><p>0,000 045 = 4,5 × 10<sup>−5</sup> et 3 200 000 = 3,2 × 10<sup>6</sup>. Produit : 4,5 × 3,2 × 10<sup>−5+6</sup> = 14,4 × 10<sup>1</sup> = 144 = <b>1,44 × 10<sup>2</sup></b>.</p></details></div><div class="ex"><p>Le Soleil est à environ 1,5 × 10<sup>8</sup> km de la Terre et la lumière parcourt 3 × 10<sup>5</sup> km en une seconde. Combien de temps met la lumière du Soleil pour nous atteindre ?</p><details><summary>Voir la solution</summary><p>Temps = distance ÷ vitesse = (1,5 × 10<sup>8</sup>)/(3 × 10<sup>5</sup>) = 0,5 × 10<sup>3</sup> = 500 s, soit <b>8 min 20 s</b>.</p></details></div><div class="ex"><p>Sans calculatrice, comparez 2<sup>30</sup> et 10<sup>9</sup>.</p><details><summary>Voir la solution</summary><p>2<sup>30</sup> = (2<sup>10</sup>)<sup>3</sup> = 1 024<sup>3</sup>. Comme 1 024 &gt; 1 000, 1 024<sup>3</sup> &gt; 1 000<sup>3</sup> = 10<sup>9</sup>. Donc <b>2<sup>30</sup> &gt; 10<sup>9</sup></b> (en fait 2<sup>30</sup> = 1 073 741 824).</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

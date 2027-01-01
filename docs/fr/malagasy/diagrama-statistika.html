@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagrammes statistiques : barres, cercle et fréquences · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/diagrama-statistika.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/diagrama-statistika.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Diagrammes statistiques : barres, cercle et fréquences</p>
+<h1>Diagrammes statistiques : barres, cercle et fréquences</h1><p><span class="tag">Niveau</span>Fondamentaux</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>On note le nombre de paysans selon leur culture : riz, manioc, maïs, haricots. Modifiez chaque effectif. Regardez le diagramme en barres, puis le diagramme circulaire, puis le tableau.</p><p>Repérez les pourcentages et les angles du diagramme circulaire.</p><div class="lab" data-lab="mgb-diagram"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quand un effectif double, que devient la hauteur de la barre ? Et l’angle du secteur ?</li><li>Quelle est la somme de toutes les fréquences ? Et celle des angles ?</li><li>Comment trouver l’angle d’une culture à partir de son effectif et de l’effectif total ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p>Pour une série d’effectif total <i>N</i> répartie en <i>k</i> catégories d’<b>effectifs</b> <i>n</i><sub>1</sub>, …, <i>n</i><sub><i>k</i></sub>, on a <i>N</i> = <i>n</i><sub>1</sub> + … + <i>n</i><sub><i>k</i></sub>. La <b>fréquence</b> de la catégorie <i>i</i> est <i>f</i><sub><i>i</i></sub> = <i>n</i><sub><i>i</i></sub>/<i>N</i> et <i>f</i><sub><i>i</i></sub> × 100 est son pourcentage.</p><div class="thm"><p><b>Théorème 1.</b> (1) <i>f</i><sub>1</sub> + … + <i>f</i><sub><i>k</i></sub> = 1 (100 %). (2) Dans un diagramme circulaire, l’angle de la catégorie <i>i</i> est α<sub><i>i</i></sub> = 360° × <i>f</i><sub><i>i</i></sub> et la somme des angles vaut 360°. (3) Dans un diagramme en barres dont l’axe part de 0, la hauteur des barres est proportionnelle aux effectifs.</p></div><p><b>Preuve.</b> (1) <i>f</i><sub>1</sub> + … + <i>f</i><sub><i>k</i></sub> = (<i>n</i><sub>1</sub> + … + <i>n</i><sub><i>k</i></sub>)/<i>N</i> = <i>N</i>/<i>N</i> = 1. (2) Le disque entier (360°) représente <i>N</i> ; l’angle est proportionnel à l’effectif, donc α<sub><i>i</i></sub> = 360° × <i>n</i><sub><i>i</i></sub>/<i>N</i>. La somme vaut 360° × 1 = 360°. (3) Hauteur = effectif × une même unité de longueur, d’où la proportionnalité.</p><p><b>Exemple.</b> 40 paysans : riz 20, manioc 10, maïs 6, haricots 4. <i>f</i> = 0,5 ; 0,25 ; 0,15 ; 0,1 et angles 180°, 90°, 54°, 36° (180 + 90 + 54 + 36 = 360).</p><p><b>Attention.</b> Si l’axe vertical d’un diagramme en barres ne part pas de 0, la comparaison visuelle est trompeuse.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Au marché, 30 vendeurs : légumes 12, fruits 9, poisson 6, viande 3. Calculez fréquences, pourcentages et angles du diagramme circulaire.</p><details><summary>Voir la solution</summary><p>N = 30. Légumes 12/30 = 0,4 = 40 % → 144°. Fruits 9/30 = 0,3 = 30 % → 108°. Poisson 6/30 = 0,2 = 20 % → 72°. Viande 3/30 = 0,1 = 10 % → 36°. Somme : 144 + 108 + 72 + 36 = 360°. ✓</p></details></div><div class="ex"><p>Un diagramme circulaire représente une récolte de riz de 600 kg : trois secteurs d’angles 120°, 90° et 150°. Quelle quantité correspond à chacun ?</p><details><summary>Voir la solution</summary><p>120° → 600 × 120/360 = 200 kg. 90° → 600 × 90/360 = 150 kg. 150° → 600 × 150/360 = 250 kg. Somme : 200 + 150 + 250 = 600 kg. ✓</p></details></div><div class="ex"><p>Enquête sur 50 élèves : 22 viennent à pied, 13 en bus, 9 à vélo et les autres autrement. Quel est le pourcentage de « autre » ? Quel est son angle dans un diagramme circulaire ?</p><details><summary>Voir la solution</summary><p>Autre : 50 − 22 − 13 − 9 = 6. Fréquence 6/50 = 0,12 = 12 %. Angle = 360° × 0,12 = 43,2°.</p></details></div><div class="ex"><p>Un diagramme en barres montre deux récoltes, 95 et 100, mais son axe vertical commence à 90. Combien de fois la deuxième barre est-elle plus haute que la première en apparence ? Quelle est la vraie comparaison ?</p><details><summary>Voir la solution</summary><p>Hauteurs : 100 − 90 = 10 et 95 − 90 = 5, donc elle semble deux fois plus haute. En réalité 100/95 ≈ 1,053 : seulement 5,3 % de plus. L’axe non gradué depuis 0 est trompeur.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

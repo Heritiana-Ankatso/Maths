@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign of an expression, sign tables, quadratic inequalities · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/signe-inequations.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Sign of an expression, sign tables, quadratic inequalities</p>
+<h1>Sign of an expression, sign tables, quadratic inequalities</h1><p><span class="tag">Level</span>Year 11 (Première)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The parabola <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> is drawn. On the x-axis, <b>green</b> zones are where the expression is positive, <b>orange</b> zones where it is negative; green dots are the roots.</p><p>Vary <i>a</i>, <i>b</i>, <i>c</i>. Look at the sign of the discriminant Δ = <i>b</i>² − 4<i>ac</i> in the result line.</p><div class="lab" data-lab="frc-signe"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How many zones of constant sign are there depending on the sign of Δ?</li><li>Outside the roots, what is the sign of the expression? How does it relate to the sign of <i>a</i>?</li><li>What happens when Δ &lt; 0? when Δ = 0?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem (sign of <i>ax</i> + <i>b</i>, <i>a</i> ≠ 0).</b> <i>ax</i> + <i>b</i> vanishes at −<i>b</i>/<i>a</i>, has the sign of <i>a</i> for <i>x</i> &gt; −<i>b</i>/<i>a</i> and the opposite sign for <i>x</i> &lt; −<i>b</i>/<i>a</i>.</p></div>
+<div class="thm"><p><b>Theorem (sign of a quadratic).</b> Let <i>f</i>(<i>x</i>) = <i>ax</i>² + <i>bx</i> + <i>c</i> (<i>a</i> ≠ 0) and Δ = <i>b</i>² − 4<i>ac</i>.</p><ul><li>If Δ &lt; 0: <i>f</i>(<i>x</i>) has the sign of <i>a</i> for every real <i>x</i>.</li><li>If Δ = 0: <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − <i>x</i><sub>0</sub>)² with <i>x</i><sub>0</sub> = −<i>b</i>/(2<i>a</i>): sign of <i>a</i> except at <i>x</i><sub>0</sub> where <i>f</i> vanishes.</li><li>If Δ &gt; 0: with roots <i>x</i><sub>1</sub> &lt; <i>x</i><sub>2</sub>, <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>): sign of <i>a</i> outside [<i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>], sign of −<i>a</i> between the roots.</li></ul></div>
+<p><b>Proof.</b> Canonical form: <i>f</i>(<i>x</i>) = <i>a</i>[(<i>x</i> + <i>b</i>/(2<i>a</i>))² − Δ/(4<i>a</i>²)]. If Δ &lt; 0 the bracket is a square plus a strictly positive number, so it is &gt; 0 and <i>f</i>(<i>x</i>) has the sign of <i>a</i>. If Δ = 0 the bracket is (<i>x</i> − <i>x</i><sub>0</sub>)² ≥ 0. If Δ &gt; 0 the bracket is a difference of squares: (<i>x</i> + <i>b</i>/(2<i>a</i>))² − (√Δ/(2<i>a</i>))² = (<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>) with <i>x</i><sub>1,2</sub> = (−<i>b</i> ∓ √Δ)/(2<i>a</i>) (rename them so that <i>x</i><sub>1</sub> &lt; <i>x</i><sub>2</sub> if <i>a</i> &lt; 0). The product (<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>) is strictly negative between the roots (factors of opposite signs) and positive outside. ∎</p>
+<p><b>Method.</b> For a product or quotient of factors, build a sign table: one row per factor, the values that cancel a factor as columns, and apply the rule of signs in the last row (for a quotient, the value that cancels the denominator is excluded: double bar).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Solve <i>x</i>² − 5<i>x</i> + 6 ≥ 0.</p><details><summary>Show the solution</summary><p>Δ = 25 − 24 = 1, roots (5 ± 1)/2 = 2 and 3. <i>a</i> = 1 &gt; 0: positive outside the roots. <b><i>S</i> = ]−∞, 2] ∪ [3, +∞[</b>. (Check: <i>x</i> = 0 gives 6 ≥ 0 ✓; <i>x</i> = 2.5 gives −0.25 &lt; 0.)</p></details></div><div class="ex"><p>Solve −2<i>x</i>² + <i>x</i> + 3 &gt; 0.</p><details><summary>Show the solution</summary><p>Δ = 1 + 24 = 25, roots (−1 ± 5)/(−4): −1 and 3/2. <i>a</i> = −2 &lt; 0: positive between the roots. <b><i>S</i> = ]−1, 3/2[</b>. (Check: <i>x</i> = 0 gives 3 &gt; 0 ✓.)</p></details></div><div class="ex"><p>Solve (a) <i>x</i>² + 2<i>x</i> + 5 ≤ 0; (b) <i>x</i>² − 6<i>x</i> + 9 ≤ 0; (c) <i>x</i>² − 6<i>x</i> + 9 &gt; 0.</p><details><summary>Show the solution</summary><p>(a) Δ = 4 − 20 = −16 &lt; 0 and <i>a</i> = 1 &gt; 0: <i>x</i>² + 2<i>x</i> + 5 &gt; 0 for all <i>x</i>; <b><i>S</i> = ∅</b>. (b) <i>x</i>² − 6<i>x</i> + 9 = (<i>x</i> − 3)² ≥ 0, equal to 0 only at 3: <b><i>S</i> = {3}</b>. (c) <b><i>S</i> = ℝ \ {3}</b>.</p></details></div><div class="ex"><p>Solve (<i>x</i>² − <i>x</i> − 2)(2<i>x</i> − 1) &lt; 0 with a sign table.</p><details><summary>Show the solution</summary><p><i>x</i>² − <i>x</i> − 2: Δ = 9, roots 2 and −1, positive outside [−1, 2]. 2<i>x</i> − 1: negative for <i>x</i> &lt; 1/2. Critical values in order: −1, 1/2, 2.</p><table><tr><th><i>x</i></th><th>]−∞, −1[</th><th>]−1, 1/2[</th><th>]1/2, 2[</th><th>]2, +∞[</th></tr><tr><td><i>x</i>² − <i>x</i> − 2</td><td>+</td><td>−</td><td>−</td><td>+</td></tr><tr><td>2<i>x</i> − 1</td><td>−</td><td>−</td><td>+</td><td>+</td></tr><tr><td>product</td><td>−</td><td>+</td><td>−</td><td>+</td></tr></table><p>The product is strictly negative on <b><i>S</i> = ]−∞, −1[ ∪ ]1/2, 2[</b>.</p></details></div><div class="ex"><p>For which values of the parameter <i>m</i> is <i>x</i>² + <i>mx</i> + 1 &gt; 0 for every real <i>x</i>?</p><details><summary>Show the solution</summary><p>The leading coefficient is 1 &gt; 0. By the theorem, <i>x</i>² + <i>mx</i> + 1 &gt; 0 for all <i>x</i> if Δ &lt; 0. If Δ = 0 the quadratic vanishes at one point; if Δ &gt; 0 it takes negative values: these cases are excluded. So the condition is Δ = <i>m</i>² − 4 &lt; 0 ⇔ |<i>m</i>| &lt; 2: <b><i>m</i> ∈ ]−2, 2[</b>. (Check: <i>m</i> = 2 gives (<i>x</i> + 1)², zero at −1.)</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signe d’une expression, tableaux de signes, inéquations du second degré · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/signe-inequations.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Signe d’une expression, tableaux de signes, inéquations du second degré</p>
+<h1>Signe d’une expression, tableaux de signes, inéquations du second degré</h1><p><span class="tag">Niveau</span>Première</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La parabole <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> est tracée. Sur l’axe des abscisses, les zones <b>vertes</b> sont celles où l’expression est positive, les zones <b>orange</b> celles où elle est négative ; les points verts sont les racines.</p><p>Faites varier <i>a</i>, <i>b</i>, <i>c</i>. Repérez le signe du discriminant Δ = <i>b</i>² − 4<i>ac</i> dans la ligne de résultat.</p><div class="lab" data-lab="frc-signe"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Combien y a-t-il de zones de signe constant selon le signe de Δ ?</li><li>À l’extérieur des racines, de quel signe est l’expression ? Quel lien avec le signe de <i>a</i> ?</li><li>Que se passe-t-il quand Δ &lt; 0 ? quand Δ = 0 ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème (signe de <i>ax</i> + <i>b</i>, <i>a</i> ≠ 0).</b> <i>ax</i> + <i>b</i> s’annule en −<i>b</i>/<i>a</i>, a le signe de <i>a</i> pour <i>x</i> &gt; −<i>b</i>/<i>a</i> et le signe contraire pour <i>x</i> &lt; −<i>b</i>/<i>a</i>.</p></div>
+<div class="thm"><p><b>Théorème (signe d’un trinôme).</b> Soit <i>f</i>(<i>x</i>) = <i>ax</i>² + <i>bx</i> + <i>c</i> (<i>a</i> ≠ 0) et Δ = <i>b</i>² − 4<i>ac</i>.</p><ul><li>Si Δ &lt; 0 : <i>f</i>(<i>x</i>) a le signe de <i>a</i> pour tout réel <i>x</i>.</li><li>Si Δ = 0 : <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − <i>x</i><sub>0</sub>)² avec <i>x</i><sub>0</sub> = −<i>b</i>/(2<i>a</i>) : signe de <i>a</i> sauf en <i>x</i><sub>0</sub> où <i>f</i> s’annule.</li><li>Si Δ &gt; 0 : de racines <i>x</i><sub>1</sub> &lt; <i>x</i><sub>2</sub>, <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>) : signe de <i>a</i> à l’extérieur de [<i>x</i><sub>1</sub> ; <i>x</i><sub>2</sub>], signe de −<i>a</i> entre les racines.</li></ul></div>
+<p><b>Preuve.</b> Forme canonique : <i>f</i>(<i>x</i>) = <i>a</i>[(<i>x</i> + <i>b</i>/(2<i>a</i>))² − Δ/(4<i>a</i>²)]. Si Δ &lt; 0, le crochet est une somme d’un carré et d’un nombre strictement positif : il est &gt; 0, donc <i>f</i>(<i>x</i>) a le signe de <i>a</i>. Si Δ = 0, le crochet vaut (<i>x</i> − <i>x</i><sub>0</sub>)² ≥ 0. Si Δ &gt; 0, le crochet est une différence de deux carrés : (<i>x</i> + <i>b</i>/(2<i>a</i>))² − (√Δ/(2<i>a</i>))² = (<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>) avec <i>x</i><sub>1,2</sub> = (−<i>b</i> ∓ √Δ)/(2<i>a</i>) (ordonnés si <i>a</i> &gt; 0 ; on les renomme sinon). Le produit (<i>x</i> − <i>x</i><sub>1</sub>)(<i>x</i> − <i>x</i><sub>2</sub>) est &lt; 0 strictement entre les racines (facteurs de signes contraires) et &gt; 0 à l’extérieur. ∎</p>
+<p><b>Méthode.</b> Pour un produit ou un quotient de facteurs, on dresse un tableau de signes : une ligne par facteur, les valeurs qui annulent un facteur en colonnes, et on applique la règle des signes sur la dernière ligne (pour un quotient, la valeur qui annule le dénominateur est interdite : double barre).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Résoudre <i>x</i>² − 5<i>x</i> + 6 ≥ 0.</p><details><summary>Voir la solution</summary><p>Δ = 25 − 24 = 1, racines (5 ± 1)/2 = 2 et 3. <i>a</i> = 1 &gt; 0 : positif à l’extérieur des racines. <b><i>S</i> = ]−∞ ; 2] ∪ [3 ; +∞[</b>. (Vérif. : <i>x</i> = 0 donne 6 ≥ 0 ✓ ; <i>x</i> = 2,5 donne −0,25 &lt; 0.)</p></details></div><div class="ex"><p>Résoudre −2<i>x</i>² + <i>x</i> + 3 &gt; 0.</p><details><summary>Voir la solution</summary><p>Δ = 1 + 24 = 25, racines (−1 ± 5)/(−4) : −1 et 3/2. <i>a</i> = −2 &lt; 0 : positif entre les racines. <b><i>S</i> = ]−1 ; 3/2[</b>. (Vérif. : <i>x</i> = 0 donne 3 &gt; 0 ✓.)</p></details></div><div class="ex"><p>Résoudre (a) <i>x</i>² + 2<i>x</i> + 5 ≤ 0 ; (b) <i>x</i>² − 6<i>x</i> + 9 ≤ 0 ; (c) <i>x</i>² − 6<i>x</i> + 9 &gt; 0.</p><details><summary>Voir la solution</summary><p>(a) Δ = 4 − 20 = −16 &lt; 0 et <i>a</i> = 1 &gt; 0 : <i>x</i>² + 2<i>x</i> + 5 &gt; 0 pour tout <i>x</i> ; <b><i>S</i> = ∅</b>. (b) <i>x</i>² − 6<i>x</i> + 9 = (<i>x</i> − 3)² ≥ 0, il vaut 0 seulement en 3 : <b><i>S</i> = {3}</b>. (c) <b><i>S</i> = ℝ \ {3}</b>.</p></details></div><div class="ex"><p>Résoudre (<i>x</i>² − <i>x</i> − 2)(2<i>x</i> − 1) &lt; 0 à l’aide d’un tableau de signes.</p><details><summary>Voir la solution</summary><p><i>x</i>² − <i>x</i> − 2 : Δ = 9, racines 2 et −1, positif à l’extérieur de [−1 ; 2]. 2<i>x</i> − 1 : négatif pour <i>x</i> &lt; 1/2. Ordre des valeurs critiques : −1, 1/2, 2.</p><table><tr><th><i>x</i></th><th>]−∞ ; −1[</th><th>]−1 ; 1/2[</th><th>]1/2 ; 2[</th><th>]2 ; +∞[</th></tr><tr><td><i>x</i>² − <i>x</i> − 2</td><td>+</td><td>−</td><td>−</td><td>+</td></tr><tr><td>2<i>x</i> − 1</td><td>−</td><td>−</td><td>+</td><td>+</td></tr><tr><td>produit</td><td>−</td><td>+</td><td>−</td><td>+</td></tr></table><p>Le produit est strictement négatif sur <b><i>S</i> = ]−∞ ; −1[ ∪ ]1/2 ; 2[</b>.</p></details></div><div class="ex"><p>Pour quelles valeurs du paramètre <i>m</i> l’inégalité <i>x</i>² + <i>mx</i> + 1 &gt; 0 est-elle vraie pour tout réel <i>x</i> ?</p><details><summary>Voir la solution</summary><p>Le coefficient dominant est 1 &gt; 0. Par le théorème, <i>x</i>² + <i>mx</i> + 1 &gt; 0 pour tout <i>x</i> si Δ &lt; 0. Si Δ = 0 le trinôme s’annule en un point ; si Δ &gt; 0 il prend des valeurs négatives : ces cas sont exclus. Donc la condition est Δ = <i>m</i>² − 4 &lt; 0 ⇔ |<i>m</i>| &lt; 2 : <b><i>m</i> ∈ ]−2 ; 2[</b>. (Vérif. : <i>m</i> = 2 donne (<i>x</i> + 1)², nul en −1.)</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

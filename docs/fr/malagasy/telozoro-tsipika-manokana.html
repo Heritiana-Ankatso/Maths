@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le triangle : inégalité triangulaire, médianes, hauteurs et médiatrices · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/telozoro-tsipika-manokana.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/telozoro-tsipika-manokana.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Le triangle : inégalité triangulaire, médianes, hauteurs et médiatrices</p>
+<h1>Le triangle : inégalité triangulaire, médianes, hauteurs et médiatrices</h1><p><span class="tag">Niveau</span>Intermédiaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Déplacez les sommets A, B, C (souris, doigt ou flèches). Regardez les trois longueurs et le message sur l’inégalité triangulaire. Cherchez une position où le triangle est aplati.</p><p>Choisissez ensuite les droites à tracer : médianes, hauteurs ou médiatrices. Les trois droites passent-elles par un même point ?</p><div class="lab" data-lab="mgb-triangle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment se compare le plus grand côté à la somme des deux autres ?</li><li>Les trois droites sont-elles toujours concourantes, quelle que soit la forme du triangle ?</li><li>Pour les médianes, quel est le rapport entre AG et AM ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Théorème 1 (inégalité triangulaire).</b> Pour trois points A, B, C : BC ≤ AB + AC, avec égalité seulement si A est sur le segment [BC].</p></div><p><b>Preuve.</b> Soit D sur la demi-droite [BA) au-delà de A, avec AD = AC. Le triangle ACD est isocèle, donc ∠ACD = ∠ADC. L’angle BCD est plus grand que ∠ACD, donc ∠BCD &gt; ∠BDC. Dans le triangle BCD, le plus grand angle est opposé au plus grand côté (admis) : BD &gt; BC. Or BD = BA + AD = BA + AC. Donc BC &lt; AB + AC si les points ne sont pas alignés. <b>Conséquence :</b> on peut construire un triangle de côtés <i>a</i>, <i>b</i>, <i>c</i> si le plus grand est inférieur à la somme des deux autres.</p><div class="thm"><p><b>Théorème 2 (médiatrices).</b> Les trois médiatrices du triangle ABC sont concourantes en un point O, et OA = OB = OC : O est le centre du cercle circonscrit.</p></div><p><b>Preuve.</b> Les médiatrices de [AB] et [AC] ne sont pas parallèles, car (AB) et (AC) ne le sont pas ; elles se coupent en O. Par le théorème 2 de la leçon « Symétrie axiale », OA = OB et OA = OC, donc OB = OC et O est aussi sur la médiatrice de [BC].</p><div class="thm"><p><b>Théorème 3 (médianes).</b> Les trois médianes sont concourantes en un point G (centre de gravité) et AG = (2/3) × AM, où M est le milieu de [BC].</p></div><p><b>Preuve.</b> Avec des coordonnées : M = (B + C)/2. Le point G = (A + B + C)/3 s’écrit A + (2/3)(M − A) = A/3 + (B + C)/3 : il est sur la médiane issue de A, aux 2/3 de sa longueur. L’expression (A + B + C)/3 est symétrique en A, B, C, donc G est aussi sur les deux autres médianes.</p><div class="thm"><p><b>Théorème 4 (hauteurs).</b> Les trois hauteurs sont concourantes en un point H (orthocentre).</p></div><p><b>Preuve.</b> Menons par chaque sommet la parallèle au côté opposé : on obtient un grand triangle A′B′C′ dont A, B, C sont les milieux des côtés. Les hauteurs de ABC sont alors les médiatrices de A′B′C′ (perpendiculaires aux côtés, passant par leurs milieux) : elles concourent par le théorème 2.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Peut-on construire un triangle de côtés 5, 7 et 13 ? 8, 9 et 12 ? 6, 6 et 12 ?</p><details><summary>Voir la solution</summary><p>5 + 7 = 12 &lt; 13 : non. 8 + 9 = 17 &gt; 12, 8 + 12 &gt; 9 et 9 + 12 &gt; 8 : oui. 6 + 6 = 12 n’est pas strictement supérieur à 12 : les points sont alignés, ce n’est pas un vrai triangle.</p></details></div><div class="ex"><p>Une route de 9 km relie A à B. Un point C est à 4 km de A. Entre quelles valeurs peut varier la distance CB ?</p><details><summary>Voir la solution</summary><p>5 ≤ CB ≤ 13 (|AB − AC| ≤ CB ≤ AB + AC, soit 9 − 4 ≤ CB ≤ 9 + 4).</p></details></div><div class="ex"><p>Triangle A(0 ; 0), B(6 ; 0), C(0 ; 8). Trouvez G et le centre du cercle circonscrit.</p><details><summary>Voir la solution</summary><p>G = ((0 + 6 + 0)/3 ; (0 + 0 + 8)/3) = (2 ; 8/3). Le triangle est rectangle en A : le centre O est le milieu de [BC], soit (3 ; 4), et le rayon est BC/2 = 5 (BC = √(36 + 64) = 10). Vérification : OA = √(9 + 16) = 5. ✓</p></details></div><div class="ex"><p>Dans le triangle isocèle ABC (AB = AC), montrez que la médiane issue de A est aussi une hauteur et la médiatrice de [BC].</p><details><summary>Voir la solution</summary><p>Soit M le milieu de [BC]. A est sur la médiatrice de [BC] (AB = AC, théorème 2 de la symétrie) et M aussi, donc (AM) est la médiatrice : elle est perpendiculaire à (BC), donc c’est aussi la hauteur.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

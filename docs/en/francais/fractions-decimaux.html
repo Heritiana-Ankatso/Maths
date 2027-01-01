@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fractions and decimal numbers · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/fractions-decimaux.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Fractions and decimal numbers</p>
+<h1>Fractions and decimal numbers</h1><p><span class="tag">Level</span>Year 7 (Sixième)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>The bar is cut into <i>d</i> equal parts (the denominator) and <i>n</i> of them (the numerator) are coloured. When <i>n</i> exceeds <i>d</i> a new bar appears: we have more than one whole.</p><p>Set <i>d</i> = 4 and vary <i>n</i> from 0 to 12 while reading the decimal value. Then try <i>d</i> = 8, 3, 6 and 12 with several values of <i>n</i>.</p><div class="lab" data-lab="frb-fraction"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Why do 2/4, 3/6 and 4/8 have the same decimal value? What happens to the “lowest terms” fraction and to the coloured parts?</li><li>For which denominators does the decimal stop (0.25, 0.375…)? For which does a block of digits repeat (0.333…, 0.1666…)?</li><li>Compare 3/4 and 5/8 without a calculator: which method do you use?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> For an integer <i>b</i> ≠ 0, the fraction <i>a</i>/<i>b</i> is the number <i>x</i> such that <i>b</i>·<i>x</i> = <i>a</i>. A decimal number is a number of the form <i>N</i>/10<sup><i>k</i></sup> (<i>N</i> an integer, <i>k</i> a non-negative integer): it has finitely many digits after the decimal point.</p></div>
+<div class="thm"><p><b>Property 1 (equal fractions).</b> For every integer <i>k</i> ≠ 0, (<i>k</i>·<i>a</i>)/(<i>k</i>·<i>b</i>) = <i>a</i>/<i>b</i>. To add or compare two fractions, write them with the same denominator: <i>a</i>/<i>d</i> + <i>c</i>/<i>d</i> = (<i>a</i> + <i>c</i>)/<i>d</i>.</p></div>
+<div class="thm"><p><b>Theorem (decimal fractions).</b> Let <i>p</i>/<i>q</i> be a fraction in lowest terms (<i>p</i> and <i>q</i> have no common divisor other than 1), <i>q</i> ≥ 1. It equals a decimal number if and only if <i>q</i> = 2<sup>α</sup>·5<sup>β</sup> (no prime factor other than 2 and 5).</p></div>
+<p><b>Proof of property 1.</b> <i>b</i>·<i>x</i> = <i>a</i> is equivalent, after multiplying by <i>k</i>, to (<i>kb</i>)·<i>x</i> = <i>ka</i>: the same value <i>x</i> works for both fractions. For the sum, <i>d</i>(<i>a</i>/<i>d</i> + <i>c</i>/<i>d</i>) = <i>a</i> + <i>c</i>, so the sum is (<i>a</i> + <i>c</i>)/<i>d</i>.</p>
+<p><b>Proof of the theorem.</b> (⇐) If <i>q</i> = 2<sup>α</sup>5<sup>β</sup>, let γ = max(α, β). Then <i>p</i>/<i>q</i> = <i>p</i>·2<sup>γ−α</sup>5<sup>γ−β</sup> / (2<sup>γ</sup>5<sup>γ</sup>) = <i>N</i>/10<sup>γ</sup> with <i>N</i> an integer: a decimal. (⇒) If <i>p</i>/<i>q</i> = <i>N</i>/10<sup><i>k</i></sup>, then <i>p</i>·10<sup><i>k</i></sup> = <i>N</i>·<i>q</i>, so <i>q</i> divides <i>p</i>·10<sup><i>k</i></sup>. Since <i>q</i> is coprime to <i>p</i>, it divides 10<sup><i>k</i></sup> = 2<sup><i>k</i></sup>5<sup><i>k</i></sup> (Gauss’s lemma): its only prime factors are 2 and 5. ∎</p>
+<p><b>Consequence.</b> 7/40 = 0.175 because 40 = 2³ × 5; but 1/3 = 0.333… and 5/12 = 0.41666… are not decimal (3 divides the denominator). Careful: 9/15 = 3/5 = 0.6 is decimal because you must <b>simplify first</b>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Simplify 84/126 using the greatest common divisor.</p><details><summary>Show the solution</summary><p>The greatest common divisor of 84 and 126 is 42 (84 = 2 × 42 and 126 = 3 × 42). So 84/126 = 2/3.</p></details></div><div class="ex"><p>Compute 3/4 + 5/6 and give a decimal approximation to the nearest hundredth.</p><details><summary>Show the solution</summary><p>Common denominator 12: 3/4 = 9/12 and 5/6 = 10/12. The sum is 19/12 ≈ <b>1.58</b> (19 ÷ 12 = 1.5833…).</p></details></div><div class="ex"><p>Without a calculator, say which of these fractions are decimal numbers and give their value: 7/40; 5/12; 9/15; 13/22.</p><details><summary>Show the solution</summary><p>7/40: 40 = 2³ × 5 → decimal, 7/40 = 175/1000 = <b>0.175</b>. 5/12: 12 = 2² × 3, lowest terms, factor 3 → not decimal. 9/15 = 3/5 (simplified) → decimal, <b>0.6</b>. 13/22: 22 = 2 × 11, lowest terms → not decimal.</p></details></div><div class="ex"><p>Put in increasing order: 5/8; 0.6; 7/12.</p><details><summary>Show the solution</summary><p>5/8 = 0.625; 0.6; 7/12 = 0.58333… So <b>7/12 &lt; 0.6 &lt; 5/8</b>. Check with common denominator 120: 7/12 = 70/120, 0.6 = 72/120, 5/8 = 75/120.</p></details></div><div class="ex"><p>A tank holds 2 400 L. 3/8 of it is used, then a quarter of what remains. How much is left? What fraction of the tank is that?</p><details><summary>Show the solution</summary><p>3/8 of 2 400: 2 400 ÷ 8 × 3 = 900 L. 1 500 L remain. A quarter of 1 500 is 375 L. What is left: 1 500 − 375 = <b>1 125 L</b>. As a fraction: 5/8 remain, then 3/4 of that, i.e. 5/8 × 3/4 = 15/32 of the tank; and 2 400 × 15/32 = 1 125. ✓</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

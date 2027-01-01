@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antiderivatives and the integral · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/primitives-integrale.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Antiderivatives and the integral</p>
+<h1>Antiderivatives and the integral</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose a function <i>f</i> and two bounds <i>a</i> and <i>b</i>. The blue rectangles (above the axis) and orange ones (below) are built on the left of each sub-interval. Their signed sum approximates the signed area under the curve.</p><p>Increase the number of rectangles <i>n</i>: compare the sum with the exact value <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>) displayed, where <i>F</i> is an antiderivative of <i>f</i>.</p><div class="lab" data-lab="frc-integrale"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>As <i>n</i> grows, which number does the sum of the rectangles approach?</li><li>What is the contribution of a zone where <i>f</i> is negative?</li><li>What is the link between this number and a function <i>F</i> whose derivative is <i>f</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> An <b>antiderivative</b> of <i>f</i> on an interval <i>I</i> is a differentiable function <i>F</i> on <i>I</i> with <i>F′</i> = <i>f</i>. Two antiderivatives of <i>f</i> on <i>I</i> differ by a constant. Usual ones: <i>x<sup>n</sup></i> → <i>x</i><sup><i>n</i>+1</sup>/(<i>n</i> + 1) (<i>n</i> ≠ −1); 1/<i>x</i> → ln <i>x</i> (on ]0, +∞[); e<sup><i>x</i></sup> → e<sup><i>x</i></sup>; cos → sin; sin → −cos; <i>u′</i>/<i>u</i> → ln|<i>u</i>| (if <i>u</i> does not vanish).</p></div>
+<div class="thm"><p><b>Definition and fundamental theorem.</b> For <i>f</i> continuous on [<i>a</i>, <i>b</i>], the <b>integral</b> ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i>(<i>x</i>) d<i>x</i> is the limit of the rectangle sums as their number tends to +∞ (signed area between the curve and the axis). For any antiderivative <i>F</i> of <i>f</i>:</p><p class="mathline">∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i>(<i>x</i>) d<i>x</i> = <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>) = [<i>F</i>(<i>x</i>)]<sub><i>a</i></sub><sup><i>b</i></sup>.</p></div>
+<div class="thm"><p><b>Properties.</b> Linearity: ∫(<i>αf</i> + <i>βg</i>) = <i>α</i>∫<i>f</i> + <i>β</i>∫<i>g</i>. Chasles: ∫<sub><i>a</i></sub><sup><i>b</i></sup> + ∫<sub><i>b</i></sub><sup><i>c</i></sup> = ∫<sub><i>a</i></sub><sup><i>c</i></sup>. Positivity: if <i>f</i> ≥ 0 and <i>a</i> ≤ <i>b</i>, ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i> ≥ 0; if <i>f</i> ≤ <i>g</i>, ∫<i>f</i> ≤ ∫<i>g</i>. Mean value of <i>f</i> on [<i>a</i>, <i>b</i>]: (1/(<i>b</i> − <i>a</i>)) ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i>.</p></div>
+<p><b>Proof (idea).</b> Let <i>A</i>(<i>x</i>) = ∫<sub><i>a</i></sub><sup><i>x</i></sup> <i>f</i>. For small <i>h</i> &gt; 0, <i>A</i>(<i>x</i> + <i>h</i>) − <i>A</i>(<i>x</i>) is the area of the strip of width <i>h</i> under the curve between <i>x</i> and <i>x</i> + <i>h</i>. It is squeezed between <i>h</i>·min and <i>h</i>·max of <i>f</i> on [<i>x</i>, <i>x</i> + <i>h</i>], so the rate (<i>A</i>(<i>x</i> + <i>h</i>) − <i>A</i>(<i>x</i>))/<i>h</i> lies between these two extreme values, which both tend to <i>f</i>(<i>x</i>) by continuity: <i>A′</i> = <i>f</i>, so <i>A</i> is an antiderivative of <i>f</i> vanishing at <i>a</i>. If <i>F</i> is another antiderivative, <i>F</i> = <i>A</i> + <i>C</i> and <i>F</i>(<i>b</i>) − <i>F</i>(<i>a</i>) = <i>A</i>(<i>b</i>) − <i>A</i>(<i>a</i>) = <i>A</i>(<i>b</i>) = ∫<sub><i>a</i></sub><sup><i>b</i></sup> <i>f</i>. ∎</p>
+<p><b>Example.</b> ∫<sub>0</sub><sup>2</sup> <i>x</i>² d<i>x</i> = [<i>x</i>³/3]<sub>0</sub><sup>2</sup> = 8/3 ≈ 2.667. With <i>n</i> = 4 left rectangles we get 0.5 × (0 + 0.25 + 1 + 2.25) = 1.75; with 50, the sum gets close to 2.667.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Find an antiderivative of <i>f</i>(<i>x</i>) = 3<i>x</i>² − 4<i>x</i> + 1, then the one that vanishes at 1.</p><details><summary>Show the solution</summary><p><i>F</i>(<i>x</i>) = <i>x</i>³ − 2<i>x</i>² + <i>x</i> + <i>C</i> (differentiate: 3<i>x</i>² − 4<i>x</i> + 1 ✓). <i>F</i>(1) = 1 − 2 + 1 + <i>C</i> = <i>C</i> = 0: <b><i>F</i>(<i>x</i>) = <i>x</i>³ − 2<i>x</i>² + <i>x</i></b>.</p></details></div><div class="ex"><p>Compute ∫<sub>0</sub><sup>2</sup> (3<i>x</i>² + 1) d<i>x</i> and ∫<sub>1</sub><sup>e</sup> 1/<i>x</i> d<i>x</i>.</p><details><summary>Show the solution</summary><p>[<i>x</i>³ + <i>x</i>]<sub>0</sub><sup>2</sup> = (8 + 2) − 0 = <b>10</b>. [ln <i>x</i>]<sub>1</sub><sup>e</sup> = ln e − ln 1 = 1 − 0 = <b>1</b>.</p></details></div><div class="ex"><p>Compute the area of the region between the graphs of <i>x</i> ↦ <i>x</i> and <i>x</i> ↦ <i>x</i>² for 0 ≤ <i>x</i> ≤ 1.</p><details><summary>Show the solution</summary><p>On [0, 1], <i>x</i> − <i>x</i>² = <i>x</i>(1 − <i>x</i>) ≥ 0: the line is above the parabola. Area = ∫<sub>0</sub><sup>1</sup> (<i>x</i> − <i>x</i>²) d<i>x</i> = [<i>x</i>²/2 − <i>x</i>³/3]<sub>0</sub><sup>1</sup> = 1/2 − 1/3 = <b>1/6</b>.</p></details></div><div class="ex"><p>Compute ∫<sub>0</sub><sup>π</sup> sin <i>x</i> d<i>x</i> and ∫<sub>0</sub><sup>2π</sup> sin <i>x</i> d<i>x</i>. What is the geometric area between the sine curve and the axis on [0, 2π]?</p><details><summary>Show the solution</summary><p>[−cos <i>x</i>]<sub>0</sub><sup>π</sup> = −cos π + cos 0 = 1 + 1 = <b>2</b>. [−cos <i>x</i>]<sub>0</sub><sup>2π</sup> = −1 + 1 = <b>0</b> (the area above cancels the area below). The geometric area is 2 + 2 = <b>4</b>: integrate |sin| by splitting at π (Chasles).</p></details></div><div class="ex"><p>Check that <i>F</i>(<i>x</i>) = ln(<i>x</i>² + 1) is an antiderivative of <i>f</i>(<i>x</i>) = 2<i>x</i>/(<i>x</i>² + 1) on ℝ. Deduce ∫<sub>0</sub><sup>1</sup> <i>f</i> and the mean value of <i>f</i> on [0, 1].</p><details><summary>Show the solution</summary><p><i>F′</i>(<i>x</i>) = (2<i>x</i>)/(<i>x</i>² + 1) (derivative of ln <i>u</i> is <i>u′</i>/<i>u</i>, with <i>u</i> = <i>x</i>² + 1 &gt; 0) ✓. ∫<sub>0</sub><sup>1</sup> <i>f</i> = ln 2 − ln 1 = <b>ln 2 ≈ 0.693</b>. The mean value on [0, 1] is ln 2/(1 − 0) = <b>ln 2</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
