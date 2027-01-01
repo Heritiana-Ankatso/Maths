@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Derivative at a point and tangent · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/nombre-derive.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Derivative at a point and tangent</p>
+<h1>Derivative at a point and tangent</h1><p><span class="tag">Level</span>Year 12 (Première)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose a function and a point <i>x</i>₀ (orange point). The orange line passes through this point and through the green point with <i>x</i>-coordinate <i>x</i>₀ + <i>h</i>: it is a secant. The dashed green line is the tangent. Reduce <i>h</i> gradually, first positive then negative.</p><div class="lab" data-lab="tangent"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When <i>h</i> becomes very small (positive or negative), what does the slope of the secant approach?</li><li>For <i>f</i>(<i>x</i>) = <i>x</i>², compare the slope of the tangent with <i>x</i>₀. What formula do you suggest?</li><li>And for <i>x</i>³/4?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> <i>f</i> is differentiable at <i>a</i> if the rate of change (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i> has a finite limit <i>f′</i>(<i>a</i>) as <i>h</i> tends to 0 (<i>h</i> ≠ 0). The tangent at <i>a</i> has equation <i>y</i> = <i>f</i>(<i>a</i>) + <i>f′</i>(<i>a</i>)(<i>x</i> − <i>a</i>).</p></div>
+<p><b>Example.</b> For <i>f</i>(<i>x</i>) = <i>x</i>²: ((<i>a</i> + <i>h</i>)² − <i>a</i>²)/<i>h</i> = (2<i>ah</i> + <i>h</i>²)/<i>h</i> = 2<i>a</i> + <i>h</i>, which tends to 2<i>a</i>. So <i>f′</i>(<i>a</i>) = 2<i>a</i>, as your experiment suggested.</p>
+<p><b>Another example.</b> For <i>f</i>(<i>x</i>) = <i>x</i>³: ((<i>a</i> + <i>h</i>)³ − <i>a</i>³)/<i>h</i> = (3<i>a</i>²<i>h</i> + 3<i>ah</i>² + <i>h</i>³)/<i>h</i> = 3<i>a</i>² + 3<i>ah</i> + <i>h</i>², which tends to 3<i>a</i>². For <i>x</i>³/4 we therefore get 3<i>a</i>²/4.</p>
+<p><b>Geometric meaning.</b> The rate of change is the slope of the secant through the points with <i>x</i>-coordinates <i>a</i> and <i>a</i> + <i>h</i>; in the limit, this secant becomes the tangent, the line that “hugs” the curve at <i>a</i>. The slope of the tangent measures how fast <i>f</i> changes at <i>a</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>For <i>f</i>(<i>x</i>) = <i>x</i>², find <i>f′</i>(3) and the equation of the tangent at 3.</p><details><summary>Show the solution</summary><p><i>f′</i>(3) = 2 × 3 = 6, <i>f</i>(3) = 9. Tangent: <i>y</i> = 9 + 6(<i>x</i> − 3) = <b>6<i>x</i> − 9</b>.</p></details></div><div class="ex"><p>Using the rate of change, find <i>f′</i>(2) for <i>f</i>(<i>x</i>) = <i>x</i>³.</p><details><summary>Show the solution</summary><p>The rate equals 3×2² + 3×2<i>h</i> + <i>h</i>² = 12 + 6<i>h</i> + <i>h</i>², which tends to <b>12</b> as <i>h</i> → 0.</p></details></div><div class="ex"><p>Find the equation of the tangent to the curve of <i>x</i>² at the point with <i>x</i>-coordinate −1.</p><details><summary>Show the solution</summary><p><i>f′</i>(−1) = −2 and <i>f</i>(−1) = 1. Tangent: <i>y</i> = 1 − 2(<i>x</i> + 1) = <b>−2<i>x</i> − 1</b>.</p></details></div><div class="ex"><p>For <i>f</i>(<i>x</i>) = 1/<i>x</i>, find <i>f′</i>(2) and then the tangent at 2.</p><details><summary>Show the solution</summary><p>(1/(2 + <i>h</i>) − 1/2)/<i>h</i> = (2 − (2 + <i>h</i>))/(2(2 + <i>h</i>)<i>h</i>) = −1/(2(2 + <i>h</i>)), which tends to <b>−1/4</b>. Since <i>f</i>(2) = 1/2: <i>y</i> = 1/2 − (1/4)(<i>x</i> − 2) = <b>−<i>x</i>/4 + 1</b>.</p></details></div><div class="ex"><p>At which point does the tangent to the curve of <i>x</i>² have slope 4?</p><details><summary>Show the solution</summary><p>2<i>a</i> = 4 so <i>a</i> = 2: the point is <b>(2 ; 4)</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The dot product · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/produit-scalaire.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › The dot product</p>
+<h1>The dot product</h1><p><span class="tag">Level</span>Year 12 (Première)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Two vectors <i>u</i> (orange) and <i>v</i> (green) start at the origin, in an orthonormal frame. Move their tips onto grid points. The dashed blue segment is the projection of <i>v</i> onto the direction of <i>u</i>. Read the two calculations of the dot product under the figure.</p><div class="lab" data-lab="fr-scalaire"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Do the two calculations (with coordinates, and with norms and angle) always give the same number?</li><li>What is the dot product when <i>u</i> and <i>v</i> are perpendicular? When the angle is obtuse?</li><li>How can the sign be read from the projection of <i>v</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> For two non-zero vectors <i>u</i> and <i>v</i> making an angle θ, <i>u</i>·<i>v</i> = ‖<i>u</i>‖ × ‖<i>v</i>‖ × cos θ. If one of the vectors is zero, <i>u</i>·<i>v</i> = 0.</p></div>
+<div class="thm"><p><b>Theorem.</b> In an orthonormal frame, if <i>u</i>(<i>x</i> ; <i>y</i>) and <i>v</i>(<i>x′</i> ; <i>y′</i>), then <i>u</i>·<i>v</i> = <i>xx′</i> + <i>yy′</i>. Consequences: <i>u</i>·<i>v</i> = 0 ⇔ <i>u</i> and <i>v</i> are orthogonal (or one is zero); <i>u</i>·<i>u</i> = ‖<i>u</i>‖²; the product is symmetric, and (<i>u</i> + <i>w</i>)·<i>v</i> = <i>u</i>·<i>v</i> + <i>w</i>·<i>v</i> (these last two properties can be read directly from the coordinate formula).</p></div>
+<p><b>Proof.</b> Let <i>O</i> be the origin, <i>A</i>(<i>x</i> ; <i>y</i>) and <i>B</i>(<i>x′</i> ; <i>y′</i>) the tips of <i>u</i> and <i>v</i>. <i>Step 1 (law of cosines).</i> Take the axis (<i>OA</i>) as reference and let <i>H</i> be the orthogonal projection of <i>B</i> onto this axis: <i>OH</i> = ‖<i>v</i>‖ cos θ and <i>HB</i> = ‖<i>v</i>‖ sin θ (signed values, which also cover obtuse angles). Triangle <i>AHB</i> is right-angled at <i>H</i>: <i>AB</i>² = (‖<i>u</i>‖ − ‖<i>v</i>‖ cos θ)² + ‖<i>v</i>‖² sin² θ = ‖<i>u</i>‖² − 2‖<i>u</i>‖‖<i>v</i>‖ cos θ + ‖<i>v</i>‖² (since cos² + sin² = 1).</p>
+<p><i>Step 2 (coordinates).</i> <i>AB</i>² = (<i>x′</i> − <i>x</i>)² + (<i>y′</i> − <i>y</i>)² = (<i>x</i>² + <i>y</i>²) + (<i>x′</i>² + <i>y′</i>²) − 2(<i>xx′</i> + <i>yy′</i>) = ‖<i>u</i>‖² + ‖<i>v</i>‖² − 2(<i>xx′</i> + <i>yy′</i>).</p>
+<p>Comparing the two expressions for <i>AB</i>²: −2‖<i>u</i>‖‖<i>v</i>‖ cos θ = −2(<i>xx′</i> + <i>yy′</i>), so ‖<i>u</i>‖‖<i>v</i>‖ cos θ = <i>xx′</i> + <i>yy′</i>. The “orthogonal” case comes from cos θ = 0 ⇔ θ = 90°. ∎</p>
+<p><b>Geometric reading.</b> If <i>H</i> is the projection of <i>B</i> onto (<i>OA</i>), then <i>u</i>·<i>v</i> = <i>OA</i> × <i>OH</i> (signed value): positive if θ is acute, negative if θ is obtuse.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Compute <i>u</i>·<i>v</i> for <i>u</i>(3 ; −2) and <i>v</i>(4 ; 5).</p><details><summary>Show the solution</summary><p>3×4 + (−2)×5 = 12 − 10 = <b>2</b>.</p></details></div><div class="ex"><p>Find <i>k</i> so that <i>u</i>(2 ; 1) and <i>v</i>(−1 ; <i>k</i>) are orthogonal.</p><details><summary>Show the solution</summary><p><i>u</i>·<i>v</i> = −2 + <i>k</i> = 0 ⇔ <i>k</i> = <b>2</b>.</p></details></div><div class="ex"><p>Find the angle between <i>u</i>(1 ; 1) and <i>v</i>(2 ; 0).</p><details><summary>Show the solution</summary><p><i>u</i>·<i>v</i> = 2; ‖<i>u</i>‖ = √2; ‖<i>v</i>‖ = 2. cos θ = 2/(2√2) = √2/2, so θ = <b>45°</b>.</p></details></div><div class="ex"><p><i>A</i>(1 ; 1), <i>B</i>(4 ; 2), <i>C</i>(2 ; 5). Find the angle at <i>A</i> of triangle <i>ABC</i> (to the nearest tenth of a degree).</p><details><summary>Show the solution</summary><p>Vectors <i>AB</i>(3 ; 1) and <i>AC</i>(1 ; 4). Dot product: 3 + 4 = 7. Norms: √10 and √17. cos <i>A</i> = 7/√170 ≈ 0.5369, so <i>A</i> ≈ <b>57.5°</b>.</p></details></div><div class="ex"><p>Show that the diagonals of a rhombus are perpendicular.</p><details><summary>Show the solution</summary><p>Take a rhombus built on vectors <i>u</i> and <i>v</i> from the same vertex, with ‖<i>u</i>‖ = ‖<i>v</i>‖. Its diagonals are carried by <i>u</i> + <i>v</i> and <i>u</i> − <i>v</i>. Now (<i>u</i> + <i>v</i>)·(<i>u</i> − <i>v</i>) = <i>u</i>·<i>u</i> − <i>v</i>·<i>v</i> = ‖<i>u</i>‖² − ‖<i>v</i>‖² = 0. So the diagonals are orthogonal. ∎</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

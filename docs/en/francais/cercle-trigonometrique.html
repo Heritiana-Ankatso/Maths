@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The unit circle: cosine and sine · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/cercle-trigonometrique.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › The unit circle: cosine and sine</p>
+<h1>The unit circle: cosine and sine</h1><p><span class="tag">Level</span>Year 12 (Première)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Point <i>M</i> travels around the circle of radius 1. Rotate it with the slider or by dragging it. The orange segment is the <i>x</i>-coordinate of <i>M</i>, the green segment its <i>y</i>-coordinate. Read the angle in degrees and in radians, as well as <i>cos</i> and <i>sin</i>.</p><div class="lab" data-lab="fr-cercle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What are cos and sin for 0°, 90°, 180°, 270°? And for 30°?</li><li>What is cos² + sin² always equal to? Why?</li><li>Compare the values for 30° and 150°, then for 30° and 210°, then for 30° and 330°: what symmetries do you observe?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Radian.</b> An angle of 1 radian cuts off an arc of length 1 on the circle of radius 1. The full turn (360°) measures 2π rad, so 180° = π rad and <i>x</i> degrees = <i>x</i>π/180 rad.</p></div>
+<div class="thm"><p><b>Definition.</b> If <i>M</i> is the point of the unit circle (centre <i>O</i>, radius 1) located by the angle θ measured from the <i>x</i>-axis, cos θ is the <i>x</i>-coordinate of <i>M</i> and sin θ its <i>y</i>-coordinate. For acute θ we recover the right-triangle definitions (hypotenuse <i>OM</i> = 1).</p></div>
+<div class="thm"><p><b>Theorem.</b> For every θ: (1) cos² θ + sin² θ = 1, −1 ≤ cos θ ≤ 1, −1 ≤ sin θ ≤ 1. (2) cos(−θ) = cos θ and sin(−θ) = −sin θ. (3) cos(π − θ) = −cos θ and sin(π − θ) = sin θ. (4) cos(π + θ) = −cos θ and sin(π + θ) = −sin θ. (5) cos(θ + 2π) = cos θ and sin(θ + 2π) = sin θ.</p></div>
+<p><b>Proof.</b> (1) <i>M</i>(cos θ ; sin θ) is at distance 1 from <i>O</i>: by Pythagoras (or the distance formula), cos² θ + sin² θ = 1; each square is ≤ 1, which gives the bounds. (2) The point with angle −θ is the reflection of <i>M</i> in the <i>x</i>-axis: same <i>x</i>-coordinate, opposite <i>y</i>-coordinate. (3) The point with angle π − θ is the reflection of <i>M</i> in the <i>y</i>-axis: opposite <i>x</i>-coordinate, same <i>y</i>-coordinate. (4) The point with angle π + θ is the reflection of <i>M</i> in <i>O</i>: both coordinates change sign. (5) A full turn brings us back to the same point. ∎</p>
+<p><b>Values to know</b> (from the right triangle):</p><table><tr><th>θ</th><th>0</th><th>π/6</th><th>π/4</th><th>π/3</th><th>π/2</th></tr><tr><th>cos θ</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td></tr><tr><th>sin θ</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td></tr></table></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Convert 150° to radians and 2π/3 rad to degrees.</p><details><summary>Show the solution</summary><p>150 × π/180 = 5π/6 rad. (2π/3) × 180/π = <b>120°</b>. So 150° = <b>5π/6</b>.</p></details></div><div class="ex"><p>Find cos(5π/6) and sin(5π/6).</p><details><summary>Show the solution</summary><p>5π/6 = π − π/6. By (3): cos(5π/6) = −cos(π/6) = <b>−√3/2</b> and sin(5π/6) = sin(π/6) = <b>1/2</b>.</p></details></div><div class="ex"><p>We know cos <i>x</i> = −3/5 with <i>x</i> ∈ [π/2 ; π]. Find sin <i>x</i>.</p><details><summary>Show the solution</summary><p>sin² <i>x</i> = 1 − 9/25 = 16/25. On [π/2 ; π], <i>M</i> is above the <i>x</i>-axis, so sin <i>x</i> ≥ 0: sin <i>x</i> = <b>4/5</b>.</p></details></div><div class="ex"><p>Solve cos <i>x</i> = 1/2 in [0 ; 2π].</p><details><summary>Show the solution</summary><p>cos(π/3) = 1/2. The reflection in the <i>x</i>-axis gives cos(−π/3) = 1/2, that is 2π − π/3 = 5π/3. Solutions: <b>π/3 and 5π/3</b>.</p></details></div><div class="ex"><p>Simplify cos(π − <i>x</i>) + cos(π + <i>x</i>).</p><details><summary>Show the solution</summary><p>cos(π − <i>x</i>) = −cos <i>x</i> and cos(π + <i>x</i>) = −cos <i>x</i>. Sum: <b>−2 cos <i>x</i></b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

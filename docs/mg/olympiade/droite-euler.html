@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ny tsipika Euler · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/droite-euler.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/olympiade/droite-euler.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Olympiada</a> › Ny tsipika Euler</p>
+<h1>Ny tsipika Euler</h1><p><span class="tag">Haavo</span>Geometrika · vecteurs</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Afindrao ny tampon’ny telozoro A, B, C. Teboka telo no namboarina : G (centre de gravité, fihaonan’ny médianes), O (foibe ny boribory manodidina, aseho amin’ny tsipika tapaka) ary H (orthocentre, fihaonan’ny haavo). Ovay amin’ny fomba rehetra ny telozoro : ataovy mitovy lafiny roa, mahitsizoro, saika fisaka. Jereo ny fitoviana HG / GO.</p><div class="lab" data-lab="adv-euler"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Hita ho eo amin’ny tsipika iray foana ve ny teboka O, G, H ?</li><li>Hoatrinona ny HG / GO ? Miova ve rehefa ovaina ny telozoro ?</li><li>Aiza izy ireo ao amin’ny telozoro mahitsizoro ? ao amin’ny telozoro mitovy lafiny telo ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><div class="thm"><p><b>Teorema an’i Euler.</b> Ao amin’ny telozoro tsy fisaka, eo amin’ny tsipika iray ny O, G, H ary <span style="white-space:nowrap">⃗OH = 3 ⃗OG</span>, izany hoe HG = 2 GO (eo anelanelan’ny O sy H ny G).</p></div>
+<p><b>Porofo.</b> Raisina ho niandohana (origine) ny O ary atao hoe <b>a</b>, <b>b</b>, <b>c</b> ny vecteurs ⃗OA, ⃗OB, ⃗OC, misy |<b>a</b>| = |<b>b</b>| = |<b>c</b>| = <i>R</i>. Atao hoe <b>h</b> = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(1) Ny teboka M izay <b>h</b> ny vecteur ⃗OM dia eo amin’ny haavo avy amin’ny A.</i> <b>h</b> − <b>a</b> = <b>b</b> + <b>c</b> ary (<b>b</b> + <b>c</b>)·(<b>b</b> − <b>c</b>) = |<b>b</b>|² − |<b>c</b>|² = 0. Ka ⃗AM dia zero na perpendiculaire amin’ny ⃗CB : eo amin’ny tsipika mandalo ny A sy perpendiculaire amin’ny (BC) ny M. Mitovy ny fomba ho an’ny haavo hafa, ka eo amin’ny haavo telo daholo ny M. Tsy parallèle ny haavo roa, ka iray ihany ny teboka fihaonany : M = H, ka ⃗OH = <b>a</b> + <b>b</b> + <b>c</b>.</p>
+<p><i>(2)</i> Ny centre de gravité dia mahafeno ⃗OG = (<b>a</b> + <b>b</b> + <b>c</b>)/3 = ⃗OH/3. Ka ⃗OH = 3⃗OG : eo amin’ny tsipika iray ny O, G, H, ary ny G dia ampahatelon’ny [OH] manomboka amin’ny O, ka HG = 2GO. ∎</p>
+<p><b>Vokatra.</b> ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀ misy M₀ ny afovoan’ny [BC] : <i>AH = 2 OM₀</i> ary (AH) ∥ (OM₀). Ao amin’ny telozoro mitovy lafiny telo, G = O = H. Ao amin’ny telozoro mahitsizoro ao amin’ny A, <b>b</b> = −<b>c</b> ka H = A.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Ny boribory manodidina ny ABC dia manana foibe O = (0,0) sy ray 5, misy A = (5,0), B = (0,5), C = (−3,−4). Kajio ny H sy G ary hamarino ny haavo.</p><details><summary>Jereo ny vahaolana</summary><p>H = A + B + C = (2, 1) ; G = (2/3, 1/3). Fanamarinana : ⃗AH = (−3, 1), ⃗BC = (−3, −9), produit scalaire 9 − 9 = 0 ✓ ; ⃗BH = (2, −4), ⃗AC = (−8, −4), produit −16 + 16 = 0 ✓. Ary ⃗OH = 3⃗OG ✓.</p></details></div><div class="ex"><p>Ao amin’ny telozoro mahitsizoro misy A = (0,0), B = (3,0), C = (0,4), tadiavo ny O, G, H ary hamarino fa HG = 2GO.</p><details><summary>Jereo ny vahaolana</summary><p>O no afovoan’ny hypoténuse : O = (3/2, 2) ; G = (1, 4/3) ; H = A = (0,0) (tampon’ny zoro mahitsy). HG² = 1 + 16/9 = 25/9 ka HG = 5/3. GO² = (1/2)² + (2/3)² = 1/4 + 4/9 = 25/36 ka GO = 5/6. Dia HG = 2GO ✓.</p></details></div><div class="ex"><p>Asehoy fa ao amin’ny telozoro mitovy lafiny roa (AB = AC) ny tsipika Euler dia ny axe de symétrie.</p><details><summary>Jereo ny vahaolana</summary><p>Ny symétrie ao amin’ny médiatrice an’ny [BC] (izay ahitana ny A) dia manolo ny B sy C ary tsy manova ny telozoro : tsy mampiova ny toeran’ny G, O ary H, ka eo amin’ny axe azy ireo. Raha O ≠ H, ny tsipika (OH), dia ny tsipika Euler, no io axe io. (Raha O = H, mitovy lafiny telo ny telozoro ary tsy voafaritra ny tsipika.)</p></details></div><div class="ex"><p>Asehoy fa AH = 2·OM₀, misy M₀ ny afovoan’ny [BC], ary raha ∠A = 60° dia AH = R (ray ny boribory manodidina).</p><details><summary>Jereo ny vahaolana</summary><p>Araka ny porofo, ⃗AH = <b>b</b> + <b>c</b> = 2⃗OM₀, ka AH = 2·OM₀. Ao amin’ny telozoro mitovy lafiny roa OBC (OB = OC = R), ∠BOC = 2∠A = 120° (zoro afovoany) ary OM₀ dia médiane sy bissectrice miaraka : ∠BOM₀ = 60°, ka OM₀ = R cos 60° = R/2. Ka AH = 2 · R/2 = R. ∎</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

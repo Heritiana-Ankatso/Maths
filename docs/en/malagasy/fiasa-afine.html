@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The affine function f(x) = ax + b · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/fiasa-afine.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/fiasa-afine.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › The affine function f(x) = ax + b</p>
+<h1>The affine function f(x) = ax + b</h1><p><span class="tag">Level</span>Intermediate</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Change <i>a</i> and <i>b</i>. Watch the line and the points: the orange one is where the line meets the <i>y</i>-axis, the green one where it meets the <i>x</i>-axis.</p><div class="lab" data-lab="mg-affine"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What does <i>b</i> do to the line? And <i>a</i>?</li><li>When <i>x</i> increases by 1, by how much does <i>y</i> change?</li><li>What happens when <i>a</i> = 0?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> <i>f</i> is affine if <i>f</i>(<i>x</i>) = <i>a</i><i>x</i> + <i>b</i>, where <i>a</i> and <i>b</i> are real numbers.</p><p><b>Theorem.</b> For all <i>x</i><sub>1</sub> ≠ <i>x</i><sub>2</sub>: (<i>f</i>(<i>x</i><sub>2</sub>) − <i>f</i>(<i>x</i><sub>1</sub>))/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) = <i>a</i>. The rate of change is constant and the graph is a straight line.</p></div><p><b>Proof.</b> <i>f</i>(<i>x</i><sub>2</sub>) − <i>f</i>(<i>x</i><sub>1</sub>) = (<i>a</i><i>x</i><sub>2</sub> + <i>b</i>) − (<i>a</i><i>x</i><sub>1</sub> + <i>b</i>) = <i>a</i>(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>); divide by <i>x</i><sub>2</sub> − <i>x</i><sub>1</sub> ≠ 0. For three points of the graph, the slopes of the segments joining them are all equal to <i>a</i>: they are collinear.</p><p><b>Consequences.</b> <i>f</i>(0) = <i>b</i> and, if <i>a</i> ≠ 0, <i>f</i>(<i>x</i>) = 0 for <i>x</i> = −<i>b</i>/<i>a</i>. If the line passes through (<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) and (<i>x</i><sub>2</sub> ; <i>y</i><sub>2</sub>), then <i>a</i> = (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)/(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) and <i>b</i> = <i>y</i><sub>1</sub> − <i>a</i><i>x</i><sub>1</sub>.</p><p><b>Example.</b> A taxi charges a 2 000 Ar starting fee plus 800 Ar per km: <i>f</i>(<i>x</i>) = 800<i>x</i> + 2 000. For 7 km: 800 × 7 + 2 000 = 7 600 Ar.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><i>f</i>(<i>x</i>) = 3<i>x</i> − 2. Calculate <i>f</i>(4). Find <i>x</i> such that <i>f</i>(<i>x</i>) = 7, then such that <i>f</i>(<i>x</i>) = 0.</p><details><summary>Show the solution</summary><p><i>f</i>(4) = 12 − 2 = 10. 3<i>x</i> − 2 = 7 ⇒ <i>x</i> = 3. 3<i>x</i> − 2 = 0 ⇒ <i>x</i> = 2/3.</p></details></div><div class="ex"><p>The graph of an affine function <i>f</i> passes through (1 ; 5) and (3 ; 11). Find <i>f</i>(<i>x</i>).</p><details><summary>Show the solution</summary><p><i>a</i> = (11 − 5)/(3 − 1) = 3, <i>b</i> = 5 − 3 × 1 = 2. So <i>f</i>(<i>x</i>) = 3<i>x</i> + 2. Check: <i>f</i>(3) = 11. ✓</p></details></div><div class="ex"><p>Plan A: 1 500 Ar + 300 Ar per minute. Plan B: 500 Ar per minute, no fixed fee. After how many minutes are the prices equal? Which plan is cheaper before that?</p><details><summary>Show the solution</summary><p>1 500 + 300<i>x</i> = 500<i>x</i> ⇒ 1 500 = 200<i>x</i> ⇒ <i>x</i> = 7.5 minutes. The common price is 500 × 7.5 = 3 750 Ar. Before 7.5 minutes, B is cheaper.</p></details></div><div class="ex"><p>A 200-litre barrel is full of water and loses 5 litres per minute. Write the function giving the water left after <i>x</i> minutes. When is the barrel empty?</p><details><summary>Show the solution</summary><p><i>f</i>(<i>x</i>) = 200 − 5<i>x</i> (<i>a</i> = −5: the function is decreasing). Empty when 200 − 5<i>x</i> = 0, i.e. <i>x</i> = 40 minutes.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ny fitsipiky ny tiroir (principe des tiroirs) · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/pigeonhole.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/olympiade/pigeonhole.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Olympiada</a> › Ny fitsipiky ny tiroir (principe des tiroirs)</p>
+<h1>Ny fitsipiky ny tiroir (principe des tiroirs)</h1><p><span class="tag">Haavo</span>Fanisana</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Mizara ho tiroir <i>k</i> × <i>k</i> ny efamira lehibe. Amin’ny <i>k</i> = 2, tsindrio mba hametraka teboka : 1, 2, 3, 4… Firy farafahakeliny ny teboka ilaina mba hahazoana antoka fa misy tiroir misy roa ? Ny bokotra « Apetaho ny <i>k</i>² + 1 teboka » dia mametraka teboka kisendrasendra : jereo ny tiroir feno indrindra sy ny elanelana kely indrindra eo amin’ny teboka roa. Avereno amin’ny <i>k</i> = 3, 4.</p><div class="lab" data-lab="adv-pigeon"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Raha teboka <i>p</i> sy tiroir <i>k</i>² no misy, inona no azo lazaina momba ny tiroir feno indrindra ?</li><li>Hatraiza farafahabetsaka ny elanelan’ny teboka roa ao anaty tiroir iray ? Ahoana no hahazoana antoka ny elanelana kely indrindra ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><div class="thm"><p><b>Fitsipiky ny tiroir.</b> Raha asiana zavatra <i>m</i> ao anaty tiroir <i>n</i>, dia misy tiroir iray manana zavatra ⌈<i>m</i>/<i>n</i>⌉ farafahakeliny. Manokana, raha <i>m</i> &gt; <i>n</i>, dia misy tiroir misy roa farafahakeliny.</p></div>
+<p><b>Porofo.</b> Raha ny tiroir tsirairay dia manana zavatra latsaky ny ⌈<i>m</i>/<i>n</i>⌉ tanteraka, izany hoe ⌈<i>m</i>/<i>n</i>⌉ − 1 &lt; <i>m</i>/<i>n</i> raha be indrindra, dia latsaky ny <i>n</i> · <i>m</i>/<i>n</i> = <i>m</i> ny fitambarana : tsy mety. ∎</p>
+<div class="thm"><p><b>Fampiharana 1.</b> Amin’ny teboka 5 ao anaty efamira misy lafiny 1, misy roa izay tsy mihoatra ny √2/2 ny elanelany.</p></div>
+<p><b>Porofo.</b> Tapaho ho efamira 4 misy lafiny ½ ny efamira lehibe (ireo no tiroir). Ny teboka roa amin’ireo 5 dia eo amin’ny efamira kely iray (mihidy), izay √(½² + ½²) = √2/2 ny savaivony. ∎ (Amin’ny teboka <i>k</i>² + 1 : elanelana ≤ √2/<i>k</i>, izay aseho ao amin’ny sary.)</p>
+<div class="thm"><p><b>Fampiharana 2.</b> Amin’ny isa manontolo <i>n</i> <i>a</i><sub>1</sub>, …, <i>a</i><sub><i>n</i></sub>, misy teny mifanarakaraka <i>a</i><sub><i>i</i>+1</sub> + … + <i>a</i><sub><i>j</i></sub> izay azo zaraina amin’ny <i>n</i> ny fitambarany.</p></div>
+<p><b>Porofo.</b> Atao hoe <i>S</i><sub>0</sub> = 0 ary <i>S</i><sub><i>k</i></sub> = <i>a</i><sub>1</sub> + … + <i>a</i><sub><i>k</i></sub>. Ny isa <i>n</i> + 1 <i>S</i><sub>0</sub>, …, <i>S</i><sub><i>n</i></sub> dia manana sisa <i>n</i> ihany azo atao modulo <i>n</i> : ny roa amin’izy ireo, <i>S</i><sub><i>i</i></sub> sy <i>S</i><sub><i>j</i></sub> misy <i>i</i> &lt; <i>j</i>, dia manana sisa iray ihany. Dia azo zaraina amin’ny <i>n</i> ny <i>S</i><sub><i>j</i></sub> − <i>S</i><sub><i>i</i></sub> = <i>a</i><sub><i>i</i>+1</sub> + … + <i>a</i><sub><i>j</i></sub>. ∎</p>
+<p><b>Fomba.</b> Ny sarotra rehetra dia ny <i>fisafidianana ny tiroir</i> : efamira kely eto, sisa eo.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Misafidy isa 6 samy hafa ao amin’ny {1, 2, …, 10}. Asehoy fa misy roa izay 11 ny fitambarany.</p><details><summary>Jereo ny vahaolana</summary><p>Tiroir : {1,10}, {2,9}, {3,8}, {4,7}, {5,6}. Tiroir 5 no misy ary isa voafidy 6 : misy isa roa ao amin’ny tiroir iray, ary satria samy hafa izy ireo dia ny singa roa amin’ilay tiroir, izay 11 ny fitambarany. ∎</p></details></div><div class="ex"><p>Asehoy fa amin’ny isa manontolo 7 na inona na inona, misy roa izay azo zaraina amin’ny 10 ny fitambarany na ny a − b.</p><details><summary>Jereo ny vahaolana</summary><p>Tiroir : ny sisa modulo 10 ampifandrafesina ho {0}, {1,9}, {2,8}, {3,7}, {4,6}, {5} : tiroir 6 ho an’ny isa 7. Misy isa roa izay eo amin’ny tiroir iray ny sisany. Raha mitovy ny sisa, dia azo zaraina amin’ny 10 ny a − b ; raha <i>r</i> sy 10 − <i>r</i> izy ireo dia azo zaraina amin’ny 10 ny fitambarany. ∎</p></details></div><div class="ex"><p>Asehoy fa amin’ny teboka 5 eo amin’ny plan izay manana coordonnées isa manontolo, misy roa izay isa manontolo ihany koa ny coordonnées an’ny afovoany.</p><details><summary>Jereo ny vahaolana</summary><p>Tiroir : ny parité an’ny (<i>x</i>, <i>y</i>), izany hoe kilasy 4 : (pair,pair), (pair,impair), (impair,pair), (impair,impair). Amin’ny teboka 5, roa no mitovy kilasy : mitovy parité ny abscisse sy ny ordonnée, ka pair ny <i>x</i> + <i>x′</i> sy <i>y</i> + <i>y′</i> ary isa manontolo ny afovoany ((<i>x</i> + <i>x′</i>)/2, (<i>y</i> + <i>y′</i>)/2). ∎</p></details></div><div class="ex"><p>Misafidy isa manontolo <i>n</i> + 1 samy hafa ao amin’ny {1, 2, …, 2<i>n</i>}. Asehoy fa misy iray mizara iray hafa.</p><details><summary>Jereo ny vahaolana</summary><p>Ny isa rehetra dia misoratra tokana ho 2<sup><i>k</i></sup>·<i>m</i> misy <i>m</i> impair. Ny sanda azo atao ho an’ny <i>m</i> dia ny isa impair <i>n</i> : 1, 3, …, 2<i>n</i> − 1 ; ireo no tiroir. Ny roa amin’ireo isa <i>n</i> + 1 dia manana <i>m</i> iray ihany : 2<sup><i>k</i></sup>·<i>m</i> sy 2<sup><i>l</i></sup>·<i>m</i> misy <i>k</i> &lt; <i>l</i> (satria samy hafa). Ny voalohany dia mizara ny faharoa. ∎</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

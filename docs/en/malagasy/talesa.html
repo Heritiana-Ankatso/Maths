@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thales’ theorem · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/talesa.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/talesa.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Thales’ theorem</p>
+<h1>Thales’ theorem</h1><p><span class="tag">Level</span>Intermediate</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>In triangle ABC, M is on [AB] and N on [AC]. Move them with the sliders.</p><p>The line (MN) is parallel to (BC) when the positions of M and N are equal. Read the three ratios under the figure.</p><div class="lab" data-lab="mg-thales"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When (MN) is parallel to (BC), what is equal?</li><li>When it is not, are the three ratios still equal?</li><li>If AM/AB = AN/AC, are (MN) and (BC) always parallel?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem.</b> In triangle ABC, M is on [AB] and N on [AC]. If (MN) ∥ (BC), then AM/AB = AN/AC = MN/BC.</p></div><p><b>Proof.</b> Triangles MNB and MNC have the same base [MN] and the same height (because (MN) ∥ (BC)): their areas are equal. So area(ABN) = area(AMN) + area(MNB) = area(AMN) + area(MNC) = area(ACM).</p><p>Triangles AMN and ABN have the same height from N, so area(AMN)/area(ABN) = AM/AB. Likewise area(AMN)/area(ACM) = AN/AC. Since area(ABN) = area(ACM), we get AM/AB = AN/AC.</p><p>For the third ratio, draw through N the parallel to (AB); it meets [BC] at P. MNPB is a parallelogram, so MN = BP. The previous result, applied to triangle CAB and the parallel (NP) to (AB), gives CP/CB = CN/CA. Then BP/BC = 1 − CP/CB = 1 − CN/CA = AN/AC. So MN/BC = AN/AC.</p><div class="thm"><p><b>Converse.</b> If AM/AB = AN/AC (M on [AB], N on [AC]), then (MN) ∥ (BC).</p></div><p><b>Proof.</b> Let N′ be the point of [AC] such that (MN′) ∥ (BC). By the theorem, AN′/AC = AM/AB = AN/AC, so AN′ = AN and N′ = N: (MN) ∥ (BC).</p><p><b>Remark.</b> This is the method for showing that two lines are parallel. If the ratios differ, they are not parallel.</p><p><b>Example.</b> A 1.5 m stick casts a 2 m shadow; at the same moment, a tree casts a 12 m shadow. The stick and the tree are vertical, hence parallel: 1.5/<i>H</i> = 2/12, so <i>H</i> = 1.5 × 12/2 = 9 m.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>AM = 3, AB = 8, AC = 12 and (MN) ∥ (BC). Find AN. If BC = 10, find MN.</p><details><summary>Show the solution</summary><p>AN = 12 × 3/8 = 4.5. MN = 10 × 3/8 = 3.75.</p></details></div><div class="ex"><p>AM = 2, AB = 6, AN = 3, AC = 9. Are (MN) and (BC) parallel?</p><details><summary>Show the solution</summary><p>2/6 = 1/3 and 3/9 = 1/3: equal, so they are parallel by the converse.</p></details></div><div class="ex"><p>AM = 2, AB = 5, AN = 3, AC = 6. Are (MN) and (BC) parallel?</p><details><summary>Show the solution</summary><p>2/5 = 0.4 ≠ 0.5 = 3/6: they are not parallel.</p></details></div><div class="ex"><p>A vertical 2 m stick has a 3 m shadow. At the same moment, a building’s shadow is 27 m. How tall is the building?</p><details><summary>Show the solution</summary><p>2/<i>H</i> = 3/27 ⇒ <i>H</i> = 2 × 27/3 = 18 m.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

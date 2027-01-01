@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thales’ theorem · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/thales.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Thales’ theorem</p>
+<h1>Thales’ theorem</h1><p><span class="tag">Level</span>Year 9 (Quatrième)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Triangle <i>ABC</i> is fixed. Point <i>M</i> moves on [<i>AB</i>] and point <i>N</i> on [<i>AC</i>] so that (<i>MN</i>) stays parallel to (<i>BC</i>). Move <i>M</i>, then also change the position of <i>A</i> to deform the triangle. Read the lengths and the three ratios under the figure.</p><div class="lab" data-lab="fr-thales"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What do you notice about the three ratios AM/AB, AN/AC and MN/BC?</li><li>Does this depend on the shape of the triangle? on the position of <i>M</i>?</li><li>If you know AM, AB and BC, how can you compute MN?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Thales’ theorem.</b> Let <i>ABC</i> be a triangle, <i>M</i> a point of [<i>AB</i>] and <i>N</i> a point of [<i>AC</i>]. If (<i>MN</i>) is parallel to (<i>BC</i>), then <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i> = <i>MN</i>/<i>BC</i>.</p></div>
+<div class="thm"><p><b>Converse.</b> If <i>M</i> ∈ [<i>AB</i>], <i>N</i> ∈ [<i>AC</i>] and <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>, then (<i>MN</i>) // (<i>BC</i>).</p></div>
+<p><b>Proof (by areas).</b> Write 𝒜(·) for the area of a triangle. Triangles <i>MBN</i> and <i>MCN</i> have the same base [<i>MN</i>] and the same height (the distance between the parallels (<i>MN</i>) and (<i>BC</i>)), so 𝒜(<i>MBN</i>) = 𝒜(<i>MCN</i>). Now 𝒜(<i>ABN</i>) = 𝒜(<i>AMN</i>) + 𝒜(<i>MBN</i>) and 𝒜(<i>ACM</i>) = 𝒜(<i>AMN</i>) + 𝒜(<i>MCN</i>): these two areas are equal.</p>
+<p>Triangles <i>AMN</i> and <i>ABN</i> share the vertex <i>N</i> and their bases [<i>AM</i>] and [<i>AB</i>] lie on the same line: they have the same height, so 𝒜(<i>AMN</i>)/𝒜(<i>ABN</i>) = <i>AM</i>/<i>AB</i>. Similarly 𝒜(<i>AMN</i>)/𝒜(<i>ACM</i>) = <i>AN</i>/<i>AC</i>. Since 𝒜(<i>ABN</i>) = 𝒜(<i>ACM</i>), we get <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>.</p>
+<p>For the third ratio, draw through <i>N</i> the parallel to (<i>AB</i>); it meets [<i>BC</i>] at <i>P</i>. Quadrilateral <i>MNPB</i> has its opposite sides parallel: it is a parallelogram, so <i>MN</i> = <i>BP</i>. The previous result, applied to triangle <i>CAB</i> and the parallel (<i>NP</i>) to (<i>AB</i>), gives <i>CN</i>/<i>CA</i> = <i>CP</i>/<i>CB</i>. Then <i>BP</i>/<i>BC</i> = 1 − <i>CP</i>/<i>CB</i> = 1 − <i>CN</i>/<i>CA</i> = <i>AN</i>/<i>AC</i>, and therefore <i>MN</i>/<i>BC</i> = <i>AN</i>/<i>AC</i>. ∎</p>
+<p><b>Proof of the converse.</b> Let <i>N′</i> be the point of [<i>AC</i>] such that (<i>MN′</i>) // (<i>BC</i>). By Thales, <i>AN′</i>/<i>AC</i> = <i>AM</i>/<i>AB</i> = <i>AN</i>/<i>AC</i>, so <i>AN′</i> = <i>AN</i>; since <i>N</i> and <i>N′</i> are both on [<i>AC</i>] at the same distance from <i>A</i>, they coincide. ∎</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>(<i>MN</i>) // (<i>BC</i>), <i>AM</i> = 3, <i>AB</i> = 5, <i>BC</i> = 7.5 and <i>AC</i> = 10. Find <i>MN</i> and <i>AN</i>.</p><details><summary>Show the solution</summary><p>Thales: 3/5 = <i>AN</i>/10 = <i>MN</i>/7.5. So <i>MN</i> = 7.5 × 3/5 = <b>4.5</b> and <i>AN</i> = 10 × 3/5 = <b>6</b>.</p></details></div><div class="ex"><p><i>M</i> ∈ [<i>AB</i>], <i>N</i> ∈ [<i>AC</i>], <i>AM</i> = 4, <i>AB</i> = 6, <i>AN</i> = 5, <i>AC</i> = 7.5. Are the lines (<i>MN</i>) and (<i>BC</i>) parallel? What if <i>AN</i> = 6?</p><details><summary>Show the solution</summary><p>4/6 = 2/3 and 5/7.5 = 2/3: the ratios are equal and the points are on the sides, so by the converse (<i>MN</i>) // (<i>BC</i>). With <i>AN</i> = 6: 6/7.5 = 0.8 ≠ 2/3, so <b>(<i>MN</i>) is not parallel to (<i>BC</i>)</b> (if it were, Thales would force equality).</p></details></div><div class="ex"><p>A 1.5 m stick planted vertically casts a 2 m shadow at the same moment as a tree casts a 14 m shadow. How tall is the tree?</p><details><summary>Show the solution</summary><p>The sun’s rays are parallel: we have two nested right triangles in Thales’ configuration. So 1.5/<i>h</i> = 2/14, hence <i>h</i> = 1.5 × 14/2 = <b>10.5 m</b>.</p></details></div><div class="ex"><p>Lines (<i>AD</i>) and (<i>BC</i>) meet at <i>O</i>, with (<i>AB</i>) // (<i>CD</i>). We are given <i>OA</i> = 4, <i>OD</i> = 10, <i>OB</i> = 3 and <i>AB</i> = 5. Find <i>OC</i> and <i>CD</i>.</p><details><summary>Show the solution</summary><p>Thales (“butterfly” configuration): <i>OA</i>/<i>OD</i> = <i>OB</i>/<i>OC</i> = <i>AB</i>/<i>DC</i>, that is 4/10 = 3/<i>OC</i> = 5/<i>DC</i>. So <i>OC</i> = 3 × 10/4 = <b>7.5</b> and <i>CD</i> = 5 × 10/4 = <b>12.5</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

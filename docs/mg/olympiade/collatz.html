@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collatz : tombana mbola tsy voavaha · Isa</title>
+<meta name="description" content="Tranokala maimaim-poana hianarana sy hanabe matematika, voalohany indrindra ho an’i Madagasikara : mijery sy mikitika aloha, avy eo manao tombana, ary farany manaporofo.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Mankanesa amin’ny votoaty</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Matematika maimaim-poana</small></a>
+<nav class="main" aria-label="Fandraisana"><a href="../index.html">Fandraisana</a><a href="../index.html#tracks">Lalana fianarana</a><a href="../method.html">Ny fomba</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/olympiade/collatz.html" lang="fr" hreflang="fr">Français</a><span aria-current="true" lang="mg">Malagasy</span><a href="../../en/olympiade/collatz.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Fandraisana</a> › <a href="index.html">Olympiada</a> › Collatz : tombana mbola tsy voavaha</p>
+<h1>Collatz : tombana mbola tsy voavaha</h1><p><span class="tag">Haavo</span>Aritmetika · tombana</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Jereo</h2><p>Lalàna : raha pair ny <i>n</i>, zaraina roa izy ; raha impair, kajiana ny 3<i>n</i> + 1. Averina. Amin’ny curseur, misafidiana <i>n</i> = 6, 7, 9, 27, 97… Jereo ny isan’ny dingana sy ny sanda ambony indrindra tratra. Ny teboka volomboasary dia ny dingana « impair » (×3 + 1). Tadiavo ny <i>n</i> tena akaiky izay tsy mitovy mihitsy ny lalana arahiny.</p><div class="lab" data-lab="adv-collatz"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Manaova tombana</h2><ul><li>Mifarana amin’ny 1 ve ny lalana (trajectoire) rehetra andramanao ? Avy eo 4, 2, 1, 4, 2, 1…</li><li>Tsy miova tsiroaroa ve ny isan’ny dingana arakaraka ny <i>n</i> ? Mety hihoatra lavitra ny <i>n</i> ve ny sanda ambony indrindra tratra ?</li><li>Ho an’ny <i>n</i> iza no fohy dia fohy ny lalana ? (Andramo 16, 32, 5, 21, 85.)</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Ataovy ara-dalàna</h2><p>Atao hoe <i>f</i>(<i>n</i>) = <i>n</i>/2 raha pair ny <i>n</i>, 3<i>n</i> + 1 raha impair.</p>
+<div class="thm"><p><b>Tombana an’i Collatz (mbola tsy voavaha).</b> Ho an’ny isa manontolo <i>n</i> ≥ 1 rehetra, ao amin’ny filaharana <i>n</i>, <i>f</i>(<i>n</i>), <i>f</i>(<i>f</i>(<i>n</i>)), … ny 1.</p></div>
+<p>Tsy misy mahalaza ny fomba hanaporofoana na hanamelohana azy : ny fanamarinana amin’ny ordinatera dia tsy nahita ohatra mifanohitra, fa ny fanamarinana dia tsy porofo. Ny azontsika aporofoina dia zavatra voafaritra tsara ; ireto roa ireto :</p>
+<div class="thm"><p><b>Propozisiona 1 (miverina any aloha).</b> Raha <i>m</i> ≥ 2, ny antécédent an’ny <i>m</i> amin’ny <i>f</i> dia 2<i>m</i>, ary (<i>m</i> − 1)/3 koa raha <i>m</i> ≡ 4 (mod 6) ihany.</p></div>
+<p><b>Porofo.</b> Pair ny 2<i>m</i> ary <i>f</i>(2<i>m</i>) = <i>m</i>. Ny antécédent impair <i>n</i> dia mahafeno 3<i>n</i> + 1 = <i>m</i>, ka <i>n</i> = (<i>m</i> − 1)/3 : tsy maintsy isa manontolo impair izy, izany hoe <i>m</i> − 1 = 3<i>n</i> misy <i>n</i> impair, izany hoe <i>m</i> − 1 ≡ 3 (mod 6), izany hoe <i>m</i> ≡ 4 (mod 6). ∎</p>
+<div class="thm"><p><b>Propozisiona 2.</b> Ho an’ny <i>k</i> ≥ 1 rehetra, <i>n</i><sub><i>k</i></sub> = (4<sup><i>k</i></sup> − 1)/3 = 1 + 4 + … + 4<sup><i>k</i>−1</sup> dia isa manontolo impair, ary mahatratra ny 1 ny lalany (amin’ny dingana 2<i>k</i> + 1 raha <i>k</i> ≥ 2).</p></div>
+<p><b>Porofo.</b> <i>n</i><sub><i>k</i></sub> = 1 + 4 + … + 4<sup><i>k</i>−1</sup> dia 1 miampy teny pair, ka impair. Dia 3<i>n</i><sub><i>k</i></sub> + 1 = 4<sup><i>k</i></sup> = 2<sup>2<i>k</i></sup>, izay zaraina roa in-2<i>k</i> mandra-pahatongan’ny 1. Manontolo : 1 + 2<i>k</i> dingana. ∎ (5, 21, 85, 341… ; aseho ao amin’ny sary ny 5 → 16 → 8 → 4 → 2 → 1.)</p>
+<p><b>Lesona momba ny fanoratana.</b> Mariho ny <i>tombana</i> (fanambarana azo inoana), ny <i>fanamarinana</i> (ohatra) ary ny <i>porofo</i> (fitsipika mety ho an’ny <i>n</i> rehetra). Ny porofo dia tsy milaza hoe « hitantsika fa ».</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Fanazaran-tena</h2><div class="ex"><p>Soraty ny lalan’ny 6 sy ny 7 mandra-pahatongan’ny 1. Dingana firy avy ?</p><details><summary>Jereo ny vahaolana</summary><p>6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1 : dingana 8. 7 → 22 → 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1 : dingana 16.</p></details></div><div class="ex"><p>Tadiavo ny isa manontolo rehetra izay tonga amin’ny 1 voalohany aorian’ny dingana 6 tokoa.</p><details><summary>Jereo ny vahaolana</summary><p>Miverina any aloha amin’ny propozisiona 1. Manomboka amin’ny 1 : 2 (dingana 1), 4 (2), 8 (3), 16 (4) ; satria 16 ≡ 4 (mod 6), misy ihany koa ny antécédent 5. Dingana 5 : 32 sy 5 (ny « antécédent » 1 an’ny 4 dia esorina : ny fandalovana voalohany amin’ny 1 no tadiavina). Ho an’ny 32 : 64 (32 ≡ 2 mod 6, tsy misy hafa). Ho an’ny 5 : 10 (5 ≡ 5 mod 6, tsy misy hafa). Dingana 6 : 64 sy 10. Fanamarinana : 10 → 5 → 16 → 8 → 4 → 2 → 1 (dingana 6) ary 64 → 32 → 16 → 8 → 4 → 2 → 1 (dingana 6). Valiny : 10 sy 64.</p></details></div><div class="ex"><p>Asehoy fa raha impair ny <i>n</i>, pair ny 3<i>n</i> + 1. Inona no ilàna an’io fanamarihana io amin’ny lalana ?</p><details><summary>Jereo ny vahaolana</summary><p><i>n</i> impair dia 3<i>n</i> impair, ary impair + 1 dia pair. Noho izany, aorian’ny dingana « impair » tsirairay, ny dingana manaraka dia zaraina roa tsy maintsy : tsy misy dingana « ×3 + 1 » roa mifanarakaraka. Azo atambatra ho (3<i>n</i> + 1)/2 ireo.</p></details></div><div class="ex"><p>Ny <i>n</i> &gt; 1 ary <i>n</i> ≡ 1 (mod 4). Asehoy fa ny lalan’ny <i>n</i> dia tonga amin’ny isa latsaky ny <i>n</i> ao anatin’ny dingana 3.</p><details><summary>Jereo ny vahaolana</summary><p>Soraty ho <i>n</i> = 4<i>j</i> + 1, misy <i>j</i> ≥ 1. Impair izy, ka <i>f</i>(<i>n</i>) = 12<i>j</i> + 4 = 4(3<i>j</i> + 1), avy eo ny zarana roa in-roa dia manome 3<i>j</i> + 1. Satria <i>j</i> ≥ 1, 3<i>j</i> + 1 &lt; 4<i>j</i> + 1 = <i>n</i>. ∎ (Ka ny ohatra mifanohitra kely indrindra, raha misy, dia tsy mety ho ≡ 1 mod 4.)</p></details></div></section>
+<div class="notice"><p>Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.</p></div>
+<p><a href="index.html">← Miverina amin’ny lalana</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tsy misy dokam-barotra, tsy misy fanaraha-maso. Mandeha tsy mila internet aorian’ny fampidinana ny pejy.</p><p>Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

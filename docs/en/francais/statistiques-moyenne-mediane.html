@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistics: mean and median · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/statistiques-moyenne-mediane.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › Statistics: mean and median</p>
+<h1>Statistics: mean and median</h1><p><span class="tag">Level</span>Year 10 → Year 11 (Troisième → Seconde)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Each dot is a value (for example a mark). The orange triangle is the <b>mean</b>, the green dashed line is the <b>median</b>. Drag the dots. Then click “Add the value 20” several times, or drag the largest value far to the right.</p><div class="lab" data-lab="fr-stats"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>When you move the rightmost value, which one moves: the mean, the median, or both?</li><li>Can you move a dot without changing the median? And without changing the mean?</li><li>In which case does the mean describe the data set badly?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definitions.</b> For <i>n</i> values <i>x</i>₁ ≤ … ≤ <i>x</i><sub><i>n</i></sub> in increasing order: the <b>mean</b> is <i>m</i> = (<i>x</i>₁ + … + <i>x</i><sub><i>n</i></sub>)/<i>n</i>. The <b>median</b> is the middle value if <i>n</i> is odd, and the mean of the two middle values if <i>n</i> is even: at least half of the values are ≤ the median and at least half are ≥ it. The <b>range</b> is <i>x</i><sub><i>n</i></sub> − <i>x</i>₁.</p></div>
+<div class="thm"><p><b>Theorem.</b> (1) Σ(<i>x</i><sub><i>i</i></sub> − <i>m</i>) = 0: the mean is the balance point of the data. (2) For every number <i>c</i>, Σ(<i>x</i><sub><i>i</i></sub> − <i>c</i>)² = Σ(<i>x</i><sub><i>i</i></sub> − <i>m</i>)² + <i>n</i>(<i>m</i> − <i>c</i>)²: the mean is the number that minimises the sum of the squared deviations.</p></div>
+<p><b>Proof.</b> (1) Σ(<i>x</i><sub><i>i</i></sub> − <i>m</i>) = Σ<i>x</i><sub><i>i</i></sub> − <i>nm</i> = 0 by definition of <i>m</i>. (2) Write <i>x</i><sub><i>i</i></sub> − <i>c</i> = (<i>x</i><sub><i>i</i></sub> − <i>m</i>) + (<i>m</i> − <i>c</i>). Squaring and summing: Σ(<i>x</i><sub><i>i</i></sub> − <i>m</i>)² + 2(<i>m</i> − <i>c</i>)Σ(<i>x</i><sub><i>i</i></sub> − <i>m</i>) + <i>n</i>(<i>m</i> − <i>c</i>)². The middle term vanishes by (1). Since <i>n</i>(<i>m</i> − <i>c</i>)² ≥ 0 with equality only for <i>c</i> = <i>m</i>, the minimum is reached at <i>c</i> = <i>m</i>. ∎</p>
+<p><b>Robustness.</b> Replacing the largest value by an even larger number does not affect the median (as long as the middle rank does not change), but increases the mean by the difference divided by <i>n</i>. The median is therefore less sensitive to extreme values: it is preferable for describing salaries or prices.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Marks: 8, 12, 12, 14, 15. Find the mean, the median and the range.</p><details><summary>Show the solution</summary><p>Mean: 61/5 = <b>12.2</b>. Median (5 values, the 3rd): <b>12</b>. Range: 15 − 8 = <b>7</b>.</p></details></div><div class="ex"><p>Data set: 3, 5, 7, 9, 10, 20. Find the median and the mean.</p><details><summary>Show the solution</summary><p>6 values: median = (7 + 9)/2 = <b>8</b>. Mean = 54/6 = <b>9</b> (the extreme value 20 pulls it upwards).</p></details></div><div class="ex"><p>Class A of 20 students has a mean of 11, class B of 30 students has a mean of 13. What is the mean of all 50 students?</p><details><summary>Show the solution</summary><p>Total marks: 20 × 11 = 220 and 30 × 13 = 390. Mean: (220 + 390)/50 = 610/50 = <b>12.2</b> (and not 12: the classes do not have the same size).</p></details></div><div class="ex"><p>The value 60 is added to the data set 8, 12, 12, 14, 15. Compare the effect on the mean and on the median.</p><details><summary>Show the solution</summary><p>New mean: (61 + 60)/6 = 121/6 ≈ <b>20.17</b> (against 12.2). New median: the values are 8, 12, 12, 14, 15, 60, so (12 + 14)/2 = <b>13</b> (against 12). The mean has almost doubled, the median has barely moved.</p></details></div><div class="ex"><p>What value of <i>x</i> gives a mean of 13 for the data set 10, 12, <i>x</i>, 16?</p><details><summary>Show the solution</summary><p>(10 + 12 + <i>x</i> + 16)/4 = 13 ⇔ 38 + <i>x</i> = 52 ⇔ <i>x</i> = <b>14</b>.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
