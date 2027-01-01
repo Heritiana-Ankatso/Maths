@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmetic and geometric sequences · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/suites-arith-geom.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/suites-arith-geom.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Arithmetic and geometric sequences</p>
+<h1>Arithmetic and geometric sequences</h1><p><span class="tag">Level</span>Upper secondary · Grade 11</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Choose the type of sequence. Change <i>u</i><sub>0</sub>, the common difference/ratio (<i>r</i> or <i>q</i>) and the index <i>n</i>. The large dot is <i>u</i><sub><i>n</i></sub>.</p><p>For the arithmetic sequence take <i>u</i><sub>0</sub> = 10 and <i>r</i> = 3. For the geometric one take <i>q</i> = 1.2 then <i>q</i> = 0.8. Look at the shape of the points and at the sum of the terms.</p><div class="lab" data-lab="mgc-seq"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>For the arithmetic sequence, are the points in line? What is the slope?</li><li>For the geometric sequence, what happens when <i>q</i> &gt; 1 and when 0 &lt; <i>q</i> &lt; 1?</li><li>Can we find <i>u</i><sub><i>n</i></sub> without computing all the previous terms?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> Arithmetic sequence: <i>u</i><sub><i>n</i>+1</sub> = <i>u</i><sub><i>n</i></sub> + <i>r</i>. Geometric sequence: <i>u</i><sub><i>n</i>+1</sub> = <i>q</i>·<i>u</i><sub><i>n</i></sub>.</p><p><b>Theorem 1.</b> Arithmetic: <i>u</i><sub><i>n</i></sub> = <i>u</i><sub>0</sub> + <i>n</i><i>r</i>. Geometric: <i>u</i><sub><i>n</i></sub> = <i>u</i><sub>0</sub>·<i>q</i><sup><i>n</i></sup>.</p></div><p><b>Proof.</b> At each step we add <i>r</i> (or multiply by <i>q</i>): after <i>n</i> steps we have added <i>r</i> <i>n</i> times (or multiplied by <i>q</i> <i>n</i> times). (By induction: if the formula holds at rank <i>n</i>, <i>u</i><sub><i>n</i>+1</sub> = <i>u</i><sub>0</sub> + <i>n</i><i>r</i> + <i>r</i> = <i>u</i><sub>0</sub> + (<i>n</i> + 1)<i>r</i>.)</p><div class="thm"><p><b>Theorem 2 (sums).</b> Arithmetic: <i>u</i><sub>0</sub> + … + <i>u</i><sub><i>n</i></sub> = (<i>n</i> + 1)(<i>u</i><sub>0</sub> + <i>u</i><sub><i>n</i></sub>)/2. Geometric (<i>q</i> ≠ 1): <i>u</i><sub>0</sub> + … + <i>u</i><sub><i>n</i></sub> = <i>u</i><sub>0</sub>(1 − <i>q</i><sup><i>n</i>+1</sup>)/(1 − <i>q</i>).</p></div><p><b>Proof.</b> Arithmetic: call the sum <i>S</i>. Write it a second time in reverse order and add: each pair <i>u</i><sub><i>k</i></sub> + <i>u</i><sub><i>n</i>−<i>k</i></sub> equals <i>u</i><sub>0</sub> + <i>u</i><sub><i>n</i></sub>, and there are <i>n</i> + 1 pairs: 2<i>S</i> = (<i>n</i> + 1)(<i>u</i><sub>0</sub> + <i>u</i><sub><i>n</i></sub>). Geometric: <i>S</i> = <i>u</i><sub>0</sub>(1 + <i>q</i> + … + <i>q</i><sup><i>n</i></sup>). Multiplying by 1 − <i>q</i>: (1 − <i>q</i>)(1 + <i>q</i> + … + <i>q</i><sup><i>n</i></sup>) = 1 − <i>q</i><sup><i>n</i>+1</sup> (the middle terms cancel), then divide by 1 − <i>q</i>. If <i>q</i> = 1, <i>S</i> = (<i>n</i> + 1)<i>u</i><sub>0</sub>.</p><p><b>Example.</b> 1 + 2 + … + 100 = 100×101/2 = 5,050.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>You save 20 000 Ar at the start, then 5 000 Ar more each month. Express <i>u</i><sub><i>n</i></sub>, compute <i>u</i><sub>12</sub> and the first month when savings reach at least 100 000 Ar.</p><details><summary>Show the solution</summary><p>Arithmetic, <i>u</i><sub>0</sub> = 20 000, <i>r</i> = 5 000: <i>u</i><sub><i>n</i></sub> = 20 000 + 5 000<i>n</i>. <i>u</i><sub>12</sub> = 80 000 Ar. 20 000 + 5 000<i>n</i> ≥ 100 000 ⇔ <i>n</i> ≥ 16: in the 16th month (<i>u</i><sub>16</sub> = 100 000).</p></details></div><div class="ex"><p>A town of 50 000 inhabitants grows by 3 % a year. Population after 10 years? Minimal number of years to double?</p><details><summary>Show the solution</summary><p>Geometric, <i>u</i><sub>0</sub> = 50 000, <i>q</i> = 1.03: <i>u</i><sub><i>n</i></sub> = 50 000 × 1.03<sup><i>n</i></sup>. <i>u</i><sub>10</sub> ≈ 67 196 inhabitants. 1.03<sup>23</sup> ≈ 1.974 &lt; 2 and 1.03<sup>24</sup> ≈ 2.033 ≥ 2: 24 years.</p></details></div><div class="ex"><p>Compute 1 + 2 + 3 + … + 100 and 1 + 2 + 4 + 8 + … + 2<sup>9</sup>.</p><details><summary>Show the solution</summary><p>Arithmetic: 100×101/2 = 5,050. Geometric (<i>u</i><sub>0</sub> = 1, <i>q</i> = 2, 10 terms): (1 − 2<sup>10</sup>)/(1 − 2) = 1,023.</p></details></div><div class="ex"><p>A forest of 1 000 hectares loses 2 % of its area each year (<i>q</i> = 0.98). Area after 10 years? After how many years has it lost more than half?</p><details><summary>Show the solution</summary><p><i>u</i><sub><i>n</i></sub> = 1 000 × 0.98<sup><i>n</i></sup>. <i>u</i><sub>10</sub> ≈ 817 ha (loss ≈ 183 ha). 0.98<sup>34</sup> ≈ 0.503 &gt; 0.5 and 0.98<sup>35</sup> ≈ 0.493 &lt; 0.5: after 35 years.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

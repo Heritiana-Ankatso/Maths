@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Symétrie axiale et médiatrice · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/symetrie-axiale.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/symetrie-axiale.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Symétrie axiale et médiatrice</p>
+<h1>Symétrie axiale et médiatrice</h1><p><span class="tag">Niveau</span>Intermédiaire</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>La droite colorée est l’axe de symétrie. Déplacez le point P (souris, doigt ou flèches) et changez l’inclinaison de l’axe. Regardez P′, le symétrique de P.</p><p>Repérez le point M, milieu de [PP′], et les distances PM et P′M.</p><div class="lab" data-lab="mgb-symmetry"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>M est-il toujours sur l’axe ? PM et P′M sont-ils toujours égaux ?</li><li>Quelle est la position de (PP′) par rapport à l’axe ?</li><li>Si P est sur l’axe, où est P′ ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><p><b>Définition.</b> Le <i>symétrique</i> d’un point P par rapport à une droite (<i>d</i>) est le point P′ tel que (<i>d</i>) soit la <b>médiatrice</b> de [PP′] : droite perpendiculaire à [PP′] passant par son milieu. Si P est sur (<i>d</i>), alors P′ = P.</p><div class="thm"><p><b>Théorème 1.</b> La symétrie axiale conserve les distances : A′B′ = AB. Elle conserve donc aussi l’alignement, les angles et les aires.</p></div><p><b>Preuve.</b> Prenons l’axe des <i>x</i> comme axe de symétrie. Le symétrique de (<i>x</i> ; <i>y</i>) est (<i>x</i> ; −<i>y</i>). Pour A(<i>x</i><sub>1</sub> ; <i>y</i><sub>1</sub>) et B(<i>x</i><sub>2</sub> ; <i>y</i><sub>2</sub>) : A′B′² = (<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)² + (−<i>y</i><sub>2</sub> + <i>y</i><sub>1</sub>)² = (<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)² + (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)² = AB². Les triangles A′B′C′ et ABC ont leurs trois côtés égaux, donc leurs angles sont égaux.</p><div class="thm"><p><b>Théorème 2 (médiatrice).</b> La médiatrice de [AB] est l’ensemble des points M tels que MA = MB.</p></div><p><b>Preuve.</b> Posons A(−<i>c</i> ; 0) et B(<i>c</i> ; 0) avec <i>c</i> &gt; 0 ; la médiatrice est la droite <i>x</i> = 0. Pour M(<i>x</i> ; <i>y</i>) : MA² = (<i>x</i> + <i>c</i>)² + <i>y</i>² et MB² = (<i>x</i> − <i>c</i>)² + <i>y</i>². Elles sont égales si et seulement si 4<i>c</i><i>x</i> = 0, c’est-à-dire <i>x</i> = 0 (car <i>c</i> ≠ 0). Donc M est sur la médiatrice exactement quand MA = MB.</p><p><b>Conséquence.</b> Un triangle isocèle (AB = AC) a un axe de symétrie : la médiatrice de [BC], qui passe par A. Comme la symétrie échange B et C et conserve les angles, ∠B = ∠C.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Trouvez le symétrique de A(3 ; 2) par rapport à l’axe des <i>x</i>, à l’axe des <i>y</i>, puis à la droite <i>x</i> = 1.</p><details><summary>Voir la solution</summary><p>Axe des <i>x</i> : (3 ; −2). Axe des <i>y</i> : (−3 ; 2). Droite <i>x</i> = 1 : l’ordonnée ne change pas et le milieu des abscisses vaut 1, donc <i>x</i>′ = 2×1 − 3 = −1 : A′(−1 ; 2).</p></details></div><div class="ex"><p>Dans le triangle ABC, AB = AC. Montrez que ∠B = ∠C.</p><details><summary>Voir la solution</summary><p>La symétrie par rapport à la médiatrice de [BC] (qui passe par A car AB = AC) envoie B sur C et A sur A. Elle conserve les angles, donc ∠ABC devient ∠ACB. Ainsi ∠B = ∠C.</p></details></div><div class="ex"><p>Deux villages A(0 ; 0) et B(8 ; 0). La route est la droite <i>y</i> = 3. On veut creuser un puits sur la route à égale distance de A et de B. Où et à quelle distance ?</p><details><summary>Voir la solution</summary><p>Il est sur la médiatrice de [AB] : <i>x</i> = 4. Donc M(4 ; 3). MA = √(4² + 3²) = 5 et MB = √(4² + 3²) = 5. ✓</p></details></div><div class="ex"><p>Trouvez le symétrique de P(4 ; 1) par rapport à la droite <i>y</i> = <i>x</i> et vérifiez que cette droite est la médiatrice de [PP′].</p><details><summary>Voir la solution</summary><p>P′(1 ; 4) (on échange abscisse et ordonnée). Milieu de [PP′] = (2,5 ; 2,5), sur <i>y</i> = <i>x</i>. ✓ La droite (PP′) a pour pente (4 − 1)/(1 − 4) = −1 et −1 × 1 = −1, donc elle est perpendiculaire à <i>y</i> = <i>x</i>. ✓</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The triangle: triangle inequality, medians, altitudes and perpendicular bisectors · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/telozoro-tsipika-manokana.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/telozoro-tsipika-manokana.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › The triangle: triangle inequality, medians, altitudes and perpendicular bisectors</p>
+<h1>The triangle: triangle inequality, medians, altitudes and perpendicular bisectors</h1><p><span class="tag">Level</span>Intermediate</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Move the vertices A, B, C (mouse, finger or arrow keys). Watch the three lengths and the message about the triangle inequality. Look for a position where the triangle is flat.</p><p>Then choose which lines to draw: medians, altitudes or perpendicular bisectors. Do the three lines meet at one point?</p><div class="lab" data-lab="mgb-triangle"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>How does the longest side compare with the sum of the other two?</li><li>Are the three lines always concurrent, whatever the shape of the triangle?</li><li>For the medians, what is the ratio AG to AM?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Theorem 1 (triangle inequality).</b> For three points A, B, C: BC ≤ AB + AC, with equality only if A lies on the segment [BC].</p></div><p><b>Proof.</b> Let D be on the ray [BA) beyond A with AD = AC. Triangle ACD is isosceles, so ∠ACD = ∠ADC. Angle BCD is larger than ∠ACD, so ∠BCD &gt; ∠BDC. In triangle BCD the larger angle is opposite the longer side (accepted): BD &gt; BC. But BD = BA + AD = BA + AC. So BC &lt; AB + AC when the points are not aligned. <b>Consequence:</b> a triangle with sides <i>a</i>, <i>b</i>, <i>c</i> exists if the longest is less than the sum of the other two.</p><div class="thm"><p><b>Theorem 2 (perpendicular bisectors).</b> The three perpendicular bisectors of triangle ABC meet at a point O, and OA = OB = OC: O is the centre of the circumscribed circle.</p></div><p><b>Proof.</b> The bisectors of [AB] and [AC] are not parallel, because (AB) and (AC) are not; they meet at O. By Theorem 2 of the lesson “Axial symmetry”, OA = OB and OA = OC, so OB = OC and O is also on the bisector of [BC].</p><div class="thm"><p><b>Theorem 3 (medians).</b> The three medians meet at a point G (the centroid) and AG = (2/3) × AM, where M is the midpoint of [BC].</p></div><p><b>Proof.</b> With coordinates: M = (B + C)/2. The point G = (A + B + C)/3 can be written A + (2/3)(M − A) = A/3 + (B + C)/3: it lies on the median from A, at 2/3 of its length. The expression (A + B + C)/3 is symmetric in A, B, C, so G is on the other two medians as well.</p><div class="thm"><p><b>Theorem 4 (altitudes).</b> The three altitudes meet at a point H (the orthocentre).</p></div><p><b>Proof.</b> Through each vertex draw the parallel to the opposite side: this gives a large triangle A′B′C′ whose sides have A, B, C as midpoints. The altitudes of ABC are then the perpendicular bisectors of A′B′C′ (perpendicular to the sides through their midpoints), so they meet by Theorem 2.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>Can a triangle have sides 5, 7 and 13? 8, 9 and 12? 6, 6 and 12?</p><details><summary>Show the solution</summary><p>5 + 7 = 12 &lt; 13: no. 8 + 9 = 17 &gt; 12, 8 + 12 &gt; 9 and 9 + 12 &gt; 8: yes. 6 + 6 = 12 is not strictly greater than 12: the points are aligned, so it is not a real triangle.</p></details></div><div class="ex"><p>A road of 9 km joins A to B. A point C is 4 km from A. Between which values can the distance CB vary?</p><details><summary>Show the solution</summary><p>5 ≤ CB ≤ 13 (|AB − AC| ≤ CB ≤ AB + AC, i.e. 9 − 4 ≤ CB ≤ 9 + 4).</p></details></div><div class="ex"><p>Triangle A(0, 0), B(6, 0), C(0, 8). Find G and the centre of the circumscribed circle.</p><details><summary>Show the solution</summary><p>G = ((0 + 6 + 0)/3, (0 + 0 + 8)/3) = (2, 8/3). The triangle has a right angle at A, so the centre O is the midpoint of [BC], (3, 4), and the radius is BC/2 = 5 (BC = √(36 + 64) = 10). Check: OA = √(9 + 16) = 5. ✓</p></details></div><div class="ex"><p>In the isosceles triangle ABC (AB = AC), show that the median from A is also an altitude and the perpendicular bisector of [BC].</p><details><summary>Show the solution</summary><p>Let M be the midpoint of [BC]. A is on the perpendicular bisector of [BC] (AB = AC, Theorem 2 of symmetry) and so is M, so (AM) is that bisector: it is perpendicular to (BC), hence also the altitude.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

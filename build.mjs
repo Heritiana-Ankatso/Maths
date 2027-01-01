@@ -108,7 +108,9 @@ if (!process.env.OUT) { fs.writeFileSync('index.html', chooser('docs/')); fs.wri
 /* ---- track index + lessons ---- */
 for (const t of TRACKS) for (const l of LANGS) {
   const u = UI[l], file = `${l}/${t.id}/index.html`;
-  const here = LESSONS.filter((ls) => ls.track === t.id && ls[l]);
+  const RANK = [/Sixi[eè]me|Year 7/, /Cinqui[eè]me|Year 8/, /Quatri[eè]me|Year 9/, /Troisi[eè]me|Year 10/, /Seconde|Year 11/, /Premi[eè]re|Year 12/, /Terminale|Year 13/];
+  const rk = (ls) => { const i = RANK.findIndex((r) => r.test(ls[l].level)); return i < 0 ? 0 : i; };
+  const here = LESSONS.filter((ls) => ls.track === t.id && ls[l]).map((ls, i) => [ls, i]).sort((a, b) => (t.id === 'francais' || t.id === 'malagasy') ? rk(a[0]) - rk(b[0]) || a[1] - b[1] : a[1] - b[1]).map((x) => x[0]);
   let body = `${crumbs(file, l, [[t.title[l]]])}<h1>${esc(t.title[l])}</h1><p class="lead">${esc(t.desc[l])}</p>${notes(l, t.id)}`;
   if (here.length) {
     body += `<h2>${u.lessons}</h2><ul class="cards">${here.map((ls) => `<li><a class="t" href="${ls.id}.html">${esc(ls[l].title)}</a><p><span class="tag">${u.level}</span>${esc(ls[l].level)}</p></li>`).join('')}</ul>`;

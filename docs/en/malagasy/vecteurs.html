@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vectors in the plane · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/vecteurs.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/vecteurs.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Vectors in the plane</p>
+<h1>Vectors in the plane</h1><p><span class="tag">Level</span>Upper secondary · Grade 10</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>Change the coordinates of the vectors <i>u</i> and <i>v</i>. Find the arrows <i>u</i>, <i>v</i>, <i>u</i> + <i>v</i> and the parallelogram they form.</p><p>Take <i>u</i> = (3 ; 1) and <i>v</i> = (1 ; 2), then <i>v</i> = (6 ; 2). Read the value of <i>det</i>(<i>u</i>, <i>v</i>) under the figure.</p><div class="lab" data-lab="mgc-vector"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>What are the coordinates of <i>u</i> + <i>v</i> in terms of those of <i>u</i> and <i>v</i>?</li><li>When <i>u</i> and <i>v</i> are collinear, what is <i>det</i>(<i>u</i>, <i>v</i>) = <i>x</i><i>y</i>′ − <i>y</i><i>x</i>′?</li><li>How do you compute the length of <i>u</i>?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> For <i>A</i>(<i>x</i><sub><i>A</i></sub> ; <i>y</i><sub><i>A</i></sub>) and <i>B</i>(<i>x</i><sub><i>B</i></sub> ; <i>y</i><sub><i>B</i></sub>), the vector <i>AB</i> has coordinates (<i>x</i><sub><i>B</i></sub> − <i>x</i><sub><i>A</i></sub> ; <i>y</i><sub><i>B</i></sub> − <i>y</i><sub><i>A</i></sub>). Addition and multiplication by a real number <i>k</i> are done coordinate by coordinate: (<i>x</i> ; <i>y</i>) + (<i>x</i>′ ; <i>y</i>′) = (<i>x</i> + <i>x</i>′ ; <i>y</i> + <i>y</i>′) and <i>k</i>(<i>x</i> ; <i>y</i>) = (<i>k</i><i>x</i> ; <i>k</i><i>y</i>).</p></div><div class="thm"><p><b>Theorem 1 (Chasles).</b> For all points <i>A</i>, <i>B</i>, <i>C</i>: <i>AB</i> + <i>BC</i> = <i>AC</i>.</p></div><p><b>Proof.</b> x-coordinates: (<i>x</i><sub><i>B</i></sub> − <i>x</i><sub><i>A</i></sub>) + (<i>x</i><sub><i>C</i></sub> − <i>x</i><sub><i>B</i></sub>) = <i>x</i><sub><i>C</i></sub> − <i>x</i><sub><i>A</i></sub>. Same for the y-coordinates.</p><div class="thm"><p><b>Theorem 2.</b> <i>ABCD</i> is a parallelogram (possibly flat) if and only if <i>AB</i> = <i>DC</i>. In an orthonormal frame the norm of <i>u</i> = (<i>x</i> ; <i>y</i>) is ‖<i>u</i>‖ = √(<i>x</i>² + <i>y</i>²).</p></div><p><b>Proof.</b> <i>AB</i> = <i>DC</i> means <i>x</i><sub><i>B</i></sub> − <i>x</i><sub><i>A</i></sub> = <i>x</i><sub><i>C</i></sub> − <i>x</i><sub><i>D</i></sub> and the same for <i>y</i>, that is <i>x</i><sub><i>A</i></sub> + <i>x</i><sub><i>C</i></sub> = <i>x</i><sub><i>B</i></sub> + <i>x</i><sub><i>D</i></sub> (same for <i>y</i>): the segments [<i>AC</i>] and [<i>BD</i>] have the same midpoint, which characterises a parallelogram. For the norm, the vector and its projections on the axes form a right triangle, and Pythagoras gives ‖<i>u</i>‖² = <i>x</i>² + <i>y</i>².</p><div class="thm"><p><b>Theorem 3.</b> Two vectors <i>u</i> = (<i>x</i> ; <i>y</i>) and <i>v</i> = (<i>x</i>′ ; <i>y</i>′) are collinear (<i>v</i> = <i>k</i><i>u</i> or <i>u</i> = <b>0</b>) if and only if <i>x</i><i>y</i>′ − <i>y</i><i>x</i>′ = 0.</p></div><p><b>Proof.</b> If <i>v</i> = <i>k</i><i>u</i>: <i>x</i>′ = <i>k</i><i>x</i>, <i>y</i>′ = <i>k</i><i>y</i>, so <i>x</i><i>y</i>′ − <i>y</i><i>x</i>′ = <i>k</i><i>x</i><i>y</i> − <i>k</i><i>y</i><i>x</i> = 0. Conversely, suppose <i>x</i><i>y</i>′ = <i>y</i><i>x</i>′ and <i>u</i> ≠ <b>0</b>, say <i>x</i> ≠ 0. Put <i>k</i> = <i>x</i>′/<i>x</i>. Then <i>k</i><i>x</i> = <i>x</i>′ and <i>k</i><i>y</i> = <i>y</i><i>x</i>′/<i>x</i> = <i>x</i><i>y</i>′/<i>x</i> = <i>y</i>′, so <i>v</i> = <i>k</i><i>u</i>. (Same argument if <i>y</i> ≠ 0.)</p><p><b>Consequence.</b> Three points <i>A</i>, <i>B</i>, <i>C</i> are on one line if and only if <i>AB</i> and <i>AC</i> are collinear.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p><i>A</i>(1 ; 2) and <i>B</i>(4 ; 6). Find the coordinates of <i>AB</i>, its norm and the midpoint of [<i>AB</i>].</p><details><summary>Show the solution</summary><p><i>AB</i> = (3 ; 4), ‖<i>AB</i>‖ = √(9 + 16) = 5. Midpoint: ((1 + 4)/2 ; (2 + 6)/2) = (2.5 ; 4).</p></details></div><div class="ex"><p><i>A</i>(−1 ; 2), <i>B</i>(3 ; 1), <i>C</i>(5 ; 4). Find <i>D</i> so that <i>ABCD</i> is a parallelogram.</p><details><summary>Show the solution</summary><p>We need <i>AB</i> = <i>DC</i>. <i>AB</i> = (4 ; −1) and <i>DC</i> = (5 − <i>x</i><sub><i>D</i></sub> ; 4 − <i>y</i><sub><i>D</i></sub>), so <i>D</i>(1 ; 5). Check: midpoint of [<i>AC</i>] = (2 ; 3) and midpoint of [<i>BD</i>] = (2 ; 3). ✓</p></details></div><div class="ex"><p>Three fence posts are at <i>A</i>(1 ; 1), <i>B</i>(3 ; 2), <i>C</i>(7 ; 4). Are they in line? If <i>C</i>(7 ; <i>t</i>), for which <i>t</i> are they in line?</p><details><summary>Show the solution</summary><p><i>AB</i> = (2 ; 1), <i>AC</i> = (6 ; 3). <i>det</i> = 2×3 − 1×6 = 0: collinear, so in line. With <i>C</i>(7 ; <i>t</i>): <i>AC</i> = (6 ; <i>t</i> − 1), <i>det</i> = 2(<i>t</i> − 1) − 6 = 0 ⇒ <i>t</i> = 4.</p></details></div><div class="ex"><p>A dugout canoe moves at 4 km/h east (vector (4 ; 0)) and the current is (1 ; −3) km/h. What is the real velocity? What is the displacement in 2 hours?</p><details><summary>Show the solution</summary><p>Velocity: (4 ; 0) + (1 ; −3) = (5 ; −3) km/h, with norm √(25 + 9) = √34 ≈ 5.83 km/h. In 2 h: 2 × (5 ; −3) = (10 ; −6) km.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

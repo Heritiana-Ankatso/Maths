@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vecteurs et repère · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/francais/vecteurs-repere.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme français</a> › Vecteurs et repère</p>
+<h1>Vecteurs et repère</h1><p><span class="tag">Niveau</span>Seconde</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Trois points <i>A</i>, <i>B</i>, <i>C</i> sont placés dans un repère orthonormé ; le point <i>D</i> est construit pour que <i>ABDC</i> soit un parallélogramme. Déplacez <i>A</i>, <i>B</i> puis <i>C</i>.</p><p>Lisez dans la ligne de résultat les <b>coordonnées</b> de <i>AB</i> et de <i>CD</i>, la longueur <i>AB</i> et le <b>milieu</b> des deux diagonales [<i>AD</i>] et [<i>BC</i>] (point noir sur la figure).</p><div class="lab" data-lab="frc-vecteurs"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Comment les coordonnées de <i>AB</i> se calculent-elles à partir de celles de <i>A</i> et de <i>B</i> ?</li><li>Que remarquez-vous sur les vecteurs <i>AB</i> et <i>CD</i> ? sur les milieux de [<i>AD</i>] et de [<i>BC</i>] ?</li><li>Comment obtenir les coordonnées du milieu, et la longueur <i>AB</i>, à partir de celles des points ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition.</b> Dans un repère, le vecteur <i>AB</i> a pour coordonnées (<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i> ; <i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>). Deux vecteurs sont égaux si et seulement si ils ont les mêmes coordonnées.</p></div>
+<div class="thm"><p><b>Théorème.</b> Soit un repère orthonormé.</p><ol><li>Le milieu de [<i>AB</i>] a pour coordonnées ((<i>x<sub>A</sub></i> + <i>x<sub>B</sub></i>)/2 ; (<i>y<sub>A</sub></i> + <i>y<sub>B</sub></i>)/2).</li><li><i>AB</i> = √((<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>)² + (<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>)²).</li><li><i>AB</i> = <i>CD</i> si et seulement si [<i>AD</i>] et [<i>BC</i>] ont le même milieu (<i>ABDC</i> est un parallélogramme, éventuellement aplati).</li><li>Les vecteurs <i>u</i>(<i>x</i> ; <i>y</i>) et <i>v</i>(<i>x′</i> ; <i>y′</i>) sont <b>colinéaires</b> (l’un est multiple de l’autre) si et seulement si <i>xy′</i> − <i>x′y</i> = 0.</li></ol></div>
+<p><b>Preuve.</b> (1) Le milieu <i>I</i> vérifie <i>AI</i> = <i>IB</i>, donc <i>x<sub>I</sub></i> − <i>x<sub>A</sub></i> = <i>x<sub>B</sub></i> − <i>x<sub>I</sub></i>, d’où <i>x<sub>I</sub></i> = (<i>x<sub>A</sub></i> + <i>x<sub>B</sub></i>)/2 ; même calcul pour <i>y</i>.</p>
+<p>(2) Le repère est orthonormé : le triangle rectangle de sommets <i>A</i>, (<i>x<sub>B</sub></i> ; <i>y<sub>A</sub></i>) et <i>B</i> a pour côtés de l’angle droit |<i>x<sub>B</sub></i> − <i>x<sub>A</sub></i>| et |<i>y<sub>B</sub></i> − <i>y<sub>A</sub></i>| ; on applique le théorème de Pythagore.</p>
+<p>(3) <i>AB</i> = <i>CD</i> ⇔ <i>x<sub>B</sub></i> − <i>x<sub>A</sub></i> = <i>x<sub>D</sub></i> − <i>x<sub>C</sub></i> et de même pour <i>y</i> ⇔ <i>x<sub>A</sub></i> + <i>x<sub>D</sub></i> = <i>x<sub>B</sub></i> + <i>x<sub>C</sub></i> et de même pour <i>y</i> ⇔ les milieux de [<i>AD</i>] et [<i>BC</i>], qui ont pour abscisses (<i>x<sub>A</sub></i> + <i>x<sub>D</sub></i>)/2 et (<i>x<sub>B</sub></i> + <i>x<sub>C</sub></i>)/2 (idem pour les ordonnées), sont confondus.</p>
+<p>(4) Si <i>v</i> = <i>k u</i>, alors <i>x′</i> = <i>kx</i>, <i>y′</i> = <i>ky</i> et <i>xy′</i> − <i>x′y</i> = <i>kxy</i> − <i>kxy</i> = 0. Réciproquement, supposons <i>xy′</i> = <i>x′y</i> avec <i>u</i> ≠ 0, par exemple <i>x</i> ≠ 0. Posons <i>k</i> = <i>x′</i>/<i>x</i> : alors <i>x′</i> = <i>kx</i> et <i>y′</i> = <i>x′y</i>/<i>x</i> = <i>ky</i>, donc <i>v</i> = <i>k u</i>. (Si <i>y</i> ≠ 0, on raisonne de même avec <i>k</i> = <i>y′</i>/<i>y</i>.) ∎</p>
+<p><b>Application.</b> Trois points <i>A</i>, <i>B</i>, <i>C</i> sont alignés si et seulement si <i>AB</i> et <i>AC</i> sont colinéaires.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Dans un repère orthonormé, <i>A</i>(1 ; 2) et <i>B</i>(4 ; 6). Calculer les coordonnées de <i>AB</i>, la longueur <i>AB</i> et le milieu de [<i>AB</i>].</p><details><summary>Voir la solution</summary><p><i>AB</i>(4 − 1 ; 6 − 2) = (3 ; 4). <i>AB</i> = √(3² + 4²) = √25 = <b>5</b>. Milieu : ((1 + 4)/2 ; (2 + 6)/2) = <b>(2,5 ; 4)</b>.</p></details></div><div class="ex"><p><i>A</i>(−1 ; 3), <i>B</i>(2 ; 5), <i>C</i>(4 ; −1). Trouver <i>D</i> pour que <i>ABCD</i> soit un parallélogramme. Vérifier avec les diagonales.</p><details><summary>Voir la solution</summary><p><i>ABCD</i> est un parallélogramme si <i>AB</i> = <i>DC</i>. <i>AB</i>(3 ; 2) et <i>DC</i>(4 − <i>x<sub>D</sub></i> ; −1 − <i>y<sub>D</sub></i>). Donc 4 − <i>x<sub>D</sub></i> = 3 et −1 − <i>y<sub>D</sub></i> = 2 : <b><i>D</i>(1 ; −3)</b>. Vérification : milieu de [<i>AC</i>] = (1,5 ; 1) ; milieu de [<i>BD</i>] = ((2 + 1)/2 ; (5 − 3)/2) = (1,5 ; 1). ✓</p></details></div><div class="ex"><p>Les vecteurs <i>u</i>(2 ; −3) et <i>v</i>(−6 ; 9) sont-ils colinéaires ? Et <i>u</i> et <i>w</i>(4 ; 5) ?</p><details><summary>Voir la solution</summary><p><i>u</i>, <i>v</i> : 2 × 9 − (−6) × (−3) = 18 − 18 = 0 : colinéaires (<i>v</i> = −3<i>u</i>). <i>u</i>, <i>w</i> : 2 × 5 − 4 × (−3) = 10 + 12 = 22 ≠ 0 : <b>non colinéaires</b>.</p></details></div><div class="ex"><p>Les points <i>A</i>(0 ; 1), <i>B</i>(2 ; 5), <i>C</i>(5 ; 11) sont-ils alignés ? Et avec <i>C′</i>(5 ; 12) ?</p><details><summary>Voir la solution</summary><p><i>AB</i>(2 ; 4), <i>AC</i>(5 ; 10) : 2 × 10 − 5 × 4 = 0, donc <b><i>A</i>, <i>B</i>, <i>C</i> sont alignés</b>. Pour <i>C′</i> : <i>AC′</i>(5 ; 11) et 2 × 11 − 5 × 4 = 2 ≠ 0 : <b>non alignés</b>.</p></details></div><div class="ex"><p><i>A</i>(−2 ; 1), <i>B</i>(2 ; 4), <i>C</i>(5 ; 0) dans un repère orthonormé. Quelle est la nature du triangle <i>ABC</i> ?</p><details><summary>Voir la solution</summary><p><i>AB</i>² = 4² + 3² = 25, <i>BC</i>² = 3² + (−4)² = 25, <i>AC</i>² = 7² + (−1)² = 50. Donc <i>AB</i> = <i>BC</i> = 5 (isocèle en <i>B</i>) et <i>AB</i>² + <i>BC</i>² = 50 = <i>AC</i>² : d’après la réciproque de Pythagore, <b>triangle rectangle isocèle en <i>B</i></b>.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

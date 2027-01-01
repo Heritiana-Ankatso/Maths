@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonction exponentielle et logarithme népérien · Isa</title>
+<meta name="description" content="Un site gratuit pour apprendre et enseigner les mathématiques, d’abord à Madagascar : on regarde et on manipule, puis on devine, puis on démontre.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Mathématiques libres</small></a>
+<nav class="main" aria-label="Accueil"><a href="../index.html">Accueil</a><a href="../index.html#tracks">Parcours</a><a href="../method.html">La méthode</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><span aria-current="true" lang="fr">Français</span><a href="../../mg/malagasy/exponentielle-logarithme-mg.html" lang="mg" hreflang="mg">Malagasy</a><a href="../../en/malagasy/exponentielle-logarithme-mg.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Accueil</a> › <a href="index.html">Programme malgache</a> › Fonction exponentielle et logarithme népérien</p>
+<h1>Fonction exponentielle et logarithme népérien</h1><p><span class="tag">Niveau</span>Lycée · Terminale</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observer</h2><p>Les courbes <i>y</i> = exp(<i>x</i>) et <i>y</i> = ln(<i>x</i>) sont tracées avec la droite en pointillés <i>y</i> = <i>x</i>. Modifiez <i>x</i><sub>0</sub> : le premier point est (<i>x</i><sub>0</sub> ; exp(<i>x</i><sub>0</sub>)), le second (exp(<i>x</i><sub>0</sub>) ; <i>x</i><sub>0</sub>).</p><p>Lisez la pente de la tangente à exp et comparez-la à la valeur exp(<i>x</i><sub>0</sub>).</p><div class="lab" data-lab="mgc-exp"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecturer</h2><ul><li>Quelle relation y a-t-il entre les deux courbes et la droite <i>y</i> = <i>x</i> ?</li><li>Quelle est la pente de la tangente à exp en <i>x</i><sub>0</sub> ? Que signifie <i>f</i>′ = <i>f</i> ?</li><li>exp(<i>x</i><sub>0</sub>) est-elle toujours positive ? Pour quels <i>x</i> ln(<i>x</i>) est-il défini ?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formaliser</h2><div class="thm"><p><b>Définition (existence admise).</b> La fonction exponentielle, <i>f</i> = exp, est l’unique fonction dérivable telle que <i>f</i>′ = <i>f</i> et <i>f</i>(0) = 1. On pose <i>e</i> = exp(1) ≈ 2,718.</p><p><b>Théorème 1.</b> Pour tous réels <i>a</i>, <i>b</i> : exp(<i>a</i> + <i>b</i>) = exp(<i>a</i>)·exp(<i>b</i>) ; exp(−<i>a</i>) = 1/exp(<i>a</i>) ; exp(<i>a</i>) &gt; 0 ; exp est croissante.</p></div><p><b>Preuve.</b> Pour <i>a</i> fixé, posons <i>h</i>(<i>x</i>) = exp(<i>a</i> + <i>x</i>)·exp(−<i>x</i>). Alors <i>h</i>′(<i>x</i>) = exp(<i>a</i> + <i>x</i>)exp(−<i>x</i>) − exp(<i>a</i> + <i>x</i>)exp(−<i>x</i>) = 0, donc <i>h</i> est constante : <i>h</i>(<i>x</i>) = <i>h</i>(0) = exp(<i>a</i>). Pour <i>a</i> = 0 : exp(<i>x</i>)exp(−<i>x</i>) = 1, donc exp ne s’annule pas et exp(−<i>x</i>) = 1/exp(<i>x</i>). Ensuite exp(<i>a</i> + <i>x</i>) = exp(<i>a</i>)/exp(−<i>x</i>) = exp(<i>a</i>)exp(<i>x</i>). De plus exp(<i>x</i>) = (exp(<i>x</i>/2))² ≥ 0 et ne s’annule pas, donc &gt; 0. Comme exp′ = exp &gt; 0, elle est croissante.</p><div class="thm"><p><b>Théorème 2 (logarithme népérien).</b> exp est une bijection croissante de ℝ sur ]0 ; +∞[ (la surjectivité est admise). Le logarithme népérien ln est sa réciproque : ln(exp(<i>x</i>)) = <i>x</i> et exp(ln(<i>x</i>)) = <i>x</i> (<i>x</i> &gt; 0). De plus ln(<i>a</i><i>b</i>) = ln<i>a</i> + ln<i>b</i> et ln′(<i>x</i>) = 1/<i>x</i>.</p></div><p><b>Preuve.</b> exp(ln<i>a</i> + ln<i>b</i>) = exp(ln<i>a</i>)·exp(ln<i>b</i>) = <i>a</i><i>b</i>, donc ln<i>a</i> + ln<i>b</i> = ln(<i>a</i><i>b</i>). En dérivant exp(ln<i>x</i>) = <i>x</i> : ln′(<i>x</i>)·exp(ln<i>x</i>) = 1, soit ln′(<i>x</i>)·<i>x</i> = 1 (la dérivabilité de ln est admise).</p><p><b>Applications.</b> exp(<i>x</i>) = 5 ⇔ <i>x</i> = ln5. ln(<i>x</i>) = 2 ⇔ <i>x</i> = <i>e</i>². Pour <i>f</i>(<i>x</i>) = exp(<i>x</i>) − <i>x</i> : <i>f</i>′(<i>x</i>) = exp(<i>x</i>) − 1, négatif pour <i>x</i> &lt; 0 et positif pour <i>x</i> &gt; 0 ; le minimum est <i>f</i>(0) = 1, donc exp(<i>x</i>) ≥ <i>x</i> + 1 pour tout <i>x</i>.</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>S’exercer</h2><div class="ex"><p>Simplifiez <i>e</i>³ × <i>e</i>⁻¹ / <i>e</i>⁴. Résolvez exp(2<i>x</i>) = 7.</p><details><summary>Voir la solution</summary><p><i>e</i><sup>3 − 1 − 4</sup> = <i>e</i>⁻². exp(2<i>x</i>) = 7 ⇔ 2<i>x</i> = ln7 ⇔ <i>x</i> = (ln7)/2 ≈ 0,973.</p></details></div><div class="ex"><p>Écrivez ln3 + ln4 avec un seul ln. Résolvez ln(<i>x</i> − 1) = 2.</p><details><summary>Voir la solution</summary><p>ln3 + ln4 = ln12. Il faut <i>x</i> − 1 &gt; 0, soit <i>x</i> &gt; 1. ln(<i>x</i> − 1) = 2 ⇔ <i>x</i> − 1 = <i>e</i>² ⇔ <i>x</i> = 1 + <i>e</i>² ≈ 8,389 (&gt; 1 ✓).</p></details></div><div class="ex"><p>La population d’une ville est <i>P</i>(<i>t</i>) = 200 000·exp(0,02<i>t</i>) (<i>t</i> en années). Calculez <i>P</i>(10). Au bout de combien de temps a-t-elle doublé ?</p><details><summary>Voir la solution</summary><p><i>P</i>(10) = 200 000·exp(0,2) ≈ 244 281. Doublement : exp(0,02<i>t</i>) = 2 ⇔ 0,02<i>t</i> = ln2 ⇔ <i>t</i> = ln2/0,02 ≈ 34,7 ans.</p></details></div><div class="ex"><p>Étudiez les variations de <i>f</i>(<i>x</i>) = exp(<i>x</i>) − <i>x</i> et déduisez l’inégalité exp(<i>x</i>) ≥ <i>x</i> + 1.</p><details><summary>Voir la solution</summary><p><i>f</i>′(<i>x</i>) = exp(<i>x</i>) − 1. exp(<i>x</i>) &lt; 1 ⇔ <i>x</i> &lt; 0. <i>f</i> est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[. Son minimum est <i>f</i>(0) = 1. Donc <i>f</i>(<i>x</i>) ≥ 1, soit exp(<i>x</i>) ≥ <i>x</i> + 1 pour tout réel <i>x</i>.</p></details></div></section>
+<div class="notice"><p>Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.</p></div>
+<p><a href="index.html">← Retour au parcours</a></p>
+</div></main>
+<footer><div class="wrap"><p>Sans publicité, sans suivi. Tout fonctionne hors ligne une fois la page chargée.</p><p>Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The binomial distribution · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/francais/loi-binomiale.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/index.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">French curriculum</a> › The binomial distribution</p>
+<h1>The binomial distribution</h1><p><span class="tag">Level</span>Year 12 (Terminale)</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>An experiment that succeeds with probability <i>p</i> is repeated <i>n</i> times independently; <i>X</i> is the number of successes. The chart shows P(<i>X</i> = <i>i</i>) for each <i>i</i>; the orange bar is the one for <i>k</i>.</p><p>Vary <i>n</i>, <i>p</i>, then <i>k</i>. Look at where the peak of the chart is, and compare it with <i>np</i>.</p><div class="lab" data-lab="frc-binomiale"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Where is the peak of the chart relative to E(<i>X</i>) = <i>np</i>?</li><li>What does the chart look like if <i>p</i> = 0.5? if <i>p</i> is close to 0 or 1?</li><li>How do you count the outcomes containing exactly <i>k</i> successes?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><div class="thm"><p><b>Definition.</b> A <b>Bernoulli trial</b> has two outcomes: success (probability <i>p</i>) and failure (<i>q</i> = 1 − <i>p</i>). A <b>Bernoulli scheme</b> repeats the same trial <i>n</i> times independently. The number <i>X</i> of successes follows the <b>binomial distribution</b> B(<i>n</i>, <i>p</i>).</p></div>
+<div class="thm"><p><b>Theorem.</b> For 0 ≤ <i>k</i> ≤ <i>n</i>: P(<i>X</i> = <i>k</i>) = C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup> (1 − <i>p</i>)<sup><i>n</i> − <i>k</i></sup>. Moreover E(<i>X</i>) = <i>np</i> and V(<i>X</i>) = <i>np</i>(1 − <i>p</i>).</p></div>
+<p><b>Proof.</b> An outcome of the scheme is a list of <i>n</i> results (S or F). For a given list with <i>k</i> successes and <i>n</i> − <i>k</i> failures, independence gives probability <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i> − <i>k</i></sup>. The number of lists with <i>k</i> successes is the number of ways to choose the <i>k</i> positions of the successes: C(<i>n</i>, <i>k</i>). Hence the formula.</p>
+<p>Expectation: E(<i>X</i>) = Σ<sub><i>k</i>=0</sub><sup><i>n</i></sup> <i>k</i> C(<i>n</i>, <i>k</i>) <i>p</i><sup><i>k</i></sup><i>q</i><sup><i>n</i> − <i>k</i></sup>. The term <i>k</i> = 0 is zero; for <i>k</i> ≥ 1, <i>k</i> C(<i>n</i>, <i>k</i>) = <i>n</i> C(<i>n</i> − 1, <i>k</i> − 1) (counting lesson). So E(<i>X</i>) = <i>np</i> Σ<sub><i>k</i>=1</sub><sup><i>n</i></sup> C(<i>n</i> − 1, <i>k</i> − 1) <i>p</i><sup><i>k</i> − 1</sup><i>q</i><sup><i>n</i> − <i>k</i></sup> = <i>np</i> (<i>p</i> + <i>q</i>)<sup><i>n</i> − 1</sup> = <i>np</i>, by the binomial theorem (<i>p</i> + <i>q</i> = 1).</p>
+<p>Variance (admitted here as a consequence of independence): <i>X</i> is the sum of <i>n</i> independent Bernoulli variables, each of variance <i>p</i>(1 − <i>p</i>) [since E(<i>B</i>²) − E(<i>B</i>)² = <i>p</i> − <i>p</i>²], and variances add for independent variables. ∎</p>
+<p><b>Use.</b> P(<i>X</i> ≥ 1) = 1 − (1 − <i>p</i>)<sup><i>n</i></sup>; the standard deviation is σ = √(<i>np</i>(1 − <i>p</i>)).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>A fair coin is tossed 5 times. What is the probability of exactly 2 heads?</p><details><summary>Show the solution</summary><p><i>X</i> ~ B(5, 0.5). P(<i>X</i> = 2) = C(5, 2) × 0.5² × 0.5³ = 10/32 = <b>5/16 = 0.3125</b>.</p></details></div><div class="ex"><p>A multiple-choice test has 6 questions with 4 answers each, only one correct. A student guesses. Let <i>X</i> be the number of correct answers. Give the distribution of <i>X</i>, P(<i>X</i> = 2), P(<i>X</i> ≥ 1) and E(<i>X</i>).</p><details><summary>Show the solution</summary><p><i>X</i> ~ B(6, 1/4). P(<i>X</i> = 2) = C(6, 2)(1/4)²(3/4)⁴ = 15 × 81/4096 = 1215/4096 ≈ <b>0.297</b>. P(<i>X</i> ≥ 1) = 1 − (3/4)⁶ = 1 − 729/4096 = 3367/4096 ≈ <b>0.822</b>. E(<i>X</i>) = 6 × 1/4 = <b>1.5</b>.</p></details></div><div class="ex"><p><i>X</i> ~ B(10, 0.1). Compute P(<i>X</i> ≤ 1).</p><details><summary>Show the solution</summary><p>P(<i>X</i> = 0) = 0.9¹⁰ ≈ 0.3487; P(<i>X</i> = 1) = 10 × 0.1 × 0.9⁹ ≈ 0.3874. So P(<i>X</i> ≤ 1) ≈ <b>0.736</b>.</p></details></div><div class="ex"><p>A fair die is rolled <i>n</i> times. What is the smallest <i>n</i> such that the probability of at least one 6 is at least 0.9?</p><details><summary>Show the solution</summary><p>P(at least one 6) = 1 − (5/6)<sup><i>n</i></sup> ≥ 0.9 ⇔ (5/6)<sup><i>n</i></sup> ≤ 0.1 ⇔ <i>n</i> ln(5/6) ≤ ln 0.1 ⇔ <i>n</i> ≥ ln 0.1/ln(5/6) ≈ 12.63 (dividing by ln(5/6) &lt; 0 reverses the inequality). The smallest integer is <b><i>n</i> = 13</b>. (Check: 1 − (5/6)¹² ≈ 0.888 &lt; 0.9 and 1 − (5/6)¹³ ≈ 0.907.)</p></details></div><div class="ex"><p><i>X</i> ~ B(20, 0.3). Give E(<i>X</i>), σ(<i>X</i>) and P(<i>X</i> = 6). Why is P(<i>X</i> = 6) the largest of the probabilities P(<i>X</i> = <i>k</i>)?</p><details><summary>Show the solution</summary><p>E(<i>X</i>) = 20 × 0.3 = <b>6</b>; σ = √(20 × 0.3 × 0.7) = √4.2 ≈ <b>2.05</b>; P(<i>X</i> = 6) = C(20, 6) × 0.3⁶ × 0.7¹⁴ = 38,760 × 0.3⁶ × 0.7¹⁴ ≈ <b>0.192</b>. To compare consecutive terms: P(<i>X</i> = <i>k</i> + 1)/P(<i>X</i> = <i>k</i>) = ((<i>n</i> − <i>k</i>)/(<i>k</i> + 1)) × (<i>p</i>/<i>q</i>) = ((20 − <i>k</i>)/(<i>k</i> + 1)) × (3/7). This ratio is &gt; 1 ⇔ 3(20 − <i>k</i>) &gt; 7(<i>k</i> + 1) ⇔ <i>k</i> &lt; 5.3. The probabilities increase up to <i>k</i> = 6 (for <i>k</i> = 5 the ratio is &gt; 1, for <i>k</i> = 6 it is &lt; 1), then decrease: the maximum is at 6.</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Translations and an introduction to vectors · Isa</title>
+<meta name="description" content="A free site for learning and teaching mathematics, first of all in Madagascar: see and manipulate, then conjecture, then prove.">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Isa<small>Free mathematics</small></a>
+<nav class="main" aria-label="Home"><a href="../index.html">Home</a><a href="../index.html#tracks">Tracks</a><a href="../method.html">The method</a></nav>
+<nav class="lang" aria-label="Language / Langue / Fiteny"><a href="../../fr/malagasy/translation-vektera.html" lang="fr" hreflang="fr">Français</a><a href="../../mg/malagasy/translation-vektera.html" lang="mg" hreflang="mg">Malagasy</a><span aria-current="true" lang="en">English</span></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Malagasy curriculum</a> › Translations and an introduction to vectors</p>
+<h1>Translations and an introduction to vectors</h1><p><span class="tag">Level</span>Intermediate</p>
+<section class="step" id="observe"><h2><span class="num" aria-hidden="true">1</span>Observe</h2><p>A vector <i>u</i> describes a move: the same direction, sense and length for every point. Change the horizontal and vertical move and look at triangle ABC and its image A′B′C′. The arrows show the move.</p><p>Tick the last box: the translation by <i>v</i> is applied after the one by <i>u</i>.</p><div class="lab" data-lab="mgb-translation"></div></section>
+<section class="step" id="conjecture"><h2><span class="num" aria-hidden="true">2</span>Conjecture</h2><ul><li>Are the three arrows (AA′, BB′, CC′) identical? Do the shape and size of the triangle change?</li><li>When two translations are chained, which single translation is equivalent?</li><li>If the order is swapped (<i>u</i> then <i>v</i>, or <i>v</i> then <i>u</i>), is the result the same?</li></ul></section>
+<section class="step" id="formalise"><h2><span class="num" aria-hidden="true">3</span>Formalise</h2><p><b>Definition.</b> The vector <i>u</i> = (<i>p</i>, <i>q</i>) is a move of <i>p</i> horizontally and <i>q</i> vertically. The <b>translation</b> by <i>u</i> sends M(<i>x</i>, <i>y</i>) to M′(<i>x</i> + <i>p</i>, <i>y</i> + <i>q</i>). The length of <i>u</i> is ‖<i>u</i>‖ = √(<i>p</i>² + <i>q</i>²) (Pythagoras).</p><div class="thm"><p><b>Theorem 1.</b> A translation preserves distances, angles and parallelism: the image of the segment [AB] is a segment [A′B′] parallel to it and of the same length, and ABB′A′ is a parallelogram (possibly flat).</p></div><p><b>Proof.</b> A′ = (<i>x</i><sub>A</sub> + <i>p</i>, <i>y</i><sub>A</sub> + <i>q</i>) and B′ = (<i>x</i><sub>B</sub> + <i>p</i>, <i>y</i><sub>B</sub> + <i>q</i>). So A′B′ = (<i>x</i><sub>B</sub> − <i>x</i><sub>A</sub>, <i>y</i><sub>B</sub> − <i>y</i><sub>A</sub>) = AB: the move from A′ to B′ is the same as from A to B, so [AB] and [A′B′] are parallel and of equal length. Also AA′ = BB′ = <i>u</i>: [AA′] and [BB′] are parallel and equal, and ABB′A′ is a parallelogram (Theorem 2 on parallelograms). Triangles ABC and A′B′C′ have equal sides, hence the same angles.</p><div class="thm"><p><b>Theorem 2.</b> The translation by <i>u</i> = (<i>p</i>, <i>q</i>) followed by the translation by <i>v</i> = (<i>p</i>′, <i>q</i>′) is the translation by <i>u</i> + <i>v</i> = (<i>p</i> + <i>p</i>′, <i>q</i> + <i>q</i>′). The result does not depend on the order: <i>u</i> + <i>v</i> = <i>v</i> + <i>u</i>.</p></div><p><b>Proof.</b> M(<i>x</i>, <i>y</i>) → (<i>x</i> + <i>p</i>, <i>y</i> + <i>q</i>) → (<i>x</i> + <i>p</i> + <i>p</i>′, <i>y</i> + <i>q</i> + <i>q</i>′). Addition of numbers is commutative.</p><p><b>Consequence.</b> ABCD is a parallelogram if and only if AB = DC (the same move from A to B and from D to C). The opposite move is −<i>u</i> = (−<i>p</i>, −<i>q</i>).</p></section>
+<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>Practise</h2><div class="ex"><p>A(2, 3) and <i>u</i> = (4, −1). Find A′. Find B′ for B(−1, 5).</p><details><summary>Show the solution</summary><p>A′ = (2 + 4, 3 − 1) = (6, 2). B′ = (−1 + 4, 5 − 1) = (3, 4).</p></details></div><div class="ex"><p>A(1, 2) and B(5, 7). What is the vector AB? Its length? What is the image of C(0, 0) under the translation taking A to B?</p><details><summary>Show the solution</summary><p>AB = (5 − 1, 7 − 2) = (4, 5). ‖AB‖ = √(16 + 25) = √41 ≈ 6.40. C′ = (0 + 4, 0 + 5) = (4, 5).</p></details></div><div class="ex"><p>The translation by <i>u</i> = (3, 2) is followed by the one by <i>v</i> = (−5, 1). Which single translation is equivalent? What is the image of (1, 1)?</p><details><summary>Show the solution</summary><p><i>u</i> + <i>v</i> = (3 − 5, 2 + 1) = (−2, 3). (1, 1) → (1 − 2, 1 + 3) = (−1, 4). Check: (1, 1) → (4, 3) → (−1, 4). ✓</p></details></div><div class="ex"><p>A market is 3 km east and 4 km north of home. How far is it in a straight line? What is the move for the way back? With A(0, 0), B(5, 1), C(7, 4), find D so that ABCD is a parallelogram.</p><details><summary>Show the solution</summary><p><i>u</i> = (3, 4), ‖<i>u</i>‖ = √(9 + 16) = 5 km. Way back: (−3, −4). For ABCD: AB = DC, so D = C − AB = (7 − 5, 4 − 1) = (2, 3). Check: AD = (2, 3) and BC = (2, 3). ✓</p></details></div></section>
+<div class="notice"><p>The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.</p></div>
+<p><a href="index.html">← Back to the track</a></p>
+</div></main>
+<footer><div class="wrap"><p>No ads, no tracking. Everything works offline once the page has loaded.</p><p>Free software (AGPL-3.0). No data is collected.</p></div></footer>
+<script src="../../assets/labs.js" defer></script>
+<script src="../../assets/labs/advanced.js" defer></script>
+<script src="../../assets/labs/francais-b.js" defer></script>
+<script src="../../assets/labs/francais-c.js" defer></script>
+<script src="../../assets/labs/francais.js" defer></script>
+<script src="../../assets/labs/international.js" defer></script>
+<script src="../../assets/labs/malagasy-b.js" defer></script>
+<script src="../../assets/labs/malagasy-c.js" defer></script>
+<script src="../../assets/labs/malagasy.js" defer></script>
+</body>
+</html>
