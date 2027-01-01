@@ -19,10 +19,15 @@ function renderTex(src, display) {
     return `<span class="texerr">${src}</span>`;
   }
 }
+const SYM = { '⇒': '\\Rightarrow', '⇐': '\\Leftarrow', '⇔': '\\Leftrightarrow', '∀': '\\forall', '∃': '\\exists', '∈': '\\in', '∉': '\\notin', '≈': '\\approx', '≠': '\\neq', '≤': '\\le', '≥': '\\ge', '∞': '\\infty', '∪': '\\cup', '∩': '\\cap', '⊂': '\\subset', '∅': '\\emptyset', 'ℝ': '\\mathbb{R}', 'ℕ': '\\mathbb{N}', 'ℤ': '\\mathbb{Z}', 'ℚ': '\\mathbb{Q}', 'ℂ': '\\mathbb{C}' };
+const SYMRE = new RegExp('[' + Object.keys(SYM).join('') + ']', 'g');
 function typeset(h) {
+  /* symbols typed as plain characters in prose (outside $…$) are typeset too: the text font lacks many of them */
+  h = h.split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/).map((part, i) => (i % 2 ? part : part.replace(/(<[^>]*>)|([^<]+)/g, (m, tag, txt) => (tag ? tag : txt.replace(SYMRE, (c) => `$${SYM[c]}$`))))).join('');
   return h.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => `<div class="mathline">${renderTex(m, true)}</div>`)
           .replace(/\$([^$\n]+?)\$/g, (_, m) => renderTex(m, false));
 }
+const plainTitle = (t) => t.replace(/\$([^$]+)\$/g, (_, m) => m.replace(/\\dots|\\ldots/g, '…').replace(/\\times/g, '×').replace(/\\cdot/g, '·').replace(/\\le(q)?\b/g, '≤').replace(/\\ge(q)?\b/g, '≥').replace(/\\ne(q)?\b/g, '≠').replace(/\\pi/g, 'π').replace(/\\sqrt\{([^}]*)\}/g, '√$1').replace(/\\(?:d?frac)\{([^}]*)\}\{([^}]*)\}/g, '$1/$2').replace(/\^2/g, '²').replace(/\^3/g, '³').replace(/\^\{([^}]*)\}/g, '^$1').replace(/_\{([^}]*)\}/g, '_$1').replace(/\\[a-zA-Z]+\s?/g, '').replace(/[{}]/g, ''));
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /* ---- registry of pages: key -> { lang -> relative file path } ---- */
@@ -83,7 +88,7 @@ function layout({ lang, file, key, title, body, scripts = [], desc, crumbNav = '
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fbf6ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a2125" media="(prefers-color-scheme: dark)">
-<title>${esc(title)} · ${u.site}</title>
+<title>${esc(plainTitle(title))} · ${u.site}</title>
 <meta name="description" content="${esc(desc || u.intro)}">
 <link rel="icon" href="${FAVICON}">
 <link rel="preload" href="${rel(file, 'assets/fonts/nunito-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>

@@ -286,3 +286,15 @@ th,td{overflow-wrap:normal}
   .thm,.mathline{overflow:visible}
   details>*{display:block}
 }
+/* lead fixes: wide formulas must never widen the page */
+.exlist{grid-template-columns:minmax(0,1fr)}
+.exlist>li,.ex{min-width:0}
+.exlist details,.thm,.step{min-width:0;max-width:100%}
+.katex-display,.mathline{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.controls{display:flex;flex-wrap:wrap;max-width:100%}
+.ctl{flex-wrap:wrap;max-width:100%;min-width:0}
+.ctl input[type=range]{flex:1 1 6rem;min-width:0;width:auto;max-width:100%}
+.ctl input[type=number],.ctl select,.ctl input[type=text]{max-width:100%;min-width:0}
+.ctl output{min-width:0;flex:0 0 auto}
+.ctl label{flex:0 1 auto;min-width:0;max-width:100%;white-space:normal}
+@media (max-width:40rem){.ctl label{flex:0 1 auto}}
