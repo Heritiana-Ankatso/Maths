@@ -1,11 +1,28 @@
 // Static site generator. Usage: node build.mjs   (writes ./docs)
 import fs from 'node:fs';
+import katex from 'katex';
 import path from 'node:path';
 import { LANGS, LANG_NAMES, UI, TRACKS, GROUPS, METHOD } from './content/ui.mjs';
 import { LESSONS } from './content/lessons.mjs';
 
 const OUT = process.env.OUT || 'docs';
 fs.rmSync(OUT, { recursive: true, force: true });
+/* ---- maths typesetting: $…$ inline, $$…$$ display, rendered at build time with KaTeX ---- */
+const decode = (t) => t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#36;/g, '\\$').replace(/&nbsp;/g, '\u00a0');
+let currentPage = '';
+function renderTex(src, display) {
+  try {
+    return katex.renderToString(decode(src), { displayMode: display, throwOnError: true, output: 'htmlAndMathml', strict: 'ignore', trust: false });
+  } catch (e) {
+    console.error(`KaTeX error in ${currentPage}: ${e.message.split('\n')[0]} :: ${src.slice(0, 80)}`);
+    process.exitCode = 1;
+    return `<span class="texerr">${src}</span>`;
+  }
+}
+function typeset(h) {
+  return h.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => `<div class="mathline">${renderTex(m, true)}</div>`)
+          .replace(/\$([^$\n]+?)\$/g, (_, m) => renderTex(m, false));
+}
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /* ---- registry of pages: key -> { lang -> relative file path } ---- */
@@ -23,6 +40,8 @@ const rel = (from, to) => { const r = path.relative(path.dirname(from), to).spli
 const SCRIPTS = ['assets/labs.js', ...(fs.existsSync('assets/labs') ? fs.readdirSync('assets/labs').filter((f) => f.endsWith('.js')).sort().map((f) => `assets/labs/${f}`) : [])];
 
 function layout({ lang, file, key, title, body }) {
+  currentPage = file;
+  body = typeset(body);
   const u = UI[lang];
   const sw = LANGS.map((l) => {
     const target = reg.get(key)?.[l] || `${l}/index.html`;
@@ -37,6 +56,7 @@ function layout({ lang, file, key, title, body }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · ${u.site}</title>
 <meta name="description" content="${esc(u.intro)}">
+<link rel="stylesheet" href="${rel(file, 'assets/katex/katex.min.css')}">
 <link rel="stylesheet" href="${rel(file, 'assets/style.css')}">
 </head>
 <body>
@@ -146,5 +166,13 @@ for (const l of LANGS) {
 /* ---- assets ---- */
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
+{ /* KaTeX: stylesheet + woff2 fonts only, served from this site */
+  const kd = path.join(OUT, 'assets', 'katex'); fs.mkdirSync(path.join(kd, 'fonts'), { recursive: true });
+  const src = 'node_modules/katex/dist';
+  let css = fs.readFileSync(path.join(src, 'katex.min.css'), 'utf8');
+  css = css.replace(/,url\([^)]*\.woff\) format\("woff"\),url\([^)]*\.ttf\) format\("truetype"\)/g, '');
+  fs.writeFileSync(path.join(kd, 'katex.min.css'), css);
+  for (const f of fs.readdirSync(path.join(src, 'fonts'))) if (f.endsWith('.woff2')) fs.copyFileSync(path.join(src, 'fonts', f), path.join(kd, 'fonts', f));
+}
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 console.log('pages:', fs.readdirSync(OUT, { recursive: true }).filter((f) => f.endsWith('.html')).length);

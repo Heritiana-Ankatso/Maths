@@ -26,3 +26,16 @@ Create `assets/labs/<name>.js`, an IIFE that adds functions to `window.IsaLabs.l
 ## Checking
 
 `OUT=/tmp/out-<yourtrack> node build.mjs` builds to a private folder (never run plain `node build.mjs`: it rewrites `docs/`). Then open pages with headless Chromium (Playwright is installed: `require('playwright')`) and check: no console errors, the figure appears, readout has no NaN.
+
+## Mathematics typesetting (KaTeX, rendered at build time)
+
+Write every formula as LaTeX between dollar signs: `$\frac{a}{b}$` inline, `$$\sum_{i=1}^n i=\frac{n(n+1)}{2}$$` for a centred display formula. No `<i>`, `<sup>`, `<sub>` or Unicode tricks for maths (plain words stay plain; units and percentages such as `20 %` may stay text, but the number inside a computation belongs in the formula).
+
+- **Backslashes must be doubled in JavaScript strings:** in `'…'` or `` `…` `` write `\\frac`, `\\times`, `\\le`. A single backslash silently breaks (`\f`, `\t`, `\n`, `\b` are escapes).
+- **Never write `${` inside a backtick string** (it starts an interpolation). Write `$ {` or restructure, e.g. `$\\{x\\}$`.
+- **Currency:** a literal dollar sign is `&#36;` (e.g. `&#36;5`). Other currencies (`Ar`, `€`) are plain text.
+- Inside formulas you may use `<`, `>`, `&` directly or as `&lt;`, `&gt;`, `&amp;`.
+- Use `\\dfrac` for fractions in display-size prose, `\\text{…}` for words in formulas, `\\,` for thin spaces (e.g. `12\\,000`), `\\mathbb{R}`, `\\overrightarrow{AB}`, `\\widehat{ABC}`, `\\sqrt{}`, `\\begin{cases}…\\end{cases}`, `\\begin{pmatrix}…\\end{pmatrix}`.
+- French decimal comma: write `$3{,}5$` (braces keep normal spacing); English: `$3.5$`. Degrees: `$30^\\circ$`.
+- The build fails (exit code 1, `KaTeX error in <page>: …`) on invalid LaTeX: run `OUT=/tmp/out-yourname node build.mjs` and fix every message.
+- Practice solutions, theorem boxes, observe/conjecture text: all of it.

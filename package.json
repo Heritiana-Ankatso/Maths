@@ -1,0 +1,8 @@
+{
+  "name": "isa-maths",
+  "private": true,
+  "type": "module",
+  "description": "Isa: free interactive mathematics. Build: npm install && node build.mjs",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "katex": "0.16.22" }
+}
