@@ -1,5 +1,5 @@
 /* offline copy of every page and asset already visited; network first so updates arrive */
-const C = 'isa-vmyd7xjqm';
+const C = 'isa-vmydfvx8r';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {

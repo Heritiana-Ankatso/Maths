@@ -76,6 +76,7 @@ const ICONS = {
   menu: ic('<path d="M4 7h16M4 12h16M4 17h16"/>')
 };
 const CHIP_ICONS = ['free', 'noads', 'offline', 'phone'];
+const chipIcon = (u, i) => CHIP_ICONS[u.chips.length === 3 && i === 2 ? 3 : i];
 const HERO_ART = `<svg class="art" viewBox="0 0 220 160" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 140h190M30 150V20" stroke="var(--mute)" stroke-width="2" opacity=".5"/><path d="M40 130C70 20 110 20 150 130" stroke="var(--accent)" stroke-width="5"/><path d="M110 140V62" stroke="var(--accent2)" stroke-width="3" stroke-dasharray="6 6"/><path d="M130 60l60 60H130z" fill="var(--gold)" fill-opacity=".35" stroke="var(--accent2)" stroke-width="4"/><path d="M130 105h15v15" stroke="var(--accent2)" stroke-width="3"/></g><circle cx="110" cy="62" r="7" fill="var(--accent2)"/><circle cx="60" cy="90" r="6" fill="var(--accent)"/><circle cx="175" cy="40" r="22" fill="none" stroke="var(--s3)" stroke-width="4" opacity=".7"/></svg>`;
 
 const SCRIPTS = ['assets/labs.js', ...(fs.existsSync('assets/labs') ? fs.readdirSync('assets/labs').filter((f) => f.endsWith('.js')).sort().map((f) => `assets/labs/${f}`) : [])];
@@ -188,7 +189,7 @@ for (const l of LANGS) {
 <p class="lead">${u.intro}</p>
 <p><a class="btn" href="#tracks">${u.start} ↓</a></p>
 <div class="readin"><span class="lbl2">${u.otherLangs} :</span>${others}</div>
-<ul class="chips">${u.chips.map((c, i) => `<li>${ICONS[CHIP_ICONS[i]]}${c}</li>`).join('')}</ul>
+<ul class="chips">${u.chips.map((c, i) => `<li>${ICONS[chipIcon(u, i)]}${c}</li>`).join('')}</ul>
 </section>
 <h2 id="tracks">${u.tracks}</h2>${groups}
 <h2>${u.methodTitle}</h2>
