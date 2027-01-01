@@ -17,6 +17,9 @@ export const UI = {
     contentLang: 'Langue des leçons', lessons: 'Leçons', level: 'Niveau',
     onlyIn: 'Ce parcours n’a pas encore de leçon en français. Il existe en :',
     backTrack: 'Retour au parcours',
+    practice: 'S’exercer', solution: 'Voir la solution',
+    noteMg: 'Ce texte malagasy n’a pas encore été relu par un locuteur natif ni par des enseignants : des erreurs de langue ou de vocabulaire sont possibles.',
+    noteSyl: 'Les leçons suivent l’esprit du parcours mais n’ont pas encore été comparées point par point au programme officiel.',
     footer: 'Logiciel libre (licence AGPL-3.0). Aucune donnée n’est collectée.'
   },
   mg: {
@@ -34,6 +37,9 @@ export const UI = {
     contentLang: 'Fiteny', lessons: 'Lesona', level: 'Haavo',
     onlyIn: 'Mbola tsy misy lesona amin’ny teny malagasy ity lalana ity. Misy amin’ny :',
     backTrack: 'Miverina amin’ny lalana',
+    practice: 'Fanazaran-tena', solution: 'Jereo ny vahaolana',
+    noteMg: 'Mbola tsy novakian’ny olona malagasy ary mpampianatra ity lahatsoratra malagasy ity : mety hisy diso teny na voambolana.',
+    noteSyl: 'Manaraka ny fomba fanaovan’ny lalana ireo lesona fa mbola tsy nampitahaina tsirairay amin’ny fandaharam-pianarana ofisialy.',
     footer: 'Rindrambaiko malalaka (fahazoan-dalana AGPL-3.0). Tsy misy angona angonina.'
   },
   en: {
@@ -51,6 +57,9 @@ export const UI = {
     contentLang: 'Lesson language', lessons: 'Lessons', level: 'Level',
     onlyIn: 'This track has no lessons in English yet. It exists in:',
     backTrack: 'Back to the track',
+    practice: 'Practise', solution: 'Show the solution',
+    noteMg: 'This Malagasy text has not yet been reviewed by a native speaker or by teachers: language or vocabulary mistakes are possible.',
+    noteSyl: 'The lessons follow the spirit of the track but have not yet been compared point by point with the official syllabus.',
     footer: 'Free software (AGPL-3.0). No data is collected.'
   }
 };

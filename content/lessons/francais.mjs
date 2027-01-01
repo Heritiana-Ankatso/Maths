@@ -1,0 +1,21 @@
+/* Lessons of one track. Format: see content/AUTHORING.md */
+export default [
+{ id: 'pythagore', track: 'francais', lab: 'pythag', fr: {
+  title: 'Le théorème de Pythagore', level: 'Collège',
+  observe: '<p>Déplacez les curseurs <i>a</i> et <i>b</i> : ce sont les côtés de l’angle droit. Trois carrés sont construits sur les trois côtés du triangle. Lisez les aires affichées sous la figure.</p>',
+  conjecture: '<ul><li>Comparez l’aire du grand carré (c²) à celles des deux petits (a² et b²). Que remarquez-vous ?</li><li>Est-ce vrai pour toutes les valeurs de <i>a</i> et <i>b</i> ? Essayez <i>a</i> = <i>b</i>, puis un côté très petit.</li><li>Écrivez votre conjecture en une phrase.</li></ul>',
+  formalise: '<div class="thm"><p><b>Théorème.</b> Dans un triangle rectangle dont les côtés de l’angle droit mesurent <i>a</i> et <i>b</i> et l’hypoténuse <i>c</i> : <i>a</i>² + <i>b</i>² = <i>c</i>².</p></div><p><b>Preuve.</b> Prenons un grand carré de côté <i>a</i> + <i>b</i>. On peut le découper de deux façons : avec quatre copies du triangle et un carré de côté <i>c</i>, ou avec quatre copies du triangle et deux carrés de côtés <i>a</i> et <i>b</i>. En comparant les aires : 4·(<i>ab</i>/2) + <i>c</i>² = 4·(<i>ab</i>/2) + <i>a</i>² + <i>b</i>². Donc <i>c</i>² = <i>a</i>² + <i>b</i>².</p><p><b>Réciproque.</b> Si <i>a</i>² + <i>b</i>² = <i>c</i>² dans un triangle, il est rectangle : construisez un triangle rectangle de côtés <i>a</i> et <i>b</i>, son hypoténuse <i>c′</i> vérifie <i>c′</i>² = <i>a</i>² + <i>b</i>² = <i>c</i>², donc <i>c′</i> = <i>c</i> et les deux triangles sont égaux.</p>'
+} },
+{ id: 'second-degre', track: 'francais', lab: 'parabola', fr: {
+  title: 'Second degré : parabole, racines, discriminant', level: 'Première',
+  observe: '<p>La courbe est celle de <i>f</i>(<i>x</i>) = <i>a</i>x² + <i>b</i>x + <i>c</i>. Faites varier <i>a</i>, <i>b</i> et <i>c</i>. Repérez le sommet (point vert) et les points où la courbe coupe l’axe horizontal (points orange).</p>',
+  conjecture: '<ul><li>Quel est le rôle du signe de <i>a</i> ?</li><li>Combien y a-t-il de racines selon la valeur de Δ = <i>b</i>² − 4<i>ac</i> ?</li><li>Où se trouve l’abscisse du sommet lorsque les racines existent : que remarquez-vous par rapport à elles ?</li></ul>',
+  formalise: '<div class="thm"><p><b>Théorème.</b> Pour <i>a</i> ≠ 0, <i>a</i>x² + <i>b</i>x + <i>c</i> = <i>a</i>(x + <i>b</i>/2<i>a</i>)² − Δ/(4<i>a</i>). Si Δ &gt; 0 il y a deux racines (−<i>b</i> ± √Δ)/(2<i>a</i>) ; si Δ = 0 une racine double −<i>b</i>/(2<i>a</i>) ; si Δ &lt; 0 aucune racine réelle. Le sommet est (−<i>b</i>/(2<i>a</i>) ; −Δ/(4<i>a</i>)).</p></div><p><b>Preuve.</b> <i>a</i>x² + <i>b</i>x + <i>c</i> = <i>a</i>(x² + (<i>b</i>/<i>a</i>)x) + <i>c</i> = <i>a</i>[(x + <i>b</i>/2<i>a</i>)² − <i>b</i>²/4<i>a</i>²] + <i>c</i> = <i>a</i>(x + <i>b</i>/2<i>a</i>)² − (<i>b</i>² − 4<i>ac</i>)/(4<i>a</i>). Un carré est toujours ≥ 0 : l’équation <i>f</i>(x) = 0 équivaut à (x + <i>b</i>/2<i>a</i>)² = Δ/(4<i>a</i>²), qui a deux, une ou zéro solution selon le signe de Δ.</p>'
+} },
+{ id: 'nombre-derive', track: 'francais', lab: 'tangent', fr: {
+  title: 'Nombre dérivé et tangente', level: 'Première',
+  observe: '<p>Choisissez une fonction et un point <i>x</i>₀ (point orange). La droite orange passe par ce point et par le point vert d’abscisse <i>x</i>₀ + <i>h</i> : c’est une sécante. La droite verte en pointillés est la tangente. Réduisez <i>h</i> peu à peu.</p>',
+  conjecture: '<ul><li>Quand <i>h</i> devient très petit (positif ou négatif), vers quoi tend la pente de la sécante ?</li><li>Pour <i>f</i>(x) = x², comparez la pente de la tangente et <i>x</i>₀. Quelle formule proposez-vous ?</li><li>Et pour <i>x</i>³/4 ?</li></ul>',
+  formalise: '<div class="thm"><p><b>Définition.</b> <i>f</i> est dérivable en <i>a</i> si (<i>f</i>(<i>a</i> + <i>h</i>) − <i>f</i>(<i>a</i>))/<i>h</i> a une limite <i>f′</i>(<i>a</i>) quand <i>h</i> tend vers 0. La tangente en <i>a</i> a pour équation y = <i>f</i>(<i>a</i>) + <i>f′</i>(<i>a</i>)(x − <i>a</i>).</p></div><p><b>Exemple.</b> Pour <i>f</i>(x) = x² : ((<i>a</i> + <i>h</i>)² − <i>a</i>²)/<i>h</i> = (2<i>ah</i> + <i>h</i>²)/<i>h</i> = 2<i>a</i> + <i>h</i>, qui tend vers 2<i>a</i>. Donc <i>f′</i>(<i>a</i>) = 2<i>a</i>, ce que votre expérience suggérait.</p>'
+} }
+];

@@ -366,6 +366,14 @@
     update(5);
   };
 
+  /* Other files (assets/labs/*.js) add labs through window.IsaLabs. */
+  window.IsaLabs = {
+    labs: labs, lang: lang, fmt: fmt, svgEl: svgEl, html: html, slider: slider, button: button,
+    frame: frame, readout: readout, toSvg: toSvg, drag: drag, line: line, grid: grid, clamp: clamp, deg: deg,
+    /* pick the strings of the current language: IsaLabs.t({fr:{..},mg:{..},en:{..}}) */
+    t: function (d) { return d[lang] || d.en || d.fr; }
+  };
+
   function boot() {
     var nodes = document.querySelectorAll('[data-lab]');
     for (var i = 0; i < nodes.length; i++) {
@@ -373,5 +381,5 @@
       if (labs[name] && !nodes[i].hasAttribute('data-ready')) { nodes[i].setAttribute('data-ready', '1'); labs[name](nodes[i]); }
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  document.addEventListener('DOMContentLoaded', boot);
 })();

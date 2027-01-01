@@ -74,3 +74,4 @@ summary{cursor:pointer;font-weight:600}
 footer{border-top:1px solid var(--line);padding:1rem 0 2rem;color:var(--mute);font-size:.85rem}
 @media print{header.site,footer,.controls,.skip{display:none}section.step{border:0;break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.ex{border-top:1px solid var(--line);padding-top:.4rem}

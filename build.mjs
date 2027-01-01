@@ -4,7 +4,7 @@ import path from 'node:path';
 import { LANGS, LANG_NAMES, UI, TRACKS, GROUPS, METHOD } from './content/ui.mjs';
 import { LESSONS } from './content/lessons.mjs';
 
-const OUT = 'docs';
+const OUT = process.env.OUT || 'docs';
 fs.rmSync(OUT, { recursive: true, force: true });
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -19,6 +19,8 @@ for (const l of LANGS) {
 for (const ls of LESSONS) for (const l of LANGS) if (ls[l]) add(`lesson:${ls.id}`, l, `${l}/${ls.track}/${ls.id}.html`);
 
 const rel = (from, to) => { const r = path.relative(path.dirname(from), to).split(path.sep).join('/'); return r || path.basename(to); };
+
+const SCRIPTS = ['assets/labs.js', ...(fs.existsSync('assets/labs') ? fs.readdirSync('assets/labs').filter((f) => f.endsWith('.js')).sort().map((f) => `assets/labs/${f}`) : [])];
 
 function layout({ lang, file, key, title, body }) {
   const u = UI[lang];
@@ -48,7 +50,7 @@ function layout({ lang, file, key, title, body }) {
 ${body}
 </div></main>
 <footer><div class="wrap"><p>${u.promise}</p><p>${u.footer}</p></div></footer>
-<script src="${rel(file, 'assets/labs.js')}" defer></script>
+${SCRIPTS.map((f) => `<script src="${rel(file, f)}" defer></script>`).join('\n')}
 </body>
 </html>
 `;
@@ -61,6 +63,12 @@ function write(file, html) {
 const crumbs = (file, lang, parts) => {
   const u = UI[lang];
   return `<p class="crumbs"><a href="${rel(file, `${lang}/index.html`)}">${u.home}</a>${parts.map(([t, href]) => ` › ${href ? `<a href="${rel(file, href)}">${esc(t)}</a>` : esc(t)}`).join('')}</p>`;
+};
+const notes = (l, track) => {
+  const u = UI[l], out = [];
+  if (l === 'mg') out.push(u.noteMg);
+  if (track !== 'olympiade' && track !== 'universite') out.push(u.noteSyl);
+  return out.length ? `<div class="notice">${out.map((x) => `<p>${x}</p>`).join('')}</div>` : '';
 };
 const labDiv = (id) => `<div class="lab" data-lab="${id}"></div>`;
 
@@ -78,7 +86,7 @@ for (const l of LANGS) {
 <h2>${u.methodTitle}</h2>
 <div class="steps3">${['observe', 'conjecture', 'formalise'].map((s, i) => `<div><b>${i + 1}. ${u.steps[s]}</b>${u.stepsText[s]}</div>`).join('')}</div>
 <p><a href="${rel(file, `${l}/method.html`)}">${u.method} →</a></p>
-<h2 id="tracks">${u.tracks}</h2>${groups}`;
+<h2 id="tracks">${u.tracks}</h2>${groups}${notes(l, 'x')}`;
   write(file, layout({ lang: l, file, key: 'home', title: u.home, body }));
 }
 
@@ -86,6 +94,7 @@ for (const l of LANGS) {
 write('index.html', `<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Isa · Mathématiques · Matematika · Mathematics</title>
+<meta name="claude:search" content="Isa is a free interactive mathematics site in French, Malagasy and English. Pick a language, then follow a track: national and international curricula, Olympiad or university basics. Each lesson lets you manipulate a figure, state a conjecture, then read the proof. Light page with sliders and draggable diagrams.">
 <link rel="stylesheet" href="assets/style.css"></head>
 <body><main id="main"><div class="wrap">
 <h1>Isa</h1>
@@ -98,7 +107,7 @@ write('index.html', `<!doctype html>
 for (const t of TRACKS) for (const l of LANGS) {
   const u = UI[l], file = `${l}/${t.id}/index.html`;
   const here = LESSONS.filter((ls) => ls.track === t.id && ls[l]);
-  let body = `${crumbs(file, l, [[t.title[l]]])}<h1>${esc(t.title[l])}</h1><p class="lead">${esc(t.desc[l])}</p>`;
+  let body = `${crumbs(file, l, [[t.title[l]]])}<h1>${esc(t.title[l])}</h1><p class="lead">${esc(t.desc[l])}</p>${notes(l, t.id)}`;
   if (here.length) {
     body += `<h2>${u.lessons}</h2><ul class="cards">${here.map((ls) => `<li><a class="t" href="${ls.id}.html">${esc(ls[l].title)}</a><p><span class="tag">${u.level}</span>${esc(ls[l].level)}</p></li>`).join('')}</ul>`;
   } else {
@@ -116,6 +125,8 @@ for (const ls of LESSONS) for (const l of LANGS) {
 ${sec('observe', 1, c.observe + labDiv(ls.lab))}
 ${sec('conjecture', 2, c.conjecture)}
 ${sec('formalise', 3, c.formalise)}
+${c.practice ? `<section class="step" id="practice"><h2><span class="num" aria-hidden="true">4</span>${u.practice}</h2>${c.practice.map((q) => `<div class="ex">${q.q}<details><summary>${u.solution}</summary>${q.a}</details></div>`).join('')}</section>` : ''}
+${notes(l, ls.track)}
 <p><a href="${rel(file, `${l}/${ls.track}/index.html`)}">← ${u.backTrack}</a></p>`;
   write(file, layout({ lang: l, file, key: `lesson:${ls.id}`, title: c.title, body }));
 }
@@ -128,6 +139,6 @@ for (const l of LANGS) {
 
 /* ---- assets ---- */
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
-for (const f of ['style.css', 'labs.js']) fs.copyFileSync(path.join('assets', f), path.join(OUT, 'assets', f));
+fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 console.log('pages:', fs.readdirSync(OUT, { recursive: true }).filter((f) => f.endsWith('.html')).length);
